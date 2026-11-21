@@ -1,26 +1,11 @@
-function findLinkCordItem() {
-    // ID candidate list (ids are lowercase, no spaces)
-    var candidates = ['linkingcord', 'link_cable', 'linkcable', 'linkcableitem', 'cablelink'];
-
-    for (var i = 0; i < candidates.length; i++) {
-        var it = Dex.items.get(candidates[i]);
-        if (it && it.exists) return it;
-    }
-
-    // Fallback: try to scan known item dictionaries if exposed
-    var dict = Dex.items.data || Dex.items.dex || null;
-    if (dict) {
-        for (var k in dict) {
-            if (!Object.prototype.hasOwnProperty.call(dict, k)) continue;
-            var x = dict[k];
-            if (x && x.exists && typeof x.name === 'string' && x.name.toLowerCase() === 'linking cord') {
-                return x;
-            }
-        }
-    }
-
-    return null;
+// Appends an evolution condition to a base method: "while ..." qualifies the method itself,
+// anything else is an alternative method ("or use Linking Cord").
+function porydexJoinEvoCondition(condition) {
+    condition = String(condition || '').trim();
+    if (!condition) return '';
+    return /^while\b/.test(condition) ? (' ' + condition) : (' or ' + condition);
 }
+
 
 
 
@@ -773,16 +758,16 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
             return 'level-up while located in ' + evo.evoMap;
         case 'levelParty':
             return 'level-up while ' + evo.evoSpecies + ' is in the party';
+		// The Linking Cord only works where the ROM lists it as an evolution item: in that case
+		// it is already part of evoCondition ("use Linking Cord"), so it is never added here.
+		// evoCondition holds the other methods to the same species, e.g. Magmortar:
+		// "while holding Magmarizer or use Magmarizer or level-up while holding Magmarizer".
 		case 'trade':
-			var lc = findLinkCordItem();
-			return lc ? ('trade / use ' + lc.name) : 'trade';
-        case 'tradeSpecies':
-            var lc = findLinkCordItem();
-            return lc ? ('trade for a ' + evo.evoSpecies + ' / use ' + lc.name) : ('trade for a ' + evo.evoSpecies);
-        case 'tradeItem':
-            var lc = findLinkCordItem();
-            var tradeStr = 'trade' + condition + (evo.evoItem ? (' holding ' + evo.evoItem) : '');
-            return lc ? (tradeStr + ' / use ' + lc.name) : tradeStr;
+			return 'trade' + porydexJoinEvoCondition(evo.evoCondition);
+		case 'tradeSpecies':
+			return 'trade for a ' + evo.evoSpecies + porydexJoinEvoCondition(evo.evoCondition);
+		case 'tradeItem':
+			return 'trade' + (evo.evoItem ? (' holding ' + evo.evoItem) : '') + porydexJoinEvoCondition(evo.evoCondition);
 		case 'other':
 			return evo.evoCondition;
 		default:

@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <title>Pok&eacute;mon Damage Calculator</title>
     <link type="text/css" rel="stylesheet" href="./js/vendor/select2/select2.css" />
-    <link type="text/css" rel="stylesheet" href="./css/main.css?38415187" />
+    <link type="text/css" rel="stylesheet" href="./css/main.css?497552c8" />
     <link type="text/css" rel="stylesheet" href="./css/vendor/bootstrap.css" />
     <link type="text/css" rel="stylesheet" href="./css/dark-theme.css?3e64eab6" id="dark-theme-styles">
     <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -206,6 +206,10 @@
                     <div class="hide">
                         <label>Forme</label>
                         <select class="forme calc-trigger"></select>
+                    </div>
+                    <div class="mega-row hide">
+                        <label>Mega</label>
+                        <button type="button" class="mega-toggle" aria-pressed="false" title="Switch between the base forme and the Mega forme (the set holds its Mega Stone)">Mega Evolve</button>
                     </div>
                     <div class="hide">
                         <label>Gender</label>
@@ -869,6 +873,11 @@
                     <input aria-describedby="gravityInstruction" class="visually-hidden calc-trigger" type="checkbox" id="gravity" />
                     <label class="btn" for="gravity">Gravity</label>
                 </div>
+                <div class="gen-specific g4 g5 g6 g7 g8 g9" style="width: 7.3em; margin: 5px auto;" title="Is Trick Room in effect?">
+                    <span hidden id="trickRoomInstruction">Is Trick Room in effect?</span>
+                    <input aria-describedby="trickRoomInstruction" class="visually-hidden calc-trigger" type="checkbox" id="trickroom" />
+                    <label class="btn btn-wide" for="trickroom">Trick Room</label>
+                </div>
                 <div class="gen-specific g4 g5 g6 g7 g8 g9" style="width: 22.2em; margin: 5px auto; display: inline-block;" title="Is inverse battle in effect?">
                     <span hidden id="inverseInstruction">Is inverse battle in effect?</span>
                     <input aria-describedby="inverseInstruction" class="visually-hidden calc-trigger" type="checkbox" id="inverse" />
@@ -1165,6 +1174,10 @@
                     <div class="hide">
                         <label>Forme</label>
                         <select class="forme calc-trigger"></select>
+                    </div>
+                    <div class="mega-row hide">
+                        <label>Mega</label>
+                        <button type="button" class="mega-toggle" aria-pressed="false" title="Switch between the base forme and the Mega forme (the set holds its Mega Stone)">Mega Evolve</button>
                     </div>
                     <div class="hide">
                         <label>Gender</label>
@@ -1724,8 +1737,8 @@
     </script>
     <script type="text/javascript" src="./calc/util.js?8fa0c7ff"></script>
     <script type="text/javascript" src="./calc/stats.js?9220179f"></script>
-    <script type="text/javascript" src="./calc/data/species.js?5f0fa55c"></script>
-	<script type="text/javascript" src="./js/data/sets/gen9.js?20f61728"></script>
+    <script type="text/javascript" src="./calc/data/species.js?62104513"></script>
+	<script type="text/javascript" src="./js/data/sets/gen9.js?6d4cb34f"></script>
     <script type="text/javascript" src="./js/data/sets/gen8.js?ecf43658"></script>
     <script type="text/javascript" src="./js/data/sets/gen7.js?78168bde"></script>
     <script type="text/javascript" src="./js/data/sets/gen6.js?2219279f"></script>
@@ -1737,15 +1750,15 @@
     <script type="text/javascript" src="./calc/data/types.js?6b065b89"></script>
     <script type="text/javascript" src="./calc/data/natures.js?04f00dc5"></script>
     <script type="text/javascript" src="./calc/data/abilities.js?d303a86c"></script>
-    <script type="text/javascript" src="./calc/data/moves.js?ec253ef7"></script>
-    <script type="text/javascript" src="./calc/data/items.js?cce7a7c1"></script>
+    <script type="text/javascript" src="./calc/data/moves.js?dfbef1ec"></script>
+    <script type="text/javascript" src="./calc/data/items.js?e098b3a1"></script>
     <script type="text/javascript" src="./calc/data/index.js?083d2bc9"></script>
     <script type="text/javascript" src="./calc/move.js?865ebf1d"></script>
     <script type="text/javascript" src="./calc/pokemon.js?32e1edd4"></script>
-    <script type="text/javascript" src="./calc/field.js?b0fd6c59"></script>
+    <script type="text/javascript" src="./calc/field.js?a68b51da"></script>
     <script type="text/javascript" src="./calc/items.js?3cbea98f"></script>
     <script type="text/javascript" src="./calc/mechanics/util.js?38cd2e54"></script>
-    <script type="text/javascript" src="./calc/mechanics/gen789.js?41b335ef"></script>
+    <script type="text/javascript" src="./calc/mechanics/gen789.js?ad641afe"></script>
     <script type="text/javascript" src="./calc/mechanics/gen56.js?4ee78897"></script>
     <script type="text/javascript" src="./calc/mechanics/gen4.js?8aa7b047"></script>
     <script type="text/javascript" src="./calc/mechanics/gen3.js?def9656a"></script>
@@ -1755,14 +1768,15 @@
     <script type="text/javascript" src="./calc/result.js?d5c7552b"></script>
     <script type="text/javascript" src="./calc/adaptable.js?afeb3759"></script>
     <script type="text/javascript" src="./calc/index.js?2377cbc8"></script>
-    <script type="text/javascript" src="./js/data/ai_moves.js?befc0192"></script>
-    <script type="text/javascript" src="./js/ai_move_predictor.js?5ad698c0"></script>
-    <script type="text/javascript" src="./js/shared_controls.js?8ded8a02"></script>
-    <script type="text/javascript" src="./js/index_randoms_controls.js?06006388"></script>
-    <script type="text/javascript" src="./js/moveset_import.js?b938e81d"></script>
-    <script type="text/javascript" src="./js/data/save_import_data.js?97fcebdd"></script>
+    <script type="text/javascript" src="./js/data/ai_moves.js?2d7ca0e1"></script>
+    <script type="text/javascript" src="./js/ai_move_predictor.js?49d33221"></script>
+    <script type="text/javascript" src="./js/data/mega_data.js?f88d8191"></script>
+    <script type="text/javascript" src="./js/shared_controls.js?89bd78bb"></script>
+    <script type="text/javascript" src="./js/index_randoms_controls.js?9d03f12d"></script>
+    <script type="text/javascript" src="./js/moveset_import.js?1e46089f"></script>
+    <script type="text/javascript" src="./js/data/save_import_data.js?08e1a071"></script>
     <script type="text/javascript" src="./js/live_save_file.js?8f7325a0"></script>
-    <script type="text/javascript" src="./js/save_import.js?f77c77a2"></script>
+    <script type="text/javascript" src="./js/save_import.js?37e6b71a"></script>
 </div>
 
 <div class="credits">Modification by ForwardFeed Originaly Created by Honko, maintained by Austin and Kris, Special thanks to Hzla

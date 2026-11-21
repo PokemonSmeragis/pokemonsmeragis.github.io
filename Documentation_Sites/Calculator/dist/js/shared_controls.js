@@ -259,8 +259,177 @@ function initializeDoublesPanelsAndControls() {
 	$("#p3").closest("div[aria-label]").after($('.ally-list-region[data-target-slot="p3"]'));
 	$("#p2").closest("div[aria-label]").after($baseEnemyListRegion);
 	$("#p4").closest("div[aria-label]").after($('.enemy-team-region[data-target-slot="p4"]'));
+	ensureBattlePanelsContainer();
 	injectDoublesControls();
 }
+
+/* Groups side buttons + player/field/enemy columns in one container, so that in Doubles on
+ * wide screens CSS can lay out P1|P3 and P2|P4 side by side (see .battle-panels in main.css).
+ * Outside Doubles the container is a plain block and the columns keep floating as before. */
+function ensureBattlePanelsContainer() {
+	var $player = $(".doubles-player-pokemon-row").closest(".panel");
+	var $enemy = $(".doubles-enemy-pokemon-row").closest(".panel");
+	var $field = $(".field-info").closest(".panel");
+	if (!$player.length || !$enemy.length || !$field.length || $player.parent().hasClass("battle-panels")) {
+		return;
+	}
+	var $parent = $player.parent();
+	if (!$enemy.parent().is($parent) || !$field.parent().is($parent)) {
+		return;
+	}
+	$player.addClass("battle-panel-player");
+	$field.addClass("battle-panel-field");
+	$enemy.addClass("battle-panel-enemy");
+	["p1", "p2", "p3", "p4"].forEach(function (slotId) {
+		$("#" + slotId).closest("div[aria-label]").addClass("slot-region slot-region-" + slotId);
+	});
+	$field.find(".poke-import").first().parent().addClass("poke-import-region");
+	var $container = $('<div class="battle-panels"></div>');
+	var $leftButtons = $parent.children(".left-side-pannel");
+	var $rightButtons = $parent.children(".right-side-pannel");
+	($leftButtons.length ? $leftButtons : $player).first().before($container);
+	$container.append($leftButtons, $player, $field, $enemy, $rightButtons);
+	$("body").toggleClass("doubles-format", $("input:radio[name='format']:checked").val() === "Doubles");
+	setupSharedAllyBox();
+	setupFieldTab();
+}
+
+/* ---------- Doubles: one Team/Box shared by P1 and P3 ----------
+ * The P3 copy of the box is hidden (CSS) and the P1 box gets a "Load into P1/P3" switch, so
+ * team/box edits are done once and a click decides which ally slot receives the set. */
+var ALLY_BOX_TARGET = "p1";
+
+function isSharedAllyBoxActive() {
+	return $("body").hasClass("doubles-format") && !!document.getElementById("p3");
+}
+
+function setupSharedAllyBox() {
+	var $p1List = $('.ally-list-region[data-target-slot="p1"]').first();
+	if (!$p1List.length || $p1List.find(".ally-target-bar").length) {
+		return;
+	}
+	var $fieldset = $p1List.find("fieldset.poke-info").first();
+	var $bar = $(
+		'<div class="ally-target-bar">' +
+			'<span class="ally-target-label">Load into</span>' +
+			'<button type="button" class="ally-target-btn active" data-slot="p1" aria-pressed="true">P1</button>' +
+			'<button type="button" class="ally-target-btn" data-slot="p3" aria-pressed="false">P3</button>' +
+			'<small class="ally-target-hint">Shift+click loads into the other one</small>' +
+		'</div>'
+	);
+	$fieldset.children("legend").first().after($bar);
+	var $partner = $('.ally-list-region[data-target-slot="p3"] .partner-section').first();
+	if ($partner.length) {
+		$partner.next("hr").remove();
+		$bar.after($partner);
+		$partner.after('<hr class="partner-sep">');
+	}
+}
+
+function setAllyBoxTarget(slotId) {
+	ALLY_BOX_TARGET = slotId === "p3" ? "p3" : "p1";
+	$(".ally-target-btn").each(function () {
+		var active = $(this).attr("data-slot") === ALLY_BOX_TARGET;
+		$(this).toggleClass("active", active).attr("aria-pressed", active ? "true" : "false");
+	});
+}
+
+$(document).on("click", ".ally-target-btn", function () {
+	setAllyBoxTarget($(this).attr("data-slot"));
+});
+
+var allyBoxMarksTimer = null;
+function scheduleAllyBoxMarks() {
+	clearTimeout(allyBoxMarksTimer);
+	allyBoxMarksTimer = setTimeout(updateAllyBoxMarks, 0);
+}
+
+// Outlines the box Pokemon currently loaded in P1 / P3 (data-in-slot, styled in main.css)
+function updateAllyBoxMarks() {
+	var doubles = isSharedAllyBoxActive();
+	var p1Set = String($("#p1 .set-selector").val() || "");
+	var p3Set = doubles ? String($("#p3 .set-selector").val() || "") : "";
+	$('.ally-list-region[data-target-slot="p1"] .trainer-pok.left-side').each(function () {
+		var id = this.getAttribute("data-id");
+		var slots = [];
+		if (id && id === p1Set) slots.push("p1");
+		if (id && id === p3Set) slots.push("p3");
+		if (slots.length) {
+			this.setAttribute("data-in-slot", slots.join(" "));
+		} else {
+			this.removeAttribute("data-in-slot");
+		}
+	});
+}
+
+/* ---------- Doubles: collapsible Field tab ----------
+ * Between 1800px and 2219px (see main.css) the Field sits above the Pokemon as a collapsible
+ * horizontal bar: general effects on one line, P1/P3 side above P2/P4 side. The header shows
+ * a summary of the active effects while it is closed. */
+function setupFieldTab() {
+	var $fieldInfo = $(".field-info").first();
+	var $region = $fieldInfo.parent();
+	if (!$fieldInfo.length || $region.find(".field-tab-header").length) {
+		return;
+	}
+	$region.addClass("field-info-region");
+	$region.prepend(
+		'<div class="field-tab-header">' +
+			'<button type="button" class="field-tab-toggle" aria-expanded="false">' +
+				'<span class="field-tab-arrow" aria-hidden="true">&#9656;</span> Field</button>' +
+			'<span class="field-tab-summary"></span>' +
+			'<button type="button" class="field-tab-singles" title="Switch the calc back to Singles">Singles</button>' +
+		'</div>'
+	);
+	var open = false;
+	try { open = localStorage.getItem("calc:fieldTabOpen") === "1"; } catch (e) {}
+	setFieldTabOpen(open);
+	updateFieldTabSummary();
+}
+
+function setFieldTabOpen(open) {
+	$("body").toggleClass("field-tab-open", !!open);
+	$(".field-tab-toggle").attr("aria-expanded", open ? "true" : "false");
+	$(".field-tab-arrow").html(open ? "&#9662;" : "&#9656;");
+	try { localStorage.setItem("calc:fieldTabOpen", open ? "1" : "0"); } catch (e) {}
+}
+
+function updateFieldTabSummary() {
+	var general = [];
+	var sides = {left: [], right: []};
+	$(".field-info input:checked").each(function () {
+		if (this.name === "format" || (!this.value && this.type === "radio")) return;
+		var label = $.trim($("label[for='" + this.id + "']").first().text());
+		if (/^spikes[LR]$/.test(this.name)) {
+			if (this.value === "0") return;
+			label = "Spikes " + this.value;
+		}
+		if (!label) return;
+		var side = $(this).closest(".left").length ? "left" : $(this).closest(".right").length ? "right" : "";
+		if (side) {
+			sides[side].push(label);
+		} else {
+			general.push(label);
+		}
+	});
+	var parts = general.slice();
+	if (sides.left.length) parts.push("P1/P3 side: " + sides.left.join(", "));
+	if (sides.right.length) parts.push("P2/P4 side: " + sides.right.join(", "));
+	$(".field-tab-summary").text(parts.length ? parts.join("  ·  ") : "No active field effects");
+}
+
+$(document).on("click", ".field-tab-toggle", function () {
+	setFieldTabOpen(!$("body").hasClass("field-tab-open"));
+});
+
+$(document).on("click", ".field-tab-singles", function () {
+	$("#singles-format").prop("checked", true).change();
+});
+
+// Field effects can be toggled by hand or by abilities/sets (weather, terrain...): refresh after any input
+$(document).on("change keyup", ".calc-trigger, .field-info input", function () {
+	setTimeout(updateFieldTabSummary, 0);
+});
 
 function hasExtraDoublesSlots() {
 	return !!document.getElementById("p3") && !!document.getElementById("p4");
@@ -397,6 +566,8 @@ function validate(obj, min, max) {
 
 $("input:radio[name='format']").change(function () {
 	var gameType = $("input:radio[name='format']:checked").val();
+	$("body").toggleClass("doubles-format", gameType === "Doubles");
+	scheduleAllyBoxMarks();
 	if (gameType === 'Singles') {
 		$("input:checkbox[name='ruin']:checked").prop("checked", false);
 		setActiveCalcPair("p1", "p2", true);
@@ -923,7 +1094,10 @@ $(".item").change(function () {
 	} else {
 		$metronomeControl.hide();
 	}
-	autosetQP($(this).closest(".poke-info"));
+	var $pokeInfo = $(this).closest(".poke-info");
+	// Show/hide the Mega button; leave the Mega forme if the Mega Stone is removed
+	setMegaState($pokeInfo, !!getActiveMegaForme($pokeInfo));
+	autosetQP($pokeInfo);
 });
 
 function smogonAnalysis(pokemonName) {
@@ -1218,15 +1392,47 @@ function resolveLinkedTrainerSet(speciesName, trainerName) {
 
 function applyCalculatorDeepLinkParams(params) {
 	var p2Set = resolveLinkedTrainerSet(params.get("p2s"), params.get("p2set"));
+	// "Open Calculator" of a double battle (format=doubles): switch to Doubles and fill P4 too.
+	// P4 = second trainer of a two-trainer double (p4s/p4set), otherwise the second Pokemon
+	// of the same trainer. The multi-battle partner (P3) is synced by the P2 set as usual.
+	var doubles = /^doubles?$/i.test(String(params.get("format") || "")) && !!document.getElementById("p4");
+	var p4Set = "";
+	if (doubles) {
+		$("#doubles-format").prop("checked", true).change();
+		$("#monDouble").removeAttr("hidden");
+		p4Set = resolveLinkedTrainerSet(params.get("p4s"), params.get("p4set")) || getTrainerSetAtPosition(p2Set, 1);
+	}
 	if (p2Set) {
 		setOpposingSet(p2Set, "p2");
+	}
+	if (p4Set) {
+		setOpposingSet(p4Set, "p4");
+	}
+
+	// Multi battle with a specific partner (p3s/p3set): applied after the automatic partner
+	// sync queued by the P2 set (setTimeout FIFO), so the linked partner wins.
+	var p3Set = doubles ? resolveLinkedTrainerSet(params.get("p3s"), params.get("p3set")) : "";
+	if (p3Set) {
+		setTimeout(function () {
+			selectPartner(extractTrainerNameFromSet(p3Set), false);
+			setPlayerSet(p3Set, "p3");
+		}, 0);
 	}
 
 	var p1Set = resolveLinkedTrainerSet(params.get("p1s"), params.get("p1set"));
 	if (p1Set) {
 		setPlayerSet(p1Set, "p1");
 	}
-	return {p1: !!p1Set, p2: !!p2Set};
+	return {p1: !!p1Set, p2: !!p2Set, p4: !!p4Set};
+}
+
+// n-th Pokemon (party order) of the trainer that owns setId, or "" if it has fewer
+function getTrainerSetAtPosition(setId, position) {
+	if (!setId) {
+		return "";
+	}
+	var entries = get_trainer_poks(setId);
+	return entries.length > position ? extractSetIdFromTrainerEntry(entries[position]) : "";
 }
 
 function resolveSetSelectionValue(value) {
@@ -1271,6 +1477,7 @@ $(".set-selector").change(function () {
 	var fullSetName = $(this).val();
 	var pokeObj = $(this).closest(".poke-info");
 	var slotId = pokeObj.prop("id");
+	pokeObj.removeAttr("data-mega-forme").removeAttr("data-base-ability");
 	if (isTrainerOptionValue(fullSetName)) {
 		var trainerIndex = getTrainerOptionIndex(fullSetName);
 		var bestSet = getBestSetForTrainerIndex(trainerIndex);
@@ -1291,6 +1498,7 @@ $(".set-selector").change(function () {
 		syncPartnerForOpposingSet(fullSetName);
 	} else {
 		topPokemonIcon(fullSetName, $("#" + slotId + "mon")[0]);
+		scheduleAllyBoxMarks();
 		if (slotId === "p3") {
 			setTimeout(updatePartnerStripActive, 0);
 		}
@@ -1460,6 +1668,8 @@ $(".set-selector").change(function () {
 			pokeObj.find(".gender").parent().hide();
 			pokeObj.find(".gender").val("");
 		} else pokeObj.find(".gender").parent().show();
+		// Sets holding their Mega Stone start in the Mega forme (the button reverts to the base forme)
+		setMegaState(pokeObj, true);
 	}
 	window.NO_CALC = false;
 	updateDoublesControlState();
@@ -1513,6 +1723,79 @@ function showFormes(formeObj, pokemonName, pokemon, baseFormeName) {
 function setSelectValueIfValid(select, value, fallback) {
 	select.val(!value ? fallback : select.children("option[value='" + value + "']").length ? value : fallback);
 }
+
+/* ---------- Mega Evolution toggle ----------
+ * When the selected set holds the Mega Stone of its species, the panel shows a "Mega" button
+ * and the Mega forme is applied by default (that is the forme the calcs are needed for).
+ * The active Mega forme is stored in the poke-info "data-mega-forme" attribute, read by createPokemon.
+ * Mega data (ability/types/base stats from the ROM) comes from js/data/mega_data.js. */
+function getSlotBaseSpeciesName(pokeObj) {
+	var fullSetName = String(pokeObj.find("input.set-selector").val() || "");
+	var cut = fullSetName.indexOf(" (");
+	return resolvePokedexSpeciesName(cut !== -1 ? fullSetName.substring(0, cut) : fullSetName);
+}
+
+function getMegaDataFor(speciesName, itemName) {
+	if (typeof MEGA_STONE_DATA === "undefined" || !speciesName || !itemName || !pokedex) return null;
+	var data = MEGA_STONE_DATA[itemName];
+	if (!data || !pokedex[data.mega]) return null;
+	return toPokedexId(data.base) === toPokedexId(speciesName) ? data : null;
+}
+
+function getActiveMegaForme(pokeObj) {
+	return pokeObj.attr("data-mega-forme") || "";
+}
+
+function setPokemonFormeFields(pokeObj, types, bs) {
+	pokeObj.find(".type1").val(types[0]);
+	pokeObj.find(".type2").val(types[1] || "");
+	pokeObj.find(".hp .base").val(bs.hp);
+	for (var i = 0; i < LEGACY_STATS[gen].length; i++) {
+		var stat = LEGACY_STATS[gen][i];
+		if (bs[stat] !== undefined) pokeObj.find("." + stat + " .base").val(bs[stat]);
+	}
+}
+
+function setMegaState(pokeObj, active) {
+	var baseName = getSlotBaseSpeciesName(pokeObj);
+	var data = getMegaDataFor(baseName, pokeObj.find(".item").val());
+	var abilityObj = pokeObj.find(".ability");
+	var wasActive = !!getActiveMegaForme(pokeObj);
+	if (!data) active = false;
+
+	if (active && !wasActive) {
+		pokeObj.attr("data-mega-forme", data.mega);
+		pokeObj.attr("data-base-ability", abilityObj.val() || "");
+		setPokemonFormeFields(pokeObj, data.types, data.bs);
+		setSelectValueIfValid(abilityObj, data.ability, abilityObj.val());
+	} else if (!active && wasActive) {
+		var base = pokedex[baseName];
+		var baseAbility = pokeObj.attr("data-base-ability");
+		pokeObj.removeAttr("data-mega-forme").removeAttr("data-base-ability");
+		if (base) setPokemonFormeFields(pokeObj, base.types, base.bs);
+		if (baseAbility) setSelectValueIfValid(abilityObj, baseAbility, abilityObj.val());
+	}
+
+	pokeObj.find(".mega-row").toggle(!!data);
+	pokeObj.find(".mega-toggle")
+		.toggleClass("active", active)
+		.attr("aria-pressed", active ? "true" : "false")
+		.text(active ? data.mega + " ✓" : "Mega Evolve");
+
+	if (active !== wasActive) {
+		var icon = document.getElementById(pokeObj.prop("id") + "mon");
+		if (icon) setPokemonSprite(icon, active ? data.mega : baseName);
+		calcHP(pokeObj);
+		calcStats(pokeObj);
+		abilityObj.change();
+		if (!window.NO_CALC) pokeObj.find(".type1").change();
+	}
+}
+
+$(document).on("click", ".mega-toggle", function () {
+	var pokeObj = $(this).closest(".poke-info");
+	setMegaState(pokeObj, !getActiveMegaForme(pokeObj));
+});
 
 $(".forme").change(function () {
 	var altForme = pokedex[$(this).val()],
@@ -1649,15 +1932,29 @@ function createPokemon(pokeInfo) {
 			});
 		}
 
-		return new calc.Pokemon(gen, name, {
+		// A set holding its own Mega Stone is calculated in its Mega forme (ROM ability/types/stats)
+		var mega = !isRandoms ? getMegaDataFor(resolvePokedexSpeciesName(name), set.item) : null;
+		var megaOverrides;
+		if (mega) {
+			megaOverrides = {
+				types: mega.types,
+				baseStats: {hp: mega.bs.hp, atk: mega.bs.at, def: mega.bs.df, spa: mega.bs.sa, spd: mega.bs.sd, spe: mega.bs.sp}
+			};
+		}
+		var setItem = set.item || "";
+		// other Mega Stones are inert on this species; items unknown to the calc would break Knock Off
+		if (!mega && typeof MEGA_STONE_DATA !== "undefined" && MEGA_STONE_DATA[setItem]) setItem = "";
+		if (setItem && !GENERATION.items.get(calc.toID(setItem))) setItem = "";
+		return new calc.Pokemon(gen, mega ? mega.mega : name, {
 			level: set.level,
-			ability: set.ability,
+			ability: mega ? mega.ability : set.ability,
 			abilityOn: true,
-			item: set.item && typeof set.item !== "undefined" && (set.item === "Eviolite" || set.item.indexOf("ite") < 0) ? set.item : "",
+			item: setItem,
 			nature: set.nature,
 			ivs: ivs,
 			evs: evs,
-			moves: pokemonMoves
+			moves: pokemonMoves,
+			overrides: megaOverrides
 		});
 	} else {
 		var setName = pokeInfo.find("input.set-selector").val();
@@ -1670,6 +1967,7 @@ function createPokemon(pokeInfo) {
 			var species = pokedex[resolvedPokemonName];
 			name = (species && (species.otherFormes || (species.baseSpecies && species.baseSpecies !== resolvedPokemonName))) ? pokeInfo.find(".forme").val() : resolvedPokemonName;
 		}
+		name = getActiveMegaForme(pokeInfo) || name;
 
 		var baseStats = {};
 		var ivs = {};
@@ -1744,6 +2042,12 @@ function getMoveDetails(moveInfo, species, ability, item, useMax) {
 		type: moveInfo.find(".move-type").val()
 	};
 	if (gen >= 4) overrides.category = moveInfo.find(".move-cat").val();
+	// Retaliate (EFFECT_RETALIATE): potenza x2 se un alleato e andato KO nel turno precedente.
+	// Per l'AI (P2/P4), "First turn on field" = e entrato dopo il KO di un compagno.
+	if (moveName === "Retaliate" && $("#aiFirstTurn").prop("checked")) {
+		var slotId = moveInfo.closest(".poke-info").attr("id");
+		if (slotId === "p2" || slotId === "p4") overrides.basePower *= 2;
+	}
 
 	return new calc.Move(gen, moveName, {
 		ability: ability, item: item, useZ: isZMove, species: species, isCrit: isCrit, hits: hits,
@@ -1794,6 +2098,7 @@ function createField() {
 	var isWonderRoom = $("#wonderroom").prop("checked");
 	var isGravity = $("#gravity").prop("checked");
 	var isInverse = $("#inverse").prop("checked");
+	var isTrickRoom = $("#trickroom").prop("checked");
 	var isSR = [$("#srL").prop("checked"), $("#srR").prop("checked")];
 	var weather;
 	var spikes;
@@ -1846,7 +2151,7 @@ function createField() {
 	};
 	return new calc.Field({
 		gameType: gameType, weather: weather, terrain: terrain,
-		isMagicRoom: isMagicRoom, isWonderRoom: isWonderRoom, isGravity: isGravity, isInverse: isInverse,
+		isMagicRoom: isMagicRoom, isWonderRoom: isWonderRoom, isGravity: isGravity, isInverse: isInverse, isTrickRoom: isTrickRoom,
 		isBeadsOfRuin: isBeadsOfRuin, isTabletsOfRuin: isTabletsOfRuin,
 		isSwordOfRuin: isSwordOfRuin, isVesselOfRuin: isVesselOfRuin,
 		attackerSide: createSide(0), defenderSide: createSide(1)
@@ -2003,6 +2308,7 @@ function clearField() {
 	$("#clear").prop("checked", true);
 	$("#gscClear").prop("checked", true);
 	$("#gravity").prop("checked", false);
+	$("#trickroom").prop("checked", false);
 	$("#srL").prop("checked", false);
 	$("#srR").prop("checked", false);
 	$("#spikesL0").prop("checked", true);
@@ -2367,6 +2673,7 @@ function addBoxed(poke) {
 		newPoke.addEventListener("dragstart", dragstart_handler);
 		this.appendChild(newPoke);
 	});
+	scheduleAllyBoxMarks();
 }
 
 var SPRITE_NAME_ALIASES = {
@@ -2407,6 +2714,8 @@ var POKEDEX_FORM_ALIASES = {
 	"Cherrim": "Cherrim-Overcast",
 	"Darmanitan": "Darmanitan-Standard-Mode",
 	"Dudunsparce": "Dudunsparce-Two-Segment",
+	"Deerling": "Deerling-Spring",
+	"Sawsbuck": "Sawsbuck-Spring",
 	"Eiscue": "Eiscue-Ice",
 	"Florges": "Florges-Red",
 	"Furfrou": "Furfrou-Natural",
@@ -2722,9 +3031,14 @@ $(document).on('click', '.right-side', function () {
 	setSlotSet(slotId, set);
 });
 
-$(document).on('click', '.left-side', function () {
+$(document).on('click', '.left-side', function (ev) {
 	var set = $(this).attr('data-id');
 	var slotId = $(this).attr("data-target-slot") || "p1";
+	// Doubles: the shared box loads into the selected ally slot (Shift+click = the other one)
+	if (isSharedAllyBoxActive() && $(this).closest('.ally-list-region[data-target-slot="p1"]').length) {
+		slotId = ALLY_BOX_TARGET;
+		if (ev.shiftKey) slotId = slotId === "p1" ? "p3" : "p1";
+	}
 	if (slotId !== "p1" && slotId !== "p3") {
 		slotId = "p1";
 	}
@@ -3127,6 +3441,17 @@ $(document).ready(function () {
 		if (linked.p2) {
 			autosetWeather($("#p2 .ability").val(), 1);
 			autosetTerrain($("#p2 .ability").val(), 1);
+		}
+		if (linked.p4) {
+			autosetWeather($("#p4 .ability").val(), 1);
+			// same side as P2: a P4 without a terrain ability must not clear P2's terrain
+			var p2Terrain = $("input:checkbox[name='terrain']:checked").val();
+			autosetTerrain($("#p4 .ability").val(), 1);
+			if (p2Terrain && !lastAutoTerrain[1]) {
+				$("input:checkbox[name='terrain']:checked").prop("checked", false);
+				$("input:checkbox[name='terrain'][value='" + p2Terrain + "']").prop("checked", true);
+				lastAutoTerrain[1] = p2Terrain;
+			}
 		}
 		if (linked.p1) {
 			autosetWeather($("#p1 .ability").val(), 0);

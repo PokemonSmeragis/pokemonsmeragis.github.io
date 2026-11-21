@@ -645,7 +645,7 @@ exports.BattleLocationdex = {
             "baseRate": 20,
             "encs": [
                 {
-                    "species": "vulpix",
+                    "species": "electrike",
                     "minLvl": 18,
                     "maxLvl": 20
                 },
@@ -690,7 +690,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 20
                 },
                 {
-                    "species": "electrike",
+                    "species": "vulpix",
                     "minLvl": 12,
                     "maxLvl": 20
                 },
@@ -809,7 +809,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 45
                 },
                 {
-                    "species": "hippopotas",
+                    "species": "orthworm",
                     "minLvl": 40,
                     "maxLvl": 45
                 },
@@ -844,7 +844,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 45
                 },
                 {
-                    "species": "orthworm",
+                    "species": "hippopotas",
                     "minLvl": 40,
                     "maxLvl": 45
                 },
@@ -1274,27 +1274,27 @@ exports.BattleLocationdex = {
                     "maxLvl": 35
                 },
                 {
+                    "species": "barboach",
+                    "minLvl": 30,
+                    "maxLvl": 35
+                },
+                {
+                    "species": "barboach",
+                    "minLvl": 30,
+                    "maxLvl": 35
+                },
+                {
+                    "species": "mudkip",
+                    "minLvl": 30,
+                    "maxLvl": 35
+                },
+                {
+                    "species": "mudkip",
+                    "minLvl": 30,
+                    "maxLvl": 35
+                },
+                {
                     "species": "poliwag",
-                    "minLvl": 30,
-                    "maxLvl": 35
-                },
-                {
-                    "species": "barboach",
-                    "minLvl": 30,
-                    "maxLvl": 35
-                },
-                {
-                    "species": "barboach",
-                    "minLvl": 30,
-                    "maxLvl": 35
-                },
-                {
-                    "species": "mudkip",
-                    "minLvl": 30,
-                    "maxLvl": 35
-                },
-                {
-                    "species": "mudkip",
                     "minLvl": 30,
                     "maxLvl": 35
                 }
@@ -2701,17 +2701,17 @@ exports.BattleLocationdex = {
                     "maxLvl": 40
                 },
                 {
+                    "species": "growlithehisui",
+                    "minLvl": 30,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "growlithehisui",
+                    "minLvl": 30,
+                    "maxLvl": 40
+                },
+                {
                     "species": "vulpix",
-                    "minLvl": 30,
-                    "maxLvl": 40
-                },
-                {
-                    "species": "growlithehisui",
-                    "minLvl": 30,
-                    "maxLvl": 40
-                },
-                {
-                    "species": "growlithehisui",
                     "minLvl": 30,
                     "maxLvl": 40
                 },
@@ -2889,11 +2889,6 @@ exports.BattleLocationdex = {
                     "maxLvl": 20
                 },
                 {
-                    "species": "poliwag",
-                    "minLvl": 15,
-                    "maxLvl": 20
-                },
-                {
                     "species": "mareanie",
                     "minLvl": 15,
                     "maxLvl": 20
@@ -2905,6 +2900,11 @@ exports.BattleLocationdex = {
                 },
                 {
                     "species": "popplio",
+                    "minLvl": 15,
+                    "maxLvl": 20
+                },
+                {
+                    "species": "poliwag",
                     "minLvl": 15,
                     "maxLvl": 20
                 }
@@ -7392,12 +7392,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 35
                 },
                 {
-                    "species": "solrock",
+                    "species": "lunatone",
                     "minLvl": 30,
                     "maxLvl": 35
                 },
                 {
-                    "species": "lunatone",
+                    "species": "teddiursa",
                     "minLvl": 30,
                     "maxLvl": 35
                 },
@@ -7417,7 +7417,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 35
                 },
                 {
-                    "species": "teddiursa",
+                    "species": "solrock",
                     "minLvl": 30,
                     "maxLvl": 35
                 },
@@ -11417,12 +11417,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "wingull",
+                    "species": "murkrow",
                     "minLvl": 6,
                     "maxLvl": 10
                 },
                 {
-                    "species": "wingull",
+                    "species": "murkrow",
                     "minLvl": 6,
                     "maxLvl": 10
                 },

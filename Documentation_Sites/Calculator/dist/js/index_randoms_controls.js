@@ -45,6 +45,44 @@ function slotLabel(slotId) {
 	}
 }
 
+function isPlayerSlot(slotId) {
+	return slotId === "p1" || slotId === "p3";
+}
+
+// Velocita finale (boost, strumento, meteo, Tailwind, abilita...) di un Pokemon che non fa parte
+// della coppia attiva: il calc la calcola solo dentro calculate().
+function finalSpeedPokemon(pokemon, opponent, field) {
+	return calc.calculate(gen, pokemon, opponent, new calc.Move(gen, "Tackle"), field).attacker;
+}
+
+// Velocita accanto ai boost: in doppio vanno aggiornati tutti e quattro gli slot, non solo
+// quelli della coppia selezionata (altrimenti P3/P4 restano col valore vecchio).
+function updateSpeedDisplays(pair, p1, p2, p1field, p2field) {
+	var computed = {};
+	computed[pair.attackerId] = p1;
+	computed[pair.defenderId] = p2;
+	var slots = isDoublesFormat() ? ["p1", "p2", "p3", "p4"] : [pair.attackerId, pair.defenderId];
+	slots.forEach(function (slotId) {
+		var $slot = $("#" + slotId);
+		if (!$slot.length) {
+			return;
+		}
+		var pokemon = computed[slotId];
+		if (!pokemon) {
+			try {
+				pokemon = createPokemon($slot);
+				if (!pokemon || !pokemon.name) {
+					return;
+				}
+				pokemon = isPlayerSlot(slotId) ? finalSpeedPokemon(pokemon, p2, p1field) : finalSpeedPokemon(pokemon, p1, p2field);
+			} catch (e) {
+				return;
+			}
+		}
+		$slot.find(".sp .totalMod").text(pokemon.stats.spe);
+	});
+}
+
 function performCalculations() {
 	var pair = getCurrentCalcPair();
 	var p1info = $("#" + pair.attackerId);
@@ -60,8 +98,7 @@ function performCalculations() {
 	var battling = [p1, p2];
 	p1.maxDamages = [];
 	p2.maxDamages = [];
-	p1info.find(".sp .totalMod").text(p1.stats.spe);
-	p2info.find(".sp .totalMod").text(p2.stats.spe);
+	updateSpeedDisplays(pair, p1, p2, p1field, p2field);
 	var fastestSide = p1.stats.spe > p2.stats.spe ? 0 : p1.stats.spe === p2.stats.spe ? "tie" : 1;
 
 	var result, maxDamage;
@@ -175,6 +212,16 @@ function isDoublesFormat() {
 	return $("input:radio[name='format']:checked").val() === "Doubles";
 }
 
+// Lotta in multi con partner in-game (BATTLE_TYPE_INGAME_PARTNER): partner scelto nel menu
+// "Partner" oppure set "Partner ..." (battle_partners.party) caricato in P3.
+function isInGamePartnerBattle() {
+	if ($(".partner-select").first().val()) {
+		return true;
+	}
+	var value = $("#p3 input.set-selector").val() || "";
+	return value.indexOf("(" + (typeof PARTNER_LABEL_PREFIX === "string" ? PARTNER_LABEL_PREFIX : "Partner ")) >= 0;
+}
+
 // Abilita che un'AI non Omniscient puo attribuire al Pokemon del giocatore (scelta a caso).
 function aiAbilityGuesses(pokemon) {
 	if (AI_KNOWN_ABILITIES.indexOf(aiId(pokemon.ability)) >= 0) {
@@ -194,7 +241,8 @@ function aiAbilityGuesses(pokemon) {
 
 // Il giocatore "come lo vede l'AI": con Omniscient e quello vero, altrimenti senza effetto
 // dello strumento e con una delle abilita possibili (una variante per abilita).
-function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscient) {
+// ally: l'alleato dell'AI in doppio, per i danni delle mosse del giocatore su di lui.
+function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscient, ally) {
 	var $slot = $("#" + playerSlot);
 	if (!$slot.length) {
 		return null;
@@ -217,13 +265,97 @@ function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscie
 			playerResults.push(calc.calculate(gen, seen, ai, seen.moves[i], playerField));
 			aiResults.push(calc.calculate(gen, ai, seen, ai.moves[i], aiField));
 		}
-		return {player: seen, playerResults: playerResults, aiResults: aiResults};
+		var vsAllyResults = null;
+		if (ally) {
+			vsAllyResults = [];
+			for (var j = 0; j < 4; j++) {
+				vsAllyResults.push(calc.calculate(gen, seen, ally, seen.moves[j], playerField));
+			}
+		}
+		return {player: seen, playerResults: playerResults, aiResults: aiResults, vsAllyResults: vsAllyResults};
 	});
 	return {label: label, actualItem: player.item || "", variants: variants};
 }
 
 function clearAiPrediction() {
 	$(".ai-chance").text("").removeAttr("title").removeClass("ai-chance-top ai-chance-some ai-chance-none");
+}
+
+function livePokemon(slotId) {
+	if (!$("#" + slotId).length) {
+		return null;
+	}
+	var pokemon = createPokemon($("#" + slotId));
+	return pokemon && pokemon.name && pokemon.curHP() > 0 ? pokemon : null;
+}
+
+// Previsione per l'AI in aiSlot. partnerMove: nome della mossa che l'alleato ha gia scelto in
+// questo turno (GetAllyChosenMove), o null.
+function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerMove) {
+	var omniscient = isAiSetOmniscient(aiSlot);
+	var allySlot = aiSlot === "p2" ? "p4" : "p2";
+	var ally = doubles ? livePokemon(allySlot) : null;
+	var playerSlots = doubles ? ["p1", "p3"] : ["p1"];
+	var inGamePartner = doubles && isInGamePartnerBattle();
+	var targets = [];
+	for (var t = 0; t < playerSlots.length; t++) {
+		// Il partner in-game (P3) e controllato dall'AI: l'AI avversaria lo conosce del tutto.
+		var partnerKnown = inGamePartner && playerSlots[t] === "p3";
+		var target = buildAiTarget(playerSlots[t].toUpperCase(), playerSlots[t], aiSlot, p1field, p2field, omniscient || partnerKnown, ally);
+		if (target) {
+			target.fullyKnown = partnerKnown;
+			targets.push(target);
+		}
+	}
+	// Danno delle mosse dell'AI sul proprio alleato (fuoco amico di Earthquake, Surf...):
+	// entrambi stanno sul lato dell'AI, quindi valgono gli schermi di quel lato.
+	var allyResults = [];
+	if (ally) {
+		var aiMon = createPokemon($("#" + aiSlot));
+		var allyField = p2field.clone();
+		allyField.defenderSide = allyField.attackerSide;
+		for (var m = 0; m < 4; m++) {
+			allyResults.push(calc.calculate(gen, aiMon, ally, aiMon.moves[m], allyField));
+		}
+	}
+	return window.AiMovePredictor.predict({
+		targets: targets,
+		field: p1field,
+		aiField: p2field,
+		typeChart: aiTypeChart(),
+		omniscient: omniscient,
+		inGamePartner: inGamePartner,
+		playerMovesKnown: $("#aiPlayerKnown").prop("checked"),
+		firstTurn: $("#aiFirstTurn").prop("checked"),
+		aiPartyLeft: $("#aiHasParty").prop("checked"),
+		playerPartyLeft: $("#aiPlayerHasParty").prop("checked"),
+		protectUses: $("#aiProtectUsed").prop("checked") ? 1 : 0,
+		doubles: doubles,
+		allyAlive: !!ally,
+		// Con la velocita finale (boost, meteo...), usata per la media di velocita del lato.
+		ally: ally && targets.length ? finalSpeedPokemon(ally, targets[0].variants[0].player, p2field) : ally,
+		allyLabel: allySlot.toUpperCase() + " (ally)",
+		allyHp: ally ? ally.curHP() : 0,
+		allyResults: allyResults,
+		partnerMove: partnerMove
+	});
+}
+
+// GetAllyChosenMove: nella ROM sceglie prima il battler con id piu basso, quindi P2 (battler 1)
+// prima di P4 (battler 3). P4 vede la mossa scelta da P2 (qui: la piu probabile); per P2 la ROM
+// userebbe l'ultima mossa di P4 (gLastMoves), che il calc non conosce.
+function allyChosenMove(aiSlot, p1field, p2field) {
+	if (aiSlot !== "p4" || !livePokemon("p2")) {
+		return null;
+	}
+	var prediction = computeAiPrediction("p2", p1field, p2field, true, null);
+	var best = null;
+	(prediction || []).forEach(function (entry) {
+		if (entry && entry.chance > 0 && (!best || entry.chance > best.chance)) {
+			best = entry;
+		}
+	});
+	return best ? best.name : null;
 }
 
 function updateAiPrediction(pair, p1, p2, p1field, p2field) {
@@ -233,36 +365,13 @@ function updateAiPrediction(pair, p1, p2, p1field, p2field) {
 	var doubles = isDoublesFormat();
 	var aiSlot = pair.defenderId;
 	syncAiDefaults(aiSlot);
-	var omniscient = isAiSetOmniscient(aiSlot);
 	// Con Omniscient l'AI conosce gia tutto: l'opzione sulle mosse viste non serve.
-	$("#aiPlayerKnown").closest("label").toggle(!omniscient);
+	$("#aiPlayerKnown").closest("label").toggle(!isAiSetOmniscient(aiSlot));
 
 	var prediction = null;
 	try {
-		var playerSlots = doubles ? ["p1", "p3"] : ["p1"];
-		var targets = [];
-		for (var t = 0; t < playerSlots.length; t++) {
-			var target = buildAiTarget(playerSlots[t].toUpperCase(), playerSlots[t], aiSlot, p1field, p2field, omniscient);
-			if (target) {
-				targets.push(target);
-			}
-		}
-		var allySlot = aiSlot === "p2" ? "p4" : "p2";
-		var ally = doubles && $("#" + allySlot).length ? createPokemon($("#" + allySlot)) : null;
-		prediction = window.AiMovePredictor.predict({
-			targets: targets,
-			field: p1field,
-			aiField: p2field,
-			typeChart: aiTypeChart(),
-			omniscient: omniscient,
-			playerMovesKnown: $("#aiPlayerKnown").prop("checked"),
-			firstTurn: $("#aiFirstTurn").prop("checked"),
-			aiPartyLeft: $("#aiHasParty").prop("checked"),
-			playerPartyLeft: $("#aiPlayerHasParty").prop("checked"),
-			protectUses: $("#aiProtectUsed").prop("checked") ? 1 : 0,
-			doubles: doubles,
-			allyAlive: !!(ally && ally.name && ally.curHP() > 0)
-		});
+		var partnerMove = doubles ? allyChosenMove(aiSlot, p1field, p2field) : null;
+		prediction = computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerMove);
 	} catch (e) {
 		console.error("AI prediction failed", e);
 	}

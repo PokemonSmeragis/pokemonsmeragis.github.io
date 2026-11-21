@@ -1361,8 +1361,8 @@ exports.BattleAbilities = {
         "name": "Magma Armor",
         "rating": 0.5,
         "num": 40,
-        "desc": "Prevents freezing.",
-        "shortDesc": "Prevents freezing."
+        "desc": "Prevents freezing and critical hits.",
+        "shortDesc": "Prevents freezing and critical hits."
     },
     "magnetpull": {
         "flags": {},

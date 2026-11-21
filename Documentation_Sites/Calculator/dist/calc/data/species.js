@@ -1638,7 +1638,11 @@ var SV_PATCH = {
     'Wattrel': { types: ['Electric', 'Flying'], bs: { hp: 40, at: 40, df: 35, sa: 55, sd: 40, sp: 70 }, weightkg: 3.6 },
     'Wiglett': { types: ['Water'], bs: { hp: 10, at: 55, df: 25, sa: 35, sd: 25, sp: 95 }, weightkg: 1.8 },
     'Wo-Chien': { types: ['Dark', 'Grass'], bs: { hp: 85, at: 85, df: 100, sa: 95, sd: 135, sp: 70 }, weightkg: 74.2 },
-    'Wugtrio': { types: ['Water'], bs: { hp: 35, at: 100, df: 50, sa: 50, sd: 70, sp: 120 }, weightkg: 5.4 }
+    'Wugtrio': { types: ['Water'], bs: { hp: 35, at: 100, df: 50, sa: 50, sd: 70, sp: 120 }, weightkg: 5.4 },
+    'Crabominable-Mega': { types: ['Fighting', 'Ice'], bs: { hp: 97, at: 157, df: 122, sa: 62, sd: 107, sp: 33 }, weightkg: 252.8 },
+    'Golisopod-Mega': { types: ['Bug', 'Steel'], bs: { hp: 85, at: 150, df: 175, sa: 70, sd: 120, sp: 40 }, weightkg: 148.0 },
+    'Skarmory-Mega': { types: ['Steel', 'Flying'], bs: { hp: 65, at: 150, df: 110, sa: 40, sd: 100, sp: 110 }, weightkg: 40.4 },
+    'Typhlosion-Mega': { types: ['Fire', 'Ground'], bs: { hp: 78, at: 64, df: 108, sa: 169, sd: 105, sp: 110 }, weightkg: 79.5 }
 };
 var SV = (0, util_1.extend)(true, {}, SS, SV_PATCH);
 exports.SPECIES = [{}, RBY, GSC, ADV, DPP, BW, XY, SM, SS, SV];

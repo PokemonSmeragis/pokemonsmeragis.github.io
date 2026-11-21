@@ -1,9 +1,11 @@
 /*
- * Predittore delle mosse dell'AI (singolo) per EKalc.
+ * Predittore delle mosse dell'AI (singolo e doppio) per EKalc.
  *
  * Replica il punteggio delle mosse di pokeemerald-expansion 1.12 usato dalla ROM
  * (src/battle_ai_main.c / src/battle_ai_util.c) con i flag degli allenatori della hack:
  *   Check Bad Move / Try To Faint / Check Viability (+ Prefer Highest Damage Move) / HP Aware
+ * piu, in doppio, AI_DoubleBattle (aggiunto dalla ROM a ogni lotta in doppio) e l'alleato
+ * come possibile bersaglio.
  *
  * - Ogni mossa parte da 100 punti; i flag vengono applicati in ordine e una mossa con punteggio
  *   <= 0 non viene piu valutata (come BattleAI_DoAIProcessing).
@@ -19,6 +21,7 @@
 	'use strict';
 
 	var SAMPLES = 2000;
+	var NO_DMG = {min: 0, med: 0, max: 0};
 	var UNKNOWN_HITS = 1e9;
 
 	// AIScore
@@ -42,7 +45,7 @@
 		'ironball': 'IRON_BALL', 'scopelens': 'SCOPE_LENS', 'razorclaw': 'SCOPE_LENS', 'terrainextender': 'TERRAIN_EXTENDER',
 		'shedshell': 'SHED_SHELL', 'abilityshield': 'ABILITY_SHIELD', 'toxicorb': 'TOXIC_ORB', 'flameorb': 'FLAME_ORB',
 		'stickybarb': 'STICKY_BARB', 'blunderpolicy': 'BLUNDER_POLICY', 'airballoon': 'AIR_BALLOON',
-		'ejectbutton': 'EJECT_BUTTON', 'ringtarget': 'RING_TARGET', 'throatspray': 'THROAT_SPRAY', 'metronome': 'METRONOME',
+		'ejectbutton': 'EJECT_BUTTON', 'weaknesspolicy': 'WEAKNESS_POLICY', 'ringtarget': 'RING_TARGET', 'throatspray': 'THROAT_SPRAY', 'metronome': 'METRONOME',
 		'liechiberry': 'PINCH', 'ganlonberry': 'PINCH', 'salacberry': 'PINCH', 'petayaberry': 'PINCH',
 		'apicotberry': 'PINCH', 'lansatberry': 'PINCH', 'starfberry': 'PINCH', 'custapberry': 'PINCH', 'micleberry': 'PINCH'
 	};
@@ -188,20 +191,47 @@
 		var aiPokemon = (variant.aiResults && variant.aiResults[0] && variant.aiResults[0].attacker) || opts.ai;
 		var playerPokemon = (variant.playerResults && variant.playerResults[0] && variant.playerResults[0].attacker) || variant.player;
 		var ai = buildBattler(aiPokemon, variant.aiResults, 'ai', true);
-		var knownMoves = opts.omniscient || opts.playerMovesKnown;
-		var player = buildBattler(playerPokemon, variant.playerResults, 'player', knownMoves, opts.omniscient ? undefined : target.actualItem);
+		// Partner in-game (BATTLE_TYPE_INGAME_PARTNER): il partner del giocatore (P3) ha l'AI
+		// (BattlerHasAi), quindi l'AI avversaria ne conosce mosse, abilita e strumento.
+		// Per l'altro Pokemon del giocatore GetMovesArray restituisce comunque le mosse vere
+		// (IsAiBattlerAware del partner), ma i danni simulati (CalcBattlerAiMovesData, con
+		// SetBattlerData) contano solo le mosse gia viste.
+		var fullyKnown = opts.omniscient || !!target.fullyKnown;
+		var knownMoves = fullyKnown || opts.playerMovesKnown || !!opts.inGamePartner;
+		var hideDamage = !fullyKnown && !opts.playerMovesKnown && !!opts.inGamePartner;
+		// Bersaglio "alleato": l'AI ne conosce mosse, strumento e abilita.
+		var player = target.isPartner ?
+			buildBattler(variant.player, null, 'ally', true) :
+			buildBattler(playerPokemon, variant.playerResults, 'player', knownMoves, fullyKnown ? undefined : target.actualItem);
+		if (hideDamage && !target.isPartner) {
+			player.damageHidden = true;
+			player.moves.forEach(function (m) { if (m) m.dmg = NO_DMG; });
+		}
 		var field = opts.field || {};
 		var aiSide = (opts.aiField && opts.aiField.attackerSide) || {};
 		var playerSide = (opts.aiField && opts.aiField.defenderSide) || {};
 		return {
-			omniscient: !!opts.omniscient,
+			omniscient: fullyKnown,
 			doubles: !!opts.doubles,
 			allyAlive: !!opts.allyAlive,
+			// Pokemon del giocatore ancora in campo (i bersagli vengono creati solo per quelli vivi).
+			playerAlive: opts.doubles ? (opts.targets || []).length : 1,
+			// Doppio: alleato dell'AI (battler completo), danno di ogni mossa dell'AI su di lui,
+			// mossa che ha gia scelto in questo turno, i due avversari (vedi predict).
+			isPartnerTarget: !!target.isPartner,
+			ally: null,
+			allyHp: opts.allyHp || 0,
+			allyDmg: (opts.allyResults || []).map(function (res) {
+				return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
+			}),
+			partnerMove: null,
+			foes: [null, null],
 			ai: ai,
 			player: player,
 			weather: weatherId(field),
 			terrain: field.terrain ? String(field.terrain) : '',
 			gravity: !!field.isGravity,
+			trickRoom: !!field.isTrickRoom,
 			magicRoom: !!field.isMagicRoom,
 			aiSide: aiSide,
 			playerSide: playerSide,
@@ -269,10 +299,29 @@
 		if (ai.hold !== 'LAGGING_TAIL' && pl.hold === 'LAGGING_TAIL') return true;
 		if (hasAbility(ai, 'stall') && !hasAbility(pl, 'stall')) return false;
 		if (!hasAbility(ai, 'stall') && hasAbility(pl, 'stall')) return true;
-		return ai.speed >= pl.speed; // pareggio: l'AI si considera piu veloce
+		return fasterBySpeed(ctx, ai, pl, true); // pareggio: l'AI si considera piu veloce
+	}
+	// Confronto di velocita con Trick Room (che inverte l'ordine); tie: risultato in caso di parita.
+	function fasterBySpeed(ctx, a, b, tie) {
+		if (a.speed === b.speed) return tie;
+		return ctx.trickRoom ? a.speed < b.speed : a.speed > b.speed;
 	}
 	// GetWhichBattlerFasterOrTies(..., TRUE) == AI_IS_FASTER (solo velocita, pareggio escluso)
-	function aiStrictlyFaster(ctx) { return ctx.ai.speed > ctx.player.speed; }
+	function aiStrictlyFaster(ctx) { return fasterBySpeed(ctx, ctx.ai, ctx.player, false); }
+	// GetBattlerSideSpeedAverage: media delle velocita dei Pokemon in campo di un lato.
+	function sideSpeedAverage(list) {
+		var alive = list.filter(function (b) { return !!b; });
+		if (!alive.length) return 0;
+		return Math.floor(alive.reduce(function (sum, b) { return sum + b.speed; }, 0) / alive.length);
+	}
+	function aiSideSpeed(ctx) {
+		return sideSpeedAverage([ctx.ai, ctx.doubles && ctx.allyAlive ? ctx.ally : null]);
+	}
+	function targetSideSpeed(ctx) {
+		if (ctx.isPartnerTarget) return aiSideSpeed(ctx);
+		var foes = (ctx.foes || []).filter(function (f) { return !!f; });
+		return foes.length ? sideSpeedAverage(foes.map(function (f) { return f.ctx.player; })) : ctx.player.speed;
+	}
 
 	function canEndureHit(ctx, attacker, target, m) {
 		if (!atMaxHp(target) || m.effect === 'MULTI_HIT') return false;
@@ -283,8 +332,10 @@
 	}
 	function hitsToKO(dmg, hp) { return dmg === 0 ? 0 : Math.floor(hp / (dmg + 1)) + 1; }
 	function aiHitsToKO(ctx, m) { return m && m.power ? hitsToKO(m.dmg.med, ctx.player.hp) : 0; }
+	// Verso l'alleato la ROM usa il danno massimo ("Attacking partner, be careful").
 	function canIndexMoveFaintTarget(ctx, m) {
-		return !!m && m.power > 0 && ctx.player.hp <= m.dmg.med && !canEndureHit(ctx, ctx.ai, ctx.player, m);
+		var dmg = m && (ctx.isPartnerTarget ? m.dmg.max : m.dmg.med);
+		return !!m && m.power > 0 && ctx.player.hp <= dmg && !canEndureHit(ctx, ctx.ai, ctx.player, m);
 	}
 	function canIndexMoveGuaranteeFaintTarget(ctx, m) {
 		return !!m && m.power > 0 && ctx.player.hp <= m.dmg.min && !canEndureHit(ctx, ctx.ai, ctx.player, m);
@@ -331,10 +382,10 @@
 	}
 
 	// Efficacia vista dall'AI (CalcTypeEffectivenessMultiplier): le mosse di stato valgono 1x tranne Thunder Wave.
-	function effectiveness(ctx, m) {
+	function effectiveness(ctx, m) { return effectivenessOf(ctx, m, ctx.ai, ctx.player); }
+	function effectivenessOf(ctx, m, atk, def) {
 		if (!m) return 1;
 		if (m.category === 'S' && m.id !== 'thunderwave') return 1;
-		var def = ctx.player, atk = ctx.ai;
 		var mult = 1;
 		var chart = ctx.typeChart;
 		// MulByTypeEffectiveness, per ogni tipo del bersaglio
@@ -584,6 +635,7 @@
 	// AI_CheckBadMove (solo i casi rilevanti in singolo)
 	Scorer.prototype.checkBadMove = function (m, score) {
 		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player, self = this;
+		if (ctx.isPartnerTarget) return score;
 		var eff = effectiveness(ctx, m);
 		var e = m.effect;
 		function adj(v, why) { score += v; self.log(m, v, why); }
@@ -899,12 +951,24 @@
 			if (!ai.ability || !pl.ability || pl.hold === 'ABILITY_SHIELD') adj(-10, 'swap impossible');
 			break;
 		case 'TRICK_ROOM':
-			if (ai.speed >= pl.speed) adj(-10, 'AI already faster');
+			if (ctx.partnerMove && ctx.partnerMove.effect === 'TRICK_ROOM') {
+				adj(-10, 'ally already uses Trick Room');
+			} else if (ctx.trickRoom) {
+				if (aiSideSpeed(ctx) < targetSideSpeed(ctx)) adj(-10, 'keep Trick Room up');
+			} else if (aiSideSpeed(ctx) >= targetSideSpeed(ctx)) {
+				adj(-10, 'AI already faster');
+			}
+			break;
+		case 'SPEED_SWAP':
+			if (ctx.trickRoom && ai.speed <= pl.speed) adj(-10, 'Speed Swap not useful in Trick Room');
+			else if (ai.speed >= pl.speed) adj(-10, 'AI already faster');
 			break;
 		case 'SUCKER_PUNCH':
 			break;
 		case 'TAILWIND':
 			if (ctx.aiSide.isTailwind) adj(-10, 'Tailwind already up');
+			else if (ctx.partnerMove && ctx.partnerMove.effect === 'TAILWIND') adj(-10, 'ally already uses Tailwind');
+			else if (ctx.trickRoom) adj(-10, 'Tailwind useless in Trick Room');
 			break;
 		case 'MAGNET_RISE':
 			if (ctx.gravity || ai.hold === 'IRON_BALL' || !isGrounded(ctx, ai)) adj(-10, 'not useful');
@@ -991,7 +1055,7 @@
 	// AI_TryToFaint
 	Scorer.prototype.tryToFaint = function (m, score) {
 		var ctx = this.ctx;
-		if (m.category === 'S') return score;
+		if (ctx.isPartnerTarget || m.category === 'S') return score;
 		if (canIndexMoveFaintTarget(ctx, m) && m.effect !== 'EXPLOSION') {
 			if (canIndexMoveGuaranteeFaintTarget(ctx, m)) { score += 1; this.log(m, 1, 'guaranteed KO'); }
 			if (aiIsFaster(ctx, m)) { score += FAST_KILL; this.log(m, FAST_KILL, 'KO, AI faster'); }
@@ -1003,6 +1067,18 @@
 		return score;
 	};
 
+	// ShouldUseSpreadDamageMove: una mossa che colpisce anche l'alleato (Earthquake, Surf...)
+	// viene esclusa dal confronto se lo ferisce troppo (FRIENDLY_FIRE_NORMAL_THRESHOLD = 3),
+	// a meno che non mandi KO il bersaglio in un colpo e l'alleato regga almeno 3 colpi.
+	var FRIENDLY_FIRE_THRESHOLD = 3;
+	function isFriendlyFireRisk(ctx, x, hitsToFaintOpposing) {
+		if (!ctx.doubles || !ctx.allyAlive || x.target !== 'FOES_AND_ALLY') return false;
+		var partnerHits = hitsToKO((ctx.allyDmg[x.index] || NO_DMG).med, ctx.allyHp);
+		return partnerHits !== 0 &&
+			!(partnerHits < FRIENDLY_FIRE_THRESHOLD && hitsToFaintOpposing === 1) &&
+			partnerHits < FRIENDLY_FIRE_THRESHOLD * 2;
+	}
+
 	// AI_CompareDamagingMoves
 	Scorer.prototype.compareDamagingMoves = function (m) {
 		var ctx = this.ctx, ai = ctx.ai;
@@ -1012,7 +1088,10 @@
 			var x = ai.moves[i];
 			if (x && x.power) {
 				noOfHits[i] = aiHitsToKO(ctx, x);
-				if (noOfHits[i] < leastHits && noOfHits[i] !== 0) leastHits = noOfHits[i];
+				if (isFriendlyFireRisk(ctx, x, noOfHits[i])) {
+					noOfHits[i] = -1;
+					if (i === m.index) this.log(m, 0, 'hits ally too hard (friendly fire)');
+				} else if (noOfHits[i] < leastHits && noOfHits[i] !== 0) leastHits = noOfHits[i];
 				viable[i] = 100;
 				twoTurn[i] = isTwoTurn(ctx, x);
 			} else {
@@ -1478,7 +1557,8 @@
 			if (ai.hold === 'TERRAIN_EXTENDER') adj(GOOD_EFFECT, 'Terrain Extender');
 			break;
 		case 'TRICK_ROOM':
-			if (ai.speed < pl.speed) adj(GOOD_EFFECT, 'AI slower');
+			if (!ctx.trickRoom && aiSideSpeed(ctx) < targetSideSpeed(ctx)) adj(GOOD_EFFECT, 'AI slower');
+			else if (ctx.trickRoom && aiSideSpeed(ctx) >= targetSideSpeed(ctx)) adj(GOOD_EFFECT, 'AI faster: end Trick Room');
 			break;
 		case 'MAGIC_ROOM':
 			adj(WEAK_EFFECT, 'Magic Room');
@@ -1665,8 +1745,9 @@
 		if (['RAPID_SPIN', 'TIDY_UP', 'DEFOG', 'MAGIC_COAT', 'WINDSOM_OF_CHANGE'].some(function (e) { return hasMoveWithEffect(pl, e); }) || hasMoveWithAdditional(pl, 'DEFOG')) return false;
 		return true;
 	};
-	Scorer.prototype.shouldSetWeather = function (w) {
-		var ctx = this.ctx, ai = ctx.ai, ab = ai.ability, hold = ai.hold;
+	// ShouldSetSandstorm/Rain/Sun/Hail/Snow per il battler b (di default l'AI stessa).
+	Scorer.prototype.shouldSetWeather = function (w, b) {
+		var ctx = this.ctx, ai = b || ctx.ai, ab = ai.ability, hold = ai.hold;
 		switch (w) {
 		case 'SAND':
 			if (isWeather(ctx, ['SAND'].concat(PRIMAL))) return false;
@@ -1724,7 +1805,7 @@
 	};
 	Scorer.prototype.tailwindScore = function (m) {
 		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player;
-		if (ctx.aiSide.isTailwind) return 0;
+		if (ctx.aiSide.isTailwind || ctx.trickRoom) return 0;
 		var movesFirst = aiIsFaster(ctx, m), userFaints = canTargetFaintAi(ctx);
 		var userEndures = !userFaints && canTargetFaintAiWithMod(ctx, 0, 0) && atMaxHp(ai) && (ai.hold === 'FOCUS_SASH' || hasAbility(ai, 'sturdy'));
 		if (userFaints && !movesFirst) return 0;
@@ -1751,6 +1832,7 @@
 	// AI_CheckViability
 	Scorer.prototype.checkViability = function (m, score) {
 		var ctx = this.ctx;
+		if (ctx.isPartnerTarget) return score;
 		if (m.power) {
 			if (aiHitsToKO(ctx, m) === 0) {
 				score += NO_DAMAGE_OR_FAILS;
@@ -1765,6 +1847,12 @@
 				score += c;
 				this.log(m, c, 'best among fewest hits to KO');
 			}
+		}
+		// ShouldPrioritizeBoostedHyperVoice: Hyper Voice potenziata che colpisce entrambi gli avversari
+		if (m.id === 'hypervoice' && ctx.playerAlive >= 2 &&
+			(hasAbility(ctx.ai, 'pixilate') || ctx.ai.hold === 'THROAT_SPRAY')) {
+			score += GOOD_EFFECT;
+			this.log(m, GOOD_EFFECT, 'boosted Hyper Voice hits both foes');
 		}
 		score += this.moveEffectScore(m);
 		return score;
@@ -1789,24 +1877,416 @@
 		return {score: EXPLOSION_SKIP_SCORE, why: 'Explosion HP roll failed (' + chance + '%)'};
 	};
 
+	// ---------------------------------------------------------------------------------------
+	// Doppio: alleato e avversari (helper di AI_DoubleBattle)
+	// ---------------------------------------------------------------------------------------
+	var WEATHER_EFFECTS = ['SUNNY_DAY', 'RAIN_DANCE', 'SANDSTORM', 'HAIL', 'SNOWSCAPE', 'CHILLY_RECEPTION'];
+	var ATTACK_BOOST_EFFECTS = toSet('ATTACK_UP ATTACK_UP_2 ATTACK_ACCURACY_UP ATTACK_SPATK_UP DRAGON_DANCE COIL BELLY_DRUM BULK_UP GROWTH FILLET_AWAY');
+	var SELF_STAT_LOWERING = toSet('ATK_MINUS_1 DEF_MINUS_1 SPD_MINUS_1 SP_ATK_MINUS_1 SP_DEF_MINUS_1 EVS_MINUS_1 ACC_MINUS_1 ATK_MINUS_2 DEF_MINUS_2 SPD_MINUS_2 SP_ATK_MINUS_2 SP_DEF_MINUS_2 EVS_MINUS_2 ACC_MINUS_2 V_CREATE ATK_DEF_DOWN DEF_SPDEF_DOWN');
+	var MOXIE_ABILITIES = ['moxie', 'beastboost', 'chillingneigh', 'grimneigh', 'asone', 'asoneglastrier', 'asonespectrier'];
+	var EARTHQUAKE = {id: 'earthquake', type: 'Ground', category: 'P', power: 100, flags: {}};
+
+	// gAbilitiesInfo[].aiRating (< 0: abilita "cattiva"; IsAbilityOfRating(x, r): rating >= r)
+	function abilityRating(ab) {
+		var r = (window.AI_ABILITY_RATING || {})[ab];
+		return typeof r === 'number' ? r : 0;
+	}
+	// DoesBattlerIgnoreAbilityChecks
+	function ignoresAbilityChecks(atk, m) { return moldBreaker(atk) || !!m.flags.ignAbility; }
+	// AI_WhoStrikesFirst(a, b, m) == AI_IS_FASTER; la mossa prevista di b e sconosciuta (priorita 0).
+	function strikesFirst(ctx, a, b, m) {
+		var p = m ? movePriority(a, m) : 0;
+		if (p > 0) return true;
+		if (p < 0) return false;
+		if (a.hold === 'LAGGING_TAIL' && b.hold !== 'LAGGING_TAIL') return false;
+		if (a.hold !== 'LAGGING_TAIL' && b.hold === 'LAGGING_TAIL') return true;
+		if (hasAbility(a, 'stall') && !hasAbility(b, 'stall')) return false;
+		if (!hasAbility(a, 'stall') && hasAbility(b, 'stall')) return true;
+		return fasterBySpeed(ctx, a, b, true);
+	}
+	// IsAllyProtectingFromMove
+	function isAllyProtectingFromMove(ai, m, pm) {
+		if (!pm || pm.effect !== 'PROTECT') return false;
+		var method = (pm.rom && pm.rom.pm) || 'NORMAL';
+		if (method === 'QUICK_GUARD') return movePriority(ai, m) > 0;
+		if (m.category === 'S') return ['NORMAL', 'CRAFTY_SHIELD', 'MAX_GUARD', 'WIDE_GUARD'].indexOf(method) >= 0;
+		return method !== 'CRAFTY_SHIELD';
+	}
+	function isTrappingMove(x) {
+		return !!x && (x.effect === 'MEAN_LOOK' || x.effect === 'FAIRY_LOCK' ||
+			x.ae.some(function (a) { return a[0] === 'PREVENT_ESCAPE' || a[0] === 'WRAP'; }));
+	}
+	// ShouldTriggerAbility (Dry Skin / Volt Absorb / Water Absorb: AI_FLAG_HP_AWARE, che gli allenatori hanno)
+	function shouldTriggerAbility(b, ab) {
+		switch (ab) {
+		case 'lightningrod': case 'stormdrain': case 'competitive':
+			return statCanRise(b, 'spa') && hasMoveWithCategory(b, 'X');
+		case 'defiant': case 'justified': case 'moxie': case 'sapsipper': case 'thermalexchange':
+			return statCanRise(b, 'atk') && hasMoveWithCategory(b, 'P');
+		case 'contrary': case 'dryskin': case 'voltabsorb': case 'waterabsorb':
+			return true;
+		case 'rattled': case 'steamengine':
+			return statCanRise(b, 'spe');
+		case 'flashfire':
+			return hasMoveWithType(b, 'Fire');
+		case 'watercompaction': case 'wellbakedbody':
+			return statCanRise(b, 'def');
+		}
+		return false;
+	}
+	// AI_CanBeConfused (confusione, Safeguard e sostituto non sono noti al calc)
+	function canBeConfusedBy(ctx, atk, def, m) {
+		if (hasAbility(def, 'owntempo') && !ignoresAbilityChecks(atk, m)) return false;
+		return !terrainAffects(ctx, def, 'Misty');
+	}
+	// HasMoveWithLowAccuracy(ally, FOE(ally), 90, TRUE, ...)
+	function hasMoveWithLowAccuracy(ctx, b, accCheck) {
+		return movesOf(b).some(function (x) {
+			if (x.category === 'S' || !x.accuracy || x.target === 'USER' || x.target === 'OPPONENTS_FIELD') return false;
+			return x.accuracy <= accCheck;
+		});
+	}
+	function hasMoveThatLowersOwnStats(b) {
+		return movesOf(b).some(function (x) { return x.ae.some(function (a) { return a[2] && SELF_STAT_LOWERING[a[0]]; }); });
+	}
+	// I due avversari (BATTLE_OPPOSITE dell'AI e del suo alleato). Un avversario assente conta,
+	// come nella ROM, come "messo KO" (0 PS) ma non puo mandare KO nessuno.
+	function foeCanBeFainted(ctx, i, m) {
+		var f = ctx.foes[i];
+		return !f || canIndexMoveFaintTarget(f.ctx, f.ctx.ai.moves[m.index]);
+	}
+	function foeCanFaintAlly(ctx, i) {
+		var f = ctx.foes[i], ally = ctx.ally;
+		if (!f || !ally) return false;
+		return movesOf(f.ctx.player).some(function (x) {
+			return (f.vsAlly[x.index] || NO_DMG).med >= ally.hp && !canEndureHit(ctx, f.ctx.player, ally, x);
+		});
+	}
+	function foeCanFaintAi(ctx, i) { return !!ctx.foes[i] && canTargetFaintAi(ctx.foes[i].ctx); }
+	// AI_ShouldSpicyExtract
+	function shouldSpicyExtract(ctx, m) {
+		var ai = ctx.ai, ally = ctx.ally, pm = ctx.partnerMove;
+		var ab = ignoresAbilityChecks(ai, m) ? '' : ally.ability;
+		var foulPlay = ctx.foes.some(function (f) { return f && hasMoveWithEffect(f.ctx.player, 'FOUL_PLAY'); });
+		if (ally.stages.atk >= 12 || ab === 'contrary' || ab === 'goodasgold' || foulPlay) return false;
+		var prevents = ['clearbody', 'fullmetalbody', 'whitesmoke'].indexOf(ab) >= 0 || ally.hold === 'CLEAR_AMULET';
+		if (!prevents && pm && ['DEFENSE_UP', 'DEFENSE_UP_2', 'DEFENSE_UP_3', 'BULK_UP', 'STOCKPILE'].indexOf(pm.effect) >= 0) return false;
+		return prevents && strikesFirst(ctx, ai, ally, null) && hasMoveWithCategory(ally, 'P');
+	}
+
+	// AI_DoubleBattle (AI_FLAG_DOUBLE_BATTLE: la ROM lo aggiunge da sola in ogni lotta in doppio)
+	Scorer.prototype.doubleBattle = function (m, score) {
+		var ctx = this.ctx, ai = ctx.ai, ally = ctx.ally, self = this;
+		var e = m.effect, type = m.type, tgt = m.target, isStatus = m.category === 'S';
+		function adj(v, why) { score += v; self.log(m, v, why); }
+		var allyAlive = !!ally && ctx.allyAlive;
+		var allyAb = ally ? ally.ability : '', allyHold = ally ? ally.hold : '';
+		var pm = ctx.partnerMove;
+		var partnerProtecting = isAllyProtectingFromMove(ai, m, pm) && !m.flags.ignProtect;
+		var attackerBad = abilityRating(ai.ability) < 0, partnerBad = !!ally && abilityRating(allyAb) < 0;
+		var dmgAlly = ctx.allyDmg[m.index] || NO_DMG;
+		var hitsToKOPartner = hitsToKO(dmgAlly.med, ctx.allyHp);
+		// CanIndexMoveFaintTarget verso l'alleato: danno massimo
+		var wouldPartnerFaint = allyAlive && ally.hp <= dmgAlly.max && !canEndureHit(ctx, ai, ally, m) && !partnerProtecting;
+		var friendlyFireOK = !wouldPartnerFaint && (hitsToKOPartner === 0 || hitsToKOPartner > FRIENDLY_FIRE_THRESHOLD);
+		var hitsFoes = tgt === 'BOTH' || tgt === 'FOES_AND_ALLY';
+		var i;
+
+		// mossa gia scelta dall'alleato
+		if (pm) {
+			if (pm.effect === 'HELPING_HAND' && isStatus) adj(-7, 'ally uses Helping Hand');
+			// EFFECT_PERISH_SONG: richiede IsTrappingMove(Perish Song) o Ingrain previsto, mai vero qui
+			if (WEATHER_EFFECTS.indexOf(pm.effect) >= 0 && WEATHER_EFFECTS.indexOf(e) >= 0) adj(-10, 'ally already sets weather');
+			if (pm.flags.alwaysCrit && hasAbility(ai, 'angerpoint') && ally && !strikesFirst(ctx, ai, ally, m)) {
+				if (ATTACK_BOOST_EFFECTS[e]) adj(-3, 'Anger Point about to max Attack');
+				if (!isStatus && hitsFoes) adj(GOOD_EFFECT, 'Anger Point: hit both foes');
+			}
+		}
+
+		// il nostro effetto rispetto all'alleato
+		switch (e) {
+		case 'HELPING_HAND':
+			if (!allyAlive || !hasDamagingMove(ally)) adj(-20, 'no ally to help');
+			break;
+		case 'PERISH_SONG':
+			if (pm && ally && movesOf(ally).some(isTrappingMove)) adj(WEAK_EFFECT, 'ally can trap');
+			break;
+		case 'MAGNET_RISE':
+			if (ally && isGrounded(ctx, ai) && movesOf(ally).some(function (x) { return x.id === 'earthquake' || x.id === 'magnitude'; }) &&
+				effectivenessOf(ctx, EARTHQUAKE, ai, ally) !== 0) {
+				adj(DECENT_EFFECT, 'dodge ally Earthquake');
+				return score;
+			}
+			break;
+		case 'DRAGON_CHEER':
+			if (!ally || !hasDamagingMove(ally)) adj(-5, 'ally cannot use crits');
+			else if (allyHold === 'SCOPE_LENS' || isType(ally, 'Dragon') || (pm && pm.crit > 0) ||
+				movesOf(ally).some(function (x) { return x.crit > 0; })) adj(GOOD_EFFECT, 'ally benefits from crits');
+			break;
+		case 'PROTECT':
+			if (m.id === 'royalguard' && allyAlive) {
+				adj(DECENT_EFFECT, 'Royal Guard covers the ally');
+				if (!ctx.isPartnerTarget && [0, 1].some(function (k) { return foeCanFaintAi(ctx, k) || foeCanFaintAlly(ctx, k); })) {
+					adj(GOOD_EFFECT, 'Royal Guard: a foe threatens a KO');
+				}
+			}
+			break;
+		}
+
+		// meteo che aiuta l'alleato
+		var allyWeather = {SANDSTORM: 'SAND', RAIN_DANCE: 'RAIN', SUNNY_DAY: 'SUN'}[e];
+		if (allyWeather && ally && this.shouldSetWeather(allyWeather, ally)) {
+			adj(WEAK_EFFECT, 'ally benefits from weather');
+			return score;
+		}
+		if (e === 'HAIL' && allyAlive && this.shouldSetWeather('HAIL', ally)) {
+			adj(DECENT_EFFECT, 'ally benefits from hail');
+			return score;
+		}
+		if ((e === 'SNOWSCAPE' || e === 'CHILLY_RECEPTION') && allyAlive && this.shouldSetWeather('SNOW', ally)) {
+			adj(DECENT_EFFECT, 'ally benefits from snow');
+			return score;
+		}
+
+		// mosse che colpiscono anche l'alleato (Earthquake, Surf, Discharge...)
+		if (tgt === 'FOES_AND_ALLY') {
+			if (wouldPartnerFaint) {
+				var ko0 = foeCanBeFainted(ctx, 0, m), ko1 = foeCanBeFainted(ctx, 1, m);
+				if (ko0 && ko1) {
+					// Explosion solo con AI_FLAG_RISKY / WILL_SUICIDE, che gli allenatori non hanno
+					if (e !== 'EXPLOSION') {
+						adj(10, 'KOs both foes (ally too)');
+						return score;
+					}
+				} else if (foeCanFaintAlly(ctx, 0) && foeCanFaintAlly(ctx, 1)) {
+					if (ko0 || ko1) adj(WEAK_EFFECT, 'ally doomed anyway, KOs a foe');
+					if (MOXIE_ABILITIES.indexOf(ai.ability) >= 0) adj(GOOD_EFFECT, 'ally doomed anyway, Moxie-like ability');
+					if (hasAbility(ai, 'receiver') && !partnerBad) adj(GOOD_EFFECT, 'ally doomed anyway, Receiver');
+					if (movesOf(ai).some(function (x) { return x.id === 'lastrespects'; })) adj(GOOD_EFFECT, 'ally doomed anyway, Last Respects');
+				} else if (ko0 || ko1) {
+					adj(-DECENT_EFFECT, 'KOs the ally to KO one foe');
+				} else {
+					adj(-10, 'would KO the ally');
+					return score;
+				}
+			} else if (allyHold === 'WEAKNESS_POLICY' && ally && effectivenessOf(ctx, m, ai, ally) >= 2 && friendlyFireOK) {
+				adj(GOOD_EFFECT, 'triggers ally Weakness Policy');
+			}
+		}
+
+		if (!ctx.isPartnerTarget) {
+			// bersaglio avversario: il resto e gia in AI_CheckBadMove / AI_CheckViability
+			if (e === 'SKILL_SWAP') {
+				if (hasAbility(ai, 'truant')) adj(GOOD_EFFECT, 'give away Truant');
+				else if (abilityRating(ai.ability) >= 0 || abilityRating(ctx.player.ability) >= 10) adj(DECENT_EFFECT, 'swap abilities');
+			}
+			return score;
+		}
+
+		// bersaglio: l'alleato
+		var affected = true;
+		if (wouldPartnerFaint) {
+			adj(-30, 'would KO the ally');
+			return score;
+		}
+		if (!partnerProtecting && tgt !== 'BOTH' && !ignoresAbilityChecks(ai, m)) {
+			var trig = shouldTriggerAbility(ally, allyAb);
+			var spread = tgt === 'FOES_AND_ALLY';
+			var multi = !!(m.rom && m.rom.strikes > 1) && e !== 'DRAGON_DARTS';
+			switch (allyAb) {
+			case 'angerpoint':
+				if (m.flags.alwaysCrit && statCanRise(ally, 'atk') && strikesFirst(ctx, ai, ally, m) && friendlyFireOK) {
+					if (spread) adj(DECENT_EFFECT, 'spread crit on Anger Point ally');
+					adj(GOOD_EFFECT, 'crit triggers ally Anger Point');
+					return score;
+				}
+				affected = false;
+				break;
+			case 'lightningrod': case 'motordrive': case 'voltabsorb':
+			case 'dryskin': case 'waterabsorb': case 'stormdrain':
+				if (type !== (['lightningrod', 'motordrive', 'voltabsorb'].indexOf(allyAb) >= 0 ? 'Electric' : 'Water')) {
+					affected = false;
+					break;
+				}
+				if (spread) {
+					adj(DECENT_EFFECT, 'ally absorbs the spread move');
+				} else if (trig) {
+					adj(WEAK_EFFECT, 'triggers ally ability');
+					return score;
+				} else {
+					adj(-10, 'ally ability not useful');
+					return score;
+				}
+				break;
+			case 'eartheater': case 'levitate':
+				// Earth Eater senza AI_FLAG_HP_AWARE: -10 (gli allenatori della hack lo hanno)
+				if (type !== 'Ground') affected = false;
+				else if (spread) adj(DECENT_EFFECT, 'ally immune to the spread move');
+				break;
+			case 'watercompaction':
+				if (type === 'Water' && friendlyFireOK && trig) {
+					if (spread) adj(DECENT_EFFECT, 'spread move on Water Compaction ally');
+					if (multi) adj(DECENT_EFFECT, 'multi-hit on Water Compaction ally');
+				} else {
+					affected = false;
+				}
+				break;
+			case 'steamengine':
+				if (friendlyFireOK && (type === 'Water' || type === 'Fire') && trig) {
+					if (spread) adj(DECENT_EFFECT, 'spread move on Steam Engine ally');
+					adj(WEAK_EFFECT, 'triggers ally Steam Engine');
+					return score;
+				}
+				affected = false;
+				break;
+			case 'thermalexchange':
+				if (type === 'Fire' && friendlyFireOK && !isStatus && trig) {
+					if (spread) adj(DECENT_EFFECT, 'spread move on Thermal Exchange ally');
+					if (multi) adj(WEAK_EFFECT, 'multi-hit on Thermal Exchange ally');
+					adj(WEAK_EFFECT, 'triggers ally Thermal Exchange');
+					return score;
+				}
+				affected = false;
+				break;
+			case 'flashfire': case 'wellbakedbody': case 'sapsipper':
+				if (type !== (allyAb === 'sapsipper' ? 'Grass' : 'Fire')) {
+					affected = false;
+					break;
+				}
+				if (spread) adj(DECENT_EFFECT, 'ally absorbs the spread move');
+				if (trig) {
+					adj(WEAK_EFFECT, 'triggers ally ability');
+					return score;
+				}
+				break;
+			case 'justified':
+				if (type === 'Dark' && friendlyFireOK && !isStatus && trig) {
+					if (spread) adj(GOOD_EFFECT, 'spread move on Justified ally');
+					if (multi) adj(WEAK_EFFECT, 'multi-hit on Justified ally');
+					adj(WEAK_EFFECT, 'triggers ally Justified');
+				} else {
+					affected = false;
+				}
+				break;
+			case 'rattled':
+				if (!isStatus && friendlyFireOK && (type === 'Dark' || type === 'Ghost' || type === 'Bug') && trig) {
+					if (spread) adj(DECENT_EFFECT, 'spread move on Rattled ally');
+					adj(WEAK_EFFECT, 'triggers ally Rattled');
+					return score;
+				}
+				affected = false;
+				break;
+			case 'contrary': case 'defiant': case 'competitive':
+				if (STAT_DOWN_EFFECTS[e] && friendlyFireOK && trig) {
+					if (spread) adj(GOOD_EFFECT, 'spread stat drop on ' + allyAb + ' ally');
+					adj(WEAK_EFFECT, 'triggers ally ' + allyAb);
+					return score;
+				}
+				affected = false;
+				break;
+			}
+		}
+
+		// effetti pensati per l'alleato
+		if (!partnerProtecting) {
+			switch (e) {
+			case 'SPICY_EXTRACT':
+				if (shouldSpicyExtract(ctx, m)) { adj(GOOD_EFFECT, 'Spicy Extract on ally'); return score; }
+				break;
+			case 'PURIFY':
+				if (ally.status) { adj(WEAK_EFFECT, 'cure ally status'); return score; }
+				break;
+			case 'SWAGGER': case 'FLATTER':
+				var boosted = e === 'SWAGGER' ? 'atk' : 'spa';
+				if (ally.stages[boosted] < 12 && hasMoveWithCategory(ally, e === 'SWAGGER' ? 'P' : 'X') &&
+					(!canBeConfusedBy(ctx, ai, ally, m) || allyHold === 'CURE_CONFUSION' || allyHold === 'CURE_STATUS')) {
+					adj(WEAK_EFFECT, 'boost ally safely');
+					return score;
+				}
+				break;
+			case 'BEAT_UP':
+				if (allyAb === 'justified' && type === 'Dark' && !ignoresAbilityChecks(ai, m) && !isStatus &&
+					hasMoveWithCategory(ally, 'P') && statCanRise(ally, 'atk')) {
+					if (friendlyFireOK) adj(DECENT_EFFECT, 'Beat Up on Justified ally');
+					adj(WEAK_EFFECT, 'triggers ally Justified');
+					return score;
+				}
+				break;
+			case 'SKILL_SWAP':
+				if (ai.ability !== allyAb && !attackerBad) {
+					if (allyAb === 'truant') adj(10, 'take ally Truant');
+					else if (allyAb === 'intimidate') adj(DECENT_EFFECT, 'give back ally Intimidate');
+					if (hasAbility(ai, 'compoundeyes') && hasMoveWithLowAccuracy(ctx, ally, 90)) adj(GOOD_EFFECT, 'give Compound Eyes to ally');
+					else if (hasAbility(ai, 'contrary') && hasMoveThatLowersOwnStats(ally)) adj(GOOD_EFFECT, 'give Contrary to ally');
+					return score;
+				}
+				break;
+			case 'ROLE_PLAY':
+				if (attackerBad && !partnerBad) { adj(WEAK_EFFECT, 'copy ally ability'); return score; }
+				break;
+			case 'WORRY_SEED': case 'GASTRO_ACID': case 'SIMPLE_BEAM':
+				if (partnerBad) { adj(DECENT_EFFECT, 'replace ally bad ability'); return score; }
+				break;
+			case 'ENTRAINMENT':
+				if (partnerBad && abilityRating(ai.ability) >= 0) { adj(DECENT_EFFECT, 'replace ally bad ability'); return score; }
+				break;
+			case 'SOAK':
+				if (allyAb === 'wonderguard' && !isType(ally, 'Water')) { adj(WEAK_EFFECT, 'Soak on Wonder Guard ally'); return score; }
+				break;
+			case 'INSTRUCT':
+				// se l'AI e piu lenta la ROM usa l'ultima mossa dell'alleato (gLastMoves), sconosciuta al calc
+				var instructed = strikesFirst(ctx, ai, ally, m) ? pm : null;
+				if (instructed && instructed.category !== 'S' && (instructed.target === 'BOTH' || instructed.target === 'FOES_AND_ALLY')) {
+					adj(WEAK_EFFECT, 'Instruct ally spread move');
+					return score;
+				}
+				break;
+			case 'AFTER_YOU':
+				for (i = 0; i < 2; i++) {
+					if (ctx.foes[i] && !strikesFirst(ctx, ally, ctx.foes[i].ctx.player, pm)) {
+						if (!(pm && (pm.effect === 'COUNTER' || pm.effect === 'MIRROR_COAT'))) {
+							adj(WEAK_EFFECT, 'let the slower ally move first');
+							return score;
+						}
+						break;
+					}
+				}
+				break;
+			case 'HEAL_PULSE': case 'HIT_ENEMY_HEAL_ALLY':
+				if (ctx.foes.every(function (f) { return !f || strikesFirst(ctx, ai, f.ctx.player, m); }) && ally.hp < ally.maxHP / 2) {
+					adj(WEAK_EFFECT, 'heal the ally first');
+					return score;
+				}
+				break;
+			}
+		}
+
+		if (!affected || score <= 100) adj(-10, 'targets the ally');
+		return score;
+	};
+
 	// AI_HPAware
 	Scorer.prototype.hpAware = function (m, score) {
 		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player, self = this, e = m.effect;
 		function adj(v, why) { score += v; self.log(m, v, why); }
 		var statChange = STAT_UP_EFFECTS[e] || STAT_DOWN_EFFECTS[e];
-		// Custom (commit 3bc6906e18): Explosion / Self-Destruct / Misty Explosion in base ai PS
-		if (e === 'EXPLOSION') {
-			var expl = this.explosionHPScore(m);
-			adj(expl.score, expl.why);
-		}
-		if (ai.hpPct > 70) {
-			if (['RESTORE_HP', 'REST', 'DESTINY_BOND', 'FLAIL', 'ENDURE', 'MORNING_SUN', 'SYNTHESIS', 'MOONLIGHT', 'SHORE_UP', 'SOFTBOILED', 'ROOST', 'MEMENTO', 'GRUDGE'].indexOf(e) >= 0) adj(-2, 'HP Aware: high HP');
-		} else if (ai.hpPct > 30) {
-			if (statChange) adj(-2, 'HP Aware: medium HP');
-			if (['BIDE', 'CONVERSION', 'LIGHT_SCREEN', 'REFLECT', 'MIST', 'FOCUS_ENERGY', 'CONVERSION_2', 'SAFEGUARD', 'BELLY_DRUM', 'FILLET_AWAY'].indexOf(e) >= 0) adj(-2, 'HP Aware: medium HP');
+		if (ctx.isPartnerTarget) {
+			// Mosse che curano l'alleato (Heal Pulse, Volt Absorb, Earth Eater, Water Absorb...)
+			var ab = pl.ability;
+			if (e === 'HEAL_PULSE' || e === 'HIT_ENEMY_HEAL_ALLY' ||
+				(m.type === 'Electric' && ab === 'voltabsorb') ||
+				(m.type === 'Ground' && ab === 'eartheater') ||
+				(m.type === 'Water' && (ab === 'dryskin' || ab === 'waterabsorb'))) {
+				if (foeCanFaintAlly(ctx, 0) || foeCanFaintAlly(ctx, 1)) adj(-1, 'HP Aware: ally in KO range anyway');
+				if (pl.hpPct <= 50) adj(WEAK_EFFECT, 'HP Aware: heals ally at low HP');
+			}
 		} else {
-			if (statChange) adj(-2, 'HP Aware: low HP');
-			if (['BIDE', 'CONVERSION', 'REFLECT', 'LIGHT_SCREEN', 'MIST', 'FOCUS_ENERGY', 'RAGE', 'CONVERSION_2', 'LOCK_ON', 'SAFEGUARD', 'BELLY_DRUM', 'PSYCH_UP', 'MIRROR_COAT', 'TICKLE', 'SUNNY_DAY', 'SANDSTORM', 'HAIL', 'SNOWSCAPE', 'RAIN_DANCE', 'FILLET_AWAY'].indexOf(e) >= 0) adj(-2, 'HP Aware: low HP');
+			// Custom (commit 3bc6906e18): Explosion / Self-Destruct / Misty Explosion in base ai PS
+			if (e === 'EXPLOSION') {
+				var expl = this.explosionHPScore(m);
+				adj(expl.score, expl.why);
+			}
+			this.hpAwareSelf(m, adj, statChange);
 		}
 		if (canIndexMoveFaintTarget(ctx, m)) {
 			adj(DECENT_EFFECT, 'HP Aware: can KO');
@@ -1819,12 +2299,33 @@
 		return score;
 	};
 
+	// Parte di AI_HPAware sui PS dell'AI stessa (non quando bersaglia l'alleato).
+	Scorer.prototype.hpAwareSelf = function (m, adj, statChange) {
+		var ai = this.ctx.ai, e = m.effect;
+		if (ai.hpPct > 70) {
+			if (['RESTORE_HP', 'REST', 'DESTINY_BOND', 'FLAIL', 'ENDURE', 'MORNING_SUN', 'SYNTHESIS', 'MOONLIGHT', 'SHORE_UP', 'SOFTBOILED', 'ROOST', 'MEMENTO', 'GRUDGE'].indexOf(e) >= 0) adj(-2, 'HP Aware: high HP');
+		} else if (ai.hpPct > 30) {
+			if (statChange) adj(-2, 'HP Aware: medium HP');
+			if (['BIDE', 'CONVERSION', 'LIGHT_SCREEN', 'REFLECT', 'MIST', 'FOCUS_ENERGY', 'CONVERSION_2', 'SAFEGUARD', 'BELLY_DRUM', 'FILLET_AWAY'].indexOf(e) >= 0) adj(-2, 'HP Aware: medium HP');
+		} else {
+			if (statChange) adj(-2, 'HP Aware: low HP');
+			if (['BIDE', 'CONVERSION', 'REFLECT', 'LIGHT_SCREEN', 'MIST', 'FOCUS_ENERGY', 'RAGE', 'CONVERSION_2', 'LOCK_ON', 'SAFEGUARD', 'BELLY_DRUM', 'PSYCH_UP', 'MIRROR_COAT', 'TICKLE', 'SUNNY_DAY', 'SANDSTORM', 'HAIL', 'SNOWSCAPE', 'RAIN_DANCE', 'FILLET_AWAY'].indexOf(e) >= 0) adj(-2, 'HP Aware: low HP');
+		}
+	};
+
 	Scorer.prototype.scoreAll = function () {
 		var ctx = this.ctx, ai = ctx.ai;
 		var scores = [0, 0, 0, 0];
 		var i;
-		for (i = 0; i < 4; i++) scores[i] = ai.moves[i] ? 100 : 0;
-		var flags = ['checkBadMove', 'tryToFaint', 'checkViability', 'hpAware'];
+		for (i = 0; i < 4; i++) {
+			scores[i] = ai.moves[i] ? 100 : 0;
+			// ShouldConsiderMoveForBattler: verso l'alleato le mosse sui soli avversari non contano.
+			if (ctx.isPartnerTarget && ai.moves[i] && (ai.moves[i].target === 'BOTH' || ai.moves[i].target === 'OPPONENTS_FIELD')) scores[i] = 0;
+		}
+		// Ordine di sBattleAiFuncTable; AI_DoubleBattle (bit 7) viene aggiunto dalla ROM in ogni lotta in doppio.
+		var flags = ctx.doubles ?
+			['checkBadMove', 'tryToFaint', 'checkViability', 'doubleBattle', 'hpAware'] :
+			['checkBadMove', 'tryToFaint', 'checkViability', 'hpAware'];
 		for (var f = 0; f < flags.length; f++) {
 			for (i = 0; i < 4; i++) {
 				var m = ai.moves[i];
@@ -1855,18 +2356,52 @@
 	 *            in singolo un solo bersaglio; in doppio i due Pokemon del giocatore.
 	 *            variants: con Omniscient una sola (il giocatore vero); altrimenti una per ogni
 	 *            abilita che l'AI puo ipotizzare (scelta uniforme, come AI_DecideKnownAbilityForTurn).
+	 *            In doppio ogni variante puo avere vsAllyResults: le mosse del giocatore sull'alleato dell'AI.
 	 *   omniscient, playerMovesKnown, firstTurn, aiPartyLeft, playerPartyLeft, protectUses,
 	 *   doubles, allyAlive, field, aiField, typeChart
+	 *   ally, allyLabel, allyHp, allyResults (mosse dell'AI sull'alleato), partnerMove (nome della
+	 *   mossa gia scelta dall'alleato in questo turno, GetAllyChosenMove)
 	 *
-	 * Doppio (ChooseMoveOrAction_Doubles): per ogni bersaglio si sceglie la mossa migliore, poi
-	 * vince il bersaglio con il punteggio piu alto (parita: a caso). Il flag AI_FLAG_DOUBLE_BATTLE
-	 * (AI_DoubleBattle) e il bersaglio "alleato" non sono replicati.
+	 * Doppio (ChooseMoveOrAction_Doubles): ogni mossa viene valutata contro ciascun bersaglio,
+	 * compreso l'alleato, con AI_DoubleBattle tra Check Viability e HP Aware. Per ogni bersaglio si
+	 * sceglie la mossa migliore (l'alleato conta solo se arriva ad almeno 100 punti), poi vince il
+	 * bersaglio con il punteggio piu alto (parita: a caso).
 	 */
 	function predict(opts) {
 		var targets = (opts.targets || []).filter(function (t) { return t && t.variants && t.variants.length; });
 		if (!targets.length) return null;
+		var foeCount = targets.length;
+		var allyBattler = opts.doubles && opts.allyAlive && opts.ally ? buildBattler(opts.ally, null, 'ally', true) : null;
+		if (allyBattler) {
+			targets = targets.concat([{
+				label: opts.allyLabel || 'Ally', isPartner: true, actualItem: '',
+				variants: [{player: opts.ally, playerResults: null, aiResults: opts.allyResults}]
+			}]);
+		}
+		var partnerMove = null;
+		if (allyBattler && opts.partnerMove) {
+			partnerMove = allyBattler.moves.filter(function (x) { return x && x.name === opts.partnerMove; })[0] || null;
+		}
 		var contexts = targets.map(function (t) {
 			return t.variants.map(function (v) { return buildContext(opts, v, t); });
+		});
+		// I due avversari, comuni a tutti i bersagli (prima variante: l'abilita ipotizzata conta poco qui).
+		var foes = [null, null];
+		for (var f = 0; f < foeCount && f < 2; f++) {
+			foes[f] = {
+				ctx: contexts[f][0],
+				vsAlly: (targets[f].variants[0].vsAllyResults || []).map(function (res) {
+					if (contexts[f][0].player.damageHidden) return NO_DMG;
+					return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
+				})
+			};
+		}
+		contexts.forEach(function (list) {
+			list.forEach(function (c) {
+				c.ally = c.isPartnerTarget ? c.player : allyBattler;
+				c.partnerMove = partnerMove;
+				c.foes = foes;
+			});
 		});
 		var aiMoves = contexts[0][0].ai.moves;
 		if (!aiMoves.some(function (m) { return !!m; })) return null;
@@ -1890,7 +2425,9 @@
 					if (scores[i] > maxScore[t][i]) maxScore[t][i] = scores[i];
 				}
 				var move = scorer.choose(scores);
-				picks.push({target: t, move: move, score: scores[move]});
+				// "Don't use a move against ally if it has less than 100 points."
+				var points = targets[t].isPartner && scores[move] < 100 ? -1 : scores[move];
+				picks.push({target: t, move: move, score: points});
 			}
 			var best = [picks[0]];
 			for (var p = 1; p < picks.length; p++) {

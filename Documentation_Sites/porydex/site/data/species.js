@@ -29073,7 +29073,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Gluttony",
+            "0": "Sap Sipper",
             "H": "Overgrow"
         },
         "color": "Green",
@@ -29111,7 +29111,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Gluttony",
+            "0": "Sap Sipper",
             "H": "Overgrow"
         },
         "color": "Green",
@@ -29150,7 +29150,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Gluttony",
+            "0": "Flash Fire",
             "H": "Blaze"
         },
         "color": "Red",
@@ -29188,7 +29188,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Gluttony",
+            "0": "Flash Fire",
             "H": "Blaze"
         },
         "color": "Red",
@@ -29227,7 +29227,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Gluttony",
+            "0": "Water Absorb",
             "H": "Torrent"
         },
         "color": "Blue",
@@ -29265,7 +29265,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Gluttony",
+            "0": "Water Absorb",
             "H": "Torrent"
         },
         "color": "Blue",
@@ -30934,9 +30934,9 @@ exports.BattlePokedex = {
             "Basculegion-F"
         ],
         "prevo": "Basculin-White-Striped",
-        "evoLevel": 0,
+        "evoLevel": 40,
         "evoType": "level",
-        "evoCondition": "recoil damage ge, gender"
+        "evoCondition": "gender"
     },
     "basculegionf": {
         "num": 902,
@@ -30978,9 +30978,9 @@ exports.BattlePokedex = {
         "baseSpecies": "Basculegion",
         "forme": "F",
         "prevo": "Basculin-White-Striped",
-        "evoLevel": 0,
+        "evoLevel": 40,
         "evoType": "level",
-        "evoCondition": "recoil damage ge, gender"
+        "evoCondition": "gender"
     },
     "sandile": {
         "num": 551,
@@ -33275,8 +33275,9 @@ exports.BattlePokedex = {
         "heightm": 1.0,
         "weightkg": 33.0,
         "prevo": "Karrablast",
-        "evoType": "trade",
-        "evoCondition": "trade partner species"
+        "evoType": "tradeSpecies",
+        "evoCondition": "use Linking Cord if species in party",
+        "evoSpecies": "Shelmet"
     },
     "foongus": {
         "num": 590,
@@ -34393,8 +34394,9 @@ exports.BattlePokedex = {
         "heightm": 0.8,
         "weightkg": 25.3,
         "prevo": "Shelmet",
-        "evoType": "trade",
-        "evoCondition": "trade partner species"
+        "evoType": "tradeSpecies",
+        "evoCondition": "use Linking Cord if species in party",
+        "evoSpecies": "Karrablast"
     },
     "stunfisk": {
         "num": 618,

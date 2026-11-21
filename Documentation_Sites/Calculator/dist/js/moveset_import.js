@@ -348,6 +348,14 @@ function resolveImportedSpeciesName(poke) {
 		poke = "Florges";
 		break;
 	}
+	// ROM base formes without suffix (e.g. "Sawsbuck" = Sawsbuck-Spring in the calc):
+	// fall back to the calc aliases / id lookup used by the set selectors
+	if (calc.SPECIES[9][poke] === undefined && typeof resolvePokedexSpeciesName === "function") {
+		var resolved = resolvePokedexSpeciesName(poke);
+		if (calc.SPECIES[9][resolved] !== undefined) {
+			return resolved;
+		}
+	}
 	return poke;
 
 }

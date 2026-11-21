@@ -204,6 +204,10 @@
                         <label>Forme</label>
                         <select class="forme calc-trigger"></select>
                     </div>
+                    <div class="mega-row hide">
+                        <label>Mega</label>
+                        <button type="button" class="mega-toggle" aria-pressed="false" title="Switch between the base forme and the Mega forme (the set holds its Mega Stone)">Mega Evolve</button>
+                    </div>
                     <div class="hide">
                         <label>Gender</label>
                         <select class="gender calc-trigger"><option></option><option selected="selected">Male</option><option>Female</option></select>
@@ -866,6 +870,11 @@
                     <input aria-describedby="gravityInstruction" class="visually-hidden calc-trigger" type="checkbox" id="gravity" />
                     <label class="btn" for="gravity">Gravity</label>
                 </div>
+                <div class="gen-specific g4 g5 g6 g7 g8 g9" style="width: 7.3em; margin: 5px auto;" title="Is Trick Room in effect?">
+                    <span hidden id="trickRoomInstruction">Is Trick Room in effect?</span>
+                    <input aria-describedby="trickRoomInstruction" class="visually-hidden calc-trigger" type="checkbox" id="trickroom" />
+                    <label class="btn btn-wide" for="trickroom">Trick Room</label>
+                </div>
                 <div class="gen-specific g4 g5 g6 g7 g8 g9" style="width: 22.2em; margin: 5px auto; display: inline-block;" title="Is inverse battle in effect?">
                     <span hidden id="inverseInstruction">Is inverse battle in effect?</span>
                     <input aria-describedby="inverseInstruction" class="visually-hidden calc-trigger" type="checkbox" id="inverse" />
@@ -1162,6 +1171,10 @@
                     <div class="hide">
                         <label>Forme</label>
                         <select class="forme calc-trigger"></select>
+                    </div>
+                    <div class="mega-row hide">
+                        <label>Mega</label>
+                        <button type="button" class="mega-toggle" aria-pressed="false" title="Switch between the base forme and the Mega forme (the set holds its Mega Stone)">Mega Evolve</button>
                     </div>
                     <div class="hide">
                         <label>Gender</label>
@@ -1754,6 +1767,7 @@
     <script type="text/javascript" src="./calc/index.js?"></script>
     <script type="text/javascript" src="./js/data/ai_moves.js?"></script>
     <script type="text/javascript" src="./js/ai_move_predictor.js?"></script>
+    <script type="text/javascript" src="./js/data/mega_data.js?"></script>
     <script type="text/javascript" src="./js/shared_controls.js?"></script>
     <script type="text/javascript" src="./js/index_randoms_controls.js?"></script>
     <script type="text/javascript" src="./js/moveset_import.js?"></script>

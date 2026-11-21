@@ -396,17 +396,14 @@
 
     	// Trade variants
     	if (evoType === 'trade' || evoType === 'tradeItem' || evoType === 'tradeSpecies') {
-    	    add('Trade');
-
-    	    // Your hack rule: trade-evolutions are also possible via Link Cable item
-    	    // (change 'linkcable' if your item id is different)
-			var linkCord = findLinkCordItem();
-			if (linkCord) add('use ' + linkCord.name);
-    	    
-
-    	    // If it requires an item on trade, show it too
+    	    // The Linking Cord is not a generic trade substitute: when the ROM allows it,
+    	    // "use Linking Cord" is already part of evoCondition.
     	    if (evoType === 'tradeItem' && evoItemId) {
     	        add('Trade holding ' + Dex.items.get(evoItemId).name);
+    	    } else if (evoType === 'tradeSpecies' && childSp.evoSpecies) {
+    	        add('Trade for a ' + childSp.evoSpecies);
+    	    } else {
+    	        add('Trade');
     	    }
 
     	    if (childSp.evoCondition) add(childSp.evoCondition);

@@ -270,11 +270,284 @@ html, body {
     width: 30em;
 }
 
-@media (min-width: 175em) {
-    .doubles-player-pokemon-row,
-    .doubles-enemy-pokemon-row {
-        flex-direction: row;
+/* ---------- Doubles layout ----------
+   - One Team/Box shared by P1 and P3 (the P3 copy is hidden): a "Load into P1/P3" switch picks the slot.
+   - >= 1800px: P1|P3 and P2|P4 side by side (Pokemon on top, lists below). The Field becomes a
+     collapsible horizontal tab above the Pokemon (P1/P3 side on top, P2/P4 side below), Import goes last.
+   - >= 2220px: P1 P3 | Field | P2 P4 on one row (Field as the usual column, no tab).
+   Narrower screens keep the stacked columns; Singles is unchanged. */
+.ally-list-region[data-target-slot="p3"] {
+    display: none !important;
+}
+body:not(.doubles-format) .ally-target-bar,
+body:not(.doubles-format) .ally-list-region .partner-section,
+body:not(.doubles-format) .partner-sep {
+    display: none;
+}
+.ally-target-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 2px 0 8px;
+}
+.ally-target-label {
+    font-weight: bold;
+    white-space: nowrap;
+}
+.ally-target-btn {
+    cursor: pointer;
+    min-width: 3.2em;
+    padding: 2px 10px;
+    border-radius: 4px;
+    border: 2px solid #888;
+    background: #eee;
+    color: #222;
+    font-weight: bold;
+}
+.ally-target-btn[data-slot="p1"].active {
+    border-color: #1abc9c;
+    background: #1abc9c;
+    color: #fff;
+}
+.ally-target-btn[data-slot="p3"].active {
+    border-color: #e67e22;
+    background: #e67e22;
+    color: #fff;
+}
+.ally-target-hint {
+    opacity: 0.75;
+}
+/* box Pokemon currently loaded in P1 (teal) / P3 (orange) */
+.trainer-pok[data-in-slot~="p1"] {
+    outline: 2px solid #1abc9c;
+    outline-offset: 1px;
+    border-radius: 6px;
+}
+body.doubles-format .trainer-pok[data-in-slot~="p3"] {
+    outline: 2px solid #e67e22;
+    outline-offset: 1px;
+    border-radius: 6px;
+}
+body.doubles-format .trainer-pok[data-in-slot~="p1"][data-in-slot~="p3"] {
+    outline-color: #1abc9c;
+    box-shadow: 0 0 0 5px #e67e22;
+}
+/* shared box in doubles: Box / Box 2 / Trash scroll inside a max height (~4 rows of icons)
+   so a full save does not stretch the page; the Team (max 6) stays fully visible */
+body.doubles-format .ally-list-region[data-target-slot="p1"] .box-poke[data-box-role="box1"],
+body.doubles-format .ally-list-region[data-target-slot="p1"] .box-poke[data-box-role="box2"],
+body.doubles-format .ally-list-region[data-target-slot="p1"] .box-poke[data-box-role="trash"] {
+    max-height: 180px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    align-content: flex-start;
+    padding: 3px;
+}
+/* stacked doubles: P1, P3, then the shared box */
+body.doubles-format .doubles-player-pokemon-row > .slot-region-p3 {
+    order: 1;
+}
+body.doubles-format .doubles-player-pokemon-row > .ally-list-region[data-target-slot="p1"] {
+    order: 2;
+}
+.field-tab-header {
+    display: none;
+}
+
+@media (min-width: 1800px) {
+    body.doubles-format .wrapper {
+        max-width: 1760px;
     }
+    body.doubles-format .battle-panels {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: center;
+        column-gap: 20px;
+    }
+    body.doubles-format .battle-panels > .panel {
+        float: none;
+    }
+    body.doubles-format .battle-panels .doubles-player-pokemon-row,
+    body.doubles-format .battle-panels .doubles-enemy-pokemon-row {
+        display: grid;
+        grid-template-columns: auto auto;
+        align-items: start;
+        gap: 10px;
+    }
+    body.doubles-format .doubles-player-pokemon-row > .slot-region-p1,
+    body.doubles-format .doubles-enemy-pokemon-row > .slot-region-p2 {
+        grid-row: 1;
+        grid-column: 1;
+    }
+    body.doubles-format .doubles-player-pokemon-row > .slot-region-p3,
+    body.doubles-format .doubles-enemy-pokemon-row > .slot-region-p4 {
+        grid-row: 1;
+        grid-column: 2;
+    }
+    body.doubles-format .doubles-enemy-pokemon-row > .enemy-team-region[data-target-slot="p2"] {
+        grid-row: 2;
+        grid-column: 1;
+    }
+    body.doubles-format .doubles-enemy-pokemon-row > .enemy-team-region[data-target-slot="p4"] {
+        grid-row: 2;
+        grid-column: 2;
+    }
+    body.doubles-format .doubles-player-pokemon-row > .ally-list-region[data-target-slot="p1"] {
+        grid-row: 2;
+        grid-column: 1 / span 2;
+        /* never let a full box widen the P1|P3 columns (that pushed P2/P4 to a new line):
+           the icons wrap inside the width of the two ally panels */
+        contain: inline-size;
+        min-width: 0;
+    }
+    body.doubles-format .doubles-player-pokemon-row > .ally-list-region[data-target-slot="p1"] > fieldset.poke-info {
+        float: none;
+        width: auto;
+        box-sizing: border-box;
+        margin: 0;
+    }
+    body.doubles-format .battle-panels .left-side-pannel { order: 0; }
+    body.doubles-format .battle-panels .battle-panel-player { order: 1; }
+    body.doubles-format .battle-panels .battle-panel-enemy { order: 2; }
+    body.doubles-format .battle-panels .right-side-pannel { order: 3; }
+}
+
+/* Field tab (1800px - 2219px) */
+@media (min-width: 1800px) and (max-width: 2219.98px) {
+    body.doubles-format .battle-panels .battle-panel-field {
+        display: contents;
+    }
+    body.doubles-format .battle-panels .field-info-region {
+        order: -1;
+        flex-basis: 100%;
+        margin-bottom: 12px;
+        border: 1px solid #6e92c4;
+        border-radius: 6px;
+        background: rgba(110, 146, 196, 0.12);
+    }
+    body.doubles-format .battle-panels .poke-import-region {
+        order: 5;
+        flex-basis: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    body.doubles-format .field-tab-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 6px 10px;
+    }
+    .field-tab-toggle {
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 1.1em;
+        padding: 3px 12px;
+        border-radius: 4px;
+        border: 1px solid #6e92c4;
+        background: #c9defc;
+        color: #1a2a44;
+        white-space: nowrap;
+    }
+    .field-tab-summary {
+        flex: 1;
+        font-size: 0.95em;
+        opacity: 0.9;
+    }
+    .field-tab-singles {
+        cursor: pointer;
+        padding: 2px 10px;
+        border-radius: 4px;
+        border: 1px solid #888;
+        background: #eee;
+        color: #222;
+        white-space: nowrap;
+    }
+    body.doubles-format:not(.field-tab-open) .battle-panels .field-info-region > .field-info {
+        display: none;
+    }
+    body.doubles-format .battle-panels .field-info-region > .field-info {
+        float: none;
+        width: auto;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 6px 10px 10px;
+        border: none;
+        border-top: 1px solid #6e92c4;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 6px 22px;
+    }
+    body.doubles-format .field-info-region > .field-info > legend,
+    body.doubles-format .field-info-region > .field-info > hr {
+        display: none;
+    }
+    body.doubles-format .field-info-region > .field-info > div {
+        margin: 0 !important;
+        width: auto !important;
+    }
+    /* side effects: P1/P3 side on the top row, P2/P4 side on the bottom row */
+    body.doubles-format .field-info-region table.field {
+        flex-basis: 100%;
+        margin-top: 4px;
+    }
+    body.doubles-format .field-info-region table.field thead {
+        display: none;
+    }
+    body.doubles-format .field-info-region table.field tbody {
+        display: grid;
+        grid-template-rows: auto auto;
+        grid-auto-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px 8px;
+    }
+    body.doubles-format .field-info-region table.field tbody > tr:not(.hide):not([style*="none"]) {
+        display: contents !important;
+    }
+    body.doubles-format .field-info-region table.field td {
+        padding: 0;
+    }
+    body.doubles-format .field-info-region table.field td > div {
+        float: none;
+        text-align: center;
+        white-space: nowrap;
+    }
+    body.doubles-format .field-info-region table.field tbody::before,
+    body.doubles-format .field-info-region table.field tbody::after {
+        grid-column: 1;
+        font-weight: bold;
+        text-align: right;
+        white-space: nowrap;
+    }
+    body.doubles-format .field-info-region table.field tbody::before {
+        content: "P1/P3 side";
+        grid-row: 1;
+        color: #1abc9c;
+    }
+    body.doubles-format .field-info-region table.field tbody::after {
+        content: "P2/P4 side";
+        grid-row: 2;
+        color: #e74c3c;
+    }
+}
+
+/* Field as the middle column (>= 2220px) */
+@media (min-width: 2220px) {
+    body.doubles-format .wrapper {
+        max-width: 2180px;
+    }
+    body.doubles-format .battle-panels .battle-panel-field {
+        order: 2;
+        display: inline-block;
+    }
+    body.doubles-format .battle-panels .battle-panel-enemy { order: 3; }
+    body.doubles-format .battle-panels .right-side-pannel { order: 4; }
 }
 
 .doubles-matchup-btn.active {
@@ -815,7 +1088,7 @@ table.field {
     float: none;
 }
 
-#p2mon, #p1mon, #monSingle, #monDouble {
+#p2mon, #p1mon, #p3mon, #p4mon, #monSingle, #monDouble {
     min-height: 30px;
     max-height: 80px;
     width: auto;
@@ -881,4 +1154,20 @@ body.save-import-dragging::after {
 }
 .save-import-stop:hover {
     color: #b3362b;
+}
+
+/* Mega Evolution toggle (shown when the set holds its own Mega Stone) */
+.mega-toggle {
+	cursor: pointer;
+	padding: 1px 8px;
+	border: 1px solid #888;
+	border-radius: 4px;
+	background: #eee;
+	color: #222;
+	font-weight: bold;
+}
+.mega-toggle.active {
+	background: linear-gradient(135deg, #f6d365, #fda085 50%, #a18cd1);
+	border-color: #a0522d;
+	color: #1a1a1a;
 }

@@ -40,6 +40,7 @@ export declare namespace State {
         isWonderRoom?: boolean;
         isGravity?: boolean;
         isInverse?: boolean;
+        isTrickRoom?: boolean;
         isAuraBreak?: boolean;
         isFairyAura?: boolean;
         isDarkAura?: boolean;

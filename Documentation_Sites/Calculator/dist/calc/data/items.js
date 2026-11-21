@@ -400,7 +400,18 @@ exports.MEGA_STONES = {
     Steelixite: 'Steelix',
     Swampertite: 'Swampert',
     Tyranitarite: 'Tyranitar',
-    Venusaurite: 'Venusaur'
+    Venusaurite: 'Venusaur',
+    Chesnaughtite: 'Chesnaught',
+    Crabominablite: 'Crabominable',
+    Delphoxite: 'Delphox',
+    Dragoninite: 'Dragonite',
+    Feraligatite: 'Feraligatr',
+    Golisopodite: 'Golisopod',
+    Meganiumite: 'Meganium',
+    'Raichunite X': 'Raichu',
+    'Raichunite Y': 'Raichu',
+    Skarmorite: 'Skarmory',
+    Typhlosionite: 'Typhlosion'
 };
 var XY = BW.concat(__spreadArray(__spreadArray([], __read(Object.keys(exports.MEGA_STONES)), false), [
     'Assault Vest',

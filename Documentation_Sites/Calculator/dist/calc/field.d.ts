@@ -8,6 +8,7 @@ export declare class Field implements State.Field {
     isWonderRoom: boolean;
     isGravity: boolean;
     isInverse: boolean;
+    isTrickRoom: boolean;
     isAuraBreak?: boolean;
     isFairyAura?: boolean;
     isDarkAura?: boolean;

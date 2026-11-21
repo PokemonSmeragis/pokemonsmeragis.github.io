@@ -24,7 +24,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman DARIAN": {
-      "index": 94,
+      "index": 102,
       "slot": 3,
       "level": "12",
       "ivs": {
@@ -45,7 +45,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F SIENNA": {
-      "index": 311,
+      "index": 312,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -68,7 +68,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F LAUREL": {
-      "index": 313,
+      "index": 314,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -91,7 +91,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F TANYA": {
-      "index": 348,
+      "index": 349,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -114,7 +114,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F SUSIE": {
-      "index": 351,
+      "index": 352,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -396,9 +396,657 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Roselia": {
+    "Aroma Lady ROSE": {
+      "index": 2,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Black Sludge",
+      "ability": "Natural Cure",
+      "nature": "Modest",
+      "moves": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Leech Seed",
+        "Stun Spore"
+      ]
+    },
+    "School Kid M PAUL": {
+      "index": 18,
+      "slot": 3,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Poison Barb",
+      "ability": "Natural Cure",
+      "nature": "Timid",
+      "moves": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Leech Seed",
+        "Toxic Spikes"
+      ]
+    },
+    "Lass SALLY": {
+      "index": 43,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Poison Barb",
+      "ability": "Natural Cure",
+      "nature": "Timid",
+      "moves": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Leech Seed",
+        "Toxic Spikes"
+      ]
+    },
+    "Youngster JOEY": {
+      "index": 111,
+      "slot": 3,
+      "level": "15",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": "Poison Point",
+      "nature": "Modest",
+      "moves": [
+        "Mega Drain",
+        "Sludge Bomb",
+        "Leech Seed",
+        "Grass Whistle"
+      ]
+    },
+    "Aroma Lady CELINA": {
+      "index": 131,
+      "slot": 0,
+      "level": "18",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Worry Seed",
+        "Mega Drain",
+        "Leech Seed",
+        "Magical Leaf"
+      ]
+    },
+    "Sr And Jr TYRA & IVY": {
+      "index": 140,
+      "slot": 0,
+      "level": "18",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Growth",
+        "Stun Spore",
+        "Mega Drain",
+        "Leech Seed"
+      ]
+    },
+    "Aroma Lady VIOLET": {
+      "index": 179,
+      "slot": 0,
+      "level": "26",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Magical Leaf",
+        "Toxic Spikes",
+        "Grass Whistle",
+        "Sludge"
+      ]
+    },
+    "Parasol Lady CLARISSA": {
+      "index": 198,
+      "slot": 0,
+      "level": "28",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Magical Leaf",
+        "Toxic Spikes",
+        "Grass Whistle",
+        "Sludge"
+      ]
+    },
+    "Cooltrainer F WENDY": {
+      "index": 208,
+      "slot": 1,
+      "level": "29",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Mega Drain",
+        "Magical Leaf",
+        "Grass Whistle",
+        "Leech Seed"
+      ]
+    },
+    "Expert F MAKAYLA": {
+      "index": 325,
+      "slot": 0,
+      "level": "33",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Grass Whistle",
+        "Sludge",
+        "Giga Drain",
+        "Sweet Scent"
+      ]
+    },
+    "Cooltrainer F HOPE": {
+      "index": 477,
+      "slot": 0,
+      "level": "45",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Synthesis",
+        "Toxic",
+        "Sludge Bomb",
+        "Petal Blizzard"
+      ]
+    },
+    "Lady NAOMI": {
+      "index": 479,
+      "slot": 0,
+      "level": "45",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": "Nugget",
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Synthesis",
+        "Toxic",
+        "Sludge Bomb",
+        "Petal Blizzard"
+      ]
+    },
+    "Rival WALLY (Vr 1)": {
+      "index": 483,
+      "slot": 2,
+      "level": "44",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Magical Leaf",
+        "Leech Seed",
+        "Giga Drain",
+        "Toxic"
+      ]
+    },
+    "Rival WALLY (Vr 2)": {
+      "index": 495,
+      "slot": 2,
+      "level": "47",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Magical Leaf",
+        "Leech Seed",
+        "Giga Drain",
+        "Toxic"
+      ]
+    },
+    "Rival WALLY (Vr 3)": {
+      "index": 512,
+      "slot": 2,
+      "level": "50",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Magical Leaf",
+        "Leech Seed",
+        "Giga Drain",
+        "Toxic"
+      ]
+    },
+    "Rival WALLY (Vr 4)": {
+      "index": 534,
+      "slot": 2,
+      "level": "53",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Magical Leaf",
+        "Leech Seed",
+        "Giga Drain",
+        "Toxic"
+      ]
+    },
+    "Rival WALLY (Vr 5)": {
+      "index": 554,
+      "slot": 2,
+      "level": "56",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Magical Leaf",
+        "Leech Seed",
+        "Giga Drain",
+        "Toxic"
+      ]
+    }
+  },
+  "Breloom": {
+    "Aroma Lady ROSE": {
+      "index": 2,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Life Orb",
+      "ability": "Technician",
+      "nature": "Adamant",
+      "moves": [
+        "Mach Punch",
+        "Bullet Seed",
+        "Rock Tomb",
+        "Stun Spore"
+      ]
+    },
+    "Winstrate VIVI": {
+      "index": 42,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Focus Band",
+      "ability": "Technician",
+      "nature": "Jolly",
+      "moves": [
+        "Mach Punch",
+        "Rock Tomb",
+        "Bullet Seed",
+        "Spore"
+      ]
+    },
+    "Expert M PAXTON": {
+      "index": 320,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Feint",
+        "Counter",
+        "Force Palm",
+        "Worry Seed"
+      ]
+    },
+    "Pokemon Breeder F LYDIA": {
+      "index": 359,
+      "slot": 0,
+      "level": "33",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Loaded Dice",
+      "ability": "Technician",
+      "nature": null,
+      "moves": [
+        "Spore",
+        "Mach Punch",
+        "Bullet Seed",
+        "Rock Tomb"
+      ]
+    },
+    "Camper SHANE": {
+      "index": 419,
+      "slot": 1,
+      "level": "38",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Focus Sash",
+      "ability": "Technician",
+      "nature": null,
+      "moves": [
+        "Mach Punch",
+        "Bullet Seed",
+        "Spore",
+        "Rock Tomb"
+      ]
+    },
+    "Picnicker DIANA": {
+      "index": 444,
+      "slot": 2,
+      "level": "40",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Focus Sash",
+      "ability": "Technician",
+      "nature": null,
+      "moves": [
+        "Spore",
+        "Mach Punch",
+        "Bullet Seed",
+        "Rock Tomb"
+      ]
+    },
+    "Pkmn Ranger JACKSON": {
+      "index": 565,
+      "slot": 4,
+      "level": "62",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Life Orb",
+      "ability": "Technician",
+      "nature": "Jolly",
+      "moves": [
+        "Spore",
+        "Mach Punch",
+        "Bullet Seed",
+        "Rock Tomb"
+      ]
+    }
+  },
+  "Linoone": {
+    "Aroma Lady ROSE": {
+      "index": 2,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Silk Scarf",
+      "ability": "Quick Feet",
+      "nature": "Jolly",
+      "moves": [
+        "Body Slam",
+        "Play Rough",
+        "Helping Hand",
+        "Protect"
+      ]
+    },
+    "Youngster EDDIE": {
+      "index": 24,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Silk Scarf",
+      "ability": "Gluttony",
+      "nature": "Adamant",
+      "moves": [
+        "Belly Drum",
+        "Extreme Speed",
+        "Seed Bomb",
+        "Shadow Claw"
+      ]
+    },
+    "Lady SARAH [2]": {
+      "index": 53,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Sitrus Berry",
+      "ability": "Gluttony",
+      "nature": "Adamant",
+      "moves": [
+        "Belly Drum",
+        "Return",
+        "Pursuit",
+        "Protect"
+      ]
+    },
+    "Cooltrainer F ATHENA": {
+      "index": 284,
+      "slot": 1,
+      "level": "32",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Surf",
+        "Thief"
+      ]
+    }
+  },
   "Sandslash-Alola": {
     "Ruin Maniac FOSTER": {
-      "index": 2,
+      "index": 3,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -423,7 +1071,7 @@ var SETDEX_SV = {
   },
   "Avalugg-Hisui": {
     "Ruin Maniac FOSTER": {
-      "index": 2,
+      "index": 3,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -448,7 +1096,7 @@ var SETDEX_SV = {
   },
   "Mamoswine": {
     "Ruin Maniac FOSTER": {
-      "index": 2,
+      "index": 3,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -473,7 +1121,7 @@ var SETDEX_SV = {
   },
   "Cetitan": {
     "Ruin Maniac FOSTER": {
-      "index": 2,
+      "index": 3,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -498,7 +1146,7 @@ var SETDEX_SV = {
   },
   "Sableye": {
     "Cooltrainer M VINCENT": {
-      "index": 3,
+      "index": 4,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -521,7 +1169,7 @@ var SETDEX_SV = {
       ]
     },
     "Rich Boy DAWSON": {
-      "index": 47,
+      "index": 50,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -544,7 +1192,7 @@ var SETDEX_SV = {
       ]
     },
     "Rich Boy DAWSON [2]": {
-      "index": 49,
+      "index": 52,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -567,7 +1215,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F JENNIFER": {
-      "index": 234,
+      "index": 235,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -590,7 +1238,7 @@ var SETDEX_SV = {
       ]
     },
     "Hex Maniac VALERIE": {
-      "index": 271,
+      "index": 272,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -684,7 +1332,7 @@ var SETDEX_SV = {
   },
   "Medicham": {
     "Cooltrainer M VINCENT": {
-      "index": 3,
+      "index": 4,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -707,7 +1355,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert F VICKY": {
-      "index": 20,
+      "index": 23,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -729,8 +1377,31 @@ var SETDEX_SV = {
         "Thunder Punch"
       ]
     },
+    "Battle Girl HELENE": {
+      "index": 67,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Choice Band",
+      "ability": "Pure Power",
+      "nature": "Jolly",
+      "moves": [
+        "Drain Punch",
+        "Zen Headbutt",
+        "Ice Punch",
+        "Thunder Punch"
+      ]
+    },
     "Psychic F MARLENE": {
-      "index": 60,
+      "index": 68,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -753,7 +1424,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert F MAKAYLA": {
-      "index": 324,
+      "index": 325,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -867,7 +1538,7 @@ var SETDEX_SV = {
   },
   "Sharpedo": {
     "Cooltrainer M VINCENT": {
-      "index": 3,
+      "index": 4,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -890,7 +1561,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman JONAH": {
-      "index": 289,
+      "index": 290,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -913,7 +1584,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M REED": {
-      "index": 321,
+      "index": 322,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -936,7 +1607,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M GILBERT": {
-      "index": 334,
+      "index": 335,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -959,7 +1630,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M CLARENCE": {
-      "index": 360,
+      "index": 361,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -1169,7 +1840,7 @@ var SETDEX_SV = {
   },
   "Greninja": {
     "Cooltrainer M VINCENT": {
-      "index": 3,
+      "index": 4,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -1192,7 +1863,7 @@ var SETDEX_SV = {
       ]
     },
     "Ninja Boy HIDEO": {
-      "index": 46,
+      "index": 49,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -1240,7 +1911,7 @@ var SETDEX_SV = {
   },
   "Meowscarada": {
     "Cooltrainer M VINCENT": {
-      "index": 3,
+      "index": 4,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -1265,7 +1936,7 @@ var SETDEX_SV = {
   },
   "Gyarados": {
     "Cooltrainer M VINCENT": {
-      "index": 3,
+      "index": 4,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -1288,7 +1959,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman ELLIOT": {
-      "index": 145,
+      "index": 150,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -1310,7 +1981,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M DECLAN": {
-      "index": 326,
+      "index": 327,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -1333,29 +2004,6 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M BARRY": {
-      "index": 331,
-      "slot": 0,
-      "level": "34",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Scary Face",
-        "Aqua Tail",
-        "Crunch",
-        "Dual Chop"
-      ]
-    },
-    "Swimmer M RODNEY": {
       "index": 332,
       "slot": 0,
       "level": "34",
@@ -1378,8 +2026,31 @@ var SETDEX_SV = {
         "Dual Chop"
       ]
     },
+    "Swimmer M RODNEY": {
+      "index": 333,
+      "slot": 0,
+      "level": "34",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Scary Face",
+        "Aqua Tail",
+        "Crunch",
+        "Dual Chop"
+      ]
+    },
     "Swimmer M JACK": {
-      "index": 337,
+      "index": 338,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -1566,7 +2237,7 @@ var SETDEX_SV = {
   },
   "Mawile": {
     "Cooltrainer M LEROY": {
-      "index": 4,
+      "index": 5,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -1589,7 +2260,7 @@ var SETDEX_SV = {
       ]
     },
     "Developer ANDRY (Route119)": {
-      "index": 64,
+      "index": 72,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -1613,7 +2284,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Cooltrainer F WENDY": {
-      "index": 207,
+      "index": 208,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -1633,6 +2304,29 @@ var SETDEX_SV = {
         "Feint Attack",
         "Fake Tears",
         "Bite"
+      ]
+    },
+    "Picnicker NANCY": {
+      "index": 422,
+      "slot": 4,
+      "level": "37",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Misty Seed",
+      "ability": "Huge Power",
+      "nature": "Adamant",
+      "moves": [
+        "Iron Head",
+        "Sucker Punch",
+        "Fire Fang",
+        "Play Rough"
       ]
     },
     "Cooltrainer M SAMUEL": {
@@ -1661,7 +2355,7 @@ var SETDEX_SV = {
   },
   "Rotom-Wash": {
     "Cooltrainer M LEROY": {
-      "index": 4,
+      "index": 5,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -1686,7 +2380,7 @@ var SETDEX_SV = {
   },
   "Kingdra": {
     "Cooltrainer M LEROY": {
-      "index": 4,
+      "index": 5,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -1804,7 +2498,7 @@ var SETDEX_SV = {
   },
   "Azumarill": {
     "Cooltrainer M LEROY": {
-      "index": 4,
+      "index": 5,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -1827,7 +2521,7 @@ var SETDEX_SV = {
       ]
     },
     "Lass JANICE [2]": {
-      "index": 38,
+      "index": 41,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -1850,7 +2544,7 @@ var SETDEX_SV = {
       ]
     },
     "Winstrate VIVI": {
-      "index": 39,
+      "index": 42,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -1873,7 +2567,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F ALICE": {
-      "index": 148,
+      "index": 153,
       "slot": 3,
       "level": "22",
       "ivs": {
@@ -1895,7 +2589,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F DANA": {
-      "index": 353,
+      "index": 354,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -1918,7 +2612,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F ALEXA": {
-      "index": 369,
+      "index": 370,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -1957,10 +2651,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Bounce",
         "Aqua Tail",
         "Play Rough",
-        "Aqua Ring",
-        "Rain Dance"
+        "Aqua Ring"
       ]
     },
     "Rival WALLY (Mauville)": {
@@ -2026,10 +2720,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Bounce",
         "Aqua Tail",
         "Play Rough",
-        "Aqua Ring",
-        "Rain Dance"
+        "Aqua Ring"
       ]
     },
     "Beauty BRIDGET": {
@@ -2049,9 +2743,9 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Aqua Tail",
         "Play Rough",
         "Aqua Ring",
-        "Rain Dance",
         "Hydro Pump"
       ]
     },
@@ -2072,8 +2766,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Play Rough",
         "Aqua Ring",
-        "Rain Dance",
         "Hydro Pump",
         "Double-Edge"
       ]
@@ -2148,7 +2842,7 @@ var SETDEX_SV = {
   },
   "Scizor": {
     "Cooltrainer M LEROY": {
-      "index": 4,
+      "index": 5,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -2171,7 +2865,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert F VICKY": {
-      "index": 20,
+      "index": 23,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -2219,7 +2913,7 @@ var SETDEX_SV = {
   },
   "Ceruledge": {
     "Cooltrainer M LEROY": {
-      "index": 4,
+      "index": 5,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -2291,7 +2985,7 @@ var SETDEX_SV = {
   },
   "Aggron": {
     "Cooltrainer F KEIRA": {
-      "index": 5,
+      "index": 6,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -2315,6 +3009,29 @@ var SETDEX_SV = {
     },
     "Pokemaniac STEVE": {
       "index": 417,
+      "slot": 5,
+      "level": "38",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leftovers",
+      "ability": "Filter",
+      "nature": null,
+      "moves": [
+        "Iron Head",
+        "Earthquake",
+        "Rock Slide",
+        "Thunder Wave"
+      ]
+    },
+    "Camper SHANE": {
+      "index": 419,
       "slot": 5,
       "level": "38",
       "ivs": {
@@ -2408,7 +3125,7 @@ var SETDEX_SV = {
   },
   "Manectric": {
     "Cooltrainer F KEIRA": {
-      "index": 5,
+      "index": 6,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -2430,8 +3147,31 @@ var SETDEX_SV = {
         "Overheat"
       ]
     },
+    "Youngster DEANDRE": {
+      "index": 62,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Magnet",
+      "ability": "Lightning Rod",
+      "nature": "Timid",
+      "moves": [
+        "Thunderbolt",
+        "Fire Fang",
+        "Snarl",
+        "Thunder Wave"
+      ]
+    },
     "Guitarist FABIAN": {
-      "index": 186,
+      "index": 188,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -2454,7 +3194,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M MARCEL": {
-      "index": 206,
+      "index": 207,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -2477,7 +3217,7 @@ var SETDEX_SV = {
       ]
     },
     "Gentleman WALTER": {
-      "index": 210,
+      "index": 211,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -2500,7 +3240,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M LEONEL": {
-      "index": 248,
+      "index": 249,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -2522,7 +3262,7 @@ var SETDEX_SV = {
       ]
     },
     "Young Couple DEZ & LUKE": {
-      "index": 262,
+      "index": 263,
       "slot": 1,
       "level": "31",
       "ivs": {
@@ -2545,7 +3285,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F ATHENA": {
-      "index": 283,
+      "index": 284,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -2567,7 +3307,7 @@ var SETDEX_SV = {
       ]
     },
     "Guitarist SHAWN": {
-      "index": 301,
+      "index": 302,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -2589,7 +3329,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert M AURON": {
-      "index": 315,
+      "index": 316,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -2612,7 +3352,7 @@ var SETDEX_SV = {
       ]
     },
     "Leader WATTSON": {
-      "index": 339,
+      "index": 340,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -2636,7 +3376,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Cooltrainer F MARLEY": {
-      "index": 356,
+      "index": 357,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -2730,7 +3470,7 @@ var SETDEX_SV = {
   },
   "Magnezone": {
     "Cooltrainer F KEIRA": {
-      "index": 5,
+      "index": 6,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -2753,7 +3493,7 @@ var SETDEX_SV = {
       ]
     },
     "Guitarist JOSEPH": {
-      "index": 51,
+      "index": 54,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -2776,7 +3516,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemaniac WYATT": {
-      "index": 55,
+      "index": 59,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -2867,7 +3607,7 @@ var SETDEX_SV = {
   },
   "Tinkaton": {
     "Cooltrainer F KEIRA": {
-      "index": 5,
+      "index": 6,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -2890,7 +3630,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F JAZMYN": {
-      "index": 30,
+      "index": 33,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -2985,7 +3725,7 @@ var SETDEX_SV = {
   },
   "Rotom-Heat": {
     "Cooltrainer F KEIRA": {
-      "index": 5,
+      "index": 6,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -3031,7 +3771,7 @@ var SETDEX_SV = {
   },
   "Glimmora": {
     "Cooltrainer F KEIRA": {
-      "index": 5,
+      "index": 6,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -3079,7 +3819,7 @@ var SETDEX_SV = {
   },
   "Banette": {
     "Hex Maniac PATRICIA": {
-      "index": 6,
+      "index": 7,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -3127,7 +3867,7 @@ var SETDEX_SV = {
   },
   "Mismagius": {
     "Hex Maniac PATRICIA": {
-      "index": 6,
+      "index": 7,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -3152,7 +3892,7 @@ var SETDEX_SV = {
   },
   "Dusclops": {
     "Hex Maniac PATRICIA": {
-      "index": 6,
+      "index": 7,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -3223,7 +3963,7 @@ var SETDEX_SV = {
   },
   "Cofagrigus": {
     "Hex Maniac PATRICIA": {
-      "index": 6,
+      "index": 7,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -3271,7 +4011,7 @@ var SETDEX_SV = {
   },
   "Froslass": {
     "Hex Maniac PATRICIA": {
-      "index": 6,
+      "index": 7,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -3296,7 +4036,7 @@ var SETDEX_SV = {
   },
   "Houndstone": {
     "Hex Maniac PATRICIA": {
-      "index": 6,
+      "index": 7,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -3319,7 +4059,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F JAZMYN": {
-      "index": 30,
+      "index": 33,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -3342,9 +4082,9 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Toxicroak": {
-    "Black Belt YUJI": {
-      "index": 7,
+  "Conkeldurr": {
+    "Black Belt KOICHI": {
+      "index": 8,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -3356,20 +4096,20 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": "Punching Glove",
-      "ability": "Dry Skin",
-      "nature": "Jolly",
+      "item": "Leftovers",
+      "ability": "Iron Fist",
+      "nature": "Adamant",
       "moves": [
+        "Substitute",
+        "Focus Punch",
         "Drain Punch",
-        "Gunk Shot",
-        "Sucker Punch",
-        "Ice Punch"
+        "Knock Off"
       ]
     },
-    "Pkmn Ranger JACKSON": {
-      "index": 565,
-      "slot": 0,
-      "level": "61",
+    "Sailor CORY": {
+      "index": 543,
+      "slot": 2,
+      "level": "54",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -3379,20 +4119,20 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": "Black Sludge",
-      "ability": "Dry Skin",
-      "nature": "Jolly",
+      "item": "Flame Orb",
+      "ability": "Guts",
+      "nature": "Adamant",
       "moves": [
-        "Gunk Shot",
+        "Mach Punch",
         "Drain Punch",
-        "Sucker Punch",
-        "Swords Dance"
+        "Knock Off",
+        "Ice Punch"
       ]
     }
   },
-  "Annihilape": {
-    "Black Belt YUJI": {
-      "index": 7,
+  "Heracross": {
+    "Black Belt KOICHI": {
+      "index": 8,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -3405,19 +4145,134 @@ var SETDEX_SV = {
       },
       "ivsSpecified": false,
       "item": "Leftovers",
-      "ability": "Defiant",
+      "ability": "Moxie",
+      "nature": "Jolly",
+      "moves": [
+        "Substitute",
+        "Focus Punch",
+        "Megahorn",
+        "Stone Edge"
+      ]
+    },
+    "Battle Girl PAULA": {
+      "index": 30,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Flame Orb",
+      "ability": "Guts",
       "nature": "Adamant",
       "moves": [
-        "Rage Fist",
-        "Drain Punch",
-        "Bulk Up",
-        "Ice Punch"
+        "Megahorn",
+        "Close Combat",
+        "Knock Off",
+        "Rock Slide"
+      ]
+    },
+    "Bug Catcher DOUG": {
+      "index": 45,
+      "slot": 4,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Flame Orb",
+      "ability": "Guts",
+      "nature": "Jolly",
+      "moves": [
+        "Close Combat",
+        "Megahorn",
+        "Facade",
+        "Knock Off"
+      ]
+    },
+    "Pokemaniac WYATT": {
+      "index": 59,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Muscle Band",
+      "ability": "Moxie",
+      "nature": "Jolly",
+      "moves": [
+        "Trailblaze",
+        "Megahorn",
+        "Close Combat",
+        "Facade"
+      ]
+    },
+    "Pokefan M KALEB": {
+      "index": 203,
+      "slot": 2,
+      "level": "28",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Flame Orb",
+      "ability": "Guts",
+      "nature": null,
+      "moves": [
+        "Protect",
+        "Facade",
+        "Leech Life",
+        "Brick Break"
       ]
     }
   },
   "Poliwrath": {
+    "Black Belt KOICHI": {
+      "index": 8,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leftovers",
+      "ability": "Iron Fist",
+      "nature": "Adamant",
+      "moves": [
+        "Substitute",
+        "Focus Punch",
+        "Liquidation",
+        "Ice Punch"
+      ]
+    },
     "Black Belt YUJI": {
-      "index": 7,
+      "index": 9,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -3486,9 +4341,105 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Toxicroak": {
+    "Black Belt KOICHI": {
+      "index": 8,
+      "slot": 3,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Black Sludge",
+      "ability": "Dry Skin",
+      "nature": "Jolly",
+      "moves": [
+        "Substitute",
+        "Focus Punch",
+        "Sucker Punch",
+        "Gunk Shot"
+      ]
+    },
+    "Black Belt YUJI": {
+      "index": 9,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Punching Glove",
+      "ability": "Dry Skin",
+      "nature": "Jolly",
+      "moves": [
+        "Drain Punch",
+        "Gunk Shot",
+        "Sucker Punch",
+        "Ice Punch"
+      ]
+    },
+    "Pkmn Ranger JACKSON": {
+      "index": 565,
+      "slot": 0,
+      "level": "61",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Black Sludge",
+      "ability": "Dry Skin",
+      "nature": "Jolly",
+      "moves": [
+        "Gunk Shot",
+        "Drain Punch",
+        "Sucker Punch",
+        "Swords Dance"
+      ]
+    }
+  },
+  "Annihilape": {
+    "Black Belt YUJI": {
+      "index": 9,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leftovers",
+      "ability": "Defiant",
+      "nature": "Adamant",
+      "moves": [
+        "Rage Fist",
+        "Drain Punch",
+        "Bulk Up",
+        "Ice Punch"
+      ]
+    }
+  },
   "Pangoro": {
     "Black Belt YUJI": {
-      "index": 7,
+      "index": 9,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -3511,7 +4462,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GUARDIAN GRUNT (Jagged Pass)": {
-      "index": 36,
+      "index": 39,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -3536,7 +4487,7 @@ var SETDEX_SV = {
   },
   "Machamp": {
     "Black Belt YUJI": {
-      "index": 7,
+      "index": 9,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -3559,7 +4510,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert M AURON": {
-      "index": 315,
+      "index": 316,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -3605,9 +4556,544 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Magneton": {
+    "Guitarist DALTON": {
+      "index": 10,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Magnet",
+      "ability": "Sturdy",
+      "nature": "Modest",
+      "moves": [
+        "Thunderbolt",
+        "Flash Cannon",
+        "Volt Switch",
+        "Thunder Wave"
+      ]
+    },
+    "Cooltrainer M BRAXTON": {
+      "index": 194,
+      "slot": 3,
+      "level": "28",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Thunderbolt",
+        "Supersonic",
+        "Thunder Wave",
+        "Sonic Boom"
+      ]
+    },
+    "Interviewer GABBY & TY (3)": {
+      "index": 234,
+      "slot": 0,
+      "level": "30",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Gyro Ball",
+        "Spark",
+        "Screech",
+        "Magnet Rise"
+      ]
+    },
+    "Triathlete F ALYSSA": {
+      "index": 292,
+      "slot": 0,
+      "level": "32",
+      "ivs": {
+        "hp": 31,
+        "at": 1,
+        "df": 30,
+        "sa": 30,
+        "sd": 30,
+        "sp": 30
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": "Analytic",
+      "nature": null,
+      "moves": [
+        "Thunder Wave",
+        "Thunderbolt",
+        "Flash Cannon",
+        "Hidden Power Fighting"
+      ]
+    },
+    "Interviewer GABBY & TY (4)": {
+      "index": 294,
+      "slot": 0,
+      "level": "33",
+      "ivs": {
+        "hp": 24,
+        "at": 24,
+        "df": 24,
+        "sa": 24,
+        "sd": 24,
+        "sp": 24
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Gyro Ball",
+        "Spark",
+        "Screech",
+        "Magnet Rise"
+      ]
+    },
+    "Interviewer GABBY & TY (5)": {
+      "index": 397,
+      "slot": 0,
+      "level": "36",
+      "ivs": {
+        "hp": 30,
+        "at": 30,
+        "df": 30,
+        "sa": 30,
+        "sd": 30,
+        "sp": 30
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Spark",
+        "Screech",
+        "Magnet Rise",
+        "Flash Cannon"
+      ]
+    },
+    "Interviewer GABBY & TY (6)": {
+      "index": 429,
+      "slot": 0,
+      "level": "39",
+      "ivs": {
+        "hp": 30,
+        "at": 30,
+        "df": 30,
+        "sa": 30,
+        "sd": 30,
+        "sp": 30
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Sonic Boom",
+        "Thunder Wave",
+        "Metal Sound",
+        "Thunderbolt"
+      ]
+    },
+    "Cooltrainer M ALBERT": {
+      "index": 461,
+      "slot": 0,
+      "level": "43",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Screech",
+        "Magnet Rise",
+        "Flash Cannon",
+        "Discharge"
+      ]
+    },
+    "Rival WALLY (Vr 1)": {
+      "index": 483,
+      "slot": 3,
+      "level": "41",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Supersonic",
+        "Thunderbolt",
+        "Tri Attack",
+        "Screech"
+      ]
+    },
+    "Rival WALLY (Vr 2)": {
+      "index": 495,
+      "slot": 3,
+      "level": "44",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Supersonic",
+        "Thunderbolt",
+        "Tri Attack",
+        "Screech"
+      ]
+    },
+    "Rival WALLY (Vr 3)": {
+      "index": 512,
+      "slot": 3,
+      "level": "47",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Supersonic",
+        "Thunderbolt",
+        "Tri Attack",
+        "Screech"
+      ]
+    },
+    "Rival WALLY (Vr 4)": {
+      "index": 534,
+      "slot": 3,
+      "level": "50",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Supersonic",
+        "Thunderbolt",
+        "Tri Attack",
+        "Screech"
+      ]
+    },
+    "Rival WALLY (Vr 5)": {
+      "index": 554,
+      "slot": 3,
+      "level": "53",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Supersonic",
+        "Thunderbolt",
+        "Tri Attack",
+        "Screech"
+      ]
+    }
+  },
+  "Loudred": {
+    "Guitarist DALTON": {
+      "index": 10,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Throat Spray",
+      "ability": "Punk Rock",
+      "nature": "Modest",
+      "moves": [
+        "Hyper Voice",
+        "Flamethrower",
+        "Ice Beam",
+        "Uproar"
+      ]
+    },
+    "Interviewer GABBY & TY (2)": {
+      "index": 190,
+      "slot": 1,
+      "level": "27",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Howl",
+        "Rest",
+        "Sleep Talk",
+        "Stomp"
+      ]
+    },
+    "Cooltrainer F CRISTIN": {
+      "index": 229,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Rest",
+        "Sleep Talk",
+        "Stomp",
+        "Roar"
+      ]
+    },
+    "Interviewer GABBY & TY (3)": {
+      "index": 234,
+      "slot": 1,
+      "level": "30",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Rest",
+        "Sleep Talk",
+        "Stomp",
+        "Roar"
+      ]
+    },
+    "Guitarist FERNANDO": {
+      "index": 238,
+      "slot": 1,
+      "level": "30",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Rest",
+        "Sleep Talk",
+        "Stomp",
+        "Roar"
+      ]
+    },
+    "Interviewer GABBY & TY (4)": {
+      "index": 294,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 24,
+        "at": 24,
+        "df": 24,
+        "sa": 24,
+        "sd": 24,
+        "sp": 24
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Rest",
+        "Sleep Talk",
+        "Stomp",
+        "Roar"
+      ]
+    },
+    "Cooltrainer M JONATHAN": {
+      "index": 321,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Rest",
+        "Sleep Talk",
+        "Stomp",
+        "Roar"
+      ]
+    },
+    "Interviewer GABBY & TY (5)": {
+      "index": 397,
+      "slot": 1,
+      "level": "36",
+      "ivs": {
+        "hp": 30,
+        "at": 30,
+        "df": 30,
+        "sa": 30,
+        "sd": 30,
+        "sp": 30
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Sleep Talk",
+        "Stomp",
+        "Roar",
+        "Supersonic"
+      ]
+    }
+  },
+  "Luxray": {
+    "Guitarist DALTON": {
+      "index": 10,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Sitrus Berry",
+      "ability": "Intimidate",
+      "nature": "Adamant",
+      "moves": [
+        "Wild Charge",
+        "Crunch",
+        "Fire Fang",
+        "Volt Switch"
+      ]
+    },
+    "Cooltrainer F CAROLINA": {
+      "index": 546,
+      "slot": 1,
+      "level": "54",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Choice Band",
+      "ability": "Intimidate",
+      "nature": "Adamant",
+      "moves": [
+        "Wild Charge",
+        "Crunch",
+        "Ice Fang",
+        "Play Rough"
+      ]
+    }
+  },
   "Smeargle": {
     "Camper JUSTIN": {
-      "index": 8,
+      "index": 11,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -3655,7 +5141,7 @@ var SETDEX_SV = {
   },
   "Kecleon": {
     "Camper JUSTIN": {
-      "index": 8,
+      "index": 11,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -3678,7 +5164,7 @@ var SETDEX_SV = {
       ]
     },
     "Beauty JESSICA": {
-      "index": 209,
+      "index": 210,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -3701,7 +5187,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M JONATHAN": {
-      "index": 320,
+      "index": 321,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -3772,7 +5258,7 @@ var SETDEX_SV = {
   },
   "Ditto": {
     "Camper JUSTIN": {
-      "index": 8,
+      "index": 11,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -3794,7 +5280,7 @@ var SETDEX_SV = {
   },
   "Porygon2": {
     "Camper JUSTIN": {
-      "index": 8,
+      "index": 11,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -3819,7 +5305,7 @@ var SETDEX_SV = {
   },
   "Raticate": {
     "Camper JUSTIN": {
-      "index": 8,
+      "index": 11,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -3844,7 +5330,7 @@ var SETDEX_SV = {
   },
   "Alakazam": {
     "Psychic M JOSHUA": {
-      "index": 9,
+      "index": 12,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -3865,11 +5351,34 @@ var SETDEX_SV = {
         "Shadow Ball",
         "Nasty Plot"
       ]
+    },
+    "Psychic F ALIX": {
+      "index": 66,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Life Orb",
+      "ability": "Magic Guard",
+      "nature": "Timid",
+      "moves": [
+        "Psychic",
+        "Shadow Ball",
+        "Focus Blast",
+        "Protect"
+      ]
     }
   },
   "Solrock": {
     "Psychic M JOSHUA": {
-      "index": 9,
+      "index": 12,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -3892,7 +5401,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic M CAMERON": {
-      "index": 256,
+      "index": 257,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -4056,7 +5565,7 @@ var SETDEX_SV = {
   },
   "Reuniclus": {
     "Psychic M JOSHUA": {
-      "index": 9,
+      "index": 12,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -4081,7 +5590,7 @@ var SETDEX_SV = {
   },
   "Bronzong": {
     "Psychic M JOSHUA": {
-      "index": 9,
+      "index": 12,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -4103,8 +5612,31 @@ var SETDEX_SV = {
         "Stealth Rock"
       ]
     },
+    "Psychic F ALIX": {
+      "index": 66,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": "Leftovers",
+      "ability": "Levitate",
+      "nature": "Sassy",
+      "moves": [
+        "Gyro Ball",
+        "Extrasensory",
+        "Hypnosis",
+        "Reflect"
+      ]
+    },
     "Pokemon Breeder M ISAAC": {
-      "index": 282,
+      "index": 283,
       "slot": 3,
       "level": "32",
       "ivs": {
@@ -4153,7 +5685,7 @@ var SETDEX_SV = {
   },
   "Slowking-Galar": {
     "Psychic M JOSHUA": {
-      "index": 9,
+      "index": 12,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -4224,7 +5756,7 @@ var SETDEX_SV = {
   },
   "Gallade": {
     "Psychic M JOSHUA": {
-      "index": 9,
+      "index": 12,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -4265,7 +5797,7 @@ var SETDEX_SV = {
       "moves": [
         "Swords Dance",
         "Leaf Blade",
-        "Slash",
+        "Psycho Cut",
         "Sacred Sword"
       ],
       "aiOmniscient": true
@@ -4343,7 +5875,7 @@ var SETDEX_SV = {
   },
   "Gardevoir": {
     "Psychic F ALEXIS": {
-      "index": 10,
+      "index": 13,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -4363,6 +5895,29 @@ var SETDEX_SV = {
         "Psychic",
         "Thunderbolt",
         "Trick"
+      ]
+    },
+    "Psychic F ALIX": {
+      "index": 66,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Choice Specs",
+      "ability": "Trace",
+      "nature": "Modest",
+      "moves": [
+        "Dazzling Gleam",
+        "Moonblast",
+        "Psychic",
+        "Mystical Fire"
       ]
     },
     "Rival WALLY (Mauville)": {
@@ -4623,7 +6178,7 @@ var SETDEX_SV = {
   },
   "Xatu": {
     "Psychic F ALEXIS": {
-      "index": 10,
+      "index": 13,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -4646,7 +6201,7 @@ var SETDEX_SV = {
       ]
     },
     "Collector EDWIN": {
-      "index": 31,
+      "index": 34,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -4669,7 +6224,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper ALBERTO": {
-      "index": 229,
+      "index": 230,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -4692,7 +6247,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper PRESLEY": {
-      "index": 307,
+      "index": 308,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -4764,7 +6319,7 @@ var SETDEX_SV = {
   },
   "Farigiraf": {
     "Psychic F ALEXIS": {
-      "index": 10,
+      "index": 13,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -4813,7 +6368,7 @@ var SETDEX_SV = {
   },
   "Mr-Rime": {
     "Psychic F ALEXIS": {
-      "index": 10,
+      "index": 13,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -4861,7 +6416,7 @@ var SETDEX_SV = {
   },
   "Indeedee-F": {
     "Psychic F ALEXIS": {
-      "index": 10,
+      "index": 13,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -4886,7 +6441,7 @@ var SETDEX_SV = {
   },
   "Slowbro": {
     "Psychic F ALEXIS": {
-      "index": 10,
+      "index": 13,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -4980,7 +6535,7 @@ var SETDEX_SV = {
   },
   "Ariados": {
     "Leader Johto BUGSY": {
-      "index": 11,
+      "index": 14,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -5004,7 +6559,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Leader Johto BUGSY [2]": {
-      "index": 12,
+      "index": 15,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -5028,7 +6583,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Bug Catcher DOUG": {
-      "index": 42,
+      "index": 45,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -5051,7 +6606,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac DEREK": {
-      "index": 302,
+      "index": 303,
       "slot": 2,
       "level": "33",
       "ivs": {
@@ -5076,7 +6631,7 @@ var SETDEX_SV = {
   },
   "Ledian": {
     "Leader Johto BUGSY": {
-      "index": 11,
+      "index": 14,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -5100,7 +6655,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Leader Johto BUGSY [2]": {
-      "index": 12,
+      "index": 15,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -5124,7 +6679,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Leader BRAWLY": {
-      "index": 167,
+      "index": 172,
       "slot": 4,
       "level": "23",
       "ivs": {
@@ -5150,7 +6705,7 @@ var SETDEX_SV = {
   },
   "Scyther": {
     "Leader Johto BUGSY": {
-      "index": 11,
+      "index": 14,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -5173,7 +6728,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Leader Johto BUGSY [2]": {
-      "index": 12,
+      "index": 15,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -5199,7 +6754,7 @@ var SETDEX_SV = {
   },
   "Beautifly": {
     "Leader Johto BUGSY": {
-      "index": 11,
+      "index": 14,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -5223,7 +6778,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Leader Johto BUGSY [2]": {
-      "index": 12,
+      "index": 15,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -5247,7 +6802,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "School Kid F GEORGIA": {
-      "index": 16,
+      "index": 19,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -5270,7 +6825,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac DONALD": {
-      "index": 164,
+      "index": 169,
       "slot": 2,
       "level": "24",
       "ivs": {
@@ -5293,7 +6848,7 @@ var SETDEX_SV = {
       ]
     },
     "Twins MIU & YUKI": {
-      "index": 181,
+      "index": 186,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -5316,7 +6871,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokefan F ISABEL": {
-      "index": 194,
+      "index": 195,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -5339,7 +6894,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac CALE": {
-      "index": 227,
+      "index": 228,
       "slot": 1,
       "level": "29",
       "ivs": {
@@ -5364,7 +6919,7 @@ var SETDEX_SV = {
   },
   "Dustox": {
     "Leader Johto BUGSY": {
-      "index": 11,
+      "index": 14,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -5388,7 +6943,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Leader Johto BUGSY [2]": {
-      "index": 12,
+      "index": 15,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -5412,7 +6967,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "School Kid F GEORGIA": {
-      "index": 16,
+      "index": 19,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -5435,7 +6990,7 @@ var SETDEX_SV = {
       ]
     },
     "Twins MIU & YUKI": {
-      "index": 181,
+      "index": 186,
       "slot": 1,
       "level": "26",
       "ivs": {
@@ -5458,7 +7013,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac TAYLOR": {
-      "index": 189,
+      "index": 191,
       "slot": 2,
       "level": "27",
       "ivs": {
@@ -5481,7 +7036,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokefan M KALEB": {
-      "index": 202,
+      "index": 203,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -5504,7 +7059,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac CALE": {
-      "index": 227,
+      "index": 228,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -5529,7 +7084,7 @@ var SETDEX_SV = {
   },
   "Vespiquen": {
     "Leader Johto BUGSY": {
-      "index": 11,
+      "index": 14,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -5555,7 +7110,7 @@ var SETDEX_SV = {
   },
   "Araquanid": {
     "Leader Johto BUGSY [2]": {
-      "index": 12,
+      "index": 15,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -5604,7 +7159,7 @@ var SETDEX_SV = {
   },
   "Kirlia": {
     "School Kid M JERRY": {
-      "index": 13,
+      "index": 16,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -5627,7 +7182,7 @@ var SETDEX_SV = {
       ]
     },
     "School Kid M TED": {
-      "index": 14,
+      "index": 17,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -5650,31 +7205,8 @@ var SETDEX_SV = {
       ]
     },
     "Psychic M WILLIAM": {
-      "index": 177,
+      "index": 182,
       "slot": 2,
-      "level": "26",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Draining Kiss",
-        "Teleport",
-        "Psybeam",
-        "Life Dew"
-      ]
-    },
-    "Psychic F ALIX": {
-      "index": 184,
-      "slot": 1,
       "level": "26",
       "ivs": {
         "hp": 0,
@@ -5766,7 +7298,7 @@ var SETDEX_SV = {
   },
   "Darumaka-Galar": {
     "School Kid M JERRY": {
-      "index": 13,
+      "index": 16,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -5791,7 +7323,7 @@ var SETDEX_SV = {
   },
   "Hattrem": {
     "School Kid M JERRY": {
-      "index": 13,
+      "index": 16,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -5816,7 +7348,7 @@ var SETDEX_SV = {
   },
   "Mr-Mime": {
     "School Kid M TED": {
-      "index": 14,
+      "index": 17,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -5841,7 +7373,7 @@ var SETDEX_SV = {
   },
   "Kadabra": {
     "School Kid M TED": {
-      "index": 14,
+      "index": 17,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -5864,7 +7396,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic F KAYLA": {
-      "index": 178,
+      "index": 183,
       "slot": 2,
       "level": "26",
       "ivs": {
@@ -5886,31 +7418,8 @@ var SETDEX_SV = {
         "Recover"
       ]
     },
-    "Psychic F ALIX": {
-      "index": 184,
-      "slot": 0,
-      "level": "26",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Ally Switch",
-        "Psycho Cut",
-        "Miracle Eye",
-        "Recover"
-      ]
-    },
     "Psychic F JACKI": {
-      "index": 238,
+      "index": 239,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -5933,7 +7442,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic M EDWARD": {
-      "index": 277,
+      "index": 278,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -6048,7 +7557,7 @@ var SETDEX_SV = {
   },
   "Swoobat": {
     "School Kid M TED": {
-      "index": 14,
+      "index": 17,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -6072,7 +7581,7 @@ var SETDEX_SV = {
   },
   "Ninetales": {
     "School Kid M PAUL": {
-      "index": 15,
+      "index": 18,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -6166,7 +7675,7 @@ var SETDEX_SV = {
   },
   "Camerupt": {
     "School Kid M PAUL": {
-      "index": 15,
+      "index": 18,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -6189,7 +7698,7 @@ var SETDEX_SV = {
       ]
     },
     "Magma Admin TABITHA (Magma Hideout)": {
-      "index": 322,
+      "index": 323,
       "slot": 3,
       "level": "33",
       "ivs": {
@@ -6212,7 +7721,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F DARCY": {
-      "index": 323,
+      "index": 324,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -6451,7 +7960,7 @@ var SETDEX_SV = {
   },
   "Gloom": {
     "School Kid M PAUL": {
-      "index": 15,
+      "index": 18,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -6474,7 +7983,7 @@ var SETDEX_SV = {
       ]
     },
     "Lass SALLY": {
-      "index": 40,
+      "index": 43,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -6497,7 +8006,7 @@ var SETDEX_SV = {
       ]
     },
     "Aroma Lady VIOLET": {
-      "index": 174,
+      "index": 179,
       "slot": 1,
       "level": "26",
       "ivs": {
@@ -6520,7 +8029,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F ALEXA": {
-      "index": 369,
+      "index": 370,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -6543,402 +8052,9 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Roselia": {
-    "School Kid M PAUL": {
-      "index": 15,
-      "slot": 3,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Poison Barb",
-      "ability": "Natural Cure",
-      "nature": "Timid",
-      "moves": [
-        "Giga Drain",
-        "Sludge Bomb",
-        "Leech Seed",
-        "Toxic Spikes"
-      ]
-    },
-    "Lass SALLY": {
-      "index": 40,
-      "slot": 2,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Poison Barb",
-      "ability": "Natural Cure",
-      "nature": "Timid",
-      "moves": [
-        "Giga Drain",
-        "Sludge Bomb",
-        "Leech Seed",
-        "Toxic Spikes"
-      ]
-    },
-    "Aroma Lady ROSE": {
-      "index": 99,
-      "slot": 2,
-      "level": "14",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Stun Spore",
-        "Worry Seed",
-        "Mega Drain",
-        "Leech Seed"
-      ]
-    },
-    "Youngster JOEY": {
-      "index": 106,
-      "slot": 3,
-      "level": "15",
-      "ivs": {
-        "hp": 31,
-        "at": 0,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": "Poison Point",
-      "nature": "Modest",
-      "moves": [
-        "Mega Drain",
-        "Sludge Bomb",
-        "Leech Seed",
-        "Grass Whistle"
-      ]
-    },
-    "Aroma Lady CELINA": {
-      "index": 126,
-      "slot": 0,
-      "level": "18",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Worry Seed",
-        "Mega Drain",
-        "Leech Seed",
-        "Magical Leaf"
-      ]
-    },
-    "Sr And Jr TYRA & IVY": {
-      "index": 135,
-      "slot": 0,
-      "level": "18",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Growth",
-        "Stun Spore",
-        "Mega Drain",
-        "Leech Seed"
-      ]
-    },
-    "Aroma Lady VIOLET": {
-      "index": 174,
-      "slot": 0,
-      "level": "26",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Magical Leaf",
-        "Toxic Spikes",
-        "Grass Whistle",
-        "Sludge"
-      ]
-    },
-    "Parasol Lady CLARISSA": {
-      "index": 197,
-      "slot": 0,
-      "level": "28",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Magical Leaf",
-        "Toxic Spikes",
-        "Grass Whistle",
-        "Sludge"
-      ]
-    },
-    "Cooltrainer F WENDY": {
-      "index": 207,
-      "slot": 1,
-      "level": "29",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Mega Drain",
-        "Magical Leaf",
-        "Grass Whistle",
-        "Leech Seed"
-      ]
-    },
-    "Expert F MAKAYLA": {
-      "index": 324,
-      "slot": 0,
-      "level": "33",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Grass Whistle",
-        "Sludge",
-        "Giga Drain",
-        "Sweet Scent"
-      ]
-    },
-    "Cooltrainer F HOPE": {
-      "index": 477,
-      "slot": 0,
-      "level": "45",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Synthesis",
-        "Toxic",
-        "Sludge Bomb",
-        "Petal Blizzard"
-      ]
-    },
-    "Lady NAOMI": {
-      "index": 479,
-      "slot": 0,
-      "level": "45",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": "Nugget",
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Synthesis",
-        "Toxic",
-        "Sludge Bomb",
-        "Petal Blizzard"
-      ]
-    },
-    "Rival WALLY (Vr 1)": {
-      "index": 483,
-      "slot": 2,
-      "level": "44",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Magical Leaf",
-        "Leech Seed",
-        "Giga Drain",
-        "Toxic"
-      ]
-    },
-    "Rival WALLY (Vr 2)": {
-      "index": 495,
-      "slot": 2,
-      "level": "47",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Magical Leaf",
-        "Leech Seed",
-        "Giga Drain",
-        "Toxic"
-      ]
-    },
-    "Rival WALLY (Vr 3)": {
-      "index": 512,
-      "slot": 2,
-      "level": "50",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Magical Leaf",
-        "Leech Seed",
-        "Giga Drain",
-        "Toxic"
-      ]
-    },
-    "Rival WALLY (Vr 4)": {
-      "index": 534,
-      "slot": 2,
-      "level": "53",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Magical Leaf",
-        "Leech Seed",
-        "Giga Drain",
-        "Toxic"
-      ]
-    },
-    "Rival WALLY (Vr 5)": {
-      "index": 554,
-      "slot": 2,
-      "level": "56",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Magical Leaf",
-        "Leech Seed",
-        "Giga Drain",
-        "Toxic"
-      ]
-    }
-  },
   "Leavanny": {
     "School Kid F GEORGIA": {
-      "index": 16,
+      "index": 19,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -6961,7 +8077,7 @@ var SETDEX_SV = {
       ]
     },
     "Sr And Jr ANNA & MEG": {
-      "index": 257,
+      "index": 258,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -6985,7 +8101,7 @@ var SETDEX_SV = {
   },
   "Charjabug": {
     "School Kid F GEORGIA": {
-      "index": 16,
+      "index": 19,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -7010,7 +8126,7 @@ var SETDEX_SV = {
   },
   "Swellow": {
     "Pokefan M VICTOR": {
-      "index": 17,
+      "index": 20,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -7033,7 +8149,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper BENNY": {
-      "index": 24,
+      "index": 27,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -7056,7 +8172,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper CHESTER": {
-      "index": 169,
+      "index": 174,
       "slot": 1,
       "level": "25",
       "ivs": {
@@ -7079,7 +8195,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M BRAXTON": {
-      "index": 192,
+      "index": 194,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -7102,7 +8218,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper AIDAN": {
-      "index": 290,
+      "index": 291,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -7125,7 +8241,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper ALEX": {
-      "index": 308,
+      "index": 309,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -7148,7 +8264,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert M PAXTON": {
-      "index": 319,
+      "index": 320,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -7264,7 +8380,7 @@ var SETDEX_SV = {
   },
   "Obstagoon": {
     "Pokefan M VICTOR": {
-      "index": 17,
+      "index": 20,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -7287,7 +8403,7 @@ var SETDEX_SV = {
       ]
     },
     "Sr And Jr ANNA & MEG": {
-      "index": 257,
+      "index": 258,
       "slot": 3,
       "level": "31",
       "ivs": {
@@ -7335,7 +8451,7 @@ var SETDEX_SV = {
   },
   "Pinsir": {
     "Pokefan M VICTOR": {
-      "index": 17,
+      "index": 20,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -7358,7 +8474,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Catcher DAVIS": {
-      "index": 33,
+      "index": 36,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -7381,7 +8497,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Catcher DOUG": {
-      "index": 42,
+      "index": 45,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -7404,7 +8520,7 @@ var SETDEX_SV = {
       ]
     },
     "Black Belt CRISTIAN": {
-      "index": 157,
+      "index": 162,
       "slot": 2,
       "level": "23",
       "ivs": {
@@ -7429,7 +8545,7 @@ var SETDEX_SV = {
   },
   "Delcatty": {
     "Pokefan M MIGUEL": {
-      "index": 18,
+      "index": 21,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -7452,7 +8568,7 @@ var SETDEX_SV = {
       ]
     },
     "Young Couple DEZ & LUKE": {
-      "index": 262,
+      "index": 263,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -7475,7 +8591,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F LYDIA": {
-      "index": 358,
+      "index": 359,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -7681,7 +8797,7 @@ var SETDEX_SV = {
   },
   "Clefable": {
     "Pokefan M MIGUEL": {
-      "index": 18,
+      "index": 21,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -7752,7 +8868,7 @@ var SETDEX_SV = {
   },
   "Togekiss": {
     "Pokefan M MIGUEL": {
-      "index": 18,
+      "index": 21,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -7847,7 +8963,7 @@ var SETDEX_SV = {
   },
   "Gothitelle": {
     "Pokefan M MIGUEL": {
-      "index": 18,
+      "index": 21,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -7895,7 +9011,7 @@ var SETDEX_SV = {
   },
   "Arboliva": {
     "Pokefan F VICTORIA": {
-      "index": 19,
+      "index": 22,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -7918,7 +9034,7 @@ var SETDEX_SV = {
       ]
     },
     "Sr And Jr ANNA & MEG": {
-      "index": 257,
+      "index": 258,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -7966,7 +9082,7 @@ var SETDEX_SV = {
   },
   "Trevenant": {
     "Pokefan F VICTORIA": {
-      "index": 19,
+      "index": 22,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -7989,7 +9105,7 @@ var SETDEX_SV = {
       ]
     },
     "Pkmn Ranger SOPHIA": {
-      "index": 35,
+      "index": 38,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -8037,7 +9153,7 @@ var SETDEX_SV = {
   },
   "Sceptile": {
     "Pokefan F VICTORIA": {
-      "index": 19,
+      "index": 22,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -8060,7 +9176,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl PAULA": {
-      "index": 27,
+      "index": 30,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -8179,7 +9295,7 @@ var SETDEX_SV = {
   },
   "Hawlucha": {
     "Expert F VICKY": {
-      "index": 20,
+      "index": 23,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -8202,78 +9318,9 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Linoone": {
-    "Youngster EDDIE": {
-      "index": 21,
-      "slot": 0,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Silk Scarf",
-      "ability": "Gluttony",
-      "nature": "Adamant",
-      "moves": [
-        "Belly Drum",
-        "Extreme Speed",
-        "Seed Bomb",
-        "Shadow Claw"
-      ]
-    },
-    "Lady SARAH [2]": {
-      "index": 50,
-      "slot": 0,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Sitrus Berry",
-      "ability": "Gluttony",
-      "nature": "Adamant",
-      "moves": [
-        "Belly Drum",
-        "Return",
-        "Pursuit",
-        "Protect"
-      ]
-    },
-    "Cooltrainer F ATHENA": {
-      "index": 283,
-      "slot": 1,
-      "level": "32",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Surf",
-        "Thief"
-      ]
-    }
-  },
   "Furret": {
     "Youngster EDDIE": {
-      "index": 21,
+      "index": 24,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -8298,7 +9345,7 @@ var SETDEX_SV = {
   },
   "Watchog": {
     "Youngster EDDIE": {
-      "index": 21,
+      "index": 24,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -8321,7 +9368,7 @@ var SETDEX_SV = {
       ]
     },
     "Collector HECTOR": {
-      "index": 32,
+      "index": 35,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -8346,7 +9393,7 @@ var SETDEX_SV = {
   },
   "Bibarel": {
     "Youngster EDDIE": {
-      "index": 21,
+      "index": 24,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -8369,7 +9416,7 @@ var SETDEX_SV = {
       ]
     },
     "Youngster JOEY": {
-      "index": 106,
+      "index": 111,
       "slot": 2,
       "level": "15",
       "ivs": {
@@ -8463,7 +9510,7 @@ var SETDEX_SV = {
   },
   "Gastrodon-East": {
     "Fisherman ANDREW": {
-      "index": 22,
+      "index": 25,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -8488,7 +9535,7 @@ var SETDEX_SV = {
   },
   "Octillery": {
     "Fisherman ANDREW": {
-      "index": 22,
+      "index": 25,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -8536,7 +9583,7 @@ var SETDEX_SV = {
   },
   "Wishiwashi": {
     "Fisherman ANDREW": {
-      "index": 22,
+      "index": 25,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -8559,7 +9606,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman DARIAN": {
-      "index": 94,
+      "index": 102,
       "slot": 2,
       "level": "12",
       "ivs": {
@@ -8605,7 +9652,7 @@ var SETDEX_SV = {
   },
   "Mantine": {
     "Fisherman ANDREW": {
-      "index": 22,
+      "index": 25,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -8628,7 +9675,7 @@ var SETDEX_SV = {
       ]
     },
     "Youngster TIMMY": {
-      "index": 195,
+      "index": 196,
       "slot": 3,
       "level": "28",
       "ivs": {
@@ -8676,7 +9723,7 @@ var SETDEX_SV = {
   },
   "Drifblim": {
     "Bird Keeper PERRY": {
-      "index": 23,
+      "index": 26,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -8701,7 +9748,7 @@ var SETDEX_SV = {
   },
   "Tropius": {
     "Bird Keeper PERRY": {
-      "index": 23,
+      "index": 26,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -8724,7 +9771,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper HUGH": {
-      "index": 168,
+      "index": 173,
       "slot": 1,
       "level": "25",
       "ivs": {
@@ -8747,7 +9794,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder M MYLES": {
-      "index": 171,
+      "index": 176,
       "slot": 2,
       "level": "25",
       "ivs": {
@@ -8770,7 +9817,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper DARIUS": {
-      "index": 249,
+      "index": 250,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -8793,7 +9840,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper PRESLEY": {
-      "index": 307,
+      "index": 308,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -8816,7 +9863,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper BECK": {
-      "index": 345,
+      "index": 346,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -8839,29 +9886,6 @@ var SETDEX_SV = {
       ]
     },
     "Rival BRENDAN (Lilycove Mudkip)": {
-      "index": 362,
-      "slot": 0,
-      "level": "31",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Dragon Breath",
-        "Whirlwind",
-        "Jungle Healing",
-        "Wide Guard"
-      ]
-    },
-    "Rival BRENDAN (Lilycove Treecko)": {
       "index": 363,
       "slot": 0,
       "level": "31",
@@ -8884,7 +9908,7 @@ var SETDEX_SV = {
         "Wide Guard"
       ]
     },
-    "Rival BRENDAN (Lilycove Torchic)": {
+    "Rival BRENDAN (Lilycove Treecko)": {
       "index": 364,
       "slot": 0,
       "level": "31",
@@ -8907,7 +9931,7 @@ var SETDEX_SV = {
         "Wide Guard"
       ]
     },
-    "Rival MAY (Lilycove Mudkip)": {
+    "Rival BRENDAN (Lilycove Torchic)": {
       "index": 365,
       "slot": 0,
       "level": "31",
@@ -8930,7 +9954,7 @@ var SETDEX_SV = {
         "Wide Guard"
       ]
     },
-    "Rival MAY (Lilycove Treecko)": {
+    "Rival MAY (Lilycove Mudkip)": {
       "index": 366,
       "slot": 0,
       "level": "31",
@@ -8953,8 +9977,31 @@ var SETDEX_SV = {
         "Wide Guard"
       ]
     },
-    "Rival MAY (Lilycove Torchic)": {
+    "Rival MAY (Lilycove Treecko)": {
       "index": 367,
+      "slot": 0,
+      "level": "31",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Dragon Breath",
+        "Whirlwind",
+        "Jungle Healing",
+        "Wide Guard"
+      ]
+    },
+    "Rival MAY (Lilycove Torchic)": {
+      "index": 368,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -9024,7 +10071,7 @@ var SETDEX_SV = {
   },
   "Fearow": {
     "Bird Keeper PERRY": {
-      "index": 23,
+      "index": 26,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -9095,7 +10142,7 @@ var SETDEX_SV = {
   },
   "Dodrio": {
     "Bird Keeper PERRY": {
-      "index": 23,
+      "index": 26,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -9118,7 +10165,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F KYRA": {
-      "index": 182,
+      "index": 187,
       "slot": 1,
       "level": "26",
       "ivs": {
@@ -9141,7 +10188,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete M DYLAN": {
-      "index": 279,
+      "index": 280,
       "slot": 4,
       "level": "32",
       "ivs": {
@@ -9235,7 +10282,7 @@ var SETDEX_SV = {
   },
   "Corviknight": {
     "Bird Keeper PERRY": {
-      "index": 23,
+      "index": 26,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -9258,7 +10305,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper BENNY": {
-      "index": 24,
+      "index": 27,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -9352,7 +10399,7 @@ var SETDEX_SV = {
   },
   "Staraptor": {
     "Bird Keeper PERRY": {
-      "index": 23,
+      "index": 26,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -9375,7 +10422,7 @@ var SETDEX_SV = {
       ]
     },
     "Leader Johto FALKNER (Secret Base)": {
-      "index": 66,
+      "index": 74,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -9447,7 +10494,7 @@ var SETDEX_SV = {
   },
   "Mandibuzz": {
     "Bird Keeper BENNY": {
-      "index": 24,
+      "index": 27,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -9495,7 +10542,7 @@ var SETDEX_SV = {
   },
   "Kilowattrel": {
     "Bird Keeper BENNY": {
-      "index": 24,
+      "index": 27,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -9518,7 +10565,7 @@ var SETDEX_SV = {
       ]
     },
     "Picnicker CHARLOTTE": {
-      "index": 57,
+      "index": 61,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -9541,7 +10588,7 @@ var SETDEX_SV = {
       ]
     },
     "Youngster TIMMY": {
-      "index": 195,
+      "index": 196,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -9564,7 +10611,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac ANGELO": {
-      "index": 325,
+      "index": 326,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -9636,7 +10683,7 @@ var SETDEX_SV = {
   },
   "Talonflame": {
     "Bird Keeper BENNY": {
-      "index": 24,
+      "index": 27,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -9707,7 +10754,7 @@ var SETDEX_SV = {
   },
   "Noivern": {
     "Bird Keeper BENNY": {
-      "index": 24,
+      "index": 27,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -9778,7 +10825,7 @@ var SETDEX_SV = {
   },
   "Weezing": {
     "Ninja Boy LUNG": {
-      "index": 25,
+      "index": 28,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -9803,7 +10850,7 @@ var SETDEX_SV = {
   },
   "Muk-Alola": {
     "Ninja Boy LUNG": {
-      "index": 25,
+      "index": 28,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -9828,7 +10875,7 @@ var SETDEX_SV = {
   },
   "Emboar": {
     "Battle Girl CORA": {
-      "index": 26,
+      "index": 29,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -9876,7 +10923,7 @@ var SETDEX_SV = {
   },
   "Hitmonlee": {
     "Battle Girl CORA": {
-      "index": 26,
+      "index": 29,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -9899,7 +10946,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl JOCELYN": {
-      "index": 165,
+      "index": 170,
       "slot": 0,
       "level": "23",
       "ivs": {
@@ -9923,7 +10970,7 @@ var SETDEX_SV = {
   },
   "Hitmonchan": {
     "Battle Girl CORA": {
-      "index": 26,
+      "index": 29,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -9946,7 +10993,7 @@ var SETDEX_SV = {
       ]
     },
     "Black Belt TAKAO": {
-      "index": 154,
+      "index": 159,
       "slot": 0,
       "level": "23",
       "ivs": {
@@ -9971,7 +11018,7 @@ var SETDEX_SV = {
   },
   "Bewear": {
     "Battle Girl CORA": {
-      "index": 26,
+      "index": 29,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -9994,7 +11041,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl LAURA": {
-      "index": 147,
+      "index": 152,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -10065,7 +11112,7 @@ var SETDEX_SV = {
   },
   "Mienshao": {
     "Battle Girl CORA": {
-      "index": 26,
+      "index": 29,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -10090,7 +11137,7 @@ var SETDEX_SV = {
   },
   "Leafeon": {
     "Battle Girl PAULA": {
-      "index": 27,
+      "index": 30,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -10136,103 +11183,9 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Heracross": {
-    "Battle Girl PAULA": {
-      "index": 27,
-      "slot": 1,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Flame Orb",
-      "ability": "Guts",
-      "nature": "Adamant",
-      "moves": [
-        "Megahorn",
-        "Close Combat",
-        "Knock Off",
-        "Rock Slide"
-      ]
-    },
-    "Bug Catcher DOUG": {
-      "index": 42,
-      "slot": 4,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Flame Orb",
-      "ability": "Guts",
-      "nature": "Jolly",
-      "moves": [
-        "Close Combat",
-        "Megahorn",
-        "Facade",
-        "Knock Off"
-      ]
-    },
-    "Pokemaniac WYATT": {
-      "index": 55,
-      "slot": 1,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Muscle Band",
-      "ability": "Moxie",
-      "nature": "Jolly",
-      "moves": [
-        "Trailblaze",
-        "Megahorn",
-        "Close Combat",
-        "Facade"
-      ]
-    },
-    "Pokefan M KALEB": {
-      "index": 202,
-      "slot": 2,
-      "level": "28",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Flame Orb",
-      "ability": "Guts",
-      "nature": null,
-      "moves": [
-        "Protect",
-        "Facade",
-        "Leech Life",
-        "Brick Break"
-      ]
-    }
-  },
   "Tsareena": {
     "Battle Girl PAULA": {
-      "index": 27,
+      "index": 30,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -10255,7 +11208,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl JOCELYN": {
-      "index": 165,
+      "index": 170,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -10302,7 +11255,7 @@ var SETDEX_SV = {
   },
   "Ludicolo": {
     "Battle Girl PAULA": {
-      "index": 27,
+      "index": 30,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -10325,7 +11278,7 @@ var SETDEX_SV = {
       ]
     },
     "Lady SARAH [2]": {
-      "index": 50,
+      "index": 53,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -10348,7 +11301,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M WARREN": {
-      "index": 294,
+      "index": 295,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -10364,14 +11317,14 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Energy Ball",
         "Zen Headbutt",
         "Fake Out",
-        "Rain Dance",
         "Bubble Beam"
       ]
     },
     "Rival BRENDAN (Lilycove Treecko)": {
-      "index": 363,
+      "index": 364,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -10387,14 +11340,14 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Energy Ball",
         "Zen Headbutt",
         "Fake Out",
-        "Rain Dance",
         "Bubble Beam"
       ]
     },
     "Rival BRENDAN (Lilycove Torchic)": {
-      "index": 364,
+      "index": 365,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -10410,14 +11363,14 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Energy Ball",
         "Zen Headbutt",
         "Fake Out",
-        "Rain Dance",
         "Bubble Beam"
       ]
     },
     "Rival MAY (Lilycove Treecko)": {
-      "index": 366,
+      "index": 367,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -10433,14 +11386,14 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Energy Ball",
         "Zen Headbutt",
         "Fake Out",
-        "Rain Dance",
         "Bubble Beam"
       ]
     },
     "Rival MAY (Lilycove Torchic)": {
-      "index": 367,
+      "index": 368,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -10456,9 +11409,9 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Energy Ball",
         "Zen Headbutt",
         "Fake Out",
-        "Rain Dance",
         "Bubble Beam"
       ]
     },
@@ -10502,9 +11455,9 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Energy Ball",
         "Zen Headbutt",
         "Fake Out",
-        "Rain Dance",
         "Bubble Beam"
       ]
     },
@@ -10581,7 +11534,7 @@ var SETDEX_SV = {
   },
   "Comfey": {
     "Picnicker MARTHA": {
-      "index": 28,
+      "index": 31,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -10604,7 +11557,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F LYDIA": {
-      "index": 358,
+      "index": 359,
       "slot": 2,
       "level": "34",
       "ivs": {
@@ -10652,7 +11605,7 @@ var SETDEX_SV = {
   },
   "Wigglytuff": {
     "Picnicker MARTHA": {
-      "index": 28,
+      "index": 31,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -10743,7 +11696,7 @@ var SETDEX_SV = {
   },
   "Togetic": {
     "Picnicker MARTHA": {
-      "index": 28,
+      "index": 31,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -10768,7 +11721,7 @@ var SETDEX_SV = {
   },
   "Sylveon": {
     "Picnicker MARTHA": {
-      "index": 28,
+      "index": 31,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -10816,7 +11769,7 @@ var SETDEX_SV = {
   },
   "Volbeat": {
     "Twins AMY & LIV": {
-      "index": 29,
+      "index": 32,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -10839,7 +11792,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Catcher KENT": {
-      "index": 44,
+      "index": 47,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -10862,7 +11815,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokefan M KALEB": {
-      "index": 202,
+      "index": 203,
       "slot": 0,
       "level": "27",
       "ivs": {
@@ -10910,7 +11863,7 @@ var SETDEX_SV = {
   },
   "Illumise": {
     "Twins AMY & LIV": {
-      "index": 29,
+      "index": 32,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -10933,7 +11886,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Catcher GREG": {
-      "index": 43,
+      "index": 46,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -10956,7 +11909,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokefan F ISABEL": {
-      "index": 194,
+      "index": 195,
       "slot": 0,
       "level": "27",
       "ivs": {
@@ -11004,7 +11957,7 @@ var SETDEX_SV = {
   },
   "Plusle": {
     "Twins AMY & LIV": {
-      "index": 29,
+      "index": 32,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -11052,7 +12005,7 @@ var SETDEX_SV = {
   },
   "Minun": {
     "Twins AMY & LIV": {
-      "index": 29,
+      "index": 32,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -11100,7 +12053,7 @@ var SETDEX_SV = {
   },
   "Vigoroth": {
     "Cooltrainer F JAZMYN": {
-      "index": 30,
+      "index": 33,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -11123,7 +12076,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F CRISTIN": {
-      "index": 228,
+      "index": 229,
       "slot": 1,
       "level": "29",
       "ivs": {
@@ -11148,7 +12101,7 @@ var SETDEX_SV = {
   },
   "Absol": {
     "Cooltrainer F JAZMYN": {
-      "index": 30,
+      "index": 33,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -11171,7 +12124,7 @@ var SETDEX_SV = {
       ]
     },
     "Pkmn Ranger SEBASTIAN": {
-      "index": 34,
+      "index": 37,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -11194,7 +12147,7 @@ var SETDEX_SV = {
       ]
     },
     "Ninja Boy HIDEO": {
-      "index": 46,
+      "index": 49,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -11287,7 +12240,7 @@ var SETDEX_SV = {
   },
   "Porygon-Z": {
     "Collector EDWIN": {
-      "index": 31,
+      "index": 34,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -11309,7 +12262,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder M ISAAC": {
-      "index": 282,
+      "index": 283,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -11358,7 +12311,7 @@ var SETDEX_SV = {
   },
   "Chimecho": {
     "Collector EDWIN": {
-      "index": 31,
+      "index": 34,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -11381,7 +12334,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic F MARIELA": {
-      "index": 61,
+      "index": 69,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -11406,7 +12359,7 @@ var SETDEX_SV = {
   },
   "Zangoose": {
     "Collector HECTOR": {
-      "index": 32,
+      "index": 35,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -11429,7 +12382,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Museum 2)": {
-      "index": 153,
+      "index": 158,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -11452,7 +12405,7 @@ var SETDEX_SV = {
       ]
     },
     "Collector ED": {
-      "index": 230,
+      "index": 231,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -11500,7 +12453,7 @@ var SETDEX_SV = {
   },
   "Seviper": {
     "Collector HECTOR": {
-      "index": 32,
+      "index": 35,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -11523,7 +12476,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Museum 2)": {
-      "index": 153,
+      "index": 158,
       "slot": 0,
       "level": "23",
       "ivs": {
@@ -11546,7 +12499,7 @@ var SETDEX_SV = {
       ]
     },
     "Beauty JESSICA": {
-      "index": 209,
+      "index": 210,
       "slot": 1,
       "level": "29",
       "ivs": {
@@ -11569,7 +12522,7 @@ var SETDEX_SV = {
       ]
     },
     "Collector ED": {
-      "index": 230,
+      "index": 231,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -11594,7 +12547,7 @@ var SETDEX_SV = {
   },
   "Forretress": {
     "Bug Catcher DAVIS": {
-      "index": 33,
+      "index": 36,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -11617,7 +12570,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Catcher DOUG": {
-      "index": 42,
+      "index": 45,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -11642,7 +12595,7 @@ var SETDEX_SV = {
   },
   "Yanmega": {
     "Bug Catcher DAVIS": {
-      "index": 33,
+      "index": 36,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -11667,7 +12620,7 @@ var SETDEX_SV = {
   },
   "Frosmoth": {
     "Bug Catcher DAVIS": {
-      "index": 33,
+      "index": 36,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -11692,7 +12645,7 @@ var SETDEX_SV = {
   },
   "Cacturne": {
     "Pkmn Ranger SEBASTIAN": {
-      "index": 34,
+      "index": 37,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -11809,7 +12762,7 @@ var SETDEX_SV = {
   },
   "Shiftry": {
     "Pkmn Ranger SEBASTIAN": {
-      "index": 34,
+      "index": 37,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -11832,7 +12785,7 @@ var SETDEX_SV = {
       ]
     },
     "Ninja Boy HIDEO": {
-      "index": 46,
+      "index": 49,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -11855,7 +12808,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M BRAXTON": {
-      "index": 192,
+      "index": 194,
       "slot": 4,
       "level": "28",
       "ivs": {
@@ -11878,7 +12831,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M MARCEL": {
-      "index": 206,
+      "index": 207,
       "slot": 1,
       "level": "29",
       "ivs": {
@@ -11894,14 +12847,14 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Sunny Day",
+        "Sucker Punch",
         "Air Cutter",
         "Payback",
         "Hurricane"
       ]
     },
     "Cooltrainer M RUBEN": {
-      "index": 370,
+      "index": 371,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -11917,7 +12870,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Sunny Day",
+        "Sucker Punch",
         "Air Cutter",
         "Payback",
         "Hurricane"
@@ -11940,7 +12893,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Sunny Day",
+        "Sucker Punch",
         "Air Cutter",
         "Payback",
         "Hurricane"
@@ -11972,7 +12925,7 @@ var SETDEX_SV = {
   },
   "Crawdaunt": {
     "Pkmn Ranger SEBASTIAN": {
-      "index": 34,
+      "index": 37,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -12113,7 +13066,7 @@ var SETDEX_SV = {
   },
   "Drapion": {
     "Pkmn Ranger SEBASTIAN": {
-      "index": 34,
+      "index": 37,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -12184,7 +13137,7 @@ var SETDEX_SV = {
   },
   "Lokix": {
     "Pkmn Ranger SEBASTIAN": {
-      "index": 34,
+      "index": 37,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -12209,7 +13162,7 @@ var SETDEX_SV = {
   },
   "Roserade": {
     "Pkmn Ranger SOPHIA": {
-      "index": 35,
+      "index": 38,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -12232,7 +13185,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F MARIA": {
-      "index": 280,
+      "index": 281,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -12303,7 +13256,7 @@ var SETDEX_SV = {
   },
   "Jumpluff": {
     "Pkmn Ranger SOPHIA": {
-      "index": 35,
+      "index": 38,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -12326,7 +13279,7 @@ var SETDEX_SV = {
       ]
     },
     "Lass JANICE [2]": {
-      "index": 38,
+      "index": 41,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -12375,7 +13328,7 @@ var SETDEX_SV = {
   },
   "Vileplume": {
     "Pkmn Ranger SOPHIA": {
-      "index": 35,
+      "index": 38,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -12423,7 +13376,7 @@ var SETDEX_SV = {
   },
   "Brambleghast": {
     "Pkmn Ranger SOPHIA": {
-      "index": 35,
+      "index": 38,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -12494,7 +13447,7 @@ var SETDEX_SV = {
   },
   "Cradily": {
     "Pkmn Ranger SOPHIA": {
-      "index": 35,
+      "index": 38,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -12517,7 +13470,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman KAI": {
-      "index": 56,
+      "index": 60,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -12588,7 +13541,7 @@ var SETDEX_SV = {
   },
   "Marowak-Alola": {
     "Team Magma GUARDIAN GRUNT (Jagged Pass)": {
-      "index": 36,
+      "index": 39,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -12608,6 +13561,29 @@ var SETDEX_SV = {
         "Poltergeist",
         "Brick Break",
         "Earthquake"
+      ]
+    },
+    "Guitarist SHAWN": {
+      "index": 302,
+      "slot": 2,
+      "level": "32",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Thick Club",
+      "ability": "Lightning Rod",
+      "nature": null,
+      "moves": [
+        "Flare Blitz",
+        "Poltergeist",
+        "Thunder Punch",
+        "Rock Slide"
       ]
     },
     "Kindler KEEGAN": {
@@ -12636,7 +13612,7 @@ var SETDEX_SV = {
   },
   "Skuntank": {
     "Team Magma GUARDIAN GRUNT (Jagged Pass)": {
-      "index": 36,
+      "index": 39,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -12661,7 +13637,7 @@ var SETDEX_SV = {
   },
   "Marill": {
     "Lass JANICE": {
-      "index": 37,
+      "index": 40,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -12684,7 +13660,7 @@ var SETDEX_SV = {
       ]
     },
     "Tuber M SIMON": {
-      "index": 92,
+      "index": 100,
       "slot": 1,
       "level": "12",
       "ivs": {
@@ -12707,7 +13683,7 @@ var SETDEX_SV = {
       ]
     },
     "Tuber F HAILEY": {
-      "index": 98,
+      "index": 106,
       "slot": 0,
       "level": "13",
       "ivs": {
@@ -12730,7 +13706,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F ISABELLE": {
-      "index": 111,
+      "index": 116,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -12753,7 +13729,7 @@ var SETDEX_SV = {
       ]
     },
     "School Kid F KAREN": {
-      "index": 112,
+      "index": 117,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -12776,7 +13752,7 @@ var SETDEX_SV = {
       ]
     },
     "Picnicker IRENE": {
-      "index": 120,
+      "index": 125,
       "slot": 1,
       "level": "17",
       "ivs": {
@@ -12799,7 +13775,7 @@ var SETDEX_SV = {
       ]
     },
     "Beauty MELISSA": {
-      "index": 137,
+      "index": 142,
       "slot": 0,
       "level": "21",
       "ivs": {
@@ -12822,7 +13798,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F ALICE": {
-      "index": 148,
+      "index": 153,
       "slot": 2,
       "level": "21",
       "ivs": {
@@ -12844,7 +13820,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F TARA": {
-      "index": 170,
+      "index": 175,
       "slot": 1,
       "level": "25",
       "ivs": {
@@ -12867,7 +13843,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F PAT": {
-      "index": 172,
+      "index": 177,
       "slot": 3,
       "level": "25",
       "ivs": {
@@ -12890,7 +13866,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F NIKKI": {
-      "index": 309,
+      "index": 310,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -12906,14 +13882,14 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Play Rough",
         "Aqua Ring",
-        "Rain Dance",
         "Hydro Pump",
         "Double-Edge"
       ]
     },
     "Swimmer F GRACE": {
-      "index": 347,
+      "index": 348,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -12929,8 +13905,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Play Rough",
         "Aqua Ring",
-        "Rain Dance",
         "Hydro Pump",
         "Double-Edge"
       ]
@@ -12952,7 +13928,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Rain Dance",
+        "Aqua Ring",
         "Hydro Pump",
         "Double-Edge",
         "Superpower"
@@ -12961,7 +13937,7 @@ var SETDEX_SV = {
   },
   "Skiploom": {
     "Lass JANICE": {
-      "index": 37,
+      "index": 40,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -12986,7 +13962,7 @@ var SETDEX_SV = {
   },
   "Darumaka": {
     "Lass JANICE": {
-      "index": 37,
+      "index": 40,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -13011,7 +13987,7 @@ var SETDEX_SV = {
   },
   "Darmanitan": {
     "Lass JANICE [2]": {
-      "index": 38,
+      "index": 41,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -13059,7 +14035,7 @@ var SETDEX_SV = {
   },
   "Lopunny": {
     "Winstrate VIVI": {
-      "index": 39,
+      "index": 42,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -13082,7 +14058,7 @@ var SETDEX_SV = {
       ]
     },
     "Black Belt CRISTIAN": {
-      "index": 157,
+      "index": 162,
       "slot": 0,
       "level": "23",
       "ivs": {
@@ -13129,149 +14105,9 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
-  "Breloom": {
-    "Winstrate VIVI": {
-      "index": 39,
-      "slot": 2,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Focus Band",
-      "ability": "Technician",
-      "nature": "Jolly",
-      "moves": [
-        "Mach Punch",
-        "Rock Tomb",
-        "Bullet Seed",
-        "Spore"
-      ]
-    },
-    "Expert M PAXTON": {
-      "index": 319,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Feint",
-        "Counter",
-        "Force Palm",
-        "Worry Seed"
-      ]
-    },
-    "Pokemon Breeder F LYDIA": {
-      "index": 358,
-      "slot": 0,
-      "level": "33",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Loaded Dice",
-      "ability": "Technician",
-      "nature": null,
-      "moves": [
-        "Spore",
-        "Mach Punch",
-        "Bullet Seed",
-        "Rock Tomb"
-      ]
-    },
-    "Camper SHANE": {
-      "index": 419,
-      "slot": 1,
-      "level": "38",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Focus Sash",
-      "ability": "Technician",
-      "nature": null,
-      "moves": [
-        "Mach Punch",
-        "Bullet Seed",
-        "Spore",
-        "Rock Tomb"
-      ]
-    },
-    "Picnicker DIANA": {
-      "index": 444,
-      "slot": 2,
-      "level": "40",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Focus Sash",
-      "ability": "Technician",
-      "nature": null,
-      "moves": [
-        "Spore",
-        "Mach Punch",
-        "Bullet Seed",
-        "Rock Tomb"
-      ]
-    },
-    "Pkmn Ranger JACKSON": {
-      "index": 565,
-      "slot": 4,
-      "level": "62",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Life Orb",
-      "ability": "Technician",
-      "nature": "Jolly",
-      "moves": [
-        "Spore",
-        "Mach Punch",
-        "Bullet Seed",
-        "Rock Tomb"
-      ]
-    }
-  },
   "Weepinbell": {
     "Lass SALLY": {
-      "index": 40,
+      "index": 43,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -13296,7 +14132,7 @@ var SETDEX_SV = {
   },
   "Ivysaur": {
     "Lass SALLY": {
-      "index": 40,
+      "index": 43,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -13321,7 +14157,7 @@ var SETDEX_SV = {
   },
   "Purugly": {
     "Lass ROBIN": {
-      "index": 41,
+      "index": 44,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -13389,7 +14225,7 @@ var SETDEX_SV = {
   },
   "Togedemaru": {
     "Lass ROBIN": {
-      "index": 41,
+      "index": 44,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -13412,7 +14248,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl VIVIAN": {
-      "index": 288,
+      "index": 289,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -13437,7 +14273,7 @@ var SETDEX_SV = {
   },
   "Pachirisu": {
     "Lass ROBIN": {
-      "index": 41,
+      "index": 44,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -13485,7 +14321,7 @@ var SETDEX_SV = {
   },
   "Ninjask": {
     "Bug Catcher DOUG": {
-      "index": 42,
+      "index": 45,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -13508,7 +14344,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemaniac WYATT": {
-      "index": 55,
+      "index": 59,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -13530,31 +14366,31 @@ var SETDEX_SV = {
         "Dual Wingbeat"
       ]
     },
-    "Ninja Boy YASU": {
-      "index": 179,
+    "Ninja Boy JAIDEN": {
+      "index": 65,
       "slot": 0,
-      "level": "26",
+      "level": "1",
       "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
       },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
+      "ivsSpecified": false,
+      "item": "Leftovers",
+      "ability": "Speed Boost",
+      "nature": "Adamant",
       "moves": [
-        "Harden",
-        "False Swipe",
-        "Agility",
-        "Absorb"
+        "Substitute",
+        "Swords Dance",
+        "Baton Pass",
+        "X-Scissor"
       ]
     },
-    "Ninja Boy JAIDEN": {
-      "index": 183,
+    "Ninja Boy YASU": {
+      "index": 184,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -13577,7 +14413,7 @@ var SETDEX_SV = {
       ]
     },
     "Ninja Boy KEIGO": {
-      "index": 200,
+      "index": 201,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -13602,7 +14438,7 @@ var SETDEX_SV = {
   },
   "Orbeetle": {
     "Bug Catcher GREG": {
-      "index": 43,
+      "index": 46,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -13625,7 +14461,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic F MARIELA": {
-      "index": 61,
+      "index": 69,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -13650,7 +14486,7 @@ var SETDEX_SV = {
   },
   "Centiskorch": {
     "Bug Catcher GREG": {
-      "index": 43,
+      "index": 46,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -13670,6 +14506,29 @@ var SETDEX_SV = {
         "Leech Life",
         "Power Whip",
         "Knock Off"
+      ]
+    },
+    "Ninja Boy JAIDEN": {
+      "index": 65,
+      "slot": 3,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Sitrus Berry",
+      "ability": "Flash Fire",
+      "nature": "Adamant",
+      "moves": [
+        "Fire Lash",
+        "Leech Life",
+        "Crunch",
+        "Coil"
       ]
     },
     "Camper LARRY": {
@@ -13721,7 +14580,7 @@ var SETDEX_SV = {
   },
   "Escavalier": {
     "Bug Catcher KENT": {
-      "index": 44,
+      "index": 47,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -13744,7 +14603,7 @@ var SETDEX_SV = {
       ]
     },
     "Guitarist MARCOS": {
-      "index": 52,
+      "index": 55,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -13765,11 +14624,34 @@ var SETDEX_SV = {
         "Drill Run",
         "Counter"
       ]
+    },
+    "Ninja Boy JAIDEN": {
+      "index": 65,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": "Life Orb",
+      "ability": "Swarm",
+      "nature": "Brave",
+      "moves": [
+        "Iron Head",
+        "Megahorn",
+        "Close Combat",
+        "Swords Dance"
+      ]
     }
   },
   "Shedinja": {
     "Bug Catcher KENT": {
-      "index": 44,
+      "index": 47,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -13794,7 +14676,7 @@ var SETDEX_SV = {
   },
   "Golem": {
     "Hiker ALAN": {
-      "index": 45,
+      "index": 48,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -13886,7 +14768,7 @@ var SETDEX_SV = {
   },
   "Probopass": {
     "Hiker ALAN": {
-      "index": 45,
+      "index": 48,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -13911,7 +14793,7 @@ var SETDEX_SV = {
   },
   "Rhydon": {
     "Hiker ALAN": {
-      "index": 45,
+      "index": 48,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -13936,7 +14818,7 @@ var SETDEX_SV = {
   },
   "Boldore": {
     "Hiker ALAN": {
-      "index": 45,
+      "index": 48,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -13961,7 +14843,7 @@ var SETDEX_SV = {
   },
   "Pupitar": {
     "Hiker ALAN": {
-      "index": 45,
+      "index": 48,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -13986,7 +14868,7 @@ var SETDEX_SV = {
   },
   "Garganacl": {
     "Hiker ALAN": {
-      "index": 45,
+      "index": 48,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -14034,7 +14916,7 @@ var SETDEX_SV = {
   },
   "Weezing-Galar": {
     "Ninja Boy HIDEO": {
-      "index": 46,
+      "index": 49,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -14057,7 +14939,7 @@ var SETDEX_SV = {
       ]
     },
     "Camper LAWRENCE": {
-      "index": 54,
+      "index": 58,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -14082,7 +14964,7 @@ var SETDEX_SV = {
   },
   "Gengar": {
     "Ninja Boy HIDEO": {
-      "index": 46,
+      "index": 49,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -14105,7 +14987,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic M ALVARO": {
-      "index": 62,
+      "index": 70,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -14130,7 +15012,7 @@ var SETDEX_SV = {
   },
   "Decidueye": {
     "Ninja Boy HIDEO": {
-      "index": 46,
+      "index": 49,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -14155,7 +15037,7 @@ var SETDEX_SV = {
   },
   "Aipom": {
     "Rich Boy DAWSON": {
-      "index": 47,
+      "index": 50,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -14180,7 +15062,7 @@ var SETDEX_SV = {
   },
   "Clamperl": {
     "Rich Boy DAWSON": {
-      "index": 47,
+      "index": 50,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -14203,7 +15085,7 @@ var SETDEX_SV = {
       ]
     },
     "Rich Boy DAWSON [2]": {
-      "index": 49,
+      "index": 52,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -14251,7 +15133,7 @@ var SETDEX_SV = {
   },
   "Zigzagoon": {
     "Lady SARAH": {
-      "index": 48,
+      "index": 51,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -14274,7 +15156,7 @@ var SETDEX_SV = {
       ]
     },
     "Youngster CALVIN": {
-      "index": 85,
+      "index": 93,
       "slot": 0,
       "level": "7",
       "ivs": {
@@ -14296,31 +15178,8 @@ var SETDEX_SV = {
         "Baby-Doll Eyes"
       ]
     },
-    "Youngster DEANDRE": {
-      "index": 103,
-      "slot": 0,
-      "level": "14",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Tail Whip",
-        "Covet",
-        "Headbutt",
-        "Odor Sleuth"
-      ]
-    },
     "Camper ETHAN": {
-      "index": 133,
+      "index": 138,
       "slot": 0,
       "level": "20",
       "ivs": {
@@ -14343,7 +15202,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder M MYLES": {
-      "index": 171,
+      "index": 176,
       "slot": 3,
       "level": "25",
       "ivs": {
@@ -14366,7 +15225,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F GABRIELLE": {
-      "index": 173,
+      "index": 178,
       "slot": 2,
       "level": "26",
       "ivs": {
@@ -14391,7 +15250,7 @@ var SETDEX_SV = {
   },
   "Lotad": {
     "Lady SARAH": {
-      "index": 48,
+      "index": 51,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -14414,7 +15273,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F GABRIELLE": {
-      "index": 173,
+      "index": 178,
       "slot": 3,
       "level": "26",
       "ivs": {
@@ -14437,7 +15296,7 @@ var SETDEX_SV = {
       ]
     },
     "Pkmn Ranger JENNA": {
-      "index": 199,
+      "index": 200,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -14462,7 +15321,7 @@ var SETDEX_SV = {
   },
   "Sandshrew": {
     "Lady SARAH": {
-      "index": 48,
+      "index": 51,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -14485,7 +15344,7 @@ var SETDEX_SV = {
       ]
     },
     "Hiker CLARK": {
-      "index": 109,
+      "index": 114,
       "slot": 1,
       "level": "15",
       "ivs": {
@@ -14508,7 +15367,7 @@ var SETDEX_SV = {
       ]
     },
     "Camper TRAVIS": {
-      "index": 123,
+      "index": 128,
       "slot": 0,
       "level": "18",
       "ivs": {
@@ -14531,7 +15390,7 @@ var SETDEX_SV = {
       ]
     },
     "Camper TYRON": {
-      "index": 131,
+      "index": 136,
       "slot": 0,
       "level": "19",
       "ivs": {
@@ -14554,7 +15413,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F PAT": {
-      "index": 172,
+      "index": 177,
       "slot": 4,
       "level": "25",
       "ivs": {
@@ -14577,7 +15436,7 @@ var SETDEX_SV = {
       ]
     },
     "Ruin Maniac CHIP": {
-      "index": 187,
+      "index": 189,
       "slot": 1,
       "level": "27",
       "ivs": {
@@ -14602,7 +15461,7 @@ var SETDEX_SV = {
   },
   "Ambipom": {
     "Rich Boy DAWSON [2]": {
-      "index": 49,
+      "index": 52,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -14627,7 +15486,7 @@ var SETDEX_SV = {
   },
   "Sandslash": {
     "Lady SARAH [2]": {
-      "index": 50,
+      "index": 53,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -14650,7 +15509,7 @@ var SETDEX_SV = {
       ]
     },
     "Ruin Maniac CHIP": {
-      "index": 187,
+      "index": 189,
       "slot": 2,
       "level": "27",
       "ivs": {
@@ -14767,7 +15626,7 @@ var SETDEX_SV = {
   },
   "Bellibolt": {
     "Guitarist JOSEPH": {
-      "index": 51,
+      "index": 54,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -14815,7 +15674,7 @@ var SETDEX_SV = {
   },
   "Toxtricity": {
     "Guitarist JOSEPH": {
-      "index": 51,
+      "index": 54,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -14838,7 +15697,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl VIVIAN": {
-      "index": 288,
+      "index": 289,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -14886,7 +15745,7 @@ var SETDEX_SV = {
   },
   "Electrode": {
     "Guitarist MARCOS": {
-      "index": 52,
+      "index": 55,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -14908,7 +15767,7 @@ var SETDEX_SV = {
       ]
     },
     "Guitarist KIRK": {
-      "index": 275,
+      "index": 276,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -14931,7 +15790,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F ALYSSA": {
-      "index": 291,
+      "index": 292,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -15002,7 +15861,7 @@ var SETDEX_SV = {
   },
   "Electrode-Hisui": {
     "Guitarist MARCOS": {
-      "index": 52,
+      "index": 55,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -15024,7 +15883,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival BRENDAN (Route 110 Treecko)": {
-      "index": 242,
+      "index": 243,
       "slot": 4,
       "level": "28",
       "ivs": {
@@ -15047,7 +15906,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Torchic)": {
-      "index": 243,
+      "index": 244,
       "slot": 3,
       "level": "28",
       "ivs": {
@@ -15070,7 +15929,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Treecko)": {
-      "index": 245,
+      "index": 246,
       "slot": 4,
       "level": "28",
       "ivs": {
@@ -15093,7 +15952,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Torchic)": {
-      "index": 246,
+      "index": 247,
       "slot": 3,
       "level": "28",
       "ivs": {
@@ -15114,11 +15973,34 @@ var SETDEX_SV = {
         "Volt Switch"
       ],
       "aiOmniscient": true
+    },
+    "Bug Maniac ANGELO": {
+      "index": 326,
+      "slot": 2,
+      "level": "33",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Silk Scarf",
+      "ability": "Static",
+      "nature": null,
+      "moves": [
+        "Chloroblast",
+        "Discharge",
+        "Giga Drain",
+        "Explosion"
+      ]
     }
   },
   "Meltan": {
     "Guitarist MARCOS": {
-      "index": 52,
+      "index": 55,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -15143,7 +16025,7 @@ var SETDEX_SV = {
   },
   "Tauros": {
     "Black Belt RHETT": {
-      "index": 53,
+      "index": 56,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -15168,7 +16050,7 @@ var SETDEX_SV = {
   },
   "Tauros-Paldea-Combat": {
     "Black Belt RHETT": {
-      "index": 53,
+      "index": 56,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -15193,7 +16075,7 @@ var SETDEX_SV = {
   },
   "Tauros-Paldea-Aqua": {
     "Black Belt RHETT": {
-      "index": 53,
+      "index": 56,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -15216,7 +16098,7 @@ var SETDEX_SV = {
   },
   "Tauros-Paldea-Blaze": {
     "Black Belt RHETT": {
-      "index": 53,
+      "index": 56,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -15260,9 +16142,219 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Boltund": {
+    "Kindler HAYDEN": {
+      "index": 57,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Expert Belt",
+      "ability": "Strong Jaw",
+      "nature": "Adamant",
+      "moves": [
+        "Thunder Fang",
+        "Psychic Fangs",
+        "Crunch",
+        "Shock Wave"
+      ]
+    },
+    "Leader WATTSON": {
+      "index": 340,
+      "slot": 3,
+      "level": "33",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Electric Seed",
+      "ability": "Electric Pelt",
+      "nature": "Adamant",
+      "moves": [
+        "Supercell Slam",
+        "Play Rough",
+        "Facade",
+        "Crunch"
+      ],
+      "aiOmniscient": true
+    }
+  },
+  "Dunsparce": {
+    "Kindler HAYDEN": {
+      "index": 57,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Eviolite",
+      "ability": "Serene Grace",
+      "nature": "Quiet",
+      "moves": [
+        "Shock Wave",
+        "Ancient Power",
+        "Body Slam"
+      ]
+    },
+    "Cooltrainer M GEORGE": {
+      "index": 517,
+      "slot": 4,
+      "level": "52",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Eviolite",
+      "ability": "Serene Grace",
+      "nature": null,
+      "moves": [
+        "Roost",
+        "Body Slam",
+        "Earthquake",
+        "Coil"
+      ]
+    }
+  },
+  "Exploud": {
+    "Kindler HAYDEN": {
+      "index": 57,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Silk Scarf",
+      "ability": "Punk Rock",
+      "nature": "Modest",
+      "moves": [
+        "Shock Wave",
+        "Hyper Voice",
+        "Surf",
+        "Incinerate"
+      ]
+    },
+    "Interviewer GABBY & TY": {
+      "index": 396,
+      "slot": 1,
+      "level": "36",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Choice Band",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Explosion"
+      ]
+    },
+    "Interviewer GABBY & TY (6)": {
+      "index": 429,
+      "slot": 1,
+      "level": "39",
+      "ivs": {
+        "hp": 30,
+        "at": 30,
+        "df": 30,
+        "sa": 30,
+        "sd": 30,
+        "sp": 30
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Astonish",
+        "Stomp",
+        "Supersonic",
+        "Hyper Voice"
+      ]
+    },
+    "Cooltrainer F MARY": {
+      "index": 515,
+      "slot": 3,
+      "level": "51",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Bright Powder",
+      "ability": "Soundproof",
+      "nature": "Modest",
+      "moves": [
+        "Double Team",
+        "Smokescreen",
+        "Hyper Voice",
+        "Ice Beam"
+      ]
+    }
+  },
+  "Komala": {
+    "Kindler HAYDEN": {
+      "index": 57,
+      "slot": 3,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Assault Vest",
+      "ability": "Comatose",
+      "nature": "Adamant",
+      "moves": [
+        "Fake Out",
+        "Last Resort"
+      ]
+    }
+  },
   "Thievul": {
     "Camper LAWRENCE": {
-      "index": 54,
+      "index": 58,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -15287,7 +16379,7 @@ var SETDEX_SV = {
   },
   "Politoed": {
     "Fisherman KAI": {
-      "index": 56,
+      "index": 60,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -15358,7 +16450,7 @@ var SETDEX_SV = {
   },
   "Clodsire": {
     "Fisherman KAI": {
-      "index": 56,
+      "index": 60,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -15452,7 +16544,7 @@ var SETDEX_SV = {
   },
   "Pincurchin": {
     "Fisherman KAI": {
-      "index": 56,
+      "index": 60,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -15475,7 +16567,7 @@ var SETDEX_SV = {
       ]
     },
     "Leader WATTSON": {
-      "index": 339,
+      "index": 340,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -15501,7 +16593,7 @@ var SETDEX_SV = {
   },
   "Heliolisk": {
     "Picnicker CHARLOTTE": {
-      "index": 57,
+      "index": 61,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -15521,6 +16613,29 @@ var SETDEX_SV = {
         "Thunder",
         "Hyper Voice",
         "Focus Blast"
+      ]
+    },
+    "Cooltrainer F BROOKE": {
+      "index": 398,
+      "slot": 3,
+      "level": "36",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Expert Belt",
+      "ability": "Solar Power",
+      "nature": "Timid",
+      "moves": [
+        "Thunder",
+        "Weather Ball",
+        "Solar Beam",
+        "Volt Switch"
       ]
     },
     "Team Magma GRUNT (Desert Spinner1)": {
@@ -15595,7 +16710,7 @@ var SETDEX_SV = {
   },
   "Masquerain": {
     "Picnicker CHARLOTTE": {
-      "index": 57,
+      "index": 61,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -15618,7 +16733,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac DEREK": {
-      "index": 302,
+      "index": 303,
       "slot": 4,
       "level": "33",
       "ivs": {
@@ -15664,9 +16779,59 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Linoone-Galar": {
+    "Youngster DEANDRE": {
+      "index": 62,
+      "slot": 0,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Sitrus Berry",
+      "ability": "Gluttony",
+      "nature": "Jolly",
+      "moves": [
+        "Fake Out",
+        "Night Slash",
+        "Body Slam",
+        "Snarl"
+      ]
+    }
+  },
+  "Lairon": {
+    "Youngster DEANDRE": {
+      "index": 62,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Hard Stone",
+      "ability": "Sturdy",
+      "nature": "Adamant",
+      "moves": [
+        "Iron Head",
+        "Rock Slide",
+        "Body Press",
+        "Protect"
+      ]
+    }
+  },
   "Archeops": {
     "Ruin Maniac ANDRES": {
-      "index": 58,
+      "index": 63,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -15691,7 +16856,7 @@ var SETDEX_SV = {
   },
   "Aurorus": {
     "Ruin Maniac ANDRES": {
-      "index": 58,
+      "index": 63,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -15716,7 +16881,7 @@ var SETDEX_SV = {
   },
   "Stonjourner": {
     "Ruin Maniac ANDRES": {
-      "index": 58,
+      "index": 63,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -15741,7 +16906,7 @@ var SETDEX_SV = {
   },
   "Armaldo": {
     "Ruin Maniac ANDRES": {
-      "index": 58,
+      "index": 63,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -15812,7 +16977,7 @@ var SETDEX_SV = {
   },
   "Pidgeot": {
     "Bird Keeper JOSUE": {
-      "index": 59,
+      "index": 64,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -15861,7 +17026,7 @@ var SETDEX_SV = {
   },
   "Flamigo": {
     "Bird Keeper JOSUE": {
-      "index": 59,
+      "index": 64,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -15909,7 +17074,7 @@ var SETDEX_SV = {
   },
   "Toucannon": {
     "Bird Keeper JOSUE": {
-      "index": 59,
+      "index": 64,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -15957,7 +17122,7 @@ var SETDEX_SV = {
   },
   "Oricorio": {
     "Bird Keeper JOSUE": {
-      "index": 59,
+      "index": 64,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -15980,9 +17145,574 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Accelgor": {
+    "Ninja Boy JAIDEN": {
+      "index": 65,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Focus Sash",
+      "ability": "Sheer Force",
+      "nature": "Timid",
+      "moves": [
+        "Bug Buzz",
+        "Sludge Bomb",
+        "Focus Blast",
+        "Spikes"
+      ]
+    },
+    "Triathlete M JACOB": {
+      "index": 500,
+      "slot": 3,
+      "level": "49",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Life Orb",
+      "ability": "Sheer Force",
+      "nature": "Timid",
+      "moves": [
+        "Bug Buzz",
+        "Pursuit",
+        "Dark Pulse",
+        "Giga Drain"
+      ]
+    },
+    "Ninja Boy TAKASHI": {
+      "index": 571,
+      "slot": 1,
+      "level": "62",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Life Orb",
+      "ability": "Sheer Force",
+      "nature": "Timid",
+      "moves": [
+        "Bug Buzz",
+        "Sludge Bomb",
+        "Dark Pulse",
+        "Water Shuriken"
+      ]
+    }
+  },
+  "Swalot": {
+    "Ninja Boy JAIDEN": {
+      "index": 65,
+      "slot": 4,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": "Black Sludge",
+      "ability": "Liquid Ooze",
+      "nature": "Calm",
+      "moves": [
+        "Sludge Bomb",
+        "Ice Beam",
+        "Encore",
+        "Pain Split"
+      ]
+    }
+  },
+  "Crobat": {
+    "Ninja Boy JAIDEN": {
+      "index": 65,
+      "slot": 5,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Choice Band",
+      "ability": "Infiltrator",
+      "nature": "Jolly",
+      "moves": [
+        "Brave Bird",
+        "Cross Poison",
+        "U-turn",
+        "Crunch"
+      ]
+    },
+    "Pokemaniac STEVE": {
+      "index": 417,
+      "slot": 1,
+      "level": "38",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leftovers",
+      "ability": "Inner Focus",
+      "nature": null,
+      "moves": [
+        "Brave Bird",
+        "Cross Poison",
+        "Roost",
+        "U-turn"
+      ]
+    },
+    "Camper SHANE": {
+      "index": 419,
+      "slot": 3,
+      "level": "38",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leftovers",
+      "ability": "Inner Focus",
+      "nature": null,
+      "moves": [
+        "Brave Bird",
+        "Cross Poison",
+        "Roost",
+        "U-turn"
+      ]
+    },
+    "Magma Leader MAXIE (Magma Hideout)": {
+      "index": 435,
+      "slot": 1,
+      "level": "38",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Quick Guard",
+        "Swift",
+        "Air Cutter",
+        "Bite"
+      ]
+    },
+    "Aqua Leader ARCHIE": {
+      "index": 458,
+      "slot": 1,
+      "level": "41",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Swift",
+        "Air Cutter",
+        "Bite",
+        "Haze"
+      ]
+    },
+    "Magma Leader MAXIE (Mossdeep)": {
+      "index": 474,
+      "slot": 1,
+      "level": "43",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Swift",
+        "Air Cutter",
+        "Bite",
+        "Haze"
+      ],
+      "partners": [
+        "Partner Rival STEVEN"
+      ]
+    },
+    "Team Magma GRUNT (Desert Spinner3)": {
+      "index": 494,
+      "slot": 2,
+      "level": "47",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Infiltrator",
+      "nature": null,
+      "moves": [
+        "Acrobatics",
+        "Cross Poison",
+        "U-turn",
+        "Roost"
+      ]
+    },
+    "Triathlete M BENJAMIN": {
+      "index": 502,
+      "slot": 4,
+      "level": "49",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Black Sludge",
+      "ability": "Inner Focus",
+      "nature": "Jolly",
+      "moves": [
+        "Brave Bird",
+        "Cross Poison",
+        "U-turn",
+        "Roost"
+      ]
+    }
+  },
+  "Hariyama": {
+    "Battle Girl HELENE": {
+      "index": 67,
+      "slot": 1,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Assault Vest",
+      "ability": "Thick Fat",
+      "nature": "Adamant",
+      "moves": [
+        "Fake Out",
+        "Close Combat",
+        "Knock Off",
+        "Heavy Slam"
+      ]
+    },
+    "Expert M TIMOTHY": {
+      "index": 193,
+      "slot": 0,
+      "level": "27",
+      "ivs": {
+        "hp": 24,
+        "at": 24,
+        "df": 24,
+        "sa": 24,
+        "sd": 24,
+        "sp": 24
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Whirlwind",
+        "Knock Off",
+        "Bulk Up",
+        "Belly Drum"
+      ]
+    },
+    "Black Belt ZANDER": {
+      "index": 252,
+      "slot": 0,
+      "level": "31",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Knock Off",
+        "Bulk Up",
+        "Belly Drum",
+        "Detect"
+      ]
+    },
+    "Sr And Jr ANNA & MEG": {
+      "index": 258,
+      "slot": 2,
+      "level": "31",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Flame Orb",
+      "ability": "Guts",
+      "nature": null,
+      "moves": [
+        "Fake Out",
+        "Bulk Up",
+        "Bullet Punch",
+        "Drain Punch"
+      ]
+    },
+    "Black Belt ATSUSHI": {
+      "index": 275,
+      "slot": 0,
+      "level": "32",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Knock Off",
+        "Bulk Up",
+        "Belly Drum",
+        "Detect"
+      ]
+    },
+    "Battle Girl REYNA": {
+      "index": 318,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 24,
+        "at": 24,
+        "df": 24,
+        "sa": 24,
+        "sd": 24,
+        "sp": 24
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Knock Off",
+        "Bulk Up",
+        "Belly Drum",
+        "Detect"
+      ]
+    },
+    "Expert M CONOR": {
+      "index": 319,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 24,
+        "at": 24,
+        "df": 24,
+        "sa": 24,
+        "sd": 24,
+        "sp": 24
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Knock Off",
+        "Bulk Up",
+        "Belly Drum",
+        "Detect"
+      ]
+    },
+    "Black Belt KIYO": {
+      "index": 339,
+      "slot": 0,
+      "level": "34",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Bulk Up",
+        "Belly Drum",
+        "Detect",
+        "Seismic Toss"
+      ]
+    },
+    "Old Couple JOHN & JAY": {
+      "index": 438,
+      "slot": 1,
+      "level": "39",
+      "ivs": {
+        "hp": 24,
+        "at": 24,
+        "df": 24,
+        "sa": 24,
+        "sd": 24,
+        "sp": 24
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Focus Punch",
+        "Rock Tomb",
+        "Rest",
+        "Belly Drum"
+      ]
+    },
+    "Sailor DUNCAN": {
+      "index": 551,
+      "slot": 2,
+      "level": "57",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Assault Vest",
+      "ability": "Thick Fat",
+      "nature": "Adamant",
+      "moves": [
+        "Fake Out",
+        "Close Combat",
+        "Knock Off",
+        "Heavy Slam"
+      ]
+    }
+  },
+  "Hitmontop": {
+    "Battle Girl HELENE": {
+      "index": 67,
+      "slot": 2,
+      "level": "1",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Sitrus Berry",
+      "ability": "Intimidate",
+      "nature": "Adamant",
+      "moves": [
+        "Close Combat",
+        "Triple Axel",
+        "Sucker Punch",
+        "Wide Guard"
+      ]
+    },
+    "Black Belt CRISTIAN": {
+      "index": 162,
+      "slot": 1,
+      "level": "23",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Intimidate",
+      "nature": null,
+      "moves": [
+        "Sucker Punch",
+        "Blaze Kick",
+        "Double Kick",
+        "Fake Out"
+      ]
+    }
+  },
   "Grumpig": {
     "Psychic F MARLENE": {
-      "index": 60,
+      "index": 68,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -16007,7 +17737,7 @@ var SETDEX_SV = {
   },
   "Hypno": {
     "Psychic F MARLENE": {
-      "index": 60,
+      "index": 68,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -16032,7 +17762,7 @@ var SETDEX_SV = {
   },
   "Hatterene": {
     "Psychic F MARIELA": {
-      "index": 61,
+      "index": 69,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -16057,7 +17787,7 @@ var SETDEX_SV = {
   },
   "Rabsca": {
     "Psychic F MARIELA": {
-      "index": 61,
+      "index": 69,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -16082,7 +17812,7 @@ var SETDEX_SV = {
   },
   "Slowbro-Galar": {
     "Psychic F MARIELA": {
-      "index": 61,
+      "index": 69,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -16153,7 +17883,7 @@ var SETDEX_SV = {
   },
   "Delphox": {
     "Psychic F MARIELA": {
-      "index": 61,
+      "index": 69,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -16201,7 +17931,7 @@ var SETDEX_SV = {
   },
   "Armarouge": {
     "Psychic M ALVARO": {
-      "index": 62,
+      "index": 70,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -16273,7 +18003,7 @@ var SETDEX_SV = {
   },
   "Sigilyph": {
     "Psychic M ALVARO": {
-      "index": 62,
+      "index": 70,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -16321,7 +18051,7 @@ var SETDEX_SV = {
   },
   "Meowstic": {
     "Psychic M ALVARO": {
-      "index": 62,
+      "index": 70,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -16366,7 +18096,7 @@ var SETDEX_SV = {
   },
   "Oranguru": {
     "Psychic M ALVARO": {
-      "index": 62,
+      "index": 70,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -16414,7 +18144,7 @@ var SETDEX_SV = {
   },
   "Slowking": {
     "Psychic M ALVARO": {
-      "index": 62,
+      "index": 70,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -16485,7 +18215,7 @@ var SETDEX_SV = {
   },
   "Wobbuffet": {
     "Gentleman EVERETT": {
-      "index": 63,
+      "index": 71,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -16508,7 +18238,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic F KAYLA": {
-      "index": 178,
+      "index": 183,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -16531,7 +18261,7 @@ var SETDEX_SV = {
       ]
     },
     "Psychic M CEDRIC": {
-      "index": 281,
+      "index": 282,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -16579,7 +18309,7 @@ var SETDEX_SV = {
   },
   "Toxapex": {
     "Gentleman EVERETT": {
-      "index": 63,
+      "index": 71,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -16650,7 +18380,7 @@ var SETDEX_SV = {
   },
   "Umbreon": {
     "Gentleman EVERETT": {
-      "index": 63,
+      "index": 71,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -16675,7 +18405,7 @@ var SETDEX_SV = {
   },
   "Blissey": {
     "Gentleman EVERETT": {
-      "index": 63,
+      "index": 71,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -16743,7 +18473,7 @@ var SETDEX_SV = {
   },
   "Skarmory": {
     "Gentleman EVERETT": {
-      "index": 63,
+      "index": 71,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -16766,7 +18496,7 @@ var SETDEX_SV = {
       ]
     },
     "Leader Johto FALKNER (Secret Base)": {
-      "index": 66,
+      "index": 74,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -16790,7 +18520,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Bird Keeper AIDAN": {
-      "index": 290,
+      "index": 291,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -16953,7 +18683,7 @@ var SETDEX_SV = {
   },
   "Milotic": {
     "Gentleman EVERETT": {
-      "index": 63,
+      "index": 71,
       "slot": 5,
       "level": "1",
       "ivs": {
@@ -17025,7 +18755,7 @@ var SETDEX_SV = {
   },
   "Ninetales-Alola": {
     "Developer ANDRY (Route119)": {
-      "index": 64,
+      "index": 72,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -17051,7 +18781,7 @@ var SETDEX_SV = {
   },
   "Mimikyu": {
     "Developer ANDRY (Route119)": {
-      "index": 64,
+      "index": 72,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -17100,7 +18830,7 @@ var SETDEX_SV = {
   },
   "Iron Bundle": {
     "Developer SPLITFACE (Route119)": {
-      "index": 65,
+      "index": 73,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -17178,7 +18908,7 @@ var SETDEX_SV = {
   },
   "Hydrapple": {
     "Developer SPLITFACE (Route119)": {
-      "index": 65,
+      "index": 73,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -17204,7 +18934,7 @@ var SETDEX_SV = {
   },
   "Abomasnow": {
     "Developer SPLITFACE (Route119)": {
-      "index": 65,
+      "index": 73,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -17253,7 +18983,7 @@ var SETDEX_SV = {
   },
   "Noctowl": {
     "Leader Johto FALKNER (Secret Base)": {
-      "index": 66,
+      "index": 74,
       "slot": 1,
       "level": "1",
       "ivs": {
@@ -17277,7 +19007,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Team Aqua GRUNT (Rusturf Tunnel)": {
-      "index": 141,
+      "index": 146,
       "slot": 1,
       "level": "20",
       "ivs": {
@@ -17305,7 +19035,7 @@ var SETDEX_SV = {
   },
   "Charizard": {
     "Leader Johto FALKNER (Secret Base)": {
-      "index": 66,
+      "index": 74,
       "slot": 2,
       "level": "1",
       "ivs": {
@@ -17401,7 +19131,7 @@ var SETDEX_SV = {
   },
   "Tornadus": {
     "Leader Johto FALKNER (Secret Base)": {
-      "index": 66,
+      "index": 74,
       "slot": 3,
       "level": "1",
       "ivs": {
@@ -17427,7 +19157,7 @@ var SETDEX_SV = {
   },
   "Salamence": {
     "Leader Johto FALKNER (Secret Base)": {
-      "index": 66,
+      "index": 74,
       "slot": 4,
       "level": "1",
       "ivs": {
@@ -17476,7 +19206,7 @@ var SETDEX_SV = {
   },
   "Treecko": {
     "Rival BRENDAN (Route 103 Mudkip)": {
-      "index": 67,
+      "index": 75,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17497,7 +19227,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Route 103 Mudkip)": {
-      "index": 70,
+      "index": 78,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17521,7 +19251,7 @@ var SETDEX_SV = {
   },
   "Torchic": {
     "Rival BRENDAN (Route 103 Treecko)": {
-      "index": 68,
+      "index": 76,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17543,7 +19273,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 103 Treecko)": {
-      "index": 71,
+      "index": 79,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17567,7 +19297,7 @@ var SETDEX_SV = {
   },
   "Mudkip": {
     "Rival BRENDAN (Route 103 Torchic)": {
-      "index": 69,
+      "index": 77,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17589,7 +19319,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 103 Torchic)": {
-      "index": 72,
+      "index": 80,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17613,7 +19343,7 @@ var SETDEX_SV = {
   },
   "Beldum": {
     "Salon Maiden ANABEL": {
-      "index": 73,
+      "index": 81,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17633,7 +19363,7 @@ var SETDEX_SV = {
       ]
     },
     "Dome Ace TUCKER": {
-      "index": 74,
+      "index": 82,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17653,7 +19383,7 @@ var SETDEX_SV = {
       ]
     },
     "Palace Maven SPENSER": {
-      "index": 75,
+      "index": 83,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17673,7 +19403,7 @@ var SETDEX_SV = {
       ]
     },
     "Arena Tycoon GRETA": {
-      "index": 76,
+      "index": 84,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17693,7 +19423,7 @@ var SETDEX_SV = {
       ]
     },
     "Factory Head NOLAND": {
-      "index": 77,
+      "index": 85,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17713,7 +19443,7 @@ var SETDEX_SV = {
       ]
     },
     "Pike Queen LUCY": {
-      "index": 78,
+      "index": 86,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17733,7 +19463,7 @@ var SETDEX_SV = {
       ]
     },
     "Pyramid King BRANDON": {
-      "index": 79,
+      "index": 87,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17755,7 +19485,7 @@ var SETDEX_SV = {
   },
   "Charmander": {
     "Rival RED": {
-      "index": 80,
+      "index": 88,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17779,7 +19509,7 @@ var SETDEX_SV = {
   },
   "Bulbasaur": {
     "Rival LEAF": {
-      "index": 81,
+      "index": 89,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17803,7 +19533,7 @@ var SETDEX_SV = {
   },
   "Groudon": {
     "RS Protag BRENDAN (Placeholder)": {
-      "index": 82,
+      "index": 90,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17828,7 +19558,7 @@ var SETDEX_SV = {
   },
   "Kyogre": {
     "RS Protag MAY (Placeholder)": {
-      "index": 83,
+      "index": 91,
       "slot": 0,
       "level": "5",
       "ivs": {
@@ -17853,7 +19583,7 @@ var SETDEX_SV = {
   },
   "Magikarp": {
     "Fisherman IVAN": {
-      "index": 84,
+      "index": 92,
       "slot": 2,
       "level": "7",
       "ivs": {
@@ -17873,7 +19603,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman DARIAN": {
-      "index": 94,
+      "index": 102,
       "slot": 0,
       "level": "12",
       "ivs": {
@@ -17894,7 +19624,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman CHRIS": {
-      "index": 212,
+      "index": 213,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -17961,7 +19691,7 @@ var SETDEX_SV = {
   },
   "Yamper": {
     "Youngster CALVIN": {
-      "index": 85,
+      "index": 93,
       "slot": 1,
       "level": "7",
       "ivs": {
@@ -17986,7 +19716,7 @@ var SETDEX_SV = {
   },
   "Zigzagoon-Galar": {
     "Youngster CALVIN": {
-      "index": 85,
+      "index": 93,
       "slot": 2,
       "level": "8",
       "ivs": {
@@ -18011,7 +19741,7 @@ var SETDEX_SV = {
   },
   "Ledyba": {
     "Bug Catcher RICK": {
-      "index": 86,
+      "index": 94,
       "slot": 0,
       "level": "8",
       "ivs": {
@@ -18036,7 +19766,7 @@ var SETDEX_SV = {
   },
   "Venipede": {
     "Bug Catcher RICK": {
-      "index": 86,
+      "index": 94,
       "slot": 1,
       "level": "8",
       "ivs": {
@@ -18061,7 +19791,7 @@ var SETDEX_SV = {
   },
   "Tarountula": {
     "Bug Catcher RICK": {
-      "index": 86,
+      "index": 94,
       "slot": 2,
       "level": "9",
       "ivs": {
@@ -18086,7 +19816,7 @@ var SETDEX_SV = {
   },
   "Pelipper": {
     "Hiker MIKE": {
-      "index": 87,
+      "index": 95,
       "slot": 0,
       "level": "10",
       "ivs": {
@@ -18107,7 +19837,7 @@ var SETDEX_SV = {
       ]
     },
     "Sailor HUEY": {
-      "index": 149,
+      "index": 154,
       "slot": 0,
       "level": "20",
       "ivs": {
@@ -18129,7 +19859,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F WENDY": {
-      "index": 207,
+      "index": 208,
       "slot": 2,
       "level": "29",
       "ivs": {
@@ -18152,7 +19882,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper ALBERTO": {
-      "index": 229,
+      "index": 230,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -18175,7 +19905,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer F DARCY": {
-      "index": 323,
+      "index": 324,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -18198,7 +19928,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M RICHARD": {
-      "index": 333,
+      "index": 334,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -18221,7 +19951,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F KAYLEE": {
-      "index": 355,
+      "index": 356,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -18244,7 +19974,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival BRENDAN (Lilycove Mudkip)": {
-      "index": 362,
+      "index": 363,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -18267,7 +19997,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival BRENDAN (Lilycove Treecko)": {
-      "index": 363,
+      "index": 364,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -18290,7 +20020,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Lilycove Mudkip)": {
-      "index": 365,
+      "index": 366,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -18313,7 +20043,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Lilycove Treecko)": {
-      "index": 366,
+      "index": 367,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -18430,7 +20160,7 @@ var SETDEX_SV = {
   },
   "Poochyena": {
     "Hiker MIKE": {
-      "index": 87,
+      "index": 95,
       "slot": 1,
       "level": "10",
       "ivs": {
@@ -18451,7 +20181,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F PAT": {
-      "index": 172,
+      "index": 177,
       "slot": 0,
       "level": "25",
       "ivs": {
@@ -18474,7 +20204,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F GABRIELLE": {
-      "index": 173,
+      "index": 178,
       "slot": 1,
       "level": "26",
       "ivs": {
@@ -18497,7 +20227,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 2)": {
-      "index": 214,
+      "index": 215,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -18520,7 +20250,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 8)": {
-      "index": 218,
+      "index": 219,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -18543,7 +20273,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Mt Pyre 3)": {
-      "index": 231,
+      "index": 232,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -18566,7 +20296,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 7)": {
-      "index": 255,
+      "index": 256,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -18589,7 +20319,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 3)": {
-      "index": 261,
+      "index": 262,
       "slot": 1,
       "level": "31",
       "ivs": {
@@ -18612,7 +20342,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 1)": {
-      "index": 263,
+      "index": 264,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -18660,7 +20390,7 @@ var SETDEX_SV = {
   },
   "Rattata-Alola": {
     "Youngster BILLY": {
-      "index": 88,
+      "index": 96,
       "slot": 0,
       "level": "11",
       "ivs": {
@@ -18685,7 +20415,7 @@ var SETDEX_SV = {
   },
   "Lillipup": {
     "Youngster BILLY": {
-      "index": 88,
+      "index": 96,
       "slot": 1,
       "level": "11",
       "ivs": {
@@ -18710,7 +20440,7 @@ var SETDEX_SV = {
   },
   "Smoliv": {
     "Youngster BILLY": {
-      "index": 88,
+      "index": 96,
       "slot": 2,
       "level": "11",
       "ivs": {
@@ -18734,7 +20464,7 @@ var SETDEX_SV = {
   },
   "Rookidee": {
     "Youngster ALLEN": {
-      "index": 89,
+      "index": 97,
       "slot": 0,
       "level": "9",
       "ivs": {
@@ -18759,7 +20489,7 @@ var SETDEX_SV = {
   },
   "Taillow": {
     "Youngster ALLEN": {
-      "index": 89,
+      "index": 97,
       "slot": 1,
       "level": "9",
       "ivs": {
@@ -18782,7 +20512,7 @@ var SETDEX_SV = {
       ]
     },
     "Camper ETHAN": {
-      "index": 133,
+      "index": 138,
       "slot": 1,
       "level": "20",
       "ivs": {
@@ -18805,7 +20535,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper CHESTER": {
-      "index": 169,
+      "index": 174,
       "slot": 0,
       "level": "25",
       "ivs": {
@@ -18828,7 +20558,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F GABRIELLE": {
-      "index": 173,
+      "index": 178,
       "slot": 5,
       "level": "26",
       "ivs": {
@@ -18853,7 +20583,7 @@ var SETDEX_SV = {
   },
   "Pidgey": {
     "Youngster ALLEN": {
-      "index": 89,
+      "index": 97,
       "slot": 2,
       "level": "11",
       "ivs": {
@@ -18878,7 +20608,7 @@ var SETDEX_SV = {
   },
   "Wingull": {
     "Sailor DWAYNE": {
-      "index": 90,
+      "index": 98,
       "slot": 0,
       "level": "11",
       "ivs": {
@@ -18901,7 +20631,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper HUGH": {
-      "index": 168,
+      "index": 173,
       "slot": 0,
       "level": "25",
       "ivs": {
@@ -18924,7 +20654,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder M MYLES": {
-      "index": 171,
+      "index": 176,
       "slot": 1,
       "level": "25",
       "ivs": {
@@ -18947,7 +20677,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper COLIN": {
-      "index": 196,
+      "index": 197,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -18970,7 +20700,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M DEAN": {
-      "index": 254,
+      "index": 255,
       "slot": 1,
       "level": "31",
       "ivs": {
@@ -18993,7 +20723,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M SPENCER": {
-      "index": 296,
+      "index": 297,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -19016,7 +20746,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M HERMAN": {
-      "index": 297,
+      "index": 298,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -19039,7 +20769,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M DUDLEY": {
-      "index": 299,
+      "index": 300,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -19062,7 +20792,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F ALLISON": {
-      "index": 306,
+      "index": 307,
       "slot": 0,
       "level": "27",
       "ivs": {
@@ -19085,7 +20815,7 @@ var SETDEX_SV = {
       ]
     },
     "Sailor ERNEST": {
-      "index": 314,
+      "index": 315,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -19108,7 +20838,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete M CHASE": {
-      "index": 340,
+      "index": 341,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -19131,7 +20861,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F DONNY": {
-      "index": 342,
+      "index": 343,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -19179,7 +20909,7 @@ var SETDEX_SV = {
   },
   "Machop": {
     "Sailor DWAYNE": {
-      "index": 90,
+      "index": 98,
       "slot": 1,
       "level": "11",
       "ivs": {
@@ -19202,7 +20932,7 @@ var SETDEX_SV = {
       ]
     },
     "Hiker BRICE": {
-      "index": 121,
+      "index": 126,
       "slot": 1,
       "level": "17",
       "ivs": {
@@ -19225,7 +20955,7 @@ var SETDEX_SV = {
       ]
     },
     "Black Belt NOB": {
-      "index": 128,
+      "index": 133,
       "slot": 0,
       "level": "19",
       "ivs": {
@@ -19247,31 +20977,8 @@ var SETDEX_SV = {
         "Knock Off"
       ]
     },
-    "Black Belt KOICHI": {
-      "index": 193,
-      "slot": 0,
-      "level": "24",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Low Sweep",
-        "Knock Off",
-        "Scary Face",
-        "Vital Throw"
-      ]
-    },
     "Black Belt HITOSHI": {
-      "index": 273,
+      "index": 274,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -19319,7 +21026,7 @@ var SETDEX_SV = {
   },
   "Tentacool": {
     "Sailor DWAYNE": {
-      "index": 90,
+      "index": 98,
       "slot": 2,
       "level": "11",
       "ivs": {
@@ -19342,7 +21049,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman DALE": {
-      "index": 100,
+      "index": 107,
       "slot": 2,
       "level": "11",
       "ivs": {
@@ -19365,7 +21072,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M PETE": {
-      "index": 110,
+      "index": 115,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -19388,7 +21095,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman WADE": {
-      "index": 115,
+      "index": 120,
       "slot": 0,
       "level": "16",
       "ivs": {
@@ -19411,7 +21118,7 @@ var SETDEX_SV = {
       ]
     },
     "Youngster JOHNSON": {
-      "index": 118,
+      "index": 123,
       "slot": 1,
       "level": "16",
       "ivs": {
@@ -19433,7 +21140,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman ELLIOT": {
-      "index": 145,
+      "index": 150,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -19456,7 +21163,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman CHRIS": {
-      "index": 212,
+      "index": 213,
       "slot": 1,
       "level": "20",
       "ivs": {
@@ -19479,7 +21186,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman JONAH": {
-      "index": 289,
+      "index": 290,
       "slot": 1,
       "level": "31",
       "ivs": {
@@ -19502,7 +21209,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M SPENCER": {
-      "index": 296,
+      "index": 297,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -19525,7 +21232,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M DUDLEY": {
-      "index": 299,
+      "index": 300,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -19548,7 +21255,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M CHAD": {
-      "index": 300,
+      "index": 301,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -19596,7 +21303,7 @@ var SETDEX_SV = {
   },
   "Cottonee": {
     "Lass TIANA": {
-      "index": 91,
+      "index": 99,
       "slot": 0,
       "level": "1",
       "ivs": {
@@ -19621,7 +21328,7 @@ var SETDEX_SV = {
   },
   "Swirlix": {
     "Lass TIANA": {
-      "index": 91,
+      "index": 99,
       "slot": 1,
       "level": "11",
       "ivs": {
@@ -19646,7 +21353,7 @@ var SETDEX_SV = {
   },
   "Morelull": {
     "Lass TIANA": {
-      "index": 91,
+      "index": 99,
       "slot": 2,
       "level": "11",
       "ivs": {
@@ -19670,7 +21377,7 @@ var SETDEX_SV = {
   },
   "Azurill": {
     "Tuber M SIMON": {
-      "index": 92,
+      "index": 100,
       "slot": 0,
       "level": "12",
       "ivs": {
@@ -19693,7 +21400,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F ALICE": {
-      "index": 148,
+      "index": 153,
       "slot": 1,
       "level": "20",
       "ivs": {
@@ -19761,7 +21468,7 @@ var SETDEX_SV = {
   },
   "Nymble": {
     "Bug Catcher LYLE": {
-      "index": 93,
+      "index": 101,
       "slot": 0,
       "level": "12",
       "ivs": {
@@ -19785,7 +21492,7 @@ var SETDEX_SV = {
   },
   "Yanma": {
     "Bug Catcher LYLE": {
-      "index": 93,
+      "index": 101,
       "slot": 1,
       "level": "12",
       "ivs": {
@@ -19809,7 +21516,7 @@ var SETDEX_SV = {
   },
   "Feebas": {
     "Fisherman DARIAN": {
-      "index": 94,
+      "index": 102,
       "slot": 1,
       "level": "12",
       "ivs": {
@@ -19830,7 +21537,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman CHRIS": {
-      "index": 212,
+      "index": 213,
       "slot": 2,
       "level": "26",
       "ivs": {
@@ -19877,7 +21584,7 @@ var SETDEX_SV = {
   },
   "Skitty": {
     "Lady CINDY": {
-      "index": 95,
+      "index": 103,
       "slot": 0,
       "level": "11",
       "ivs": {
@@ -19900,7 +21607,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder F GABRIELLE": {
-      "index": 173,
+      "index": 178,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -19948,7 +21655,7 @@ var SETDEX_SV = {
   },
   "Jigglypuff": {
     "Lady CINDY": {
-      "index": 95,
+      "index": 103,
       "slot": 1,
       "level": "12",
       "ivs": {
@@ -19973,7 +21680,7 @@ var SETDEX_SV = {
   },
   "Togepi": {
     "Lady CINDY": {
-      "index": 95,
+      "index": 103,
       "slot": 2,
       "level": "13",
       "ivs": {
@@ -19998,7 +21705,7 @@ var SETDEX_SV = {
   },
   "Furfrou-Diamond-Trim": {
     "Rich Boy WINSTON": {
-      "index": 96,
+      "index": 104,
       "slot": 0,
       "level": "13",
       "ivs": {
@@ -20022,7 +21729,7 @@ var SETDEX_SV = {
   },
   "Carbink": {
     "Rich Boy WINSTON": {
-      "index": 96,
+      "index": 104,
       "slot": 1,
       "level": "13",
       "ivs": {
@@ -20069,7 +21776,7 @@ var SETDEX_SV = {
   },
   "Goldeen": {
     "Beauty JOHANNA": {
-      "index": 97,
+      "index": 105,
       "slot": 0,
       "level": "13",
       "ivs": {
@@ -20092,7 +21799,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F MISSY": {
-      "index": 180,
+      "index": 185,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -20115,7 +21822,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F KATIE": {
-      "index": 310,
+      "index": 311,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -20138,7 +21845,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F BRENDA": {
-      "index": 350,
+      "index": 351,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -20207,149 +21914,9 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Shroomish": {
-    "Aroma Lady ROSE": {
-      "index": 99,
-      "slot": 1,
-      "level": "14",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Absorb",
-        "Stun Spore",
-        "Leech Seed",
-        "Mega Drain"
-      ]
-    },
-    "School Kid F KAREN": {
-      "index": 112,
-      "slot": 1,
-      "level": "14",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Toxic Orb",
-      "ability": "Poison Heal",
-      "nature": "Serious",
-      "moves": [
-        "Mega Drain",
-        "Leech Seed",
-        "Headbutt",
-        "Stun Spore"
-      ]
-    },
-    "Picnicker IRENE": {
-      "index": 120,
-      "slot": 0,
-      "level": "17",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Stun Spore",
-        "Leech Seed",
-        "Mega Drain",
-        "Headbutt"
-      ]
-    },
-    "Picnicker BIANCA": {
-      "index": 127,
-      "slot": 0,
-      "level": "18",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Stun Spore",
-        "Leech Seed",
-        "Mega Drain",
-        "Headbutt"
-      ]
-    },
-    "Beauty SHEILA": {
-      "index": 138,
-      "slot": 0,
-      "level": "21",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Leech Seed",
-        "Mega Drain",
-        "Headbutt",
-        "Poison Powder"
-      ]
-    },
-    "Pokemon Breeder F PAT": {
-      "index": 172,
-      "slot": 1,
-      "level": "25",
-      "ivs": {
-        "hp": 1,
-        "at": 1,
-        "df": 1,
-        "sa": 1,
-        "sd": 1,
-        "sp": 1
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Leech Seed",
-        "Mega Drain",
-        "Headbutt",
-        "Poison Powder"
-      ]
-    }
-  },
   "Wailmer": {
     "Fisherman DALE": {
-      "index": 100,
+      "index": 107,
       "slot": 3,
       "level": "14",
       "ivs": {
@@ -20372,7 +21939,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman NED": {
-      "index": 146,
+      "index": 151,
       "slot": 0,
       "level": "21",
       "ivs": {
@@ -20395,7 +21962,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M BRAXTON": {
-      "index": 192,
+      "index": 194,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -20418,7 +21985,7 @@ var SETDEX_SV = {
       ]
     },
     "Parasol Lady CLARISSA": {
-      "index": 197,
+      "index": 198,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -20441,7 +22008,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Mt Pyre 4)": {
-      "index": 247,
+      "index": 248,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -20464,7 +22031,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Unused)": {
-      "index": 260,
+      "index": 261,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -20487,7 +22054,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman JONAH": {
-      "index": 289,
+      "index": 290,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -20510,7 +22077,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M SANTIAGO": {
-      "index": 298,
+      "index": 299,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -20533,7 +22100,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M CHAD": {
-      "index": 300,
+      "index": 301,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -20556,7 +22123,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F JENNY": {
-      "index": 346,
+      "index": 347,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -20579,7 +22146,7 @@ var SETDEX_SV = {
       ]
     },
     "Sailor HUDSON": {
-      "index": 357,
+      "index": 358,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -20614,7 +22181,7 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": true,
-      "item": null,
+      "item": "Eviolite",
       "ability": "Water Veil",
       "nature": null,
       "moves": [
@@ -20673,7 +22240,7 @@ var SETDEX_SV = {
   },
   "Tangela": {
     "Lass HALEY": {
-      "index": 101,
+      "index": 108,
       "slot": 0,
       "level": "14",
       "ivs": {
@@ -20697,7 +22264,7 @@ var SETDEX_SV = {
   },
   "Flaaffy": {
     "Lass HALEY": {
-      "index": 101,
+      "index": 108,
       "slot": 1,
       "level": "14",
       "ivs": {
@@ -20722,7 +22289,7 @@ var SETDEX_SV = {
   },
   "Eevee": {
     "Lass HALEY": {
-      "index": 101,
+      "index": 108,
       "slot": 2,
       "level": "14",
       "ivs": {
@@ -20747,7 +22314,7 @@ var SETDEX_SV = {
   },
   "Surskit": {
     "Bug Catcher JOSE": {
-      "index": 102,
+      "index": 109,
       "slot": 0,
       "level": "14",
       "ivs": {
@@ -20770,7 +22337,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac BRENT": {
-      "index": 176,
+      "index": 181,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -20793,7 +22360,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac JEFFREY": {
-      "index": 190,
+      "index": 192,
       "slot": 2,
       "level": "27",
       "ivs": {
@@ -20818,7 +22385,7 @@ var SETDEX_SV = {
   },
   "Dewpider": {
     "Bug Catcher JOSE": {
-      "index": 102,
+      "index": 109,
       "slot": 1,
       "level": "14",
       "ivs": {
@@ -20843,7 +22410,7 @@ var SETDEX_SV = {
   },
   "Paras": {
     "Bug Catcher JOSE": {
-      "index": 102,
+      "index": 109,
       "slot": 2,
       "level": "14",
       "ivs": {
@@ -20866,151 +22433,9 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Aron": {
-    "Youngster DEANDRE": {
-      "index": 103,
-      "slot": 1,
-      "level": "14",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Metal Claw",
-        "Mud-Slap",
-        "Rock Tomb",
-        "Roar"
-      ]
-    },
-    "Youngster DILLON": {
-      "index": 129,
-      "slot": 0,
-      "level": "19",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Mud-Slap",
-        "Rock Tomb",
-        "Roar",
-        "Headbutt"
-      ]
-    }
-  },
-  "Electrike": {
-    "Youngster DEANDRE": {
-      "index": 103,
-      "slot": 2,
-      "level": "14",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Leer",
-        "Howl",
-        "Quick Attack",
-        "Spark"
-      ]
-    },
-    "Pokemon Breeder M MYLES": {
-      "index": 171,
-      "slot": 4,
-      "level": "25",
-      "ivs": {
-        "hp": 1,
-        "at": 1,
-        "df": 1,
-        "sa": 1,
-        "sd": 1,
-        "sp": 1
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Shock Wave",
-        "Odor Sleuth",
-        "Bite",
-        "Thunder Fang"
-      ]
-    },
-    "Pokemon Breeder F PAT": {
-      "index": 172,
-      "slot": 2,
-      "level": "25",
-      "ivs": {
-        "hp": 1,
-        "at": 1,
-        "df": 1,
-        "sa": 1,
-        "sd": 1,
-        "sp": 1
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Shock Wave",
-        "Odor Sleuth",
-        "Bite",
-        "Thunder Fang"
-      ]
-    },
-    "Guitarist FERNANDO": {
-      "index": 237,
-      "slot": 0,
-      "level": "30",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Odor Sleuth",
-        "Bite",
-        "Thunder Fang",
-        "Roar"
-      ]
-    }
-  },
   "Skrelp": {
     "Team Aqua GRUNT (Petalburg Woods)": {
-      "index": 104,
+      "index": 110,
       "slot": 0,
       "level": "13",
       "ivs": {
@@ -21035,7 +22460,7 @@ var SETDEX_SV = {
   },
   "Carvanha": {
     "Team Aqua GRUNT (Petalburg Woods)": {
-      "index": 104,
+      "index": 110,
       "slot": 1,
       "level": "14",
       "ivs": {
@@ -21058,7 +22483,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Swimmer M MATTHEW": {
-      "index": 175,
+      "index": 180,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -21081,7 +22506,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman CHRIS": {
-      "index": 212,
+      "index": 213,
       "slot": 3,
       "level": "23",
       "ivs": {
@@ -21104,7 +22529,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Mt Pyre 3)": {
-      "index": 231,
+      "index": 232,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -21127,7 +22552,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 2)": {
-      "index": 250,
+      "index": 251,
       "slot": 1,
       "level": "31",
       "ivs": {
@@ -21150,7 +22575,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M DEAN": {
-      "index": 254,
+      "index": 255,
       "slot": 2,
       "level": "31",
       "ivs": {
@@ -21173,7 +22598,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 4)": {
-      "index": 265,
+      "index": 266,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -21196,29 +22621,6 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Mt Pyre 2)": {
-      "index": 268,
-      "slot": 0,
-      "level": "32",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Ice Fang",
-        "Screech",
-        "Swagger",
-        "Crunch"
-      ]
-    },
-    "Team Aqua GRUNT (Aqua Hideout 5)": {
       "index": 269,
       "slot": 0,
       "level": "32",
@@ -21241,8 +22643,31 @@ var SETDEX_SV = {
         "Crunch"
       ]
     },
+    "Team Aqua GRUNT (Aqua Hideout 5)": {
+      "index": 270,
+      "slot": 0,
+      "level": "32",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Ice Fang",
+        "Screech",
+        "Swagger",
+        "Crunch"
+      ]
+    },
     "Team Aqua GRUNT (Aqua Hideout 8)": {
-      "index": 276,
+      "index": 277,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -21265,7 +22690,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M ROLAND": {
-      "index": 328,
+      "index": 329,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -21288,7 +22713,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M LEONARDO": {
-      "index": 359,
+      "index": 360,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -21311,7 +22736,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman HENRY": {
-      "index": 368,
+      "index": 369,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -21334,7 +22759,7 @@ var SETDEX_SV = {
       ]
     },
     "Sis And Bro LILA & ROY": {
-      "index": 373,
+      "index": 374,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -21428,7 +22853,7 @@ var SETDEX_SV = {
   },
   "Chewtle": {
     "Team Aqua GRUNT (Petalburg Woods)": {
-      "index": 104,
+      "index": 110,
       "slot": 2,
       "level": "15",
       "ivs": {
@@ -21452,82 +22877,9 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
-  "Magnemite": {
-    "Guitarist DALTON": {
-      "index": 105,
-      "slot": 0,
-      "level": "15",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Thunder Shock",
-        "Supersonic",
-        "Thunder Wave",
-        "Electro Ball"
-      ]
-    },
-    "Interviewer GABBY & TY (2)": {
-      "index": 188,
-      "slot": 0,
-      "level": "27",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Electro Ball",
-        "Gyro Ball",
-        "Spark",
-        "Screech"
-      ]
-    }
-  },
-  "Whismur": {
-    "Guitarist DALTON": {
-      "index": 105,
-      "slot": 1,
-      "level": "15",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Echoed Voice",
-        "Howl",
-        "Rest",
-        "Sleep Talk"
-      ]
-    }
-  },
   "Munchlax": {
     "Youngster JOEY": {
-      "index": 106,
+      "index": 111,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -21552,7 +22904,7 @@ var SETDEX_SV = {
   },
   "Litleo": {
     "Youngster JOEY": {
-      "index": 106,
+      "index": 111,
       "slot": 1,
       "level": "15",
       "ivs": {
@@ -21574,7 +22926,7 @@ var SETDEX_SV = {
   },
   "Riolu": {
     "Twins GINA & MIA": {
-      "index": 107,
+      "index": 112,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -21599,7 +22951,7 @@ var SETDEX_SV = {
   },
   "Trapinch": {
     "Twins GINA & MIA": {
-      "index": 107,
+      "index": 112,
       "slot": 1,
       "level": "15",
       "ivs": {
@@ -21621,7 +22973,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M BRAXTON": {
-      "index": 192,
+      "index": 194,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -21646,7 +22998,7 @@ var SETDEX_SV = {
   },
   "Zubat": {
     "Twins GINA & MIA": {
-      "index": 107,
+      "index": 112,
       "slot": 2,
       "level": "15",
       "ivs": {
@@ -21668,7 +23020,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Mt Chimney 2)": {
-      "index": 134,
+      "index": 139,
       "slot": 0,
       "level": "20",
       "ivs": {
@@ -21691,7 +23043,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 4)": {
-      "index": 203,
+      "index": 204,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -21714,7 +23066,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 1)": {
-      "index": 213,
+      "index": 214,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -21737,7 +23089,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 7)": {
-      "index": 217,
+      "index": 218,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -21760,7 +23112,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 9)": {
-      "index": 219,
+      "index": 220,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -21783,7 +23135,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 13)": {
-      "index": 223,
+      "index": 224,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -21806,7 +23158,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Mt Pyre 4)": {
-      "index": 247,
+      "index": 248,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -21829,7 +23181,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 2)": {
-      "index": 250,
+      "index": 251,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -21852,7 +23204,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 7)": {
-      "index": 255,
+      "index": 256,
       "slot": 1,
       "level": "31",
       "ivs": {
@@ -21875,7 +23227,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Unused)": {
-      "index": 260,
+      "index": 261,
       "slot": 1,
       "level": "31",
       "ivs": {
@@ -21898,7 +23250,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 3)": {
-      "index": 261,
+      "index": 262,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -21921,7 +23273,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 3)": {
-      "index": 264,
+      "index": 265,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -21944,7 +23296,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Mt Pyre 1)": {
-      "index": 267,
+      "index": 268,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -21967,7 +23319,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Aqua GRUNT (Aqua Hideout 6)": {
-      "index": 270,
+      "index": 271,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -21990,7 +23342,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 5)": {
-      "index": 285,
+      "index": 286,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -22013,7 +23365,7 @@ var SETDEX_SV = {
       ]
     },
     "Magma Admin TABITHA (Magma Hideout)": {
-      "index": 322,
+      "index": 323,
       "slot": 2,
       "level": "30",
       "ivs": {
@@ -22061,7 +23413,7 @@ var SETDEX_SV = {
   },
   "Lombre": {
     "Twins GINA & MIA": {
-      "index": 107,
+      "index": 112,
       "slot": 3,
       "level": "15",
       "ivs": {
@@ -22084,7 +23436,7 @@ var SETDEX_SV = {
       ]
     },
     "Sailor HUEY": {
-      "index": 149,
+      "index": 154,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -22105,7 +23457,7 @@ var SETDEX_SV = {
       ]
     },
     "Pkmn Ranger LORENZO": {
-      "index": 198,
+      "index": 199,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -22128,7 +23480,7 @@ var SETDEX_SV = {
       ]
     },
     "Pkmn Ranger JENNA": {
-      "index": 199,
+      "index": 200,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -22176,7 +23528,7 @@ var SETDEX_SV = {
   },
   "Vivillon-Pokeball": {
     "Bug Catcher JAMES": {
-      "index": 108,
+      "index": 113,
       "slot": 0,
       "level": "14",
       "ivs": {
@@ -22200,7 +23552,7 @@ var SETDEX_SV = {
   },
   "Beedrill": {
     "Bug Catcher JAMES": {
-      "index": 108,
+      "index": 113,
       "slot": 1,
       "level": "15",
       "ivs": {
@@ -22224,7 +23576,7 @@ var SETDEX_SV = {
   },
   "Poltchageist": {
     "Bug Catcher JAMES": {
-      "index": 108,
+      "index": 113,
       "slot": 2,
       "level": "14",
       "ivs": {
@@ -22248,7 +23600,7 @@ var SETDEX_SV = {
   },
   "Sandygast": {
     "Hiker CLARK": {
-      "index": 109,
+      "index": 114,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -22273,7 +23625,7 @@ var SETDEX_SV = {
   },
   "Wooper-Paldea": {
     "Hiker CLARK": {
-      "index": 109,
+      "index": 114,
       "slot": 2,
       "level": "15",
       "ivs": {
@@ -22296,9 +23648,126 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Shroomish": {
+    "School Kid F KAREN": {
+      "index": 117,
+      "slot": 1,
+      "level": "14",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Toxic Orb",
+      "ability": "Poison Heal",
+      "nature": "Serious",
+      "moves": [
+        "Mega Drain",
+        "Leech Seed",
+        "Headbutt",
+        "Stun Spore"
+      ]
+    },
+    "Picnicker IRENE": {
+      "index": 125,
+      "slot": 0,
+      "level": "17",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Stun Spore",
+        "Leech Seed",
+        "Mega Drain",
+        "Headbutt"
+      ]
+    },
+    "Picnicker BIANCA": {
+      "index": 132,
+      "slot": 0,
+      "level": "18",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Stun Spore",
+        "Leech Seed",
+        "Mega Drain",
+        "Headbutt"
+      ]
+    },
+    "Beauty SHEILA": {
+      "index": 143,
+      "slot": 0,
+      "level": "21",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Leech Seed",
+        "Mega Drain",
+        "Headbutt",
+        "Poison Powder"
+      ]
+    },
+    "Pokemon Breeder F PAT": {
+      "index": 177,
+      "slot": 1,
+      "level": "25",
+      "ivs": {
+        "hp": 1,
+        "at": 1,
+        "df": 1,
+        "sa": 1,
+        "sd": 1,
+        "sp": 1
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Leech Seed",
+        "Mega Drain",
+        "Headbutt",
+        "Poison Powder"
+      ]
+    }
+  },
   "Vulpix": {
     "School Kid F KAREN": {
-      "index": 112,
+      "index": 117,
       "slot": 2,
       "level": "16",
       "ivs": {
@@ -22323,7 +23792,7 @@ var SETDEX_SV = {
   },
   "Dwebble": {
     "Youngster JOSH": {
-      "index": 113,
+      "index": 118,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -22348,7 +23817,7 @@ var SETDEX_SV = {
   },
   "Rockruff": {
     "Youngster JOSH": {
-      "index": 113,
+      "index": 118,
       "slot": 1,
       "level": "16",
       "ivs": {
@@ -22373,7 +23842,7 @@ var SETDEX_SV = {
   },
   "Onix": {
     "Youngster JOSH": {
-      "index": 113,
+      "index": 118,
       "slot": 2,
       "level": "16",
       "ivs": {
@@ -22398,7 +23867,7 @@ var SETDEX_SV = {
   },
   "Rhyhorn": {
     "Youngster TOMMY": {
-      "index": 114,
+      "index": 119,
       "slot": 0,
       "level": "16",
       "ivs": {
@@ -22421,7 +23890,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemaniac MARK": {
-      "index": 253,
+      "index": 254,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -22446,7 +23915,7 @@ var SETDEX_SV = {
   },
   "Cranidos": {
     "Youngster TOMMY": {
-      "index": 114,
+      "index": 119,
       "slot": 1,
       "level": "16",
       "ivs": {
@@ -22470,7 +23939,7 @@ var SETDEX_SV = {
   },
   "Geodude-Alola": {
     "Hiker MARC": {
-      "index": 116,
+      "index": 121,
       "slot": 0,
       "level": "16",
       "ivs": {
@@ -22492,7 +23961,7 @@ var SETDEX_SV = {
   },
   "Larvitar": {
     "Hiker MARC": {
-      "index": 116,
+      "index": 121,
       "slot": 1,
       "level": "16",
       "ivs": {
@@ -22517,7 +23986,7 @@ var SETDEX_SV = {
   },
   "Salandit": {
     "Hiker DEVAN": {
-      "index": 117,
+      "index": 122,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -22542,7 +24011,7 @@ var SETDEX_SV = {
   },
   "Ponyta": {
     "Hiker DEVAN": {
-      "index": 117,
+      "index": 122,
       "slot": 1,
       "level": "15",
       "ivs": {
@@ -22567,7 +24036,7 @@ var SETDEX_SV = {
   },
   "Toedscool": {
     "Hiker DEVAN": {
-      "index": 117,
+      "index": 122,
       "slot": 2,
       "level": "16",
       "ivs": {
@@ -22592,7 +24061,7 @@ var SETDEX_SV = {
   },
   "Shellos": {
     "Youngster JOHNSON": {
-      "index": 118,
+      "index": 123,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -22617,7 +24086,7 @@ var SETDEX_SV = {
   },
   "Panpour": {
     "Youngster JOHNSON": {
-      "index": 118,
+      "index": 123,
       "slot": 2,
       "level": "15",
       "ivs": {
@@ -22630,7 +24099,7 @@ var SETDEX_SV = {
       },
       "ivsSpecified": true,
       "item": "Petaya Berry",
-      "ability": "Gluttony",
+      "ability": "Water Absorb",
       "nature": "Timid",
       "moves": [
         "Water Pulse",
@@ -22642,7 +24111,7 @@ var SETDEX_SV = {
   },
   "Koffing": {
     "Ninja Boy LAO": {
-      "index": 119,
+      "index": 124,
       "slot": 2,
       "level": "17",
       "ivs": {
@@ -22665,7 +24134,7 @@ var SETDEX_SV = {
       ]
     },
     "Ninja Boy KEIGO": {
-      "index": 200,
+      "index": 201,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -22688,7 +24157,7 @@ var SETDEX_SV = {
       ]
     },
     "Ninja Boy RILEY": {
-      "index": 201,
+      "index": 202,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -22711,7 +24180,7 @@ var SETDEX_SV = {
       ]
     },
     "Ninja Boy JONAS": {
-      "index": 258,
+      "index": 259,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -22736,7 +24205,7 @@ var SETDEX_SV = {
   },
   "Numel": {
     "Hiker BRICE": {
-      "index": 121,
+      "index": 126,
       "slot": 0,
       "level": "17",
       "ivs": {
@@ -22759,7 +24228,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Mt Chimney 1)": {
-      "index": 132,
+      "index": 137,
       "slot": 0,
       "level": "20",
       "ivs": {
@@ -22782,7 +24251,7 @@ var SETDEX_SV = {
       ]
     },
     "Beauty SHIRLEY": {
-      "index": 139,
+      "index": 144,
       "slot": 0,
       "level": "21",
       "ivs": {
@@ -22805,7 +24274,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder M MYLES": {
-      "index": 171,
+      "index": 176,
       "slot": 5,
       "level": "25",
       "ivs": {
@@ -22828,7 +24297,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 5)": {
-      "index": 204,
+      "index": 205,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -22851,7 +24320,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 3)": {
-      "index": 215,
+      "index": 216,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -22874,7 +24343,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 12)": {
-      "index": 222,
+      "index": 223,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -22897,7 +24366,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 15)": {
-      "index": 225,
+      "index": 226,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -22920,7 +24389,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 2)": {
-      "index": 236,
+      "index": 237,
       "slot": 2,
       "level": "30",
       "ivs": {
@@ -22943,7 +24412,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 1)": {
-      "index": 266,
+      "index": 267,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -22966,7 +24435,7 @@ var SETDEX_SV = {
       ]
     },
     "Magma Admin TABITHA (Magma Hideout)": {
-      "index": 322,
+      "index": 323,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -23014,7 +24483,7 @@ var SETDEX_SV = {
   },
   "Geodude": {
     "Hiker TRENT": {
-      "index": 122,
+      "index": 127,
       "slot": 2,
       "level": "16",
       "ivs": {
@@ -23037,7 +24506,7 @@ var SETDEX_SV = {
       ]
     },
     "Hiker SAWYER": {
-      "index": 136,
+      "index": 141,
       "slot": 0,
       "level": "21",
       "ivs": {
@@ -23062,7 +24531,7 @@ var SETDEX_SV = {
   },
   "Glimmet": {
     "Leader ROXANNE": {
-      "index": 124,
+      "index": 129,
       "slot": 0,
       "level": "15",
       "ivs": {
@@ -23088,7 +24557,7 @@ var SETDEX_SV = {
   },
   "Archen": {
     "Leader ROXANNE": {
-      "index": 124,
+      "index": 129,
       "slot": 1,
       "level": "16",
       "ivs": {
@@ -23114,7 +24583,7 @@ var SETDEX_SV = {
   },
   "Lileep": {
     "Leader ROXANNE": {
-      "index": 124,
+      "index": 129,
       "slot": 2,
       "level": "16",
       "ivs": {
@@ -23140,7 +24609,7 @@ var SETDEX_SV = {
   },
   "Nosepass": {
     "Leader ROXANNE": {
-      "index": 124,
+      "index": 129,
       "slot": 3,
       "level": "17",
       "ivs": {
@@ -23164,7 +24633,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Cooltrainer M RUBEN": {
-      "index": 370,
+      "index": 371,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -23180,16 +24649,16 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Rock Slide",
         "Power Gem",
         "Rock Blast",
-        "Discharge",
-        "Sandstorm"
+        "Discharge"
       ]
     }
   },
   "Carkol": {
     "Leader ROXANNE": {
-      "index": 124,
+      "index": 129,
       "slot": 4,
       "level": "18",
       "ivs": {
@@ -23215,7 +24684,7 @@ var SETDEX_SV = {
   },
   "Meditite": {
     "Battle Girl CYNDY": {
-      "index": 125,
+      "index": 130,
       "slot": 0,
       "level": "18",
       "ivs": {
@@ -23238,7 +24707,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert F SHELBY": {
-      "index": 140,
+      "index": 145,
       "slot": 0,
       "level": "21",
       "ivs": {
@@ -23261,7 +24730,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl LAURA": {
-      "index": 147,
+      "index": 152,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -23283,31 +24752,8 @@ var SETDEX_SV = {
         "Ice Punch"
       ]
     },
-    "Battle Girl HELENE": {
-      "index": 185,
-      "slot": 0,
-      "level": "26",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Force Palm",
-        "Psybeam",
-        "Calm Mind",
-        "Zen Headbutt"
-      ]
-    },
     "Battle Girl CALLIE": {
-      "index": 205,
+      "index": 206,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -23330,7 +24776,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert F MOLLIE": {
-      "index": 295,
+      "index": 296,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -23353,7 +24799,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl REYNA": {
-      "index": 317,
+      "index": 318,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -23401,7 +24847,7 @@ var SETDEX_SV = {
   },
   "Makuhita": {
     "Battle Girl CYNDY": {
-      "index": 125,
+      "index": 130,
       "slot": 1,
       "level": "18",
       "ivs": {
@@ -23424,7 +24870,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert F SHELBY": {
-      "index": 140,
+      "index": 145,
       "slot": 1,
       "level": "21",
       "ivs": {
@@ -23447,7 +24893,7 @@ var SETDEX_SV = {
       ]
     },
     "Battle Girl LILITH": {
-      "index": 156,
+      "index": 161,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -23470,7 +24916,7 @@ var SETDEX_SV = {
       ]
     },
     "Pokemon Breeder M MYLES": {
-      "index": 171,
+      "index": 176,
       "slot": 0,
       "level": "25",
       "ivs": {
@@ -23492,31 +24938,8 @@ var SETDEX_SV = {
         "Belly Drum"
       ]
     },
-    "Battle Girl HELENE": {
-      "index": 185,
-      "slot": 1,
-      "level": "26",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Whirlwind",
-        "Knock Off",
-        "Bulk Up",
-        "Belly Drum"
-      ]
-    },
     "Battle Girl CALLIE": {
-      "index": 205,
+      "index": 206,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -23539,7 +24962,7 @@ var SETDEX_SV = {
       ]
     },
     "Expert M FREDRICK": {
-      "index": 232,
+      "index": 233,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -23562,9 +24985,34 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Aron": {
+    "Youngster DILLON": {
+      "index": 134,
+      "slot": 0,
+      "level": "19",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Mud-Slap",
+        "Rock Tomb",
+        "Roar",
+        "Headbutt"
+      ]
+    }
+  },
   "Barboach": {
     "Fisherman NOLAN": {
-      "index": 130,
+      "index": 135,
       "slot": 0,
       "level": "19",
       "ivs": {
@@ -23589,7 +25037,7 @@ var SETDEX_SV = {
   },
   "Graveler": {
     "Sr And Jr TYRA & IVY": {
-      "index": 135,
+      "index": 140,
       "slot": 1,
       "level": "20",
       "ivs": {
@@ -23612,7 +25060,7 @@ var SETDEX_SV = {
       ]
     },
     "Cooltrainer M WARREN": {
-      "index": 294,
+      "index": 295,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -23660,7 +25108,7 @@ var SETDEX_SV = {
   },
   "Lycanroc-Midnight": {
     "Team Aqua GRUNT (Rusturf Tunnel)": {
-      "index": 141,
+      "index": 146,
       "slot": 0,
       "level": "21",
       "ivs": {
@@ -23689,7 +25137,7 @@ var SETDEX_SV = {
   },
   "Cramorant": {
     "Team Aqua GRUNT (Rusturf Tunnel)": {
-      "index": 141,
+      "index": 146,
       "slot": 2,
       "level": "21",
       "ivs": {
@@ -23786,7 +25234,7 @@ var SETDEX_SV = {
   },
   "Mightyena": {
     "Team Aqua GRUNT (Rusturf Tunnel)": {
-      "index": 141,
+      "index": 146,
       "slot": 3,
       "level": "22",
       "ivs": {
@@ -23813,7 +25261,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 6)": {
-      "index": 216,
+      "index": 217,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -23836,7 +25284,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 10)": {
-      "index": 220,
+      "index": 221,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -23859,7 +25307,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 14)": {
-      "index": 224,
+      "index": 225,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -23882,7 +25330,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 2)": {
-      "index": 236,
+      "index": 237,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -23905,7 +25353,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 6)": {
-      "index": 286,
+      "index": 287,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -23928,7 +25376,7 @@ var SETDEX_SV = {
       ]
     },
     "Magma Admin TABITHA (Magma Hideout)": {
-      "index": 322,
+      "index": 323,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -23951,7 +25399,7 @@ var SETDEX_SV = {
       ]
     },
     "Aqua Admin MATT": {
-      "index": 327,
+      "index": 328,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -24212,7 +25660,7 @@ var SETDEX_SV = {
   },
   "Corsola-Galar": {
     "Tuber F LOLA": {
-      "index": 142,
+      "index": 147,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -24235,7 +25683,7 @@ var SETDEX_SV = {
       ]
     },
     "Tuber M CHANDLER": {
-      "index": 151,
+      "index": 156,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -24283,7 +25731,7 @@ var SETDEX_SV = {
   },
   "Corsola": {
     "Tuber F LOLA": {
-      "index": 142,
+      "index": 147,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -24306,7 +25754,7 @@ var SETDEX_SV = {
       ]
     },
     "Tuber M CHANDLER": {
-      "index": 151,
+      "index": 156,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -24331,7 +25779,7 @@ var SETDEX_SV = {
   },
   "Alomomola": {
     "Tuber M RICKY": {
-      "index": 143,
+      "index": 148,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -24447,7 +25895,7 @@ var SETDEX_SV = {
   },
   "Shiinotic": {
     "Tuber M RICKY": {
-      "index": 143,
+      "index": 148,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -24540,7 +25988,7 @@ var SETDEX_SV = {
   },
   "Slugma": {
     "Kindler JEFF": {
-      "index": 144,
+      "index": 149,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -24563,7 +26011,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival BRENDAN (Lilycove Mudkip)": {
-      "index": 362,
+      "index": 363,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -24586,7 +26034,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival BRENDAN (Lilycove Torchic)": {
-      "index": 364,
+      "index": 365,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -24609,7 +26057,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Lilycove Mudkip)": {
-      "index": 365,
+      "index": 366,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -24632,7 +26080,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Lilycove Torchic)": {
-      "index": 367,
+      "index": 368,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -24657,7 +26105,7 @@ var SETDEX_SV = {
   },
   "Seaking": {
     "Fisherman ELLIOT": {
-      "index": 145,
+      "index": 150,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -24680,7 +26128,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F SHARON": {
-      "index": 349,
+      "index": 350,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -24703,7 +26151,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F KARA": {
-      "index": 352,
+      "index": 353,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -24726,7 +26174,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F DEBRA": {
-      "index": 354,
+      "index": 355,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -24866,7 +26314,7 @@ var SETDEX_SV = {
   },
   "Palpitoad": {
     "Fisherman NED": {
-      "index": 146,
+      "index": 151,
       "slot": 1,
       "level": "21",
       "ivs": {
@@ -24888,7 +26336,7 @@ var SETDEX_SV = {
       ]
     },
     "Sailor HUEY": {
-      "index": 149,
+      "index": 154,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -24911,7 +26359,7 @@ var SETDEX_SV = {
   },
   "Arrokuda": {
     "Fisherman NED": {
-      "index": 146,
+      "index": 151,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -24936,7 +26384,7 @@ var SETDEX_SV = {
   },
   "Scraggy": {
     "Battle Girl LAURA": {
-      "index": 147,
+      "index": 152,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -24961,7 +26409,7 @@ var SETDEX_SV = {
   },
   "Tadbulb": {
     "Swimmer F ALICE": {
-      "index": 148,
+      "index": 153,
       "slot": 0,
       "level": "21",
       "ivs": {
@@ -24986,7 +26434,7 @@ var SETDEX_SV = {
   },
   "Kubfu": {
     "Sailor BRENDEN": {
-      "index": 150,
+      "index": 155,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -25011,7 +26459,7 @@ var SETDEX_SV = {
   },
   "Croagunk": {
     "Sailor BRENDEN": {
-      "index": 150,
+      "index": 155,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -25036,7 +26484,7 @@ var SETDEX_SV = {
   },
   "Mankey": {
     "Sailor BRENDEN": {
-      "index": 150,
+      "index": 155,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -25061,7 +26509,7 @@ var SETDEX_SV = {
   },
   "Arbok": {
     "Team Aqua GRUNT (Museum 1)": {
-      "index": 152,
+      "index": 157,
       "slot": 0,
       "level": "23",
       "ivs": {
@@ -25109,7 +26557,7 @@ var SETDEX_SV = {
   },
   "Mareanie": {
     "Team Aqua GRUNT (Museum 1)": {
-      "index": 152,
+      "index": 157,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -25133,7 +26581,7 @@ var SETDEX_SV = {
   },
   "Gurdurr": {
     "Black Belt TAKAO": {
-      "index": 154,
+      "index": 159,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -25158,7 +26606,7 @@ var SETDEX_SV = {
   },
   "Pawmot": {
     "Black Belt TAKAO": {
-      "index": 154,
+      "index": 159,
       "slot": 2,
       "level": "23",
       "ivs": {
@@ -25206,7 +26654,7 @@ var SETDEX_SV = {
   },
   "Drednaw": {
     "Sailor EDMOND": {
-      "index": 155,
+      "index": 160,
       "slot": 0,
       "level": "22",
       "ivs": {
@@ -25276,7 +26724,7 @@ var SETDEX_SV = {
   },
   "Carracosta": {
     "Sailor EDMOND": {
-      "index": 155,
+      "index": 160,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -25323,7 +26771,7 @@ var SETDEX_SV = {
   },
   "Mienfoo": {
     "Battle Girl LILITH": {
-      "index": 156,
+      "index": 161,
       "slot": 1,
       "level": "22",
       "ivs": {
@@ -25348,7 +26796,7 @@ var SETDEX_SV = {
   },
   "Monferno": {
     "Battle Girl LILITH": {
-      "index": 156,
+      "index": 161,
       "slot": 2,
       "level": "23",
       "ivs": {
@@ -25371,153 +26819,8 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Hitmontop": {
-    "Black Belt CRISTIAN": {
-      "index": 157,
-      "slot": 1,
-      "level": "23",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Intimidate",
-      "nature": null,
-      "moves": [
-        "Sucker Punch",
-        "Blaze Kick",
-        "Double Kick",
-        "Fake Out"
-      ]
-    }
-  },
   "Farfetchd-Galar": {
     "Rival BRENDAN (Rustboro Treecko)": {
-      "index": 158,
-      "slot": 0,
-      "level": "21",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Scrappy",
-      "nature": null,
-      "moves": [
-        "Rock Smash",
-        "Brutal Swing",
-        "Peck",
-        "Fury Cutter"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Rustboro Mudkip)": {
-      "index": 159,
-      "slot": 0,
-      "level": "21",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Scrappy",
-      "nature": null,
-      "moves": [
-        "Rock Smash",
-        "Brutal Swing",
-        "Peck",
-        "Fury Cutter"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Rustboro Torchic)": {
-      "index": 160,
-      "slot": 0,
-      "level": "21",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Scrappy",
-      "nature": null,
-      "moves": [
-        "Rock Smash",
-        "Brutal Swing",
-        "Peck",
-        "Fury Cutter"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Rustboro Mudkip)": {
-      "index": 161,
-      "slot": 0,
-      "level": "21",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Scrappy",
-      "nature": null,
-      "moves": [
-        "Rock Smash",
-        "Brutal Swing",
-        "Peck",
-        "Fury Cutter"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Rustboro Treecko)": {
-      "index": 162,
-      "slot": 0,
-      "level": "21",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Scrappy",
-      "nature": null,
-      "moves": [
-        "Rock Smash",
-        "Brutal Swing",
-        "Peck",
-        "Fury Cutter"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Rustboro Torchic)": {
       "index": 163,
       "slot": 0,
       "level": "21",
@@ -25541,8 +26844,128 @@ var SETDEX_SV = {
       ],
       "aiOmniscient": true
     },
+    "Rival BRENDAN (Rustboro Mudkip)": {
+      "index": 164,
+      "slot": 0,
+      "level": "21",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Scrappy",
+      "nature": null,
+      "moves": [
+        "Rock Smash",
+        "Brutal Swing",
+        "Peck",
+        "Fury Cutter"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Rustboro Torchic)": {
+      "index": 165,
+      "slot": 0,
+      "level": "21",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Scrappy",
+      "nature": null,
+      "moves": [
+        "Rock Smash",
+        "Brutal Swing",
+        "Peck",
+        "Fury Cutter"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Rustboro Mudkip)": {
+      "index": 166,
+      "slot": 0,
+      "level": "21",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Scrappy",
+      "nature": null,
+      "moves": [
+        "Rock Smash",
+        "Brutal Swing",
+        "Peck",
+        "Fury Cutter"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Rustboro Treecko)": {
+      "index": 167,
+      "slot": 0,
+      "level": "21",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Scrappy",
+      "nature": null,
+      "moves": [
+        "Rock Smash",
+        "Brutal Swing",
+        "Peck",
+        "Fury Cutter"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Rustboro Torchic)": {
+      "index": 168,
+      "slot": 0,
+      "level": "21",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Scrappy",
+      "nature": null,
+      "moves": [
+        "Rock Smash",
+        "Brutal Swing",
+        "Peck",
+        "Fury Cutter"
+      ],
+      "aiOmniscient": true
+    },
     "Rival BRENDAN (Route 110 Mudkip)": {
-      "index": 241,
+      "index": 242,
       "slot": 0,
       "level": "27",
       "ivs": {
@@ -25566,30 +26989,6 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Torchic)": {
-      "index": 243,
-      "slot": 0,
-      "level": "27",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Dual Wingbeat",
-        "Night Slash",
-        "Facade",
-        "Brick Break"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Route 110 Mudkip)": {
       "index": 244,
       "slot": 0,
       "level": "27",
@@ -25613,8 +27012,32 @@ var SETDEX_SV = {
       ],
       "aiOmniscient": true
     },
+    "Rival MAY (Route 110 Mudkip)": {
+      "index": 245,
+      "slot": 0,
+      "level": "27",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
     "Rival MAY (Route 110 Torchic)": {
-      "index": 246,
+      "index": 247,
       "slot": 0,
       "level": "27",
       "ivs": {
@@ -25640,7 +27063,7 @@ var SETDEX_SV = {
   },
   "Seadra": {
     "Rival BRENDAN (Rustboro Treecko)": {
-      "index": 158,
+      "index": 163,
       "slot": 1,
       "level": "21",
       "ivs": {
@@ -25664,7 +27087,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Rustboro Mudkip)": {
-      "index": 159,
+      "index": 164,
       "slot": 3,
       "level": "21",
       "ivs": {
@@ -25688,7 +27111,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Mudkip)": {
-      "index": 161,
+      "index": 166,
       "slot": 3,
       "level": "21",
       "ivs": {
@@ -25712,7 +27135,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Treecko)": {
-      "index": 162,
+      "index": 167,
       "slot": 2,
       "level": "21",
       "ivs": {
@@ -25736,7 +27159,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Mudkip)": {
-      "index": 241,
+      "index": 242,
       "slot": 3,
       "level": "28",
       "ivs": {
@@ -25760,7 +27183,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Treecko)": {
-      "index": 242,
+      "index": 243,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -25784,7 +27207,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Mudkip)": {
-      "index": 244,
+      "index": 245,
       "slot": 3,
       "level": "28",
       "ivs": {
@@ -25808,7 +27231,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Treecko)": {
-      "index": 245,
+      "index": 246,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -25832,7 +27255,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Swimmer F LINDA": {
-      "index": 312,
+      "index": 313,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -25857,7 +27280,7 @@ var SETDEX_SV = {
   },
   "Snubbull": {
     "Rival BRENDAN (Rustboro Treecko)": {
-      "index": 158,
+      "index": 163,
       "slot": 2,
       "level": "21",
       "ivs": {
@@ -25881,7 +27304,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Rustboro Mudkip)": {
-      "index": 159,
+      "index": 164,
       "slot": 4,
       "level": "21",
       "ivs": {
@@ -25905,7 +27328,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Rustboro Torchic)": {
-      "index": 160,
+      "index": 165,
       "slot": 4,
       "level": "21",
       "ivs": {
@@ -25931,7 +27354,7 @@ var SETDEX_SV = {
   },
   "Combusken": {
     "Rival BRENDAN (Rustboro Treecko)": {
-      "index": 158,
+      "index": 163,
       "slot": 3,
       "level": "23",
       "ivs": {
@@ -25955,7 +27378,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Treecko)": {
-      "index": 162,
+      "index": 167,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -25979,7 +27402,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Treecko)": {
-      "index": 242,
+      "index": 243,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -26003,7 +27426,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Treecko)": {
-      "index": 245,
+      "index": 246,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -26027,7 +27450,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Lilycove Treecko)": {
-      "index": 363,
+      "index": 364,
       "slot": 3,
       "level": "34",
       "ivs": {
@@ -26050,7 +27473,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Lilycove Treecko)": {
-      "index": 366,
+      "index": 367,
       "slot": 3,
       "level": "34",
       "ivs": {
@@ -26075,7 +27498,7 @@ var SETDEX_SV = {
   },
   "Voltorb-Hisui": {
     "Rival BRENDAN (Rustboro Treecko)": {
-      "index": 158,
+      "index": 163,
       "slot": 4,
       "level": "22",
       "ivs": {
@@ -26099,7 +27522,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Rustboro Torchic)": {
-      "index": 160,
+      "index": 165,
       "slot": 3,
       "level": "22",
       "ivs": {
@@ -26123,7 +27546,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Treecko)": {
-      "index": 162,
+      "index": 167,
       "slot": 3,
       "level": "22",
       "ivs": {
@@ -26147,7 +27570,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Torchic)": {
-      "index": 163,
+      "index": 168,
       "slot": 4,
       "level": "22",
       "ivs": {
@@ -26173,7 +27596,7 @@ var SETDEX_SV = {
   },
   "Grovyle": {
     "Rival BRENDAN (Rustboro Mudkip)": {
-      "index": 159,
+      "index": 164,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -26197,7 +27620,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Mudkip)": {
-      "index": 161,
+      "index": 166,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -26221,7 +27644,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Mudkip)": {
-      "index": 241,
+      "index": 242,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -26245,7 +27668,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Mudkip)": {
-      "index": 244,
+      "index": 245,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -26269,7 +27692,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Lilycove Mudkip)": {
-      "index": 362,
+      "index": 363,
       "slot": 3,
       "level": "34",
       "ivs": {
@@ -26292,7 +27715,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Lilycove Mudkip)": {
-      "index": 365,
+      "index": 366,
       "slot": 3,
       "level": "34",
       "ivs": {
@@ -26317,7 +27740,7 @@ var SETDEX_SV = {
   },
   "Growlithe-Hisui": {
     "Rival BRENDAN (Rustboro Mudkip)": {
-      "index": 159,
+      "index": 164,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -26341,7 +27764,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Rustboro Torchic)": {
-      "index": 160,
+      "index": 165,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -26365,7 +27788,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Mudkip)": {
-      "index": 161,
+      "index": 166,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -26389,7 +27812,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Torchic)": {
-      "index": 163,
+      "index": 168,
       "slot": 2,
       "level": "22",
       "ivs": {
@@ -26415,7 +27838,7 @@ var SETDEX_SV = {
   },
   "Marshtomp": {
     "Rival BRENDAN (Rustboro Torchic)": {
-      "index": 160,
+      "index": 165,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -26439,7 +27862,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Torchic)": {
-      "index": 163,
+      "index": 168,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -26463,7 +27886,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Torchic)": {
-      "index": 243,
+      "index": 244,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -26487,7 +27910,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Torchic)": {
-      "index": 246,
+      "index": 247,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -26511,7 +27934,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Lilycove Torchic)": {
-      "index": 364,
+      "index": 365,
       "slot": 3,
       "level": "34",
       "ivs": {
@@ -26534,7 +27957,7 @@ var SETDEX_SV = {
       ]
     },
     "Rival MAY (Lilycove Torchic)": {
-      "index": 367,
+      "index": 368,
       "slot": 3,
       "level": "34",
       "ivs": {
@@ -26559,7 +27982,7 @@ var SETDEX_SV = {
   },
   "Ponyta-Galar": {
     "Rival MAY (Rustboro Mudkip)": {
-      "index": 161,
+      "index": 166,
       "slot": 4,
       "level": "21",
       "ivs": {
@@ -26583,7 +28006,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Treecko)": {
-      "index": 162,
+      "index": 167,
       "slot": 4,
       "level": "21",
       "ivs": {
@@ -26607,7 +28030,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Rustboro Torchic)": {
-      "index": 163,
+      "index": 168,
       "slot": 3,
       "level": "21",
       "ivs": {
@@ -26633,7 +28056,7 @@ var SETDEX_SV = {
   },
   "Wurmple": {
     "Bug Maniac DONALD": {
-      "index": 164,
+      "index": 169,
       "slot": 0,
       "level": "24",
       "ivs": {
@@ -26656,7 +28079,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac TAYLOR": {
-      "index": 189,
+      "index": 191,
       "slot": 0,
       "level": "27",
       "ivs": {
@@ -26681,7 +28104,7 @@ var SETDEX_SV = {
   },
   "Silcoon": {
     "Bug Maniac DONALD": {
-      "index": 164,
+      "index": 169,
       "slot": 1,
       "level": "24",
       "ivs": {
@@ -26701,7 +28124,7 @@ var SETDEX_SV = {
   },
   "Zebstrika": {
     "Battle Girl JOCELYN": {
-      "index": 165,
+      "index": 170,
       "slot": 2,
       "level": "24",
       "ivs": {
@@ -26748,7 +28171,7 @@ var SETDEX_SV = {
   },
   "Snover": {
     "Developer Splitface": {
-      "index": 166,
+      "index": 171,
       "slot": 0,
       "level": "23",
       "ivs": {
@@ -26774,7 +28197,7 @@ var SETDEX_SV = {
   },
   "Snorunt": {
     "Developer Splitface": {
-      "index": 166,
+      "index": 171,
       "slot": 1,
       "level": "23",
       "ivs": {
@@ -26799,7 +28222,7 @@ var SETDEX_SV = {
   },
   "Delibird": {
     "Developer Splitface": {
-      "index": 166,
+      "index": 171,
       "slot": 2,
       "level": "23",
       "ivs": {
@@ -26848,7 +28271,7 @@ var SETDEX_SV = {
   },
   "Naclstack": {
     "Developer Splitface": {
-      "index": 166,
+      "index": 171,
       "slot": 3,
       "level": "23",
       "ivs": {
@@ -26873,7 +28296,7 @@ var SETDEX_SV = {
   },
   "Spheal": {
     "Developer Splitface": {
-      "index": 166,
+      "index": 171,
       "slot": 4,
       "level": "24",
       "ivs": {
@@ -26897,29 +28320,6 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Swimmer F NIKKI": {
-      "index": 309,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Snore",
-        "Brine",
-        "Aurora Beam",
-        "Encore"
-      ]
-    },
-    "Swimmer F KATIE": {
       "index": 310,
       "slot": 1,
       "level": "33",
@@ -26942,8 +28342,31 @@ var SETDEX_SV = {
         "Encore"
       ]
     },
+    "Swimmer F KATIE": {
+      "index": 311,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Snore",
+        "Brine",
+        "Aurora Beam",
+        "Encore"
+      ]
+    },
     "Sailor KELVIN": {
-      "index": 316,
+      "index": 317,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -26966,7 +28389,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M REED": {
-      "index": 321,
+      "index": 322,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -26989,7 +28412,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M KEVIN": {
-      "index": 336,
+      "index": 337,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -27014,7 +28437,7 @@ var SETDEX_SV = {
   },
   "Swinub": {
     "Developer Splitface": {
-      "index": 166,
+      "index": 171,
       "slot": 5,
       "level": "24",
       "ivs": {
@@ -27040,7 +28463,7 @@ var SETDEX_SV = {
   },
   "Sneasel-Hisui": {
     "Leader BRAWLY": {
-      "index": 167,
+      "index": 172,
       "slot": 0,
       "level": "23",
       "ivs": {
@@ -27066,7 +28489,7 @@ var SETDEX_SV = {
   },
   "Clobbopus": {
     "Leader BRAWLY": {
-      "index": 167,
+      "index": 172,
       "slot": 1,
       "level": "24",
       "ivs": {
@@ -27092,7 +28515,7 @@ var SETDEX_SV = {
   },
   "Farfetchd": {
     "Leader BRAWLY": {
-      "index": 167,
+      "index": 172,
       "slot": 2,
       "level": "23",
       "ivs": {
@@ -27118,7 +28541,7 @@ var SETDEX_SV = {
   },
   "Falinks": {
     "Leader BRAWLY": {
-      "index": 167,
+      "index": 172,
       "slot": 3,
       "level": "25",
       "ivs": {
@@ -27144,7 +28567,7 @@ var SETDEX_SV = {
   },
   "Horsea": {
     "Swimmer F TARA": {
-      "index": 170,
+      "index": 175,
       "slot": 0,
       "level": "25",
       "ivs": {
@@ -27167,7 +28590,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F LINDA": {
-      "index": 312,
+      "index": 313,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -27190,7 +28613,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M STAN": {
-      "index": 330,
+      "index": 331,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -27213,9 +28636,80 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Electrike": {
+    "Pokemon Breeder M MYLES": {
+      "index": 176,
+      "slot": 4,
+      "level": "25",
+      "ivs": {
+        "hp": 1,
+        "at": 1,
+        "df": 1,
+        "sa": 1,
+        "sd": 1,
+        "sp": 1
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Shock Wave",
+        "Odor Sleuth",
+        "Bite",
+        "Thunder Fang"
+      ]
+    },
+    "Pokemon Breeder F PAT": {
+      "index": 177,
+      "slot": 2,
+      "level": "25",
+      "ivs": {
+        "hp": 1,
+        "at": 1,
+        "df": 1,
+        "sa": 1,
+        "sd": 1,
+        "sp": 1
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Shock Wave",
+        "Odor Sleuth",
+        "Bite",
+        "Thunder Fang"
+      ]
+    },
+    "Guitarist FERNANDO": {
+      "index": 238,
+      "slot": 0,
+      "level": "30",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Odor Sleuth",
+        "Bite",
+        "Thunder Fang",
+        "Roar"
+      ]
+    }
+  },
   "Gulpin": {
     "Pokemon Breeder F PAT": {
-      "index": 172,
+      "index": 177,
       "slot": 5,
       "level": "25",
       "ivs": {
@@ -27236,34 +28730,11 @@ var SETDEX_SV = {
         "Poison Drain",
         "Toxic"
       ]
-    },
-    "Ninja Boy JAIDEN": {
-      "index": 183,
-      "slot": 1,
-      "level": "26",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Acid Spray",
-        "Encore",
-        "Poison Drain",
-        "Toxic"
-      ]
     }
   },
   "Seedot": {
     "Pokemon Breeder F GABRIELLE": {
-      "index": 173,
+      "index": 178,
       "slot": 4,
       "level": "26",
       "ivs": {
@@ -27279,14 +28750,14 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Rollout",
         "Mega Drain",
         "Payback",
-        "Headbutt",
-        "Sunny Day"
+        "Headbutt"
       ]
     },
     "Pkmn Ranger LORENZO": {
-      "index": 198,
+      "index": 199,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -27302,16 +28773,16 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Mega Drain",
         "Payback",
         "Headbutt",
-        "Sunny Day",
         "Synthesis"
       ]
     }
   },
   "Ralts": {
     "Psychic M WILLIAM": {
-      "index": 177,
+      "index": 182,
       "slot": 1,
       "level": "26",
       "ivs": {
@@ -27359,7 +28830,7 @@ var SETDEX_SV = {
   },
   "Natu": {
     "Psychic F KAYLA": {
-      "index": 178,
+      "index": 183,
       "slot": 1,
       "level": "26",
       "ivs": {
@@ -27382,7 +28853,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper COLIN": {
-      "index": 196,
+      "index": 197,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -27405,7 +28876,7 @@ var SETDEX_SV = {
       ]
     },
     "Bird Keeper ALEX": {
-      "index": 308,
+      "index": 309,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -27453,7 +28924,7 @@ var SETDEX_SV = {
   },
   "Doduo": {
     "Triathlete F KYRA": {
-      "index": 182,
+      "index": 187,
       "slot": 0,
       "level": "26",
       "ivs": {
@@ -27478,7 +28949,7 @@ var SETDEX_SV = {
   },
   "Baltoy": {
     "Ruin Maniac CHIP": {
-      "index": 187,
+      "index": 189,
       "slot": 0,
       "level": "27",
       "ivs": {
@@ -27501,29 +28972,6 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 4)": {
-      "index": 203,
-      "slot": 0,
-      "level": "28",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Ancient Power",
-        "Imprison",
-        "Cosmic Power",
-        "Extrasensory"
-      ]
-    },
-    "Team Magma GRUNT (Magma Hideout 5)": {
       "index": 204,
       "slot": 0,
       "level": "28",
@@ -27546,8 +28994,31 @@ var SETDEX_SV = {
         "Extrasensory"
       ]
     },
+    "Team Magma GRUNT (Magma Hideout 5)": {
+      "index": 205,
+      "slot": 0,
+      "level": "28",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Ancient Power",
+        "Imprison",
+        "Cosmic Power",
+        "Extrasensory"
+      ]
+    },
     "Team Magma GRUNT (Magma Hideout 11)": {
-      "index": 221,
+      "index": 222,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -27570,7 +29041,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Magma Hideout 16)": {
-      "index": 226,
+      "index": 227,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -27593,7 +29064,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 4)": {
-      "index": 284,
+      "index": 285,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -27616,7 +29087,7 @@ var SETDEX_SV = {
       ]
     },
     "Team Magma GRUNT (Space Center 7)": {
-      "index": 287,
+      "index": 288,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -27639,10 +29110,10 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Loudred": {
+  "Magnemite": {
     "Interviewer GABBY & TY (2)": {
-      "index": 188,
-      "slot": 1,
+      "index": 190,
+      "slot": 0,
       "level": "27",
       "ivs": {
         "hp": 12,
@@ -27657,154 +29128,16 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Howl",
-        "Rest",
-        "Sleep Talk",
-        "Stomp"
-      ]
-    },
-    "Cooltrainer F CRISTIN": {
-      "index": 228,
-      "slot": 0,
-      "level": "29",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Rest",
-        "Sleep Talk",
-        "Stomp",
-        "Roar"
-      ]
-    },
-    "Interviewer GABBY & TY (3)": {
-      "index": 233,
-      "slot": 1,
-      "level": "30",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Rest",
-        "Sleep Talk",
-        "Stomp",
-        "Roar"
-      ]
-    },
-    "Guitarist FERNANDO": {
-      "index": 237,
-      "slot": 1,
-      "level": "30",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Rest",
-        "Sleep Talk",
-        "Stomp",
-        "Roar"
-      ]
-    },
-    "Interviewer GABBY & TY (4)": {
-      "index": 293,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 24,
-        "at": 24,
-        "df": 24,
-        "sa": 24,
-        "sd": 24,
-        "sp": 24
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Rest",
-        "Sleep Talk",
-        "Stomp",
-        "Roar"
-      ]
-    },
-    "Cooltrainer M JONATHAN": {
-      "index": 320,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Rest",
-        "Sleep Talk",
-        "Stomp",
-        "Roar"
-      ]
-    },
-    "Interviewer GABBY & TY (5)": {
-      "index": 397,
-      "slot": 1,
-      "level": "36",
-      "ivs": {
-        "hp": 30,
-        "at": 30,
-        "df": 30,
-        "sa": 30,
-        "sd": 30,
-        "sp": 30
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Sleep Talk",
-        "Stomp",
-        "Roar",
-        "Supersonic"
+        "Electro Ball",
+        "Gyro Ball",
+        "Spark",
+        "Screech"
       ]
     }
   },
   "Cascoon": {
     "Bug Maniac TAYLOR": {
-      "index": 189,
+      "index": 191,
       "slot": 1,
       "level": "27",
       "ivs": {
@@ -27822,682 +29155,9 @@ var SETDEX_SV = {
       "moves": []
     }
   },
-  "Hariyama": {
-    "Expert M TIMOTHY": {
-      "index": 191,
-      "slot": 0,
-      "level": "27",
-      "ivs": {
-        "hp": 24,
-        "at": 24,
-        "df": 24,
-        "sa": 24,
-        "sd": 24,
-        "sp": 24
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Whirlwind",
-        "Knock Off",
-        "Bulk Up",
-        "Belly Drum"
-      ]
-    },
-    "Black Belt ZANDER": {
-      "index": 251,
-      "slot": 0,
-      "level": "31",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Knock Off",
-        "Bulk Up",
-        "Belly Drum",
-        "Detect"
-      ]
-    },
-    "Sr And Jr ANNA & MEG": {
-      "index": 257,
-      "slot": 2,
-      "level": "31",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Flame Orb",
-      "ability": "Guts",
-      "nature": null,
-      "moves": [
-        "Fake Out",
-        "Bulk Up",
-        "Bullet Punch",
-        "Drain Punch"
-      ]
-    },
-    "Black Belt ATSUSHI": {
-      "index": 274,
-      "slot": 0,
-      "level": "32",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Knock Off",
-        "Bulk Up",
-        "Belly Drum",
-        "Detect"
-      ]
-    },
-    "Battle Girl REYNA": {
-      "index": 317,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 24,
-        "at": 24,
-        "df": 24,
-        "sa": 24,
-        "sd": 24,
-        "sp": 24
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Knock Off",
-        "Bulk Up",
-        "Belly Drum",
-        "Detect"
-      ]
-    },
-    "Expert M CONOR": {
-      "index": 318,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 24,
-        "at": 24,
-        "df": 24,
-        "sa": 24,
-        "sd": 24,
-        "sp": 24
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Knock Off",
-        "Bulk Up",
-        "Belly Drum",
-        "Detect"
-      ]
-    },
-    "Black Belt KIYO": {
-      "index": 338,
-      "slot": 0,
-      "level": "34",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Bulk Up",
-        "Belly Drum",
-        "Detect",
-        "Seismic Toss"
-      ]
-    },
-    "Old Couple JOHN & JAY": {
-      "index": 438,
-      "slot": 1,
-      "level": "39",
-      "ivs": {
-        "hp": 24,
-        "at": 24,
-        "df": 24,
-        "sa": 24,
-        "sd": 24,
-        "sp": 24
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Focus Punch",
-        "Rock Tomb",
-        "Rest",
-        "Belly Drum"
-      ]
-    },
-    "Sailor DUNCAN": {
-      "index": 551,
-      "slot": 2,
-      "level": "57",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Assault Vest",
-      "ability": "Thick Fat",
-      "nature": "Adamant",
-      "moves": [
-        "Fake Out",
-        "Close Combat",
-        "Knock Off",
-        "Heavy Slam"
-      ]
-    }
-  },
-  "Magneton": {
-    "Cooltrainer M BRAXTON": {
-      "index": 192,
-      "slot": 3,
-      "level": "28",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Thunderbolt",
-        "Supersonic",
-        "Thunder Wave",
-        "Sonic Boom"
-      ]
-    },
-    "Interviewer GABBY & TY (3)": {
-      "index": 233,
-      "slot": 0,
-      "level": "30",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Gyro Ball",
-        "Spark",
-        "Screech",
-        "Magnet Rise"
-      ]
-    },
-    "Triathlete F ALYSSA": {
-      "index": 291,
-      "slot": 0,
-      "level": "32",
-      "ivs": {
-        "hp": 31,
-        "at": 1,
-        "df": 30,
-        "sa": 30,
-        "sd": 30,
-        "sp": 30
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": "Analytic",
-      "nature": null,
-      "moves": [
-        "Thunder Wave",
-        "Thunderbolt",
-        "Flash Cannon",
-        "Hidden Power Fighting"
-      ]
-    },
-    "Interviewer GABBY & TY (4)": {
-      "index": 293,
-      "slot": 0,
-      "level": "33",
-      "ivs": {
-        "hp": 24,
-        "at": 24,
-        "df": 24,
-        "sa": 24,
-        "sd": 24,
-        "sp": 24
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Gyro Ball",
-        "Spark",
-        "Screech",
-        "Magnet Rise"
-      ]
-    },
-    "Interviewer GABBY & TY (5)": {
-      "index": 397,
-      "slot": 0,
-      "level": "36",
-      "ivs": {
-        "hp": 30,
-        "at": 30,
-        "df": 30,
-        "sa": 30,
-        "sd": 30,
-        "sp": 30
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Spark",
-        "Screech",
-        "Magnet Rise",
-        "Flash Cannon"
-      ]
-    },
-    "Interviewer GABBY & TY (6)": {
-      "index": 429,
-      "slot": 0,
-      "level": "39",
-      "ivs": {
-        "hp": 30,
-        "at": 30,
-        "df": 30,
-        "sa": 30,
-        "sd": 30,
-        "sp": 30
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Sonic Boom",
-        "Thunder Wave",
-        "Metal Sound",
-        "Thunderbolt"
-      ]
-    },
-    "Cooltrainer M ALBERT": {
-      "index": 461,
-      "slot": 0,
-      "level": "43",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Screech",
-        "Magnet Rise",
-        "Flash Cannon",
-        "Discharge"
-      ]
-    },
-    "Rival WALLY (Vr 1)": {
-      "index": 483,
-      "slot": 3,
-      "level": "41",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Supersonic",
-        "Thunderbolt",
-        "Tri Attack",
-        "Screech"
-      ]
-    },
-    "Rival WALLY (Vr 2)": {
-      "index": 495,
-      "slot": 3,
-      "level": "44",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Supersonic",
-        "Thunderbolt",
-        "Tri Attack",
-        "Screech"
-      ]
-    },
-    "Rival WALLY (Vr 3)": {
-      "index": 512,
-      "slot": 3,
-      "level": "47",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Supersonic",
-        "Thunderbolt",
-        "Tri Attack",
-        "Screech"
-      ]
-    },
-    "Rival WALLY (Vr 4)": {
-      "index": 534,
-      "slot": 3,
-      "level": "50",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Supersonic",
-        "Thunderbolt",
-        "Tri Attack",
-        "Screech"
-      ]
-    },
-    "Rival WALLY (Vr 5)": {
-      "index": 554,
-      "slot": 3,
-      "level": "53",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Supersonic",
-        "Thunderbolt",
-        "Tri Attack",
-        "Screech"
-      ]
-    }
-  },
-  "Machoke": {
-    "Black Belt KOICHI": {
-      "index": 193,
-      "slot": 1,
-      "level": "28",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Knock Off",
-        "Scary Face",
-        "Vital Throw",
-        "Wake-Up Slap"
-      ]
-    },
-    "Expert M FREDRICK": {
-      "index": 232,
-      "slot": 1,
-      "level": "30",
-      "ivs": {
-        "hp": 12,
-        "at": 12,
-        "df": 12,
-        "sa": 12,
-        "sd": 12,
-        "sp": 12
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Knock Off",
-        "Scary Face",
-        "Vital Throw",
-        "Wake-Up Slap"
-      ]
-    },
-    "Black Belt HITOSHI": {
-      "index": 273,
-      "slot": 1,
-      "level": "32",
-      "ivs": {
-        "hp": 24,
-        "at": 24,
-        "df": 24,
-        "sa": 24,
-        "sd": 24,
-        "sp": 24
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Scary Face",
-        "Vital Throw",
-        "Wake-Up Slap",
-        "Strength"
-      ]
-    },
-    "Sailor ERNEST": {
-      "index": 314,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Scary Face",
-        "Vital Throw",
-        "Wake-Up Slap",
-        "Strength"
-      ]
-    },
-    "Sailor KELVIN": {
-      "index": 316,
-      "slot": 0,
-      "level": "33",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Scary Face",
-        "Vital Throw",
-        "Wake-Up Slap",
-        "Strength"
-      ]
-    },
-    "Black Belt KOJI": {
-      "index": 371,
-      "slot": 0,
-      "level": "34",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Scary Face",
-        "Vital Throw",
-        "Wake-Up Slap",
-        "Strength"
-      ]
-    },
-    "Sailor LEONARD": {
-      "index": 467,
-      "slot": 2,
-      "level": "43",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Strength",
-        "Dual Chop",
-        "Submission",
-        "Bulk Up"
-      ]
-    },
-    "Sailor PHILLIP": {
-      "index": 472,
-      "slot": 1,
-      "level": "44",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Strength",
-        "Dual Chop",
-        "Submission",
-        "Bulk Up"
-      ]
-    }
-  },
   "Ribombee": {
     "Pokefan F ISABEL": {
-      "index": 194,
+      "index": 195,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -28520,7 +29180,7 @@ var SETDEX_SV = {
       ]
     },
     "Bug Maniac DEREK": {
-      "index": 302,
+      "index": 303,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -28568,7 +29228,7 @@ var SETDEX_SV = {
   },
   "Golbat": {
     "Youngster TIMMY": {
-      "index": 195,
+      "index": 196,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -28591,7 +29251,7 @@ var SETDEX_SV = {
       ]
     },
     "Aqua Admin MATT": {
-      "index": 327,
+      "index": 328,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -28665,7 +29325,7 @@ var SETDEX_SV = {
   },
   "Pidgeotto": {
     "Youngster TIMMY": {
-      "index": 195,
+      "index": 196,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -28690,7 +29350,7 @@ var SETDEX_SV = {
   },
   "Nuzleaf": {
     "Pkmn Ranger LORENZO": {
-      "index": 198,
+      "index": 199,
       "slot": 1,
       "level": "28",
       "ivs": {
@@ -28713,7 +29373,7 @@ var SETDEX_SV = {
       ]
     },
     "Pkmn Ranger JENNA": {
-      "index": 199,
+      "index": 200,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -28738,7 +29398,7 @@ var SETDEX_SV = {
   },
   "Nincada": {
     "Ninja Boy RILEY": {
-      "index": 201,
+      "index": 202,
       "slot": 0,
       "level": "28",
       "ivs": {
@@ -28763,7 +29423,7 @@ var SETDEX_SV = {
   },
   "Duskull": {
     "Hex Maniac TAMMY": {
-      "index": 208,
+      "index": 209,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -28786,7 +29446,7 @@ var SETDEX_SV = {
       ]
     },
     "Hex Maniac KINDRA": {
-      "index": 235,
+      "index": 236,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -28811,7 +29471,7 @@ var SETDEX_SV = {
   },
   "Shuppet": {
     "Hex Maniac TAMMY": {
-      "index": 208,
+      "index": 209,
       "slot": 1,
       "level": "29",
       "ivs": {
@@ -28834,7 +29494,7 @@ var SETDEX_SV = {
       ]
     },
     "Hex Maniac KINDRA": {
-      "index": 235,
+      "index": 236,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -28857,7 +29517,7 @@ var SETDEX_SV = {
       ]
     },
     "Hex Maniac TASHA": {
-      "index": 272,
+      "index": 273,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -28882,7 +29542,7 @@ var SETDEX_SV = {
   },
   "Swablu": {
     "Bird Keeper ROBERT": {
-      "index": 211,
+      "index": 212,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -28928,9 +29588,172 @@ var SETDEX_SV = {
       ]
     }
   },
+  "Machoke": {
+    "Expert M FREDRICK": {
+      "index": 233,
+      "slot": 1,
+      "level": "30",
+      "ivs": {
+        "hp": 12,
+        "at": 12,
+        "df": 12,
+        "sa": 12,
+        "sd": 12,
+        "sp": 12
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Knock Off",
+        "Scary Face",
+        "Vital Throw",
+        "Wake-Up Slap"
+      ]
+    },
+    "Black Belt HITOSHI": {
+      "index": 274,
+      "slot": 1,
+      "level": "32",
+      "ivs": {
+        "hp": 24,
+        "at": 24,
+        "df": 24,
+        "sa": 24,
+        "sd": 24,
+        "sp": 24
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Scary Face",
+        "Vital Throw",
+        "Wake-Up Slap",
+        "Strength"
+      ]
+    },
+    "Sailor ERNEST": {
+      "index": 315,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Scary Face",
+        "Vital Throw",
+        "Wake-Up Slap",
+        "Strength"
+      ]
+    },
+    "Sailor KELVIN": {
+      "index": 317,
+      "slot": 0,
+      "level": "33",
+      "ivs": {
+        "hp": 18,
+        "at": 18,
+        "df": 18,
+        "sa": 18,
+        "sd": 18,
+        "sp": 18
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Scary Face",
+        "Vital Throw",
+        "Wake-Up Slap",
+        "Strength"
+      ]
+    },
+    "Black Belt KOJI": {
+      "index": 372,
+      "slot": 0,
+      "level": "34",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Scary Face",
+        "Vital Throw",
+        "Wake-Up Slap",
+        "Strength"
+      ]
+    },
+    "Sailor LEONARD": {
+      "index": 467,
+      "slot": 2,
+      "level": "43",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Strength",
+        "Dual Chop",
+        "Submission",
+        "Bulk Up"
+      ]
+    },
+    "Sailor PHILLIP": {
+      "index": 472,
+      "slot": 1,
+      "level": "44",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Strength",
+        "Dual Chop",
+        "Submission",
+        "Bulk Up"
+      ]
+    }
+  },
   "Lunatone": {
     "Psychic F JACKI": {
-      "index": 238,
+      "index": 239,
       "slot": 1,
       "level": "30",
       "ivs": {
@@ -29025,7 +29848,7 @@ var SETDEX_SV = {
   },
   "Pikachu": {
     "Pokefan F VANESSA": {
-      "index": 239,
+      "index": 240,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -29073,7 +29896,7 @@ var SETDEX_SV = {
   },
   "Castform": {
     "Parasol Lady ANGELICA": {
-      "index": 240,
+      "index": 241,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -29096,7 +29919,7 @@ var SETDEX_SV = {
       ]
     },
     "Parasol Lady KAYLEY": {
-      "index": 259,
+      "index": 260,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -29145,7 +29968,7 @@ var SETDEX_SV = {
   },
   "Arcanine-Hisui": {
     "Rival BRENDAN (Route 110 Mudkip)": {
-      "index": 241,
+      "index": 242,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -29169,7 +29992,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Torchic)": {
-      "index": 243,
+      "index": 244,
       "slot": 4,
       "level": "28",
       "ivs": {
@@ -29193,7 +30016,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Mudkip)": {
-      "index": 244,
+      "index": 245,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -29217,7 +30040,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Torchic)": {
-      "index": 246,
+      "index": 247,
       "slot": 4,
       "level": "28",
       "ivs": {
@@ -29264,7 +30087,7 @@ var SETDEX_SV = {
   },
   "Granbull": {
     "Rival BRENDAN (Route 110 Mudkip)": {
-      "index": 241,
+      "index": 242,
       "slot": 4,
       "level": "29",
       "ivs": {
@@ -29288,7 +30111,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Treecko)": {
-      "index": 242,
+      "index": 243,
       "slot": 2,
       "level": "29",
       "ivs": {
@@ -29312,7 +30135,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival BRENDAN (Route 110 Torchic)": {
-      "index": 243,
+      "index": 244,
       "slot": 2,
       "level": "29",
       "ivs": {
@@ -29479,7 +30302,7 @@ var SETDEX_SV = {
   },
   "Bisharp": {
     "Rival BRENDAN (Route 110 Treecko)": {
-      "index": 242,
+      "index": 243,
       "slot": 3,
       "level": "28",
       "ivs": {
@@ -29503,7 +30326,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Treecko)": {
-      "index": 245,
+      "index": 246,
       "slot": 3,
       "level": "28",
       "ivs": {
@@ -29575,7 +30398,7 @@ var SETDEX_SV = {
   },
   "Rapidash-Galar": {
     "Rival MAY (Route 110 Mudkip)": {
-      "index": 244,
+      "index": 245,
       "slot": 4,
       "level": "28",
       "ivs": {
@@ -29598,7 +30421,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Treecko)": {
-      "index": 245,
+      "index": 246,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -29621,7 +30444,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     },
     "Rival MAY (Route 110 Torchic)": {
-      "index": 246,
+      "index": 247,
       "slot": 2,
       "level": "28",
       "ivs": {
@@ -29787,7 +30610,7 @@ var SETDEX_SV = {
   },
   "Spoink": {
     "Hex Maniac LEAH": {
-      "index": 252,
+      "index": 253,
       "slot": 0,
       "level": "31",
       "ivs": {
@@ -29835,7 +30658,7 @@ var SETDEX_SV = {
   },
   "Eelektross": {
     "Guitarist KIRK": {
-      "index": 275,
+      "index": 276,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -29860,7 +30683,7 @@ var SETDEX_SV = {
   },
   "Raichu": {
     "Guitarist KIRK": {
-      "index": 275,
+      "index": 276,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -29885,7 +30708,7 @@ var SETDEX_SV = {
   },
   "Indeedee": {
     "Psychic M EDWARD": {
-      "index": 277,
+      "index": 278,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -29908,7 +30731,7 @@ var SETDEX_SV = {
   },
   "Spinda": {
     "Sr And Jr KATE & JOY": {
-      "index": 278,
+      "index": 279,
       "slot": 0,
       "level": "30",
       "ivs": {
@@ -29933,7 +30756,7 @@ var SETDEX_SV = {
   },
   "Slaking": {
     "Sr And Jr KATE & JOY": {
-      "index": 278,
+      "index": 279,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -30048,7 +30871,7 @@ var SETDEX_SV = {
   },
   "Squawkabilly-Blue": {
     "Triathlete M DYLAN": {
-      "index": 279,
+      "index": 280,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -30073,7 +30896,7 @@ var SETDEX_SV = {
   },
   "Squawkabilly-White": {
     "Triathlete M DYLAN": {
-      "index": 279,
+      "index": 280,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -30098,7 +30921,7 @@ var SETDEX_SV = {
   },
   "Squawkabilly-Yellow": {
     "Triathlete M DYLAN": {
-      "index": 279,
+      "index": 280,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -30123,7 +30946,7 @@ var SETDEX_SV = {
   },
   "Squawkabilly": {
     "Triathlete M DYLAN": {
-      "index": 279,
+      "index": 280,
       "slot": 3,
       "level": "32",
       "ivs": {
@@ -30148,7 +30971,7 @@ var SETDEX_SV = {
   },
   "Scovillain": {
     "Triathlete F MARIA": {
-      "index": 280,
+      "index": 281,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -30195,7 +31018,7 @@ var SETDEX_SV = {
   },
   "Dipplin": {
     "Pokemon Breeder M ISAAC": {
-      "index": 282,
+      "index": 283,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -30221,7 +31044,7 @@ var SETDEX_SV = {
   },
   "Klinklang": {
     "Pokemon Breeder M ISAAC": {
-      "index": 282,
+      "index": 283,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -30246,7 +31069,7 @@ var SETDEX_SV = {
   },
   "Emolga": {
     "Battle Girl VIVIAN": {
-      "index": 288,
+      "index": 289,
       "slot": 2,
       "level": "32",
       "ivs": {
@@ -30294,7 +31117,7 @@ var SETDEX_SV = {
   },
   "Whimsicott": {
     "Triathlete F MELINA": {
-      "index": 292,
+      "index": 293,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -30365,7 +31188,7 @@ var SETDEX_SV = {
   },
   "Florges": {
     "Triathlete F MELINA": {
-      "index": 292,
+      "index": 293,
       "slot": 1,
       "level": "32",
       "ivs": {
@@ -30436,7 +31259,7 @@ var SETDEX_SV = {
   },
   "Whiscash": {
     "Expert F MOLLIE": {
-      "index": 295,
+      "index": 296,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -30555,7 +31378,7 @@ var SETDEX_SV = {
   },
   "Tentacruel": {
     "Swimmer M HERMAN": {
-      "index": 297,
+      "index": 298,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -30578,7 +31401,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M SANTIAGO": {
-      "index": 298,
+      "index": 299,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -30601,7 +31424,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M DUDLEY": {
-      "index": 299,
+      "index": 300,
       "slot": 2,
       "level": "33",
       "ivs": {
@@ -30624,7 +31447,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer M NOLEN": {
-      "index": 329,
+      "index": 330,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -30647,7 +31470,7 @@ var SETDEX_SV = {
       ]
     },
     "Fisherman HENRY": {
-      "index": 368,
+      "index": 369,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -30788,7 +31611,7 @@ var SETDEX_SV = {
   },
   "Lanturn": {
     "Guitarist SHAWN": {
-      "index": 301,
+      "index": 302,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -30811,7 +31634,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F KAYLEE": {
-      "index": 355,
+      "index": 356,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -30880,7 +31703,7 @@ var SETDEX_SV = {
   },
   "Golisopod": {
     "Bug Maniac DEREK": {
-      "index": 302,
+      "index": 303,
       "slot": 0,
       "level": "32",
       "ivs": {
@@ -30928,7 +31751,7 @@ var SETDEX_SV = {
   },
   "Durant": {
     "Bug Maniac DEREK": {
-      "index": 302,
+      "index": 303,
       "slot": 3,
       "level": "32",
       "ivs": {
@@ -30953,7 +31776,7 @@ var SETDEX_SV = {
   },
   "Golem-Alola": {
     "Youngster BEN": {
-      "index": 303,
+      "index": 304,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -31001,7 +31824,7 @@ var SETDEX_SV = {
   },
   "Oricorio-Pom-Pom": {
     "Youngster BEN": {
-      "index": 303,
+      "index": 304,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -31049,7 +31872,7 @@ var SETDEX_SV = {
   },
   "Morpeko": {
     "Youngster BEN": {
-      "index": 303,
+      "index": 304,
       "slot": 2,
       "level": "33",
       "ivs": {
@@ -31074,7 +31897,7 @@ var SETDEX_SV = {
   },
   "Ampharos": {
     "Youngster BEN": {
-      "index": 303,
+      "index": 304,
       "slot": 3,
       "level": "33",
       "ivs": {
@@ -31086,7 +31909,7 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": "Magnet",
+      "item": "Assault Vest",
       "ability": "Transistor",
       "nature": null,
       "moves": [
@@ -31099,29 +31922,6 @@ var SETDEX_SV = {
   },
   "Staryu": {
     "Triathlete M CAMDEN": {
-      "index": 304,
-      "slot": 1,
-      "level": "33",
-      "ivs": {
-        "hp": 0,
-        "at": 0,
-        "df": 0,
-        "sa": 0,
-        "sd": 0,
-        "sp": 0
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Psybeam",
-        "Gyro Ball",
-        "Brine",
-        "Light Screen"
-      ]
-    },
-    "Triathlete M PABLO": {
       "index": 305,
       "slot": 1,
       "level": "33",
@@ -31144,8 +31944,31 @@ var SETDEX_SV = {
         "Light Screen"
       ]
     },
-    "Triathlete F ALLISON": {
+    "Triathlete M PABLO": {
       "index": 306,
+      "slot": 1,
+      "level": "33",
+      "ivs": {
+        "hp": 0,
+        "at": 0,
+        "df": 0,
+        "sa": 0,
+        "sd": 0,
+        "sp": 0
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": null,
+      "nature": null,
+      "moves": [
+        "Psybeam",
+        "Gyro Ball",
+        "Brine",
+        "Light Screen"
+      ]
+    },
+    "Triathlete F ALLISON": {
+      "index": 307,
       "slot": 1,
       "level": "33",
       "ivs": {
@@ -31168,7 +31991,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete M CHASE": {
-      "index": 340,
+      "index": 341,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -31191,7 +32014,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F ISOBEL": {
-      "index": 341,
+      "index": 342,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -31214,7 +32037,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F DONNY": {
-      "index": 342,
+      "index": 343,
       "slot": 1,
       "level": "34",
       "ivs": {
@@ -31237,7 +32060,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F TALIA": {
-      "index": 343,
+      "index": 344,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -31260,7 +32083,7 @@ var SETDEX_SV = {
       ]
     },
     "Triathlete F ISABELLA": {
-      "index": 361,
+      "index": 362,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -31331,7 +32154,7 @@ var SETDEX_SV = {
   },
   "Chinchou": {
     "Expert M CONOR": {
-      "index": 318,
+      "index": 319,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -31354,7 +32177,7 @@ var SETDEX_SV = {
       ]
     },
     "Swimmer F TISHA": {
-      "index": 372,
+      "index": 373,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -31377,7 +32200,7 @@ var SETDEX_SV = {
       ]
     },
     "Sis And Bro LILA & ROY": {
-      "index": 373,
+      "index": 374,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -31402,7 +32225,7 @@ var SETDEX_SV = {
   },
   "Jolteon": {
     "Bug Maniac ANGELO": {
-      "index": 325,
+      "index": 326,
       "slot": 0,
       "level": "33",
       "ivs": {
@@ -31470,7 +32293,7 @@ var SETDEX_SV = {
   },
   "Sealeo": {
     "Swimmer M FRANKLIN": {
-      "index": 335,
+      "index": 336,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -31542,7 +32365,7 @@ var SETDEX_SV = {
   },
   "Rotom-Mow": {
     "Leader WATTSON": {
-      "index": 339,
+      "index": 340,
       "slot": 2,
       "level": "33",
       "ivs": {
@@ -31566,58 +32389,9 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
-  "Boltund": {
-    "Leader WATTSON": {
-      "index": 339,
-      "slot": 3,
-      "level": "33",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Electric Seed",
-      "ability": "Electric Pelt",
-      "nature": "Adamant",
-      "moves": [
-        "Supercell Slam",
-        "Play Rough",
-        "Facade",
-        "Crunch"
-      ],
-      "aiOmniscient": true
-    },
-    "Kindler HAYDEN": {
-      "index": 374,
-      "slot": 0,
-      "level": "34",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Expert Belt",
-      "ability": "Strong Jaw",
-      "nature": "Adamant",
-      "moves": [
-        "Thunder Fang",
-        "Psychic Fangs",
-        "Crunch",
-        "Shock Wave"
-      ]
-    }
-  },
   "Raichu-Alola": {
     "Leader WATTSON": {
-      "index": 339,
+      "index": 340,
       "slot": 4,
       "level": "33",
       "ivs": {
@@ -31643,7 +32417,7 @@ var SETDEX_SV = {
   },
   "Electivire": {
     "Leader WATTSON": {
-      "index": 339,
+      "index": 340,
       "slot": 5,
       "level": "33",
       "ivs": {
@@ -31692,7 +32466,7 @@ var SETDEX_SV = {
   },
   "Bagon": {
     "Dragon Tamer AARON": {
-      "index": 344,
+      "index": 345,
       "slot": 0,
       "level": "34",
       "ivs": {
@@ -31717,7 +32491,7 @@ var SETDEX_SV = {
   },
   "Lilligant-Hisui": {
     "Pokemon Breeder F LYDIA": {
-      "index": 358,
+      "index": 359,
       "slot": 3,
       "level": "34",
       "ivs": {
@@ -31760,144 +32534,6 @@ var SETDEX_SV = {
         "Solar Blade",
         "Close Combat",
         "Triple Axel"
-      ]
-    }
-  },
-  "Dunsparce": {
-    "Kindler HAYDEN": {
-      "index": 374,
-      "slot": 1,
-      "level": "34",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Eviolite",
-      "ability": "Serene Grace",
-      "nature": "Quiet",
-      "moves": [
-        "Shock Wave",
-        "Ancient Power",
-        "Body Slam"
-      ]
-    },
-    "Cooltrainer M GEORGE": {
-      "index": 517,
-      "slot": 4,
-      "level": "52",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Eviolite",
-      "ability": "Serene Grace",
-      "nature": null,
-      "moves": [
-        "Roost",
-        "Body Slam",
-        "Earthquake",
-        "Coil"
-      ]
-    }
-  },
-  "Exploud": {
-    "Kindler HAYDEN": {
-      "index": 374,
-      "slot": 2,
-      "level": "34",
-      "ivs": {
-        "hp": 31,
-        "at": 0,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": true,
-      "item": "Silk Scarf",
-      "ability": "Punk Rock",
-      "nature": "Modest",
-      "moves": [
-        "Shock Wave",
-        "Hyper Voice",
-        "Surf",
-        "Incinerate"
-      ]
-    },
-    "Interviewer GABBY & TY": {
-      "index": 396,
-      "slot": 1,
-      "level": "36",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Choice Band",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Explosion"
-      ]
-    },
-    "Interviewer GABBY & TY (6)": {
-      "index": 429,
-      "slot": 1,
-      "level": "39",
-      "ivs": {
-        "hp": 30,
-        "at": 30,
-        "df": 30,
-        "sa": 30,
-        "sd": 30,
-        "sp": 30
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Astonish",
-        "Stomp",
-        "Supersonic",
-        "Hyper Voice"
-      ]
-    },
-    "Cooltrainer F MARY": {
-      "index": 515,
-      "slot": 3,
-      "level": "51",
-      "ivs": {
-        "hp": 31,
-        "at": 0,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": true,
-      "item": "Bright Powder",
-      "ability": "Soundproof",
-      "nature": "Modest",
-      "moves": [
-        "Double Team",
-        "Smokescreen",
-        "Hyper Voice",
-        "Ice Beam"
       ]
     }
   },
@@ -32342,7 +32978,7 @@ var SETDEX_SV = {
       },
       "ivsSpecified": true,
       "item": "Starf Berry",
-      "ability": "Gluttony",
+      "ability": "Flash Fire",
       "nature": "Modest",
       "moves": [
         "Heat Wave",
@@ -32399,6 +33035,100 @@ var SETDEX_SV = {
         "Stun Spore",
         "Synthesis",
         "Sunny Day"
+      ]
+    }
+  },
+  "Floatzel": {
+    "Cooltrainer F BROOKE": {
+      "index": 398,
+      "slot": 4,
+      "level": "36",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Mystic Water",
+      "ability": "Swift Swim",
+      "nature": "Adamant",
+      "moves": [
+        "Liquidation",
+        "Ice Fang",
+        "Crunch",
+        "Aqua Jet"
+      ]
+    },
+    "Pokemaniac STEVE": {
+      "index": 417,
+      "slot": 4,
+      "level": "38",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Choice Band",
+      "ability": "Swift Swim",
+      "nature": null,
+      "moves": [
+        "Aqua Jet",
+        "Waterfall",
+        "Ice Punch",
+        "Crunch"
+      ]
+    },
+    "Swimmer F DENISE": {
+      "index": 533,
+      "slot": 2,
+      "level": "54",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Choice Band",
+      "ability": "Swift Swim",
+      "nature": "Adamant",
+      "moves": [
+        "Wave Crash",
+        "Aqua Jet",
+        "Ice Spinner",
+        "Crunch"
+      ]
+    },
+    "Team Aqua GRUNT (Abandoned Ship 4)": {
+      "index": 558,
+      "slot": 4,
+      "level": "56",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Choice Band",
+      "ability": "Swift Swim",
+      "nature": "Adamant",
+      "moves": [
+        "Flip Turn",
+        "Wave Crash",
+        "Ice Spinner",
+        "Crunch"
       ]
     }
   },
@@ -32804,172 +33534,6 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Crobat": {
-    "Pokemaniac STEVE": {
-      "index": 417,
-      "slot": 1,
-      "level": "38",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leftovers",
-      "ability": "Inner Focus",
-      "nature": null,
-      "moves": [
-        "Brave Bird",
-        "Cross Poison",
-        "Roost",
-        "U-turn"
-      ]
-    },
-    "Camper SHANE": {
-      "index": 419,
-      "slot": 3,
-      "level": "38",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leftovers",
-      "ability": "Inner Focus",
-      "nature": null,
-      "moves": [
-        "Brave Bird",
-        "Cross Poison",
-        "Roost",
-        "U-turn"
-      ]
-    },
-    "Magma Leader MAXIE (Magma Hideout)": {
-      "index": 435,
-      "slot": 1,
-      "level": "38",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Quick Guard",
-        "Swift",
-        "Air Cutter",
-        "Bite"
-      ]
-    },
-    "Aqua Leader ARCHIE": {
-      "index": 458,
-      "slot": 1,
-      "level": "41",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Swift",
-        "Air Cutter",
-        "Bite",
-        "Haze"
-      ]
-    },
-    "Magma Leader MAXIE (Mossdeep)": {
-      "index": 474,
-      "slot": 1,
-      "level": "43",
-      "ivs": {
-        "hp": 18,
-        "at": 18,
-        "df": 18,
-        "sa": 18,
-        "sd": 18,
-        "sp": 18
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": null,
-      "nature": null,
-      "moves": [
-        "Swift",
-        "Air Cutter",
-        "Bite",
-        "Haze"
-      ],
-      "partners": [
-        "Partner Rival STEVEN"
-      ]
-    },
-    "Team Magma GRUNT (Desert Spinner3)": {
-      "index": 494,
-      "slot": 2,
-      "level": "47",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Infiltrator",
-      "nature": null,
-      "moves": [
-        "Acrobatics",
-        "Cross Poison",
-        "U-turn",
-        "Roost"
-      ]
-    },
-    "Triathlete M BENJAMIN": {
-      "index": 502,
-      "slot": 4,
-      "level": "49",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Black Sludge",
-      "ability": "Inner Focus",
-      "nature": "Jolly",
-      "moves": [
-        "Brave Bird",
-        "Cross Poison",
-        "U-turn",
-        "Roost"
-      ]
-    }
-  },
   "Gliscor": {
     "Pokemaniac STEVE": {
       "index": 417,
@@ -33041,77 +33605,6 @@ var SETDEX_SV = {
       ],
       "partners": [
         "Partner Rival WALLY (Desert)"
-      ]
-    }
-  },
-  "Floatzel": {
-    "Pokemaniac STEVE": {
-      "index": 417,
-      "slot": 4,
-      "level": "38",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Choice Band",
-      "ability": "Swift Swim",
-      "nature": null,
-      "moves": [
-        "Aqua Jet",
-        "Waterfall",
-        "Ice Punch",
-        "Crunch"
-      ]
-    },
-    "Swimmer F DENISE": {
-      "index": 533,
-      "slot": 2,
-      "level": "54",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Choice Band",
-      "ability": "Swift Swim",
-      "nature": "Adamant",
-      "moves": [
-        "Wave Crash",
-        "Aqua Jet",
-        "Ice Spinner",
-        "Crunch"
-      ]
-    },
-    "Team Aqua GRUNT (Abandoned Ship 4)": {
-      "index": 558,
-      "slot": 4,
-      "level": "56",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Choice Band",
-      "ability": "Swift Swim",
-      "nature": "Adamant",
-      "moves": [
-        "Flip Turn",
-        "Wave Crash",
-        "Ice Spinner",
-        "Crunch"
       ]
     }
   },
@@ -33584,7 +34077,7 @@ var SETDEX_SV = {
       "moves": [
         "Earth Power",
         "Psychic",
-        "Future Sight",
+        "Explosion",
         "Body Press"
       ]
     },
@@ -33671,10 +34164,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Earth Power",
         "Self-Destruct",
         "Guard Split",
-        "Power Split",
-        "Sandstorm"
+        "Power Split"
       ]
     },
     "Team Magma GRUNT (Desert Spinner1)": {
@@ -35486,54 +35979,6 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Accelgor": {
-    "Triathlete M JACOB": {
-      "index": 500,
-      "slot": 3,
-      "level": "49",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Life Orb",
-      "ability": "Sheer Force",
-      "nature": "Timid",
-      "moves": [
-        "Bug Buzz",
-        "Pursuit",
-        "Dark Pulse",
-        "Giga Drain"
-      ]
-    },
-    "Ninja Boy TAKASHI": {
-      "index": 571,
-      "slot": 1,
-      "level": "62",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Life Orb",
-      "ability": "Sheer Force",
-      "nature": "Timid",
-      "moves": [
-        "Bug Buzz",
-        "Sludge Bomb",
-        "Dark Pulse",
-        "Water Shuriken"
-      ]
-    }
-  },
   "Unfezant": {
     "Triathlete M ANTHONY": {
       "index": 501,
@@ -36836,13 +37281,13 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": "Sitrus Berry",
-      "ability": "Gluttony",
+      "item": "Mystic Water",
+      "ability": "Water Absorb",
       "nature": "Timid",
       "moves": [
         "Water Pledge",
         "Soak",
-        "Life Dew",
+        "Scald",
         "Ice Beam"
       ]
     }
@@ -37703,31 +38148,6 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Conkeldurr": {
-    "Sailor CORY": {
-      "index": 543,
-      "slot": 2,
-      "level": "54",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Flame Orb",
-      "ability": "Guts",
-      "nature": "Adamant",
-      "moves": [
-        "Mach Punch",
-        "Drain Punch",
-        "Knock Off",
-        "Ice Punch"
-      ]
-    }
-  },
   "Lapras": {
     "Sailor CORY": {
       "index": 543,
@@ -37917,31 +38337,6 @@ var SETDEX_SV = {
         "Thunder",
         "Bug Buzz",
         "Energy Ball"
-      ]
-    }
-  },
-  "Luxray": {
-    "Cooltrainer F CAROLINA": {
-      "index": 546,
-      "slot": 1,
-      "level": "54",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Choice Band",
-      "ability": "Intimidate",
-      "nature": "Adamant",
-      "moves": [
-        "Wild Charge",
-        "Crunch",
-        "Ice Fang",
-        "Play Rough"
       ]
     }
   },
@@ -38553,13 +38948,13 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": "Sitrus Berry",
-      "ability": "Gluttony",
-      "nature": null,
+      "item": "Miracle Seed",
+      "ability": "Sap Sipper",
+      "nature": "Naive",
       "moves": [
         "Grass Pledge",
         "Seed Bomb",
-        "Acrobatics",
+        "Knock Off",
         "Gunk Shot"
       ]
     }

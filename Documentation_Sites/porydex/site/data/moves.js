@@ -16290,14 +16290,14 @@ exports.BattleMovedex = {
         "category": "Special",
         "contestType": "Cute"
     },
-    "windsomofchange": {
+    "wisdomofchange": {
         "num": 860,
         "flags": {
             "protect": 1,
             "mirror": 1,
             "bypasssub": 1
         },
-        "name": "Windsom of Change",
+        "name": "Wisdom of Change",
         "shortDesc": "Hits the foes, then clears hazards and terrain.",
         "desc": "Hits the foes, then clears hazards and terrain.",
         "basePower": 80,
