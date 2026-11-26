@@ -195,18 +195,6 @@ Object.assign(window.BattleStaticEncounters, {
             "area": "Lavaridge Town"
         }
     ],
-    "chesnaughtmega": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-3",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
-        }
-    ],
     "chikorita": [
         {
             "name": "Littleroot Town (Gift)",
@@ -241,18 +229,6 @@ Object.assign(window.BattleStaticEncounters, {
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 7"
-        }
-    ],
-    "crabominablemega": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-10",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
         }
     ],
     "crabrawler": [
@@ -312,18 +288,6 @@ Object.assign(window.BattleStaticEncounters, {
             "location": "Route 110",
             "area": "Route 110",
             "note": "Random: 1 of 3"
-        }
-    ],
-    "delphoxmega": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-4",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
         }
     ],
     "deoxys": [
@@ -415,16 +379,6 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "falinks": [
         {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-0",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
-        },
-        {
             "name": "Mauville City (Egg)",
             "level": 1,
             "rate": "Egg",
@@ -447,30 +401,6 @@ Object.assign(window.BattleStaticEncounters, {
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8"
-        }
-    ],
-    "feraligatrmega": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-2",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
-        }
-    ],
-    "golisopodmega": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-9",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
         }
     ],
     "groudon": [
@@ -715,18 +645,6 @@ Object.assign(window.BattleStaticEncounters, {
             "area": "Route 111"
         }
     ],
-    "meganiummega": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-1",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
-        }
-    ],
     "mew": [
         {
             "name": "Faraway Island (Event)",
@@ -861,14 +779,6 @@ Object.assign(window.BattleStaticEncounters, {
             "location": "Route 117",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
-        },
-        {
-            "name": "gift pichu (Egg)",
-            "level": 5,
-            "rate": "Egg",
-            "mode": "static",
-            "zoneid": "gift_pichu-egg-31",
-            "kind": "Egg"
         }
     ],
     "pyukumuku": [
@@ -881,30 +791,6 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Overworld",
             "location": "Route 109",
             "area": "Route 109"
-        }
-    ],
-    "raichumegax": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-5",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
-        }
-    ],
-    "raichumegay": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-6",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
         }
     ],
     "rayquaza": [
@@ -1263,18 +1149,6 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Overworld",
             "location": "Slateport Sewers",
             "area": "Slateport - Sewer"
-        }
-    ],
-    "typhlosionmega": [
-        {
-            "name": "Ever Grande City (Overworld)",
-            "level": 20,
-            "rate": "Overworld",
-            "mode": "static",
-            "zoneid": "evergrandecity-overworld-7",
-            "kind": "Overworld",
-            "location": "Ever Grande City",
-            "area": "Ever Grande City"
         }
     ],
     "tyrogue": [

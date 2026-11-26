@@ -19401,7 +19401,7 @@ var SETDEX_SV = {
     "Area Zero IRON BUNDLE & IRON VALIANT": {
       "index": 601,
       "slot": 0,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -19427,7 +19427,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX FUTURE": {
       "index": 604,
       "slot": 3,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40115,7 +40115,7 @@ var SETDEX_SV = {
     "Area Zero GREAT TUSK": {
       "index": 599,
       "slot": 0,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40138,7 +40138,7 @@ var SETDEX_SV = {
     "Area Zero GREAT TUSK & FLUTTER MANE": {
       "index": 602,
       "slot": 0,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40161,7 +40161,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX PAST": {
       "index": 603,
       "slot": 0,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40194,7 +40194,7 @@ var SETDEX_SV = {
     "Area Zero BRUTE BONNET & SLITHER WING": {
       "index": 600,
       "slot": 0,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40220,7 +40220,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX PAST": {
       "index": 603,
       "slot": 5,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40253,7 +40253,7 @@ var SETDEX_SV = {
     "Area Zero BRUTE BONNET & SLITHER WING": {
       "index": 600,
       "slot": 1,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40279,7 +40279,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX PAST": {
       "index": 603,
       "slot": 4,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40312,7 +40312,7 @@ var SETDEX_SV = {
     "Area Zero IRON BUNDLE & IRON VALIANT": {
       "index": 601,
       "slot": 1,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40338,7 +40338,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX FUTURE": {
       "index": 604,
       "slot": 2,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40366,7 +40366,7 @@ var SETDEX_SV = {
     "Area Zero GREAT TUSK & FLUTTER MANE": {
       "index": 602,
       "slot": 1,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40389,7 +40389,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX PAST": {
       "index": 603,
       "slot": 2,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40422,7 +40422,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX PAST": {
       "index": 603,
       "slot": 1,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40455,7 +40455,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX PAST": {
       "index": 603,
       "slot": 3,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40488,7 +40488,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX FUTURE": {
       "index": 604,
       "slot": 0,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40516,7 +40516,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX FUTURE": {
       "index": 604,
       "slot": 1,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40544,7 +40544,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX FUTURE": {
       "index": 604,
       "slot": 4,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -40572,7 +40572,7 @@ var SETDEX_SV = {
     "Area Zero PARADOX FUTURE": {
       "index": 604,
       "slot": 5,
-      "level": "70",
+      "level": "60",
       "ivs": {
         "hp": 31,
         "at": 31,
