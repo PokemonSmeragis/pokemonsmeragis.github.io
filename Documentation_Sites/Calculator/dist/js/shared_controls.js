@@ -589,6 +589,8 @@ $("input:radio[name='format']").change(function () {
 // auto-calc stats and current HP on change
 $(".level").keyup(function () {
 	var poke = $(this).closest(".poke-info");
+	// formes with a level requirement (Schooling) leave/allow the toggle when the level changes
+	setMegaState(poke, !!getActiveMegaForme(poke));
 	calcHP(poke);
 	calcStats(poke);
 });
@@ -1668,8 +1670,9 @@ $(".set-selector").change(function () {
 			pokeObj.find(".gender").parent().hide();
 			pokeObj.find(".gender").val("");
 		} else pokeObj.find(".gender").parent().show();
-		// Sets holding their Mega Stone start in the Mega forme (the button reverts to the base forme)
-		setMegaState(pokeObj, true);
+		// Sets holding their Mega Stone start in the base forme (the button Mega Evolves them);
+		// Wishiwashi (Lv. 20+) starts in School Forme, as it does in battle
+		setMegaState(pokeObj, startsInAltForme(getMegaDataFor(getSlotBaseSpeciesName(pokeObj), pokeObj.find(".item").val(), pokeObj.find(".level").val())));
 	}
 	window.NO_CALC = false;
 	updateDoublesControlState();
@@ -1726,7 +1729,8 @@ function setSelectValueIfValid(select, value, fallback) {
 
 /* ---------- Mega Evolution toggle ----------
  * When the selected set holds the Mega Stone of its species, the panel shows a "Mega" button
- * and the Mega forme is applied by default (that is the forme the calcs are needed for).
+ * that switches to the Mega forme; sets start in the base forme (formes with startsActive, such as
+ * Wishiwashi's School Forme, start in the alternate forme).
  * The active Mega forme is stored in the poke-info "data-mega-forme" attribute, read by createPokemon.
  * Mega data (ability/types/base stats from the ROM) comes from js/data/mega_data.js. */
 function getSlotBaseSpeciesName(pokeObj) {
@@ -1735,7 +1739,34 @@ function getSlotBaseSpeciesName(pokeObj) {
 	return resolvePokedexSpeciesName(cut !== -1 ? fullSetName.substring(0, cut) : fullSetName);
 }
 
-function getMegaDataFor(speciesName, itemName) {
+/* Battle formes that need no item, handled with the same toggle as the Megas:
+ * the button switches between the base forme and "mega" (types/base stats from the calc pokedex). */
+var ITEMLESS_FORME_CHANGES = {
+	"Wishiwashi-Solo": {mega: "Wishiwashi-School", ability: "Schooling", minLevel: 20, startsActive: true, rowLabel: "Forme", button: "School Forme",
+		title: "Switch between Solo Forme and School Forme (Schooling: from Lv. 20, School Forme while HP is above 1/4)"}
+};
+
+function getItemlessFormeData(speciesName, level) {
+	if (!speciesName || !pokedex) return null;
+	for (var base in ITEMLESS_FORME_CHANGES) {
+		if (toPokedexId(base) !== toPokedexId(speciesName)) continue;
+		var change = ITEMLESS_FORME_CHANGES[base];
+		var forme = pokedex[change.mega];
+		if (!forme || (change.minLevel && ~~level < change.minLevel)) return null;
+		return {base: base, mega: change.mega, ability: change.ability, types: forme.types, bs: forme.bs,
+			startsActive: !!change.startsActive, rowLabel: change.rowLabel, button: change.button, title: change.title};
+	}
+	return null;
+}
+
+// Whether a freshly selected set starts in the alternate forme (Megas do not: they start in the base forme)
+function startsInAltForme(data) {
+	return !!(data && data.startsActive);
+}
+
+function getMegaDataFor(speciesName, itemName, level) {
+	var itemless = getItemlessFormeData(speciesName, level);
+	if (itemless) return itemless;
 	if (typeof MEGA_STONE_DATA === "undefined" || !speciesName || !itemName || !pokedex) return null;
 	var data = MEGA_STONE_DATA[itemName];
 	if (!data || !pokedex[data.mega]) return null;
@@ -1758,7 +1789,7 @@ function setPokemonFormeFields(pokeObj, types, bs) {
 
 function setMegaState(pokeObj, active) {
 	var baseName = getSlotBaseSpeciesName(pokeObj);
-	var data = getMegaDataFor(baseName, pokeObj.find(".item").val());
+	var data = getMegaDataFor(baseName, pokeObj.find(".item").val(), pokeObj.find(".level").val());
 	var abilityObj = pokeObj.find(".ability");
 	var wasActive = !!getActiveMegaForme(pokeObj);
 	if (!data) active = false;
@@ -1776,11 +1807,13 @@ function setMegaState(pokeObj, active) {
 		if (baseAbility) setSelectValueIfValid(abilityObj, baseAbility, abilityObj.val());
 	}
 
-	pokeObj.find(".mega-row").toggle(!!data);
+	var megaRow = pokeObj.find(".mega-row").toggle(!!data);
+	megaRow.find("label").text((data && data.rowLabel) || "Mega");
 	pokeObj.find(".mega-toggle")
 		.toggleClass("active", active)
 		.attr("aria-pressed", active ? "true" : "false")
-		.text(active ? data.mega + " ✓" : "Mega Evolve");
+		.attr("title", (data && data.title) || "Switch between the base forme and the Mega forme (the set holds its Mega Stone)")
+		.text(active ? data.mega + " ✓" : ((data && data.button) || "Mega Evolve"));
 
 	if (active !== wasActive) {
 		var icon = document.getElementById(pokeObj.prop("id") + "mon");
@@ -1932,8 +1965,11 @@ function createPokemon(pokeInfo) {
 			});
 		}
 
-		// A set holding its own Mega Stone is calculated in its Mega forme (ROM ability/types/stats)
-		var mega = !isRandoms ? getMegaDataFor(resolvePokedexSpeciesName(name), set.item) : null;
+		// Sets are calculated in their base forme, like the panel default (Megas are not Mega Evolved);
+		// formes that start active (Wishiwashi School) use the alternate forme's ability/types/stats
+		var mega = !isRandoms ? getMegaDataFor(resolvePokedexSpeciesName(name), set.item, set.level) : null;
+		var keepsMegaStone = !!mega;
+		if (!startsInAltForme(mega)) mega = null;
 		var megaOverrides;
 		if (mega) {
 			megaOverrides = {
@@ -1943,7 +1979,7 @@ function createPokemon(pokeInfo) {
 		}
 		var setItem = set.item || "";
 		// other Mega Stones are inert on this species; items unknown to the calc would break Knock Off
-		if (!mega && typeof MEGA_STONE_DATA !== "undefined" && MEGA_STONE_DATA[setItem]) setItem = "";
+		if (!keepsMegaStone && typeof MEGA_STONE_DATA !== "undefined" && MEGA_STONE_DATA[setItem]) setItem = "";
 		if (setItem && !GENERATION.items.get(calc.toID(setItem))) setItem = "";
 		return new calc.Pokemon(gen, mega ? mega.mega : name, {
 			level: set.level,

@@ -855,8 +855,8 @@ exports.BattleMovedex = {
         "flags": {
             "protect": 1,
             "mirror": 1,
-            "reflectable": 1,
-            "sound": 1
+            "bypasssub": 1,
+            "reflectable": 1
         },
         "name": "Sing",
         "shortDesc": "A soothing song lulls the foe into a deep slumber.",
@@ -5333,8 +5333,8 @@ exports.BattleMovedex = {
             "mirror": 1
         },
         "name": "Blast Burn",
-        "shortDesc": "Powerful, but leaves the user immobile the next turn.",
-        "desc": "Powerful, but leaves the user immobile the next turn.",
+        "shortDesc": "Powerful, but harshly lowers the user's Sp. Atk.",
+        "desc": "Powerful, but harshly lowers the user's Sp. Atk.",
         "basePower": 150,
         "type": "Fire",
         "accuracy": 90,
@@ -11992,8 +11992,8 @@ exports.BattleMovedex = {
             "bite": 1
         },
         "name": "Jaw Lock",
-        "shortDesc": "Prevents the user and the target from escaping.",
-        "desc": "Prevents the user and the target from escaping.",
+        "shortDesc": "Bites down hard. Prevents the target from escaping.",
+        "desc": "Bites down hard. Prevents the target from escaping.",
         "basePower": 80,
         "type": "Dark",
         "accuracy": 100,
@@ -12510,8 +12510,8 @@ exports.BattleMovedex = {
             "mirror": 1
         },
         "name": "Meteor Assault",
-        "shortDesc": "Attacks with a thick leek. The user must then rest.",
-        "desc": "Attacks with a thick leek. The user must then rest.",
+        "shortDesc": "Attacks with a thick leek. Also hurts the user.",
+        "desc": "Attacks with a thick leek. Also hurts the user.",
         "basePower": 150,
         "type": "Fighting",
         "accuracy": 100,
@@ -12613,8 +12613,8 @@ exports.BattleMovedex = {
             "mirror": 1
         },
         "name": "Meteor Beam",
-        "shortDesc": "A 2-turn move that raises Sp. Attack before attacking.",
-        "desc": "A 2-turn move that raises Sp. Attack before attacking.",
+        "shortDesc": "Charges and boosts Sp. Atk, then hits. No charge in sand.",
+        "desc": "Charges and boosts Sp. Atk, then hits. No charge in sand.",
         "basePower": 120,
         "type": "Rock",
         "accuracy": 90,
@@ -13140,7 +13140,7 @@ exports.BattleMovedex = {
         "desc": "High critical hit ratio. Sets Splinters that hurt the foe.",
         "basePower": 65,
         "type": "Rock",
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 15,
         "priority": 0,
         "category": "Physical"
@@ -16154,8 +16154,8 @@ exports.BattleMovedex = {
         "num": 854,
         "flags": {},
         "name": "Royal Guard",
-        "shortDesc": "Evades attacks and slightly raises Defense if struck.",
-        "desc": "Evades attacks and slightly raises Defense if struck.",
+        "shortDesc": "Evades attacks, raises Def if hit. Fails if used in a row.",
+        "desc": "Evades attacks, raises Def if hit. Fails if used in a row.",
         "basePower": 0,
         "type": "Fighting",
         "accuracy": true,

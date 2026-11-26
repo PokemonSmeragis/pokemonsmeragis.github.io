@@ -834,7 +834,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 45
                 },
                 {
-                    "species": "rhyhorn",
+                    "species": "helioptile",
                     "minLvl": 40,
                     "maxLvl": 45
                 },
@@ -844,7 +844,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 45
                 },
                 {
-                    "species": "hippopotas",
+                    "species": "helioptile",
                     "minLvl": 40,
                     "maxLvl": 45
                 },
@@ -1388,7 +1388,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 30
                 },
                 {
-                    "species": "litleo",
+                    "species": "helioptile",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
@@ -3306,7 +3306,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 50
                 },
                 {
-                    "species": "togedemaru",
+                    "species": "meltan",
                     "minLvl": 40,
                     "maxLvl": 50
                 }
@@ -8886,7 +8886,7 @@ exports.BattleLocationdex = {
             ]
         },
         "surf": {
-            "baseRate": 1,
+            "baseRate": 90,
             "encs": [
                 {
                     "species": "surskit",
@@ -12102,7 +12102,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 30
                 },
                 {
-                    "species": "silicobra",
+                    "species": "helioptile",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
@@ -12497,63 +12497,63 @@ exports.BattleLocationdex = {
             "encs": [
                 {
                     "species": "greattusk",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "ironjugulis",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "slitherwing",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "brutebonnet",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "screamtail",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "ironthorns",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "irontreads",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "irontreads",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "ironbundle",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "ironbundle",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "fluttermane",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 },
                 {
                     "species": "fluttermane",
-                    "minLvl": 70,
-                    "maxLvl": 70
+                    "minLvl": 60,
+                    "maxLvl": 60
                 }
             ]
         },
@@ -12729,6 +12729,148 @@ exports.BattleLocationdex = {
                 }
             ]
         },
+        "rock": {},
+        "fish": {}
+    },
+    "islandcavemorning": {
+        "name": "Island Cave - Morning",
+        "land": {
+            "baseRate": 10,
+            "encs": [
+                {
+                    "species": "spheal",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "bergmite",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "snorunt",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "bergmite",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "swinub",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "spheal",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "bergmite",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "darumakagalar",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "frigibax",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "frigibax",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "snover",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                },
+                {
+                    "species": "snover",
+                    "minLvl": 40,
+                    "maxLvl": 40
+                }
+            ]
+        },
+        "surf": {},
+        "rock": {},
+        "fish": {}
+    },
+    "scorchedslabmorning": {
+        "name": "Scorched Slab - Morning",
+        "land": {
+            "baseRate": 10,
+            "encs": [
+                {
+                    "species": "rockruff",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "onix",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "nosepass",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "carbink",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "glimmet",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "carbink",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "kleavor",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "torterra",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "torterra",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "meltan",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "bagon",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "bagon",
+                    "minLvl": 5,
+                    "maxLvl": 5
+                }
+            ]
+        },
+        "surf": {},
         "rock": {},
         "fish": {}
     }

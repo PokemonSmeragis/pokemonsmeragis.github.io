@@ -101,6 +101,7 @@ window.PorydexLocationSplits = [
     locations: [
       'Route 105',
       'Route 108',
+      'Island Cave', // ingresso su Route 105, serve Surf
       'New Mauville'
     ]
   },
@@ -108,12 +109,6 @@ window.PorydexLocationSplits = [
     name: 'Abandoned Ship',
     locations: [
       'Abandoned Ship'
-    ]
-  },
-  {
-    name: 'Area Zero',
-    locations: [
-      'Area Zero'
     ]
   },
   {
@@ -130,6 +125,7 @@ window.PorydexLocationSplits = [
     // Oltre la versione attuale del gioco
     name: 'Not available yet',
     locations: [
+      'Area Zero', // non ancora sbloccata
       'Ancient Tomb',
       'Route 121',
       'Safari Zone',
@@ -146,7 +142,6 @@ window.PorydexLocationSplits = [
       'Route 125',
       'Shoal Cave',
       'Seafloor Cavern',
-      'Island Cave', //Temp, da vedere in base alla storia
       'Route 128',
       'Route 129',
       'Route 130',

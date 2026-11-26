@@ -71,7 +71,8 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Overgrow",
-            "H": "Chlorophyll"
+            "1": "Chlorophyll",
+            "H": "Thick Fat"
         },
         "color": "Green",
         "name": "Ivysaur",
@@ -2828,7 +2829,8 @@ exports.BattlePokedex = {
             "R": "Moon Stone"
         },
         "eggGroups": [
-            "Undiscovered"
+            "Monster",
+            "Field"
         ],
         "catchRate": 120,
         "expYield": 128,
@@ -2872,7 +2874,8 @@ exports.BattlePokedex = {
         },
         "items": {},
         "eggGroups": [
-            "Undiscovered"
+            "Monster",
+            "Field"
         ],
         "catchRate": 45,
         "expYield": 253,
@@ -11010,7 +11013,7 @@ exports.BattlePokedex = {
         "heightm": 1.0,
         "weightkg": 35.0,
         "prevo": "Omanyte",
-        "evoLevel": 40,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -11045,7 +11048,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Swift Swim",
             "1": "Battle Armor",
-            "H": "Weak Armor"
+            "H": "Sharpness"
         },
         "color": "Brown",
         "name": "Kabuto",
@@ -11093,7 +11096,7 @@ exports.BattlePokedex = {
         "heightm": 1.3,
         "weightkg": 40.5,
         "prevo": "Kabuto",
-        "evoLevel": 40,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -11320,7 +11323,7 @@ exports.BattlePokedex = {
             "def": 95,
             "spe": 85,
             "spa": 100,
-            "spd": 125
+            "spd": 115
         },
         "types": [
             "Ice",
@@ -11358,10 +11361,10 @@ exports.BattlePokedex = {
         "baseStats": {
             "hp": 90,
             "atk": 85,
-            "def": 85,
-            "spe": 95,
+            "def": 90,
+            "spe": 85,
             "spa": 125,
-            "spd": 100
+            "spd": 115
         },
         "types": [
             "Psychic",
@@ -11658,6 +11661,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Inner Focus",
+            "1": "Thick Fat",
             "H": "Multiscale"
         },
         "color": "Brown",
@@ -12402,7 +12406,7 @@ exports.BattlePokedex = {
         },
         "types": [
             "Water",
-            "Dragon"
+            "Dark"
         ],
         "evYields": {
             "atk": 2,
@@ -14106,7 +14110,8 @@ exports.BattlePokedex = {
             "spd": 105
         },
         "types": [
-            "Ghost"
+            "Ghost",
+            "Fairy"
         ],
         "evYields": {
             "spa": 1,
@@ -14388,7 +14393,7 @@ exports.BattlePokedex = {
     "pineco": {
         "num": 204,
         "baseStats": {
-            "hp": 50,
+            "hp": 60,
             "atk": 65,
             "def": 90,
             "spe": 15,
@@ -15780,7 +15785,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Suction Cups",
             "1": "Sniper",
-            "H": "Moody"
+            "H": "Mega Launcher"
         },
         "color": "Red",
         "name": "Octillery",
@@ -18380,7 +18385,7 @@ exports.BattlePokedex = {
             "hp": 68,
             "atk": 125,
             "def": 65,
-            "spe": 80,
+            "spe": 100,
             "spa": 65,
             "spd": 115
         },
@@ -18544,7 +18549,7 @@ exports.BattlePokedex = {
         "heightm": 0.8,
         "weightkg": 3.6,
         "prevo": "Surskit",
-        "evoLevel": 22,
+        "evoLevel": 21,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -20887,9 +20892,9 @@ exports.BattlePokedex = {
     "cacturne": {
         "num": 332,
         "baseStats": {
-            "hp": 90,
+            "hp": 100,
             "atk": 115,
-            "def": 80,
+            "def": 100,
             "spe": 55,
             "spa": 60,
             "spd": 60
@@ -33592,7 +33597,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Iron Barbs"
+            "0": "Iron Barbs",
+            "H": "Magnet Pull"
         },
         "color": "Gray",
         "name": "Ferroseed",
@@ -33634,7 +33640,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Iron Barbs",
-            "H": "Anticipation"
+            "H": "Magnet Pull"
         },
         "color": "Gray",
         "name": "Ferrothorn",
@@ -45258,7 +45264,10 @@ exports.BattlePokedex = {
         "color": "Gray",
         "name": "Meltan",
         "heightm": 0.2,
-        "weightkg": 8.0
+        "weightkg": 8.0,
+        "evos": [
+            "Melmetal"
+        ]
     },
     "melmetal": {
         "num": 809,
@@ -45297,7 +45306,11 @@ exports.BattlePokedex = {
         ],
         "otherFormes": [
             "Melmetal-Gigantamax"
-        ]
+        ],
+        "prevo": "Meltan",
+        "evoLevel": 50,
+        "evoType": "level",
+        "evoCondition": ""
     },
     "melmetalgigantamax": {
         "num": 809,
@@ -46208,8 +46221,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swarm",
-            "1": "Frisk",
+            "0": "Prism Armor",
+            "1": "Magic Guard",
             "H": "Telepathy"
         },
         "color": "Red",

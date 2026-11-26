@@ -363,7 +363,7 @@ var MEGA_STONE_DATA = {
   "ability": "Swift Swim",
   "types": [
    "Water",
-   "Dragon"
+   "Dark"
   ],
   "bs": {
    "hp": 85,

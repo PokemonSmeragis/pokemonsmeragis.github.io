@@ -1,4 +1,15 @@
 "use strict";
+var __assign = (this && this.__assign) || function () {
+    __assign = Object.assign || function(t) {
+        for (var s, i = 1, n = arguments.length; i < n; i++) {
+            s = arguments[i];
+            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
+                t[p] = s[p];
+        }
+        return t;
+    };
+    return __assign.apply(this, arguments);
+};
 var __generator = (this && this.__generator) || function (thisArg, body) {
     var _ = { label: 0, sent: function() { if (t[0] & 1) throw t[1]; return t[1]; }, trys: [], ops: [] }, f, y, t, g;
     return g = { next: verb(0), "throw": verb(1), "return": verb(2) }, typeof Symbol === "function" && (g[Symbol.iterator] = function() { return this; }), g;
@@ -26,6 +37,17 @@ var __generator = (this && this.__generator) || function (thisArg, body) {
         if (op[0] & 5) throw op[1]; return { value: op[0] ? op[1] : void 0, done: true };
     }
 };
+var __values = (this && this.__values) || function(o) {
+    var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
+    if (m) return m.call(o);
+    if (o && typeof o.length === "number") return {
+        next: function () {
+            if (o && i >= o.length) o = void 0;
+            return { value: o && o[i++], done: !o };
+        }
+    };
+    throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
+};
 var __read = (this && this.__read) || function (o, n) {
     var m = typeof Symbol === "function" && o[Symbol.iterator];
     if (!m) return o;
@@ -51,18 +73,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     }
     return to.concat(ar || Array.prototype.slice.call(from));
 };
-var __values = (this && this.__values) || function(o) {
-    var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
-    if (m) return m.call(o);
-    if (o && typeof o.length === "number") return {
-        next: function () {
-            if (o && i >= o.length) o = void 0;
-            return { value: o && o[i++], done: !o };
-        }
-    };
-    throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
-};
-var e_1, _a;
+var e_1, _a, e_2, _b;
 exports.__esModule = true;
 
 var util_1 = require("../util");
@@ -1645,6 +1656,47 @@ var SV_PATCH = {
     'Typhlosion-Mega': { types: ['Fire', 'Ground'], bs: { hp: 78, at: 64, df: 108, sa: 169, sd: 105, sp: 110 }, weightkg: 79.5 }
 };
 var SV = (0, util_1.extend)(true, {}, SS, SV_PATCH);
+var ROM_SPECIES = {
+    'Articuno': { types: ['Ice', 'Flying'], bs: { hp: 90, at: 85, df: 95, sa: 100, sd: 115, sp: 85 }, weightkg: 55.4 },
+    'Articuno-Galar': { types: ['Psychic', 'Flying'], bs: { hp: 90, at: 85, df: 90, sa: 125, sd: 115, sp: 85 }, weightkg: 50.9 },
+    'Cacturne': { types: ['Grass', 'Dark'], bs: { hp: 100, at: 115, df: 100, sa: 60, sd: 60, sp: 55 }, weightkg: 77.4 },
+    'Castform-Snowy': { types: ['Ice'], bs: { hp: 110, at: 85, df: 110, sa: 110, sd: 85, sp: 85 }, weightkg: 0.8 },
+    'Chesnaught-Mega': { types: ['Grass', 'Fighting'], bs: { hp: 88, at: 137, df: 172, sa: 74, sd: 115, sp: 44 }, weightkg: 90.0 },
+    'Clefable': { types: ['Fairy'], bs: { hp: 95, at: 70, df: 73, sa: 95, sd: 90, sp: 60 }, weightkg: 40.0 },
+    'Clefairy': { types: ['Fairy'], bs: { hp: 70, at: 45, df: 48, sa: 60, sd: 65, sp: 35 }, weightkg: 7.5 },
+    'Cleffa': { types: ['Fairy'], bs: { hp: 50, at: 25, df: 28, sa: 45, sd: 55, sp: 15 }, weightkg: 3.0 },
+    'Cottonee': { types: ['Grass', 'Fairy'], bs: { hp: 40, at: 27, df: 60, sa: 37, sd: 50, sp: 66 }, weightkg: 0.6 },
+    'Delphox-Mega': { types: ['Fire', 'Psychic'], bs: { hp: 75, at: 69, df: 72, sa: 159, sd: 125, sp: 134 }, weightkg: 39.0 },
+    'Dragonite-Mega': { types: ['Dragon', 'Flying'], bs: { hp: 91, at: 124, df: 115, sa: 145, sd: 125, sp: 100 }, weightkg: 290.0 },
+    'Feraligatr-Mega': { types: ['Water', 'Dark'], bs: { hp: 85, at: 160, df: 125, sa: 49, sd: 93, sp: 118 }, weightkg: 88.8 },
+    'Gallade': { types: ['Psychic', 'Fighting'], bs: { hp: 68, at: 125, df: 65, sa: 65, sd: 115, sp: 100 }, weightkg: 52.0 },
+    'Gogoat': { types: ['Grass', 'Normal'], bs: { hp: 123, at: 100, df: 82, sa: 68, sd: 81, sp: 97 }, weightkg: 91.0 },
+    'Igglybuff': { types: ['Normal', 'Fairy'], bs: { hp: 90, at: 30, df: 15, sa: 40, sd: 20, sp: 15 }, weightkg: 1.0 },
+    'Jigglypuff': { types: ['Normal', 'Fairy'], bs: { hp: 115, at: 45, df: 20, sa: 45, sd: 25, sp: 20 }, weightkg: 5.5 },
+    'Mawile': { types: ['Steel', 'Fairy'], bs: { hp: 70, at: 90, df: 100, sa: 55, sd: 55, sp: 50 }, weightkg: 11.5 },
+    'Mawile-Mega': { types: ['Steel', 'Fairy'], bs: { hp: 70, at: 105, df: 125, sa: 55, sd: 95, sp: 50 }, weightkg: 23.5 },
+    'Meganium-Mega': { types: ['Grass', 'Fairy'], bs: { hp: 80, at: 82, df: 110, sa: 153, sd: 110, sp: 80 }, weightkg: 100.5 },
+    'Mismagius': { types: ['Ghost', 'Fairy'], bs: { hp: 60, at: 60, df: 60, sa: 105, sd: 105, sp: 105 }, weightkg: 4.4 },
+    'Pineco': { types: ['Bug'], bs: { hp: 60, at: 65, df: 90, sa: 35, sd: 35, sp: 15 }, weightkg: 7.2 },
+    'Pyukumuku': { types: ['Water'], bs: { hp: 70, at: 60, df: 130, sa: 30, sd: 130, sp: 5 }, weightkg: 1.2 },
+    'Raichu-Mega-X': { types: ['Electric'], bs: { hp: 60, at: 155, df: 95, sa: 90, sd: 95, sp: 110 }, weightkg: 38.0 },
+    'Raichu-Mega-Y': { types: ['Electric'], bs: { hp: 60, at: 120, df: 55, sa: 160, sd: 80, sp: 130 }, weightkg: 26.0 },
+    'Whimsicott': { types: ['Grass', 'Fairy'], bs: { hp: 60, at: 67, df: 85, sa: 77, sd: 75, sp: 116 }, weightkg: 6.6 },
+    'Wigglytuff': { types: ['Normal', 'Fairy'], bs: { hp: 140, at: 70, df: 45, sa: 85, sd: 50, sp: 45 }, weightkg: 12.0 }
+};
+try {
+    for (var _c = __values(Object.keys(ROM_SPECIES)), _d = _c.next(); !_d.done; _d = _c.next()) {
+        var name_1 = _d.value;
+        SV[name_1] = SV[name_1] ? __assign(__assign({}, SV[name_1]), ROM_SPECIES[name_1]) : ROM_SPECIES[name_1];
+    }
+}
+catch (e_1_1) { e_1 = { error: e_1_1 }; }
+finally {
+    try {
+        if (_d && !_d.done && (_a = _c["return"])) _a.call(_c);
+    }
+    finally { if (e_1) throw e_1.error; }
+}
 exports.SPECIES = [{}, RBY, GSC, ADV, DPP, BW, XY, SM, SS, SV];
 var Species = (function () {
     function Species(gen) {
@@ -1730,11 +1782,11 @@ try {
         gen++;
     }
 }
-catch (e_1_1) { e_1 = { error: e_1_1 }; }
+catch (e_2_1) { e_2 = { error: e_2_1 }; }
 finally {
     try {
-        if (SPECIES_1_1 && !SPECIES_1_1.done && (_a = SPECIES_1["return"])) _a.call(SPECIES_1);
+        if (SPECIES_1_1 && !SPECIES_1_1.done && (_b = SPECIES_1["return"])) _b.call(SPECIES_1);
     }
-    finally { if (e_1) throw e_1.error; }
+    finally { if (e_2) throw e_2.error; }
 }
 //# sourceMappingURL=species.js.map

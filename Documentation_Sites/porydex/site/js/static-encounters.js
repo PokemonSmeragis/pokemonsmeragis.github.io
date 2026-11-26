@@ -561,12 +561,12 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "kecleon": [
         {
-            "name": "Route 119 (Static)",
-            "level": 30,
-            "rate": "Static",
+            "name": "Route 119 (Overworld)",
+            "level": 20,
+            "rate": "Overworld",
             "mode": "static",
-            "zoneid": "kecleon-static-74",
-            "kind": "Static",
+            "zoneid": "route119-overworld-34",
+            "kind": "Overworld",
             "location": "Route 119",
             "area": "Route 119"
         },
@@ -871,25 +871,13 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg"
         }
     ],
-    "poltchageist": [
-        {
-            "name": "Fortree City (Gift)",
-            "level": 30,
-            "rate": "Gift",
-            "mode": "static",
-            "zoneid": "fortreecity_house2-gift-101",
-            "kind": "Gift",
-            "location": "Fortree City",
-            "area": "Fortree City - House 2"
-        }
-    ],
     "pyukumuku": [
         {
             "name": "Route 109 (Overworld)",
             "level": 20,
             "rate": "Overworld",
             "mode": "static",
-            "zoneid": "route109-overworld-30",
+            "zoneid": "route109-overworld-29",
             "kind": "Overworld",
             "location": "Route 109",
             "area": "Route 109"
@@ -1008,7 +996,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 20,
             "rate": "Overworld",
             "mode": "static",
-            "zoneid": "route109-overworld-26",
+            "zoneid": "route109-overworld-25",
             "kind": "Overworld",
             "location": "Route 109",
             "area": "Route 109"
@@ -1036,6 +1024,18 @@ Object.assign(window.BattleStaticEncounters, {
             "location": "Rustboro City",
             "area": "Rustboro City - Devon Corp - 2F",
             "note": "Revive Armor Fossil"
+        }
+    ],
+    "sinistea": [
+        {
+            "name": "Fortree City (Gift)",
+            "level": 30,
+            "rate": "Gift",
+            "mode": "static",
+            "zoneid": "fortreecity_house2-gift-101",
+            "kind": "Gift",
+            "location": "Fortree City",
+            "area": "Fortree City - House 2"
         }
     ],
     "smoochum": [
