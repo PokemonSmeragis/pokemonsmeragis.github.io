@@ -292,6 +292,56 @@ function ensureBattlePanelsContainer() {
 	$("body").toggleClass("doubles-format", $("input:radio[name='format']:checked").val() === "Doubles");
 	setupSharedAllyBox();
 	setupFieldTab();
+	fitDoublesBattlePanels();
+	// observe the parent (its width follows the window; the zoom of the panels does not change it)
+	if (window.ResizeObserver) {
+		new ResizeObserver(scheduleFitDoublesBattlePanels).observe($container.parent()[0]);
+	} else {
+		$(window).on("resize", scheduleFitDoublesBattlePanels);
+	}
+}
+
+/* ---------- Doubles: P1 P3 | P2 P4 always on one row ----------
+ * When the window is too narrow for the four Pokemon side by side (e.g. 1920px screens at 125%
+ * scaling = 1536px viewport), the whole battle area is scaled down with CSS zoom just enough to
+ * fit, instead of wrapping P2|P4 below P1|P3. Singles is never scaled. */
+var DOUBLES_SIDE_BUTTONS_ROOM = 20 + 53; // column gap + side buttons sticking out of their 0-width panels
+var DOUBLES_MIN_ZOOM = 0.6;
+function fitDoublesBattlePanels() {
+	var container = document.querySelector(".battle-panels");
+	if (!container) {
+		return;
+	}
+	container.style.zoom = "";
+	if (!$("body").hasClass("doubles-format")) {
+		return;
+	}
+	var player = container.querySelector(".battle-panel-player");
+	var enemy = container.querySelector(".battle-panel-enemy");
+	var field = container.querySelector(".battle-panel-field");
+	if (!player || !enemy) {
+		return;
+	}
+	var needed = player.offsetWidth + 20 + enemy.offsetWidth + 2 * DOUBLES_SIDE_BUTTONS_ROOM;
+	if (field && getComputedStyle(field).display !== "contents") {
+		needed += field.offsetWidth + 20; // >= 2220px: Field is a column between the two sides
+	}
+	var available = container.clientWidth;
+	if (available >= needed) {
+		return;
+	}
+	var zoom = Math.max(DOUBLES_MIN_ZOOM, Math.floor(available / needed * 1000) / 1000);
+	container.style.zoom = String(zoom);
+}
+var fitDoublesFrame = 0;
+function scheduleFitDoublesBattlePanels() {
+	if (fitDoublesFrame) {
+		return;
+	}
+	fitDoublesFrame = requestAnimationFrame(function () {
+		fitDoublesFrame = 0;
+		fitDoublesBattlePanels();
+	});
 }
 
 /* ---------- Doubles: one Team/Box shared by P1 and P3 ----------
@@ -363,7 +413,7 @@ function updateAllyBoxMarks() {
 }
 
 /* ---------- Doubles: collapsible Field tab ----------
- * Between 1800px and 2219px (see main.css) the Field sits above the Pokemon as a collapsible
+ * Below 2220px (see main.css) the Field sits above the Pokemon as a collapsible
  * horizontal bar: general effects on one line, P1/P3 side above P2/P4 side. The header shows
  * a summary of the active effects while it is closed. */
 function setupFieldTab() {
@@ -567,6 +617,7 @@ function validate(obj, min, max) {
 $("input:radio[name='format']").change(function () {
 	var gameType = $("input:radio[name='format']:checked").val();
 	$("body").toggleClass("doubles-format", gameType === "Doubles");
+	scheduleFitDoublesBattlePanels();
 	scheduleAllyBoxMarks();
 	if (gameType === 'Singles') {
 		$("input:checkbox[name='ruin']:checked").prop("checked", false);

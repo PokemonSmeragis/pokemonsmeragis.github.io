@@ -272,8 +272,8 @@ html, body {
 
 /* ---------- Doubles layout ----------
    - One Team/Box shared by P1 and P3 (the P3 copy is hidden): a "Load into P1/P3" switch picks the slot.
-   - P1|P3 and P2|P4 always side by side (Pokemon on top, lists below); below 1800px the P2|P4 pair
-     goes on a second row under P1|P3. The Field becomes a collapsible horizontal tab above the Pokemon
+   - P1|P3 and P2|P4 always side by side on one row (Pokemon on top, lists below); when the window is
+     too narrow the battle area is scaled down with CSS zoom (fitDoublesBattlePanels in shared_controls.js). The Field becomes a collapsible horizontal tab above the Pokemon
      (P1/P3 side on top, P2/P4 side below), Import goes last.
    - >= 2220px: P1 P3 | Field | P2 P4 on one row (Field as the usual column, no tab).
    Singles is unchanged. */
@@ -350,8 +350,7 @@ body.doubles-format .ally-list-region[data-target-slot="p1"] .box-poke[data-box-
     display: none;
 }
 
-/* P1|P3 and P2|P4 side by side at every width: when both pairs do not fit on one row
-   (e.g. 1920px screens at 125% scaling = 1536px viewport), P2|P4 wraps below P1|P3. */
+/* P1|P3 and P2|P4 side by side at every width (scaled down by JS when they do not fit) */
 body.doubles-format .wrapper {
     max-width: 1760px;
 }
@@ -409,18 +408,6 @@ body.doubles-format .battle-panels .battle-panel-player { order: 1; }
 body.doubles-format .battle-panels .battle-panel-enemy { order: 2; }
 body.doubles-format .battle-panels .right-side-pannel { order: 3; }
 
-/* < 1800px both pairs (plus the side buttons, absolutely positioned outside their panels) do not
-   fit on one row: an explicit line break puts P2|P4 and its buttons below P1|P3 */
-@media (max-width: 1799.98px) {
-    body.doubles-format .battle-panels::after {
-        content: "";
-        order: 2;
-        flex-basis: 100%;
-        height: 0;
-    }
-    body.doubles-format .battle-panels .battle-panel-enemy { order: 3; }
-    body.doubles-format .battle-panels .right-side-pannel { order: 4; }
-}
 
 /* Field tab (< 2220px) */
 @media (max-width: 2219.98px) {
