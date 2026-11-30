@@ -16,6 +16,15 @@
  *
  * I dati delle mosse (EFFECT_*, effetti aggiuntivi, flag) arrivano da js/data/ai_moves.js,
  * generato da bat/generate_ai_moves.py a partire da src/data/moves_info.h.
+ *
+ * Rework dell'AI della hack (commit f70fbabf31), replicato qui:
+ * - gli effetti aggiuntivi garantiti contano solo se la mossa manda KO quasi in fretta quanto la
+ *   migliore (IsMoveCloseToBestDamage), salvo boost personali decisivi e Throat Chop utile;
+ * - i cali di Velocita servono solo se fanno superare l'avversario (all'AI o all'alleato);
+ * - Counter / Mirror Coat solo contro un attacco migliore della categoria giusta, se l'AI regge;
+ * - AI_CalcCalculatedRiskScore: crit potenziati, Memento, Revenge, Belly Drum, Counter;
+ * - in doppio i cali garantiti di Bulldoze/Icy Wind... attivano Defiant/Competitive dell'alleato
+ *   e Volt/Water Absorb e Dry Skin dell'alleato contano solo se e sotto il 70% dei PS.
  */
 (function () {
 	'use strict';
@@ -43,6 +52,7 @@
 		'protectivepads': 'PROTECTIVE_PADS', 'powerherb': 'POWER_HERB', 'whiteherb': 'WHITE_HERB',
 		'leftovers': 'LEFTOVERS', 'blacksludge': 'BLACK_SLUDGE', 'laggingtail': 'LAGGING_TAIL', 'fullincense': 'LAGGING_TAIL',
 		'ironball': 'IRON_BALL', 'scopelens': 'SCOPE_LENS', 'razorclaw': 'SCOPE_LENS', 'terrainextender': 'TERRAIN_EXTENDER',
+		'luckypunch': 'LUCKY_PUNCH', 'leek': 'LEEK', 'stick': 'LEEK',
 		'shedshell': 'SHED_SHELL', 'abilityshield': 'ABILITY_SHIELD', 'toxicorb': 'TOXIC_ORB', 'flameorb': 'FLAME_ORB',
 		'stickybarb': 'STICKY_BARB', 'blunderpolicy': 'BLUNDER_POLICY', 'airballoon': 'AIR_BALLOON',
 		'ejectbutton': 'EJECT_BUTTON', 'weaknesspolicy': 'WEAKNESS_POLICY', 'ringtarget': 'RING_TARGET', 'throatspray': 'THROAT_SPRAY', 'metronome': 'METRONOME',
@@ -161,6 +171,9 @@
 			if (category !== 'S' && !power) power = calcMove.bp || 1;
 			var dmg = res ? flatDamage(res.damage, calcMove.hits || 1) : {min: 0, med: 0, max: 0};
 			if (category === 'S') dmg = {min: 0, med: 0, max: 0};
+			// Counter & co. hanno potenza 1 nella ROM: AI_CalcDamage li stima (minimo 1 danno), quindi
+			// non prendono "no damage". L'immunita di tipo resta gestita da AI_CheckBadMove.
+			else if (rom && ['COUNTER', 'MIRROR_COAT', 'METAL_BURST'].indexOf(rom.e) >= 0 && !dmg.med) dmg = {min: 1, med: 1, max: 1};
 			b.moves.push({
 				index: i,
 				name: name,
@@ -440,7 +453,9 @@
 			return false;
 		}
 		if (stat === 'spe') {
-			return !(aiIsFaster(ctx, m) && !ctx.aiPartyLeft && !hasMoveWithEffect(ctx.ai, 'ELECTRO_BALL'));
+			// Custom (f70fbabf31): anche un alleato piu lento puo approfittarne
+			return !(aiIsFaster(ctx, m) && !ctx.aiPartyLeft && !hasMoveWithEffect(ctx.ai, 'ELECTRO_BALL') &&
+				!shouldLowerSpeedForPartner(ctx, 2));
 		}
 		return true;
 	}
@@ -456,10 +471,150 @@
 		if (killFirst(ctx, m)) return false;
 		return pl.stages.def > 4 && hasMoveWithCategory(ctx.ai, 'P') && NO_DROP_ABILITIES.indexOf(pl.ability) < 0 && pl.ability !== 'bigpecks' && pl.hold !== 'CLEAR_AMULET';
 	}
-	function shouldLowerSpeed(ctx, m) {
-		var pl = ctx.player;
-		if (NO_DROP_ABILITIES.indexOf(pl.ability) >= 0 || pl.hold === 'CLEAR_AMULET') return false;
-		return !aiIsFaster(ctx, m);
+	// --- Velocita e boost (custom della hack, commit f70fbabf31) --------------------------------
+	var STAT_STAGE_RATIOS = [[10, 40], [10, 35], [10, 30], [10, 25], [10, 20], [10, 15], [10, 10],
+		[15, 10], [20, 10], [25, 10], [30, 10], [35, 10], [40, 10]]; // gStatStageRatios
+	// ApplyStageChange: un valore calcolato a oldStage riportato a newStage.
+	function applyStageChange(value, oldStage, newStage) {
+		var n = STAT_STAGE_RATIOS[newStage], o = STAT_STAGE_RATIOS[oldStage];
+		return Math.floor(value * n[0] * o[1] / (n[1] * o[0]));
+	}
+	// MoveEffectIsGuaranteed (Serene Grace raddoppia la probabilita)
+	function isEffectGuaranteed(b, e) {
+		var serene = hasAbility(b, 'serenegrace') ? 2 : 1;
+		return e[1] === 0 || e[1] * serene >= 100;
+	}
+	// MoveIsAffectedBySheerForce (approssimato: un effetto aggiuntivo con probabilita)
+	function sheerForceRemovesEffects(b, m) {
+		return hasAbility(b, 'sheerforce') && m.ae.some(function (e) { return e[1] > 0; });
+	}
+	var SPEED_CONTROL_EFFECTS = toSet('SPEED_UP SPEED_UP_2 SPEED_DOWN SPEED_DOWN_2 DRAGON_DANCE QUIVER_DANCE SHIFT_GEAR SHELL_SMASH AUTOTOMIZE VICTORY_DANCE TAILWIND TRICK_ROOM STICKY_WEB SPEED_SWAP');
+	// HasSpeedControlMove: il bersaglio puo riprendersi la velocita (solo mosse note all'AI)
+	function hasSpeedControlMove(b) {
+		return movesOf(b).some(function (m) {
+			if (SPEED_CONTROL_EFFECTS[m.effect] || m.nvs === 'PARALYSIS') return true;
+			return m.ae.some(function (e) {
+				if (!isEffectGuaranteed(b, e)) return false;
+				if (e[0] === 'SPD_MINUS_1' || e[0] === 'SPD_MINUS_2' || e[0] === 'PARALYSIS') return !e[2];
+				if (e[0] === 'SPD_PLUS_1' || e[0] === 'SPD_PLUS_2') return !!e[2];
+				return false;
+			});
+		});
+	}
+	function canSpeedDropMatter(ctx, def) {
+		if (NO_DROP_ABILITIES.indexOf(def.ability) >= 0 || def.hold === 'CLEAR_AMULET') return false;
+		return !ctx.trickRoom && !hasSpeedControlMove(def);
+	}
+	// DoesSpeedDropLetBattlerOutspeed: b e piu lento di def ma lo supera dopo il calo
+	function speedDropLetsOutspeed(b, def, stages) {
+		var after = applyStageChange(def.speed, def.stages.spe, Math.max(0, def.stages.spe - stages));
+		return b.speed < def.speed && b.speed >= after;
+	}
+	function shouldLowerSpeed(ctx, m, stages) {
+		if (!canSpeedDropMatter(ctx, ctx.player) || aiIsFaster(ctx, m)) return false;
+		return speedDropLetsOutspeed(ctx.ai, ctx.player, stages);
+	}
+	// ShouldLowerSpeedForPartner: in doppio il calo puo servire all'alleato
+	function shouldLowerSpeedForPartner(ctx, stages) {
+		if (!ctx.doubles || !ctx.allyAlive || !ctx.ally || ctx.isPartnerTarget) return false;
+		if (!canSpeedDropMatter(ctx, ctx.player)) return false;
+		return speedDropLetsOutspeed(ctx.ally, ctx.player, stages);
+	}
+	// CanTargetFaintAi(bersaglio, alleato dell'AI)
+	function canTargetFaintAlly(ctx) {
+		return ctx.foeIndex !== null && ctx.foeIndex !== undefined && foeCanFaintAlly(ctx, ctx.foeIndex);
+	}
+	// HasGuaranteedTargetStatDrop (Bulldoze, Icy Wind, Snarl...)
+	function hasGuaranteedTargetStatDrop(b, m) {
+		if (sheerForceRemovesEffects(b, m)) return false;
+		return m.ae.some(function (e) {
+			if (e[2] || !isEffectGuaranteed(b, e)) return false;
+			return /^(ATK|DEF|SPD|SP_ATK|SP_DEF|ACC|EVS)_MINUS_[12]$/.test(e[0]) || e[0] === 'DEF_SPDEF_DOWN' || e[0] === 'ATK_DEF_DOWN';
+		});
+	}
+	// IsMoveCloseToBestDamage: gli effetti aggiuntivi contano solo se la mossa manda KO
+	// quasi in fretta quanto la migliore.
+	function isMoveCloseToBestDamage(ctx, m) {
+		var hits = aiHitsToKO(ctx, m);
+		if (!hits) return false;
+		var best = 0;
+		ctx.ai.moves.forEach(function (x) {
+			if (!x || !x.power) return;
+			var h = aiHitsToKO(ctx, x);
+			if (h && (!best || h < best)) best = h;
+		});
+		if (best <= 2) return hits <= best;
+		return hits <= best + Math.max(1, Math.floor(best / 4));
+	}
+	// GetBestDmgOfCategory (cat vuota = qualsiasi categoria)
+	function bestDmgOfCategory(moves, cat) {
+		var best = 0;
+		moves.forEach(function (x) {
+			if (!x || !x.power || (cat && x.category !== cat)) return;
+			if (x.dmg.med > best) best = x.dmg.med;
+		});
+		return best;
+	}
+	// IsSelfBoostSignificant: un boost su un colpo piu debole vale se fa KO prima, supera in
+	// velocita o fa reggere un colpo in piu.
+	function isSelfBoostSignificant(ctx, m, stat, stages) {
+		var ai = ctx.ai, pl = ctx.player;
+		var oldStage = ai.stages[stat], newStage = Math.min(12, oldStage + stages);
+		if (newStage === oldStage) return false;
+		switch (stat) {
+		case 'spe':
+			if (ctx.trickRoom || hasSpeedControlMove(pl)) return false;
+			return ai.speed < pl.speed && applyStageChange(ai.speed, oldStage, newStage) >= pl.speed;
+		case 'atk': case 'spa':
+			var bestDmg = bestDmgOfCategory(ai.moves, '');
+			var boosted = applyStageChange(bestDmgOfCategory(ai.moves, stat === 'atk' ? 'P' : 'X'), oldStage, newStage);
+			var moveDmg = m.dmg.med;
+			if (!bestDmg || !boosted || moveDmg >= pl.hp) return false;
+			return 1 + hitsToKO(boosted, pl.hp - moveDmg) <= hitsToKO(bestDmg, pl.hp);
+		case 'def': case 'spd':
+			var phys = stat === 'def';
+			var incoming = bestDmgOfCategory(movesOf(pl), phys ? 'P' : 'X');
+			var other = bestDmgOfCategory(movesOf(pl), phys ? 'X' : 'P');
+			if (!incoming) return false;
+			var reduced = applyStageChange(incoming, newStage, oldStage);
+			return hitsToKO(Math.max(reduced, other), ai.hp) > hitsToKO(Math.max(incoming, other), ai.hp);
+		}
+		return false;
+	}
+	// IsEffectWorthWeakerHit
+	var BOOST_STAT = {ATK: 'atk', DEF: 'def', SPD: 'spe', SP_ATK: 'spa', SP_DEF: 'spd'};
+	function isEffectWorthWeakerHit(ctx, m, e) {
+		if (e[0] === 'THROAT_CHOP') {
+			var best = bestDmgMove(ctx.player);
+			return !!best && !!best.flags.sound;
+		}
+		if (!e[2] || hasAbility(ctx.ai, 'contrary')) return false;
+		var up = /^(ATK|DEF|SPD|SP_ATK|SP_DEF)_PLUS_([12])$/.exec(e[0]);
+		return !!up && isSelfBoostSignificant(ctx, m, BOOST_STAT[up[1]], +up[2]);
+	}
+	// ShouldUseCounterMove: l'attacco migliore noto del bersaglio e della categoria giusta e l'AI lo regge
+	function shouldUseCounterMove(ctx, m) {
+		var best = bestDmgMove(ctx.player);
+		if (!best || best.category !== (m.effect === 'MIRROR_COAT' ? 'X' : 'P')) return false;
+		return !canTargetFaintAi(ctx);
+	}
+	// CalcCritChanceStage come la vede l'AI (Focus Energy, Dragon Cheer e Lucky Chant non sono noti al calc).
+	var CRIT_ODDS = [24, 8, 2, 1, 1]; // sGen7CriticalHitOdds (B_CRIT_CHANCE = GEN_LATEST)
+	var CRIT_BLOCKED = -1, CRIT_ALWAYS = -2;
+	function critStage(ctx, m) {
+		var ai = ctx.ai, pl = ctx.player, stage;
+		if (m.flags.alwaysCrit || (hasAbility(ai, 'merciless') && (pl.status === 'psn' || pl.status === 'tox'))) {
+			stage = CRIT_ALWAYS;
+		} else {
+			var species = id(ai.name);
+			stage = (m.crit || 0) + (hasAbility(ai, 'superluck') ? 1 : 0);
+			if (ai.hold === 'SCOPE_LENS') stage += 1;
+			else if (ai.hold === 'LUCKY_PUNCH' && species === 'chansey') stage += 2;
+			else if (ai.hold === 'LEEK' && (/^farfetchd/.test(species) || species === 'sirfetchd')) stage += 2;
+			stage = Math.min(stage, CRIT_ODDS.length - 1);
+		}
+		if (['battlearmor', 'shellarmor', 'magmaarmor'].indexOf(pl.ability) >= 0) return CRIT_BLOCKED;
+		return stage;
 	}
 	function shouldLowerSpAtk(ctx, m) {
 		var pl = ctx.player;
@@ -805,7 +960,10 @@
 			break;
 		case 'COUNTER': case 'MIRROR_COAT':
 			if (isIncapacitated(pl)) adj(-1, 'target incapacitated');
-			adj(-10, 'no predicted player move');
+			// Custom (f70fbabf31): fallisce se l'AI va KO prima; altrimenti serve un attacco
+			// migliore noto della categoria giusta (la mossa prevista del giocatore e sconosciuta).
+			if (canTargetFaintAi(ctx)) adj(-10, 'AI faints before it can counter');
+			else if (!shouldUseCounterMove(ctx, m)) adj(-10, 'no matching attack to counter');
 			break;
 		case 'ROAR':
 			if (!ctx.playerPartyLeft) adj(-10, 'player has no other Pokemon');
@@ -1343,8 +1501,12 @@
 			if (hpDef <= 70) adj(-2, 'target HP <= 70%');
 			break;
 		case 'SPEED_DOWN': case 'SPEED_DOWN_2':
-			if (aiIsFaster(ctx, m)) adj(-3, 'AI already faster');
-			else if (!this.randLessThan(70)) adj(DECENT_EFFECT, 'random (73%)');
+			// Custom (f70fbabf31): solo se il calo fa superare il bersaglio all'AI o all'alleato
+			// e chi ne approfitta sopravvive al turno speso
+			var spdStages = m.effect === 'SPEED_DOWN_2' ? 2 : 1;
+			if ((shouldLowerSpeed(ctx, m, spdStages) && !canTargetFaintAi(ctx)) ||
+				(shouldLowerSpeedForPartner(ctx, spdStages) && !canTargetFaintAlly(ctx))) adj(DECENT_EFFECT, 'Spe drop lets AI/ally outspeed');
+			else adj(-3, 'Spe drop not useful');
 			break;
 		case 'SPECIAL_ATTACK_DOWN': case 'SPECIAL_ATTACK_DOWN_2':
 			if (!shouldLowerSpAtk(ctx, m)) adj(-2, 'SpA drop not useful');
@@ -1593,10 +1755,13 @@
 		}
 
 		// effetti aggiuntivi garantiti
-		var serene = hasAbility(ai, 'serenegrace') ? 2 : 1;
-		for (var i = 0; i < m.ae.length; i++) {
-			var me = m.ae[i][0], chance = m.ae[i][1], isSelf = !!m.ae[i][2];
-			if (!(chance === 0 || chance * serene >= 100)) continue;
+		var effects = sheerForceRemovesEffects(ai, m) ? [] : m.ae;
+		// Custom (f70fbabf31): prima il danno; su un colpo piu debole contano solo boost decisivi / Throat Chop
+		var closeToBest = !m.power || isMoveCloseToBestDamage(ctx, m);
+		for (var i = 0; i < effects.length; i++) {
+			var me = effects[i][0], isSelf = !!effects[i][2];
+			if (!isEffectGuaranteed(ai, effects[i])) continue;
+			if (!closeToBest && !isEffectWorthWeakerHit(ctx, m, effects[i])) continue;
 			if (isSelf) {
 				var up = /^(ATK|DEF|SPD|SP_ATK|SP_DEF)_PLUS_([12])$/.exec(me);
 				var down = /^(ATK|DEF|SPD|SP_ATK|SP_DEF)_MINUS_([12])$/.exec(me);
@@ -1619,7 +1784,8 @@
 					adj(shouldTryToFlinch(ctx, m), 'flinch');
 					break;
 				case 'SPD_MINUS_1': case 'SPD_MINUS_2':
-					if (!shouldLowerSpeed(ctx, m)) break;
+					var aeStages = me === 'SPD_MINUS_2' ? 2 : 1;
+					if (!shouldLowerSpeed(ctx, m, aeStages) && !shouldLowerSpeedForPartner(ctx, aeStages)) break;
 					/* falls through */
 				case 'ATK_MINUS_1': case 'DEF_MINUS_1': case 'SP_ATK_MINUS_1': case 'SP_DEF_MINUS_1': case 'ACC_MINUS_1': case 'EVS_MINUS_1':
 				case 'ATK_MINUS_2': case 'DEF_MINUS_2': case 'SP_ATK_MINUS_2': case 'SP_DEF_MINUS_2': case 'ACC_MINUS_2': case 'EVS_MINUS_2':
@@ -1855,6 +2021,37 @@
 			this.log(m, GOOD_EFFECT, 'boosted Hyper Voice hits both foes');
 		}
 		score += this.moveEffectScore(m);
+		score += this.calculatedRiskScore(m);
+		return score;
+	};
+
+	// AI_CalcCalculatedRiskScore (custom della hack, commit f70fbabf31): le parti "calcolate" di
+	// AI_Risky, usate da ogni allenatore (nessuno ha AI_FLAG_RISKY).
+	var COUNTER_MOVE_CHANCE = 50;
+	Scorer.prototype.calculatedRiskScore = function (m) {
+		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player, self = this, score = 0;
+		function adj(v, why) { score += v; self.log(m, v, why); }
+		if (m.power && m.crit > 0 && isMoveCloseToBestDamage(ctx, m) && !canAIFaintTarget(ctx, 0)) {
+			var cs = critStage(ctx, m);
+			if (cs >= 0 && CRIT_ODDS[cs] !== 1 && (cs > m.crit || hasAbility(ai, 'sniper'))) adj(DECENT_EFFECT, 'boosted crit chance');
+		}
+		switch (m.effect) {
+		case 'MEMENTO':
+			if (ai.hpPct < 50 && this.randLessThan(128)) adj(DECENT_EFFECT, 'Memento at low HP (random 50%)');
+			break;
+		case 'REVENGE':
+			if (pl.speed > ai.speed) adj(DECENT_EFFECT, 'AI slower: Revenge doubles');
+			break;
+		case 'BELLY_DRUM':
+			if (ai.hpPct >= 90) adj(DECENT_EFFECT, 'Belly Drum at high HP');
+			break;
+		case 'COUNTER': case 'MIRROR_COAT':
+			if (shouldUseCounterMove(ctx, m) && this.rand() % 100 < COUNTER_MOVE_CHANCE) {
+				if (2 * bestDmgFromBattler(pl) >= pl.hp) adj(GOOD_EFFECT, 'counter would KO (random 50%)');
+				else adj(DECENT_EFFECT, 'counter its best attack (random 50%)');
+			}
+			break;
+		}
 		return score;
 	};
 
@@ -1923,8 +2120,11 @@
 			return statCanRise(b, 'spa') && hasMoveWithCategory(b, 'X');
 		case 'defiant': case 'justified': case 'moxie': case 'sapsipper': case 'thermalexchange':
 			return statCanRise(b, 'atk') && hasMoveWithCategory(b, 'P');
-		case 'contrary': case 'dryskin': case 'voltabsorb': case 'waterabsorb':
+		case 'contrary':
 			return true;
+		case 'dryskin': case 'voltabsorb': case 'waterabsorb':
+			return b.hpPct <= 70; // Custom (f70fbabf31): cura solo un alleato ferito
+
 		case 'rattled': case 'steamengine':
 			return statCanRise(b, 'spe');
 		case 'flashfire':
@@ -2177,7 +2377,8 @@
 				affected = false;
 				break;
 			case 'contrary': case 'defiant': case 'competitive':
-				if (STAT_DOWN_EFFECTS[e] && friendlyFireOK && trig) {
+				// Custom (f70fbabf31): anche i cali garantiti delle mosse d'attacco (Bulldoze, Icy Wind...)
+				if ((STAT_DOWN_EFFECTS[e] || hasGuaranteedTargetStatDrop(ai, m)) && friendlyFireOK && trig) {
 					if (spread) adj(GOOD_EFFECT, 'spread stat drop on ' + allyAb + ' ally');
 					adj(WEAK_EFFECT, 'triggers ally ' + allyAb);
 					return score;
@@ -2372,6 +2573,10 @@
 		if (!targets.length) return null;
 		var foeCount = targets.length;
 		var allyBattler = opts.doubles && opts.allyAlive && opts.ally ? buildBattler(opts.ally, null, 'ally', true) : null;
+		// Velocita finale dell'alleato (boost, Tailwind, Scarf...): il calc la applica al difensore.
+		var allyCalc = (opts.allyResults || []).filter(function (r) { return r && r.defender && r.defender.stats; })[0];
+		var allySpeed = allyCalc ? allyCalc.defender.stats.spe : null;
+		if (allyBattler && allySpeed) allyBattler.speed = allySpeed;
 		if (allyBattler) {
 			targets = targets.concat([{
 				label: opts.allyLabel || 'Ally', isPartner: true, actualItem: '',
@@ -2396,11 +2601,13 @@
 				})
 			};
 		}
-		contexts.forEach(function (list) {
+		contexts.forEach(function (list, t) {
 			list.forEach(function (c) {
+				if (c.isPartnerTarget && allySpeed) c.player.speed = allySpeed;
 				c.ally = c.isPartnerTarget ? c.player : allyBattler;
 				c.partnerMove = partnerMove;
 				c.foes = foes;
+				c.foeIndex = t < foeCount ? t : null; // indice in foes del bersaglio (CanTargetFaintAi verso l'alleato)
 			});
 		});
 		var aiMoves = contexts[0][0].ai.moves;
