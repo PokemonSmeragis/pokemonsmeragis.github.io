@@ -816,10 +816,29 @@
             <li>Pivot moves get no "should pivot" bonus in doubles. They are judged as attacks.</li>
           </ul>
           <h3>Switching in doubles</h3>
+          <p>
+            Switching in doubles is decided almost entirely against <strong>one opposing Pokémon: the one across from it</strong>.
+            The AI's first Pokémon is paired with your first Pokémon and its second with your second. On screen that is the diagonal; in the Calculator it is <strong>P1 ↔ P2</strong> and <strong>P3 ↔ P4</strong>.
+            Your other Pokémon is ignored, except in the rules marked "both" below.
+          </p>
+          <div class="ai-table-wrap">
+            <table>
+              <thead><tr><th>Switch rule (see <a href="#switching">the table</a>)</th><th>In doubles</th></tr></thead>
+              <tbody>
+                <tr><td>#1 Wonder Guard, #4 Free turn, #9 Bad odds, Wind Glider <span class="tag tag--custom">Smeragis</span> (#8)</td><td><strong>Not used</strong></td></tr>
+                <tr><td>#2 Trapper available, #3 Absorber available, #7 Bad status, #10 Encore</td><td>Only the Pokémon <strong>across from it</strong></td></tr>
+                <tr><td>#6 No move affects the target, #11 Bad Choice lock, #13 All moves are bad</td><td><strong>Both</strong> opposing Pokémon: it only switches if the problem applies to both. One usable target is enough to stay in.</td></tr>
+                <tr><td>#5 Truant, #8 Natural Cure / Regenerator, #12 Attacking stat lowered</td><td>Same as singles</td></tr>
+                <tr><td>Switch cancelled for a pivot move / Revival Blessing</td><td><strong>Both</strong>: a score above 100 against either opposing Pokémon is enough</td></tr>
+              </tbody>
+            </table>
+          </div>
           <ul>
-            <li>The "bad odds" and "free turn" rules (#4 and #9) are <strong>not</strong> used in doubles. The others still apply.</li>
-            <li>Send-ins use a simpler method: first a Baton Pass user, then the Pokémon whose typing best resists the opposing Pokémon and has a super-effective move, then the one dealing the most damage. If nothing fits, the last Pokémon in the party.</li>
+            <li>Send-ins (after a KO or a voluntary switch) use a simpler method, always against the Pokémon <strong>across from the slot being filled</strong> (the other one only if that one is fainted or absent): first a Baton Pass user, then the Pokémon whose typing best resists it and has a super-effective move on it, then the one dealing it the most damage. If nothing fits, the last Pokémon in the party.</li>
           </ul>
+          <div class="ai-callout ai-callout--info" role="note">
+            <p>In practice the AI plays each slot like a 1v1 against the Pokémon across from it. It can stay in against a threat on the other side, or send in a Pokémon that handles the one across from it but is weak to your other one.</p>
+          </div>
         </section>
 
         <!-- ============ OTHER ============ -->

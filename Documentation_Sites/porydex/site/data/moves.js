@@ -5971,8 +5971,8 @@ exports.BattleMovedex = {
             "contact": 1
         },
         "name": "Covet",
-        "shortDesc": "Cutely begs to obtain an item held by the foe.",
-        "desc": "Cutely begs to obtain an item held by the foe.",
+        "shortDesc": "A cute charge. If a foe uses it, it steals the held item.",
+        "desc": "A cute charge. If a foe uses it, it steals the held item.",
         "basePower": 60,
         "type": "Fairy",
         "accuracy": 100,
@@ -14592,7 +14592,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "breakneckblitz": {
-        "num": 895,
+        "num": 896,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14608,7 +14608,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "alloutpummeling": {
-        "num": 896,
+        "num": 897,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14624,7 +14624,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "supersonicskystrike": {
-        "num": 897,
+        "num": 898,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14640,7 +14640,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "aciddownpour": {
-        "num": 898,
+        "num": 899,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14656,7 +14656,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "tectonicrage": {
-        "num": 899,
+        "num": 900,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14672,7 +14672,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "continentalcrush": {
-        "num": 900,
+        "num": 901,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14688,7 +14688,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "savagespinout": {
-        "num": 901,
+        "num": 902,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14704,7 +14704,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "neverendingnightmare": {
-        "num": 902,
+        "num": 903,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14720,7 +14720,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "corkscrewcrash": {
-        "num": 903,
+        "num": 904,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14736,7 +14736,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "infernooverdrive": {
-        "num": 904,
+        "num": 905,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14752,7 +14752,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "hydrovortex": {
-        "num": 905,
+        "num": 906,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14768,7 +14768,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "bloomdoom": {
-        "num": 906,
+        "num": 907,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14784,7 +14784,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "gigavolthavoc": {
-        "num": 907,
+        "num": 908,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14800,7 +14800,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "shatteredpsyche": {
-        "num": 908,
+        "num": 909,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14816,7 +14816,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "subzeroslammer": {
-        "num": 909,
+        "num": 910,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14832,7 +14832,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "devastatingdrake": {
-        "num": 910,
+        "num": 911,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14848,7 +14848,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "blackholeeclipse": {
-        "num": 911,
+        "num": 912,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14864,7 +14864,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "twinkletackle": {
-        "num": 912,
+        "num": 913,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14880,7 +14880,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "catastropika": {
-        "num": 913,
+        "num": 914,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14896,7 +14896,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "10000000voltthunderbolt": {
-        "num": 914,
+        "num": 915,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14913,7 +14913,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "stokedsparksurfer": {
-        "num": 915,
+        "num": 916,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14929,7 +14929,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "extremeevoboost": {
-        "num": 916,
+        "num": 917,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14945,7 +14945,7 @@ exports.BattleMovedex = {
         "category": "Status"
     },
     "pulverizingpancake": {
-        "num": 917,
+        "num": 918,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14961,7 +14961,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "genesissupernova": {
-        "num": 918,
+        "num": 919,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14977,7 +14977,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "sinisterarrowraid": {
-        "num": 919,
+        "num": 920,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -14993,7 +14993,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "maliciousmoonsault": {
-        "num": 920,
+        "num": 921,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15009,7 +15009,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "oceanicoperetta": {
-        "num": 921,
+        "num": 922,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15025,7 +15025,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "splinteredstormshards": {
-        "num": 922,
+        "num": 923,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15041,7 +15041,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "letssnuggleforever": {
-        "num": 923,
+        "num": 924,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15057,7 +15057,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "clangoroussoulblaze": {
-        "num": 924,
+        "num": 925,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15074,7 +15074,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "guardianofalola": {
-        "num": 925,
+        "num": 926,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15090,7 +15090,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "searingsunrazesmash": {
-        "num": 926,
+        "num": 927,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15106,7 +15106,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "menacingmoonrazemaelstrom": {
-        "num": 927,
+        "num": 928,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15122,7 +15122,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "lightthatburnsthesky": {
-        "num": 928,
+        "num": 929,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15138,7 +15138,7 @@ exports.BattleMovedex = {
         "category": "Special"
     },
     "soulstealing7starstrike": {
-        "num": 929,
+        "num": 930,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15154,7 +15154,7 @@ exports.BattleMovedex = {
         "category": "Physical"
     },
     "maxguard": {
-        "num": 930,
+        "num": 931,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15171,7 +15171,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxflare": {
-        "num": 940,
+        "num": 941,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15188,7 +15188,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxflutterby": {
-        "num": 937,
+        "num": 938,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15205,7 +15205,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxlightning": {
-        "num": 943,
+        "num": 944,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15222,7 +15222,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxstrike": {
-        "num": 931,
+        "num": 932,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15239,7 +15239,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxknuckle": {
-        "num": 932,
+        "num": 933,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15256,7 +15256,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxphantasm": {
-        "num": 938,
+        "num": 939,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15273,7 +15273,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxhailstorm": {
-        "num": 945,
+        "num": 946,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15290,7 +15290,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxooze": {
-        "num": 934,
+        "num": 935,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15307,7 +15307,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxgeyser": {
-        "num": 941,
+        "num": 942,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15324,7 +15324,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxairstream": {
-        "num": 933,
+        "num": 934,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15341,7 +15341,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxstarfall": {
-        "num": 948,
+        "num": 949,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15358,7 +15358,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxwyrmwind": {
-        "num": 946,
+        "num": 947,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15375,7 +15375,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxmindstorm": {
-        "num": 944,
+        "num": 945,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15392,7 +15392,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxrockfall": {
-        "num": 936,
+        "num": 937,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15409,7 +15409,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxquake": {
-        "num": 935,
+        "num": 936,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15426,7 +15426,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxdarkness": {
-        "num": 947,
+        "num": 948,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15443,7 +15443,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxovergrowth": {
-        "num": 942,
+        "num": 943,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15460,7 +15460,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxsteelspike": {
-        "num": 939,
+        "num": 940,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15477,7 +15477,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxvinelash": {
-        "num": 864,
+        "num": 865,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15494,7 +15494,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxwildfire": {
-        "num": 865,
+        "num": 866,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15511,7 +15511,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxcannonade": {
-        "num": 866,
+        "num": 867,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15529,7 +15529,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxbefuddle": {
-        "num": 867,
+        "num": 868,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15546,7 +15546,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxvoltcrash": {
-        "num": 868,
+        "num": 869,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15564,7 +15564,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxgoldrush": {
-        "num": 869,
+        "num": 870,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15581,7 +15581,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxchistrike": {
-        "num": 870,
+        "num": 871,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15600,7 +15600,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxterror": {
-        "num": 871,
+        "num": 872,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15617,7 +15617,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxfoamburst": {
-        "num": 872,
+        "num": 873,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15635,7 +15635,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxresonance": {
-        "num": 873,
+        "num": 874,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15652,7 +15652,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxcuddle": {
-        "num": 874,
+        "num": 875,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15670,7 +15670,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxreplenish": {
-        "num": 875,
+        "num": 876,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15688,7 +15688,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxmalodor": {
-        "num": 876,
+        "num": 877,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15705,7 +15705,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxmeltdown": {
-        "num": 877,
+        "num": 878,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15724,7 +15724,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxdrumsolo": {
-        "num": 878,
+        "num": 879,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15742,7 +15742,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxfireball": {
-        "num": 879,
+        "num": 880,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15759,7 +15759,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxhydrosnipe": {
-        "num": 880,
+        "num": 881,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15776,7 +15776,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxwindrage": {
-        "num": 881,
+        "num": 882,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15793,7 +15793,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxgravitas": {
-        "num": 882,
+        "num": 883,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15810,7 +15810,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxstonesurge": {
-        "num": 883,
+        "num": 884,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15827,7 +15827,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxvolcalith": {
-        "num": 884,
+        "num": 885,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15844,7 +15844,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxtartness": {
-        "num": 885,
+        "num": 886,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15861,7 +15861,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxsweetness": {
-        "num": 886,
+        "num": 887,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15878,7 +15878,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxsandblast": {
-        "num": 887,
+        "num": 888,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15895,7 +15895,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxstunshock": {
-        "num": 888,
+        "num": 889,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -15913,7 +15913,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxcentiferno": {
-        "num": 889,
+        "num": 890,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15930,7 +15930,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxsmite": {
-        "num": 890,
+        "num": 891,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15947,7 +15947,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gigasnooze": {
-        "num": 891,
+        "num": 892,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15964,7 +15964,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "maxfinale": {
-        "num": 892,
+        "num": 893,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15981,7 +15981,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxsteelsurge": {
-        "num": 893,
+        "num": 894,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -15998,7 +15998,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxdepletion": {
-        "num": 894,
+        "num": 895,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16015,7 +16015,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxoneblow": {
-        "num": 980,
+        "num": 981,
         "flags": {
             "mirror": 1
         },
@@ -16031,7 +16031,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gmaxrapidflow": {
-        "num": 981,
+        "num": 982,
         "flags": {
             "mirror": 1
         },
@@ -16325,8 +16325,25 @@ exports.BattleMovedex = {
         "category": "Physical",
         "contestType": "Cool"
     },
+    "souldrain": {
+        "num": 864,
+        "flags": {
+            "protect": 1,
+            "mirror": 1
+        },
+        "name": "Soul Drain",
+        "shortDesc": "An attack that steals life. Heal half damage inflicted.",
+        "desc": "An attack that steals life. Heal half damage inflicted.",
+        "basePower": 75,
+        "type": "Ghost",
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "category": "Special",
+        "contestType": "Smart"
+    },
     "befuddle": {
-        "num": 867,
+        "num": 868,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16343,7 +16360,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "cannonade": {
-        "num": 866,
+        "num": 867,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16361,7 +16378,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "centiferno": {
-        "num": 889,
+        "num": 890,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16378,7 +16395,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "chistrike": {
-        "num": 870,
+        "num": 871,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16397,7 +16414,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "depletion": {
-        "num": 894,
+        "num": 895,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16414,7 +16431,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "drumsolo": {
-        "num": 878,
+        "num": 879,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16432,7 +16449,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "foamburst": {
-        "num": 872,
+        "num": 873,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16450,7 +16467,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "goldrush": {
-        "num": 869,
+        "num": 870,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16467,7 +16484,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "gravitas": {
-        "num": 882,
+        "num": 883,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16484,7 +16501,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "hydrosnipe": {
-        "num": 880,
+        "num": 881,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16501,7 +16518,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "malodor": {
-        "num": 876,
+        "num": 877,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16518,7 +16535,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "meltdown": {
-        "num": 877,
+        "num": 878,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16537,7 +16554,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "replenish": {
-        "num": 875,
+        "num": 876,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16555,7 +16572,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "resonance": {
-        "num": 873,
+        "num": 874,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16572,7 +16589,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "sandblast": {
-        "num": 887,
+        "num": 888,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16589,7 +16606,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "smite": {
-        "num": 890,
+        "num": 891,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16606,7 +16623,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "steelsurge": {
-        "num": 893,
+        "num": 894,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16623,7 +16640,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "stonesurge": {
-        "num": 883,
+        "num": 884,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16640,7 +16657,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "stunshock": {
-        "num": 888,
+        "num": 889,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16658,7 +16675,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "sweetness": {
-        "num": 886,
+        "num": 887,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16675,7 +16692,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "tartness": {
-        "num": 885,
+        "num": 886,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16692,7 +16709,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "vinelash": {
-        "num": 864,
+        "num": 865,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16709,7 +16726,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "volcalith": {
-        "num": 884,
+        "num": 885,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16726,7 +16743,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "voltcrash": {
-        "num": 868,
+        "num": 869,
         "flags": {
             "protect": 1,
             "mirror": 1,
@@ -16744,7 +16761,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "wildfire": {
-        "num": 865,
+        "num": 866,
         "flags": {
             "protect": 1,
             "mirror": 1
@@ -16761,7 +16778,7 @@ exports.BattleMovedex = {
         "_isMaxMove": true
     },
     "windrage": {
-        "num": 881,
+        "num": 882,
         "flags": {
             "protect": 1,
             "mirror": 1

@@ -3955,6 +3955,7 @@ var ROM_MOVES = {
     'Solar Beam': { bp: 120, type: 'Grass', category: 'Special', priority: 0, target: 'normal' },
     'Solar Blade': { bp: 125, type: 'Grass', category: 'Physical', priority: 0, makesContact: true, isSlicing: true, target: 'normal' },
     'Sonic Boom': { type: 'Normal', category: 'Special', priority: 0, target: 'normal' },
+    'Soul Drain': { bp: 75, type: 'Ghost', category: 'Special', priority: 0, drain: [1, 2], target: 'normal' },
     'Soul-Stealing 7-Star Strike': { bp: 195, type: 'Ghost', category: 'Physical', priority: 0, target: 'normal' },
     'Spacial Rend': { bp: 100, type: 'Dragon', category: 'Special', priority: 0, target: 'normal' },
     'Spark': { bp: 65, type: 'Electric', category: 'Physical', priority: 0, makesContact: true, secondaries: true, target: 'normal' },

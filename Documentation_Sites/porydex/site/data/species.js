@@ -21164,7 +21164,6 @@ exports.BattlePokedex = {
         "gender": "N",
         "abilities": {
             "0": "Levitate",
-            "1": "Dark Aura",
             "H": "Dark Aura"
         },
         "color": "Yellow",
@@ -42892,7 +42891,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Water Compaction",
             "1": "Sand Veil",
-            "H": "Sand Stream"
+            "H": "Life Drainer"
         },
         "color": "Brown",
         "name": "Palossand",

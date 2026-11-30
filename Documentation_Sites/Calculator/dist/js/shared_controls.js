@@ -3182,10 +3182,12 @@ function previousTrainer(slotId) {
 }
 
 function resetTrainer() {
-	if (confirm(`Are you sure you want to reset? This will clear all imported sets and change your current trainer back to Younger Calvin. This cannot be undone.`)){
-		selectTrainer(1, "p2");
+	if (confirm(`Are you sure you want to reset? This will clear all imported sets and change your current trainer back to the first trainer. This cannot be undone.`)){
+		// Indici in ordine di progressione (splits.txt): il primo e' il primo fight del gioco.
+		var firstTrainer = getTrainerIndices()[0] || 1;
+		selectTrainer(firstTrainer, "p2");
 		if (document.getElementById("p4")) {
-			selectTrainer(1, "p4");
+			selectTrainer(firstTrainer, "p4");
 		}
 		localStorage.removeItem("customsets");
 		$(allPokemon("#importedSetsOptions")).hide();

@@ -21451,10 +21451,6 @@ exports.BattleLearnsets = {
                 "L45",
                 "T"
             ],
-            "trick": [
-                "L46",
-                "T"
-            ],
             "calmmind": [
                 "L50",
                 "M"
@@ -21562,6 +21558,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -21664,10 +21663,6 @@ exports.BattleLearnsets = {
                 "L45",
                 "T"
             ],
-            "trick": [
-                "L46",
-                "T"
-            ],
             "calmmind": [
                 "L50",
                 "M"
@@ -21793,6 +21788,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -21895,10 +21893,6 @@ exports.BattleLearnsets = {
                 "L45",
                 "T"
             ],
-            "trick": [
-                "L46",
-                "T"
-            ],
             "calmmind": [
                 "L50",
                 "M"
@@ -22024,6 +22018,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -30510,6 +30507,9 @@ exports.BattleLearnsets = {
             "maxterror": [
                 "L70"
             ],
+            "souldrain": [
+                "L74"
+            ],
             "brickbreak": [
                 "M"
             ],
@@ -30755,6 +30755,9 @@ exports.BattleLearnsets = {
             "maxterror": [
                 "L70"
             ],
+            "souldrain": [
+                "L74"
+            ],
             "brickbreak": [
                 "M"
             ],
@@ -30999,6 +31002,9 @@ exports.BattleLearnsets = {
             ],
             "maxterror": [
                 "L70"
+            ],
+            "souldrain": [
+                "L74"
             ],
             "brickbreak": [
                 "M"
@@ -39783,10 +39789,6 @@ exports.BattleLearnsets = {
                 "L36",
                 "T"
             ],
-            "trick": [
-                "L36",
-                "T"
-            ],
             "suckerpunch": [
                 "L40"
             ],
@@ -39903,6 +39905,9 @@ exports.BattleLearnsets = {
             "sunnyday": [
                 "T"
             ],
+            "trick": [
+                "T"
+            ],
             "trickroom": [
                 "T"
             ],
@@ -40004,10 +40009,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "safeguard": [
-                "L36",
-                "T"
-            ],
-            "trick": [
                 "L36",
                 "T"
             ],
@@ -40155,6 +40156,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -53686,6 +53690,9 @@ exports.BattleLearnsets = {
                 "L74",
                 "M"
             ],
+            "souldrain": [
+                "L78"
+            ],
             "brickbreak": [
                 "M"
             ],
@@ -57810,9 +57817,9 @@ exports.BattleLearnsets = {
                 "L18",
                 "T"
             ],
-            "electroball": [
+            "shockwave": [
                 "L22",
-                "T"
+                "M"
             ],
             "confuseray": [
                 "L25",
@@ -57864,9 +57871,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "shockwave": [
-                "M"
-            ],
             "thunderbolt": [
                 "M"
             ],
@@ -57889,6 +57893,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "electricterrain": [
+                "T"
+            ],
+            "electroball": [
                 "T"
             ],
             "electroshot": [
@@ -57958,13 +57965,13 @@ exports.BattleLearnsets = {
                 "L20",
                 "T"
             ],
-            "shockwave": [
-                "L25",
-                "M"
-            ],
             "electroball": [
                 "L25",
                 "T"
+            ],
+            "shockwave": [
+                "L25",
+                "M"
             ],
             "confuseray": [
                 "L29",
@@ -58116,6 +58123,10 @@ exports.BattleLearnsets = {
                 "L1",
                 "T"
             ],
+            "electroball": [
+                "L1",
+                "T"
+            ],
             "tackle": [
                 "L1"
             ],
@@ -58128,10 +58139,6 @@ exports.BattleLearnsets = {
             "thunderwave": [
                 "L1",
                 "M"
-            ],
-            "electroball": [
-                "L1",
-                "T"
             ],
             "magneticflux": [
                 "L1"
@@ -58330,6 +58337,10 @@ exports.BattleLearnsets = {
                 "L1",
                 "T"
             ],
+            "electroball": [
+                "L1",
+                "T"
+            ],
             "tackle": [
                 "L1"
             ],
@@ -58342,10 +58353,6 @@ exports.BattleLearnsets = {
             "thunderwave": [
                 "L1",
                 "M"
-            ],
-            "electroball": [
-                "L1",
-                "T"
             ],
             "magneticflux": [
                 "L1"
@@ -59098,6 +59105,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bulldoze": [
+                "M"
+            ],
+            "bulletseed": [
                 "M"
             ],
             "calmmind": [
@@ -62372,6 +62382,9 @@ exports.BattleLearnsets = {
             "spiritbreak": [
                 "L55",
                 "T"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "alluringvoice": [
                 "M"
@@ -69448,6 +69461,9 @@ exports.BattleLearnsets = {
             ],
             "mirrorcoat": [
                 "L55"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "blizzard": [
                 "M"
@@ -77085,10 +77101,6 @@ exports.BattleLearnsets = {
                 "L1",
                 "T"
             ],
-            "thief": [
-                "L1",
-                "M"
-            ],
             "sandattack": [
                 "L1"
             ],
@@ -77167,6 +77179,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "snatch": [
+                "M"
+            ],
+            "thief": [
                 "M"
             ],
             "throatchop": [
@@ -77413,9 +77428,6 @@ exports.BattleLearnsets = {
         "learnset": {
             "slash": [
                 "L0"
-            ],
-            "switcheroo": [
-                "L1"
             ],
             "pinmissile": [
                 "L1",
@@ -78017,9 +78029,6 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "nightslash": [
-                "L1"
-            ],
-            "switcheroo": [
                 "L1"
             ],
             "pinmissile": [
@@ -85692,6 +85701,9 @@ exports.BattleLearnsets = {
                 "L48",
                 "T"
             ],
+            "souldrain": [
+                "L52"
+            ],
             "brickbreak": [
                 "M"
             ],
@@ -85963,6 +85975,9 @@ exports.BattleLearnsets = {
             "foulplay": [
                 "L48",
                 "T"
+            ],
+            "souldrain": [
+                "L52"
             ],
             "brickbreak": [
                 "M"
@@ -88681,9 +88696,6 @@ exports.BattleLearnsets = {
                 "L10",
                 "T"
             ],
-            "switcheroo": [
-                "L13"
-            ],
             "swift": [
                 "L16",
                 "T"
@@ -88847,9 +88859,6 @@ exports.BattleLearnsets = {
             "encore": [
                 "L10",
                 "T"
-            ],
-            "switcheroo": [
-                "L13"
             ],
             "swift": [
                 "L16",
@@ -94157,9 +94166,6 @@ exports.BattleLearnsets = {
                 "L29",
                 "T"
             ],
-            "switcheroo": [
-                "L33"
-            ],
             "detect": [
                 "L36"
             ],
@@ -97655,10 +97661,6 @@ exports.BattleLearnsets = {
     },
     "kecleon": {
         "learnset": {
-            "thief": [
-                "L1",
-                "M"
-            ],
             "tailwhip": [
                 "L1"
             ],
@@ -97796,6 +97798,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "solarbeam": [
+                "M"
+            ],
+            "thief": [
                 "M"
             ],
             "thunder": [
@@ -97964,10 +97969,6 @@ exports.BattleLearnsets = {
             "suckerpunch": [
                 "L38"
             ],
-            "trick": [
-                "L42",
-                "T"
-            ],
             "phantomforce": [
                 "L48",
                 "T"
@@ -98074,6 +98075,9 @@ exports.BattleLearnsets = {
             "sunnyday": [
                 "T"
             ],
+            "trick": [
+                "T"
+            ],
             "trickroom": [
                 "T"
             ],
@@ -98144,10 +98148,6 @@ exports.BattleLearnsets = {
             ],
             "shadowpunch": [
                 "L44"
-            ],
-            "trick": [
-                "L46",
-                "T"
             ],
             "phantomforce": [
                 "L53",
@@ -98274,6 +98274,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -98350,10 +98353,6 @@ exports.BattleLearnsets = {
             "shadowpunch": [
                 "L44"
             ],
-            "trick": [
-                "L46",
-                "T"
-            ],
             "phantomforce": [
                 "L53",
                 "T"
@@ -98479,6 +98478,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -99507,6 +99509,9 @@ exports.BattleLearnsets = {
             "psychic": [
                 "L50",
                 "M"
+            ],
+            "souldrain": [
+                "L54"
             ],
             "calmmind": [
                 "M"
@@ -100644,6 +100649,9 @@ exports.BattleLearnsets = {
             "blizzard": [
                 "L68",
                 "M"
+            ],
+            "souldrain": [
+                "L72"
             ],
             "charm": [
                 "M"
@@ -113583,6 +113591,9 @@ exports.BattleLearnsets = {
             "explosion": [
                 "L54"
             ],
+            "souldrain": [
+                "L58"
+            ],
             "calmmind": [
                 "M"
             ],
@@ -115771,6 +115782,9 @@ exports.BattleLearnsets = {
             ],
             "dreameater": [
                 "L60"
+            ],
+            "souldrain": [
+                "L64"
             ],
             "burningjealousy": [
                 "M"
@@ -119566,16 +119580,15 @@ exports.BattleLearnsets = {
                 "L40",
                 "T"
             ],
-            "trick": [
-                "L45",
-                "T"
-            ],
             "discharge": [
                 "L50"
             ],
             "uproar": [
                 "L55",
                 "T"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "darkpulse": [
                 "M"
@@ -119662,6 +119675,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "willowisp": [
@@ -119717,16 +119733,15 @@ exports.BattleLearnsets = {
                 "L40",
                 "T"
             ],
-            "trick": [
-                "L45",
-                "T"
-            ],
             "discharge": [
                 "L50"
             ],
             "uproar": [
                 "L55",
                 "T"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "darkpulse": [
                 "M"
@@ -119813,6 +119828,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "willowisp": [
@@ -119868,16 +119886,15 @@ exports.BattleLearnsets = {
                 "L40",
                 "T"
             ],
-            "trick": [
-                "L45",
-                "T"
-            ],
             "discharge": [
                 "L50"
             ],
             "uproar": [
                 "L55",
                 "T"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "darkpulse": [
                 "M"
@@ -119964,6 +119981,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "willowisp": [
@@ -120019,16 +120039,15 @@ exports.BattleLearnsets = {
                 "L40",
                 "T"
             ],
-            "trick": [
-                "L45",
-                "T"
-            ],
             "discharge": [
                 "L50"
             ],
             "uproar": [
                 "L55",
                 "T"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "darkpulse": [
                 "M"
@@ -120115,6 +120134,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "willowisp": [
@@ -120170,16 +120192,15 @@ exports.BattleLearnsets = {
                 "L40",
                 "T"
             ],
-            "trick": [
-                "L45",
-                "T"
-            ],
             "discharge": [
                 "L50"
             ],
             "uproar": [
                 "L55",
                 "T"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "darkpulse": [
                 "M"
@@ -120266,6 +120287,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "willowisp": [
@@ -120321,16 +120345,15 @@ exports.BattleLearnsets = {
                 "L40",
                 "T"
             ],
-            "trick": [
-                "L45",
-                "T"
-            ],
             "discharge": [
                 "L50"
             ],
             "uproar": [
                 "L55",
                 "T"
+            ],
+            "souldrain": [
+                "L59"
             ],
             "darkpulse": [
                 "M"
@@ -120417,6 +120440,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "willowisp": [
@@ -122484,6 +122510,9 @@ exports.BattleLearnsets = {
             "destinybond": [
                 "L84"
             ],
+            "souldrain": [
+                "L88"
+            ],
             "bulldoze": [
                 "M"
             ],
@@ -122677,6 +122706,9 @@ exports.BattleLearnsets = {
             ],
             "destinybond": [
                 "L84"
+            ],
+            "souldrain": [
+                "L88"
             ],
             "bulldoze": [
                 "M"
@@ -141071,6 +141103,9 @@ exports.BattleLearnsets = {
             "headsmash": [
                 "L56"
             ],
+            "souldrain": [
+                "L60"
+            ],
             "agility": [
                 "M"
             ],
@@ -141246,6 +141281,9 @@ exports.BattleLearnsets = {
             ],
             "headsmash": [
                 "L56"
+            ],
+            "souldrain": [
+                "L60"
             ],
             "agility": [
                 "M"
@@ -146899,6 +146937,9 @@ exports.BattleLearnsets = {
                 "L58",
                 "T"
             ],
+            "souldrain": [
+                "L62"
+            ],
             "brickbreak": [
                 "M"
             ],
@@ -151251,6 +151292,9 @@ exports.BattleLearnsets = {
             "waterspout": [
                 "L54"
             ],
+            "souldrain": [
+                "L58"
+            ],
             "blizzard": [
                 "M"
             ],
@@ -153660,6 +153704,9 @@ exports.BattleLearnsets = {
             ],
             "inferno": [
                 "L1"
+            ],
+            "souldrain": [
+                "L60"
             ],
             "burningjealousy": [
                 "M"
@@ -165198,9 +165245,6 @@ exports.BattleLearnsets = {
             "mysticalfire": [
                 "L0"
             ],
-            "switcheroo": [
-                "L1"
-            ],
             "howl": [
                 "L1"
             ],
@@ -165441,9 +165485,6 @@ exports.BattleLearnsets = {
         "learnset": {
             "mysticalfire": [
                 "L0"
-            ],
-            "switcheroo": [
-                "L1"
             ],
             "howl": [
                 "L1"
@@ -170917,9 +170958,6 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "L27"
             ],
-            "switcheroo": [
-                "L31"
-            ],
             "foulplay": [
                 "L33",
                 "T"
@@ -171097,9 +171135,6 @@ exports.BattleLearnsets = {
             ],
             "psychocut": [
                 "L27"
-            ],
-            "switcheroo": [
-                "L33"
             ],
             "foulplay": [
                 "L37",
@@ -175201,6 +175236,9 @@ exports.BattleLearnsets = {
             "forestscurse": [
                 "L52"
             ],
+            "souldrain": [
+                "L56"
+            ],
             "bulldoze": [
                 "M"
             ],
@@ -175407,10 +175445,6 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
@@ -175502,6 +175536,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -175566,10 +175603,6 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
@@ -175661,6 +175694,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -175725,10 +175761,6 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
@@ -175820,6 +175852,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -175884,10 +175919,6 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
@@ -175979,6 +176010,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -176049,16 +176083,15 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
             "phantomforce": [
                 "L48",
                 "T"
+            ],
+            "souldrain": [
+                "L52"
             ],
             "darkpulse": [
                 "M"
@@ -176166,6 +176199,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -176236,16 +176272,15 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
             "phantomforce": [
                 "L48",
                 "T"
+            ],
+            "souldrain": [
+                "L52"
             ],
             "darkpulse": [
                 "M"
@@ -176353,6 +176388,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -176423,16 +176461,15 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
             "phantomforce": [
                 "L48",
                 "T"
+            ],
+            "souldrain": [
+                "L52"
             ],
             "darkpulse": [
                 "M"
@@ -176540,6 +176577,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -176610,16 +176650,15 @@ exports.BattleLearnsets = {
                 "L36",
                 "M"
             ],
-            "trick": [
-                "L40",
-                "T"
-            ],
             "painsplit": [
                 "L44"
             ],
             "phantomforce": [
                 "L48",
                 "T"
+            ],
+            "souldrain": [
+                "L52"
             ],
             "darkpulse": [
                 "M"
@@ -176727,6 +176766,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -179051,10 +179093,6 @@ exports.BattleLearnsets = {
             "astonish": [
                 "L6"
             ],
-            "trick": [
-                "L10",
-                "T"
-            ],
             "lightscreen": [
                 "L15",
                 "M"
@@ -179102,6 +179140,9 @@ exports.BattleLearnsets = {
             ],
             "hyperspacehole": [
                 "L85"
+            ],
+            "souldrain": [
+                "L89"
             ],
             "brickbreak": [
                 "M"
@@ -179229,6 +179270,9 @@ exports.BattleLearnsets = {
             "takedown": [
                 "T"
             ],
+            "trick": [
+                "T"
+            ],
             "endure": [
                 "T"
             ],
@@ -179268,10 +179312,6 @@ exports.BattleLearnsets = {
             ],
             "astonish": [
                 "L6"
-            ],
-            "trick": [
-                "L10",
-                "T"
             ],
             "lightscreen": [
                 "L15",
@@ -179443,6 +179483,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "endure": [
@@ -184246,9 +184289,6 @@ exports.BattleLearnsets = {
             "covet": [
                 "L30"
             ],
-            "switcheroo": [
-                "L36"
-            ],
             "dazzlinggleam": [
                 "L42",
                 "M"
@@ -184395,9 +184435,6 @@ exports.BattleLearnsets = {
             ],
             "covet": [
                 "L32"
-            ],
-            "switcheroo": [
-                "L40"
             ],
             "dazzlinggleam": [
                 "L48",
@@ -184572,9 +184609,6 @@ exports.BattleLearnsets = {
             ],
             "covet": [
                 "L32"
-            ],
-            "switcheroo": [
-                "L40"
             ],
             "dazzlinggleam": [
                 "L48",
@@ -190240,6 +190274,9 @@ exports.BattleLearnsets = {
             "hypnosis": [
                 "L50"
             ],
+            "souldrain": [
+                "L54"
+            ],
             "chillingwater": [
                 "M"
             ],
@@ -190253,6 +190290,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "hyperbeam": [
+                "M"
+            ],
+            "poisondrain": [
                 "M"
             ],
             "poltergeist": [
@@ -196923,9 +196963,6 @@ exports.BattleLearnsets = {
                 "L20",
                 "T"
             ],
-            "switcheroo": [
-                "L24"
-            ],
             "gigadrain": [
                 "L28",
                 "M"
@@ -198978,6 +199015,9 @@ exports.BattleLearnsets = {
             ],
             "wideguard": [
                 "L77"
+            ],
+            "souldrain": [
+                "L81"
             ],
             "agility": [
                 "M"
@@ -201201,10 +201241,6 @@ exports.BattleLearnsets = {
             "shiftgear": [
                 "L48"
             ],
-            "trick": [
-                "L54",
-                "T"
-            ],
             "ironhead": [
                 "L60",
                 "M"
@@ -201372,6 +201408,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -201430,10 +201469,6 @@ exports.BattleLearnsets = {
             "shiftgear": [
                 "L48"
             ],
-            "trick": [
-                "L54",
-                "T"
-            ],
             "ironhead": [
                 "L60",
                 "M"
@@ -201601,6 +201636,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -202389,16 +202427,15 @@ exports.BattleLearnsets = {
                 "L55",
                 "T"
             ],
-            "trick": [
-                "L60",
-                "T"
-            ],
             "fireblast": [
                 "L65",
                 "M"
             ],
             "mindblown": [
                 "L70"
+            ],
+            "souldrain": [
+                "L74"
             ],
             "darkpulse": [
                 "M"
@@ -202473,6 +202510,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "uproar": [
@@ -206490,10 +206530,6 @@ exports.BattleLearnsets = {
     },
     "thievul": {
         "learnset": {
-            "thief": [
-                "L0",
-                "M"
-            ],
             "quickattack": [
                 "L1"
             ],
@@ -206573,6 +206609,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "taunt": [
+                "M"
+            ],
+            "thief": [
                 "M"
             ],
             "acrobatics": [
@@ -212542,6 +212581,9 @@ exports.BattleLearnsets = {
                 "L66",
                 "T"
             ],
+            "souldrain": [
+                "L70"
+            ],
             "calmmind": [
                 "M"
             ],
@@ -212688,6 +212730,9 @@ exports.BattleLearnsets = {
             "curse": [
                 "L66",
                 "T"
+            ],
+            "souldrain": [
+                "L70"
             ],
             "calmmind": [
                 "M"
@@ -217797,6 +217842,9 @@ exports.BattleLearnsets = {
             "lastresort": [
                 "L78"
             ],
+            "souldrain": [
+                "L82"
+            ],
             "dive": [
                 "M"
             ],
@@ -220725,6 +220773,9 @@ exports.BattleLearnsets = {
                 "L72",
                 "T"
             ],
+            "souldrain": [
+                "L76"
+            ],
             "bulldoze": [
                 "M"
             ],
@@ -221383,6 +221434,9 @@ exports.BattleLearnsets = {
             "futuresight": [
                 "L88",
                 "T"
+            ],
+            "souldrain": [
+                "L92"
             ],
             "bulldoze": [
                 "M"
@@ -222156,10 +222210,6 @@ exports.BattleLearnsets = {
             "doubleteam": [
                 "L1"
             ],
-            "trick": [
-                "L1",
-                "T"
-            ],
             "leafage": [
                 "L1"
             ],
@@ -222346,6 +222396,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
+                "T"
+            ],
+            "trick": [
                 "T"
             ],
             "trickroom": [
@@ -222723,6 +222776,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "L64",
                 "M"
+            ],
+            "souldrain": [
+                "L68"
             ],
             "alluringvoice": [
                 "M"
@@ -230883,10 +230939,6 @@ exports.BattleLearnsets = {
             "honeclaws": [
                 "L1"
             ],
-            "thief": [
-                "L7",
-                "M"
-            ],
             "rockthrow": [
                 "L11"
             ],
@@ -230949,6 +231001,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "taunt": [
+                "M"
+            ],
+            "thief": [
                 "M"
             ],
             "acrobatics": [
@@ -234240,6 +234295,9 @@ exports.BattleLearnsets = {
             "perishsong": [
                 "L91"
             ],
+            "souldrain": [
+                "L95"
+            ],
             "calmmind": [
                 "M"
             ],
@@ -236330,6 +236388,9 @@ exports.BattleLearnsets = {
             ],
             "memento": [
                 "L70"
+            ],
+            "souldrain": [
+                "L74"
             ],
             "dazzlinggleam": [
                 "M"
@@ -238545,6 +238606,9 @@ exports.BattleLearnsets = {
             "strengthsap": [
                 "L90"
             ],
+            "souldrain": [
+                "L94"
+            ],
             "calmmind": [
                 "M"
             ],
@@ -238672,6 +238736,9 @@ exports.BattleLearnsets = {
             ],
             "strengthsap": [
                 "L90"
+            ],
+            "souldrain": [
+                "L94"
             ],
             "calmmind": [
                 "M"
@@ -242123,6 +242190,9 @@ exports.BattleLearnsets = {
             ],
             "recover": [
                 "L72"
+            ],
+            "souldrain": [
+                "L76"
             ],
             "gunkshot": [
                 "M"

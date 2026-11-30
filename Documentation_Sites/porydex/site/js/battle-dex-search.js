@@ -961,6 +961,12 @@ var BattleTypedSearch = /** @class */ (function () {
     };
     BattleTypedSearch.prototype.canLearn = function (speciesid, moveid) {
         var _a;
+        // Porydex: i filtri (Pokemon per mossa, mosse per Pokemon) devono usare i learnset della ROM
+        // (data/learnsets.js), non quelli vanilla di Showdown in BattleTeambuilderTable: altrimenti
+        // spariscono i Pokemon assenti in SV (es. Lileep/Cradily) e le mosse aggiunte dalla hack.
+        if (window.BattleLearnsets) {
+            return porydexCustomCanLearn(this.dex, speciesid, toID(moveid));
+        }
         var move = this.dex.moves.get(moveid);
         if (this.formatType === 'natdex' && move.isNonstandard && move.isNonstandard !== 'Past') {
             return false;
