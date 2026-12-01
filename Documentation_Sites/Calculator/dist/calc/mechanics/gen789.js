@@ -3,6 +3,7 @@ exports.__esModule = true;
 
 var util_1 = require("../util");
 var items_1 = require("../items");
+var move_1 = require("../move");
 var result_1 = require("../result");
 var util_2 = require("./util");
 function isKickMove(move) {
@@ -52,6 +53,10 @@ function calculateSMSSSV(gen, attacker, defender, move, field) {
     var result = new result_1.Result(gen, attacker, defender, move, field, 0, desc);
     if (move.category === 'Status' && !move.named('Nature Power')) {
         return result;
+    }
+    if (move.named('Combo Punch')) {
+        move.hits = (0, move_1.getArms)(gen, attacker.species.name);
+        move.isMultiHit = true;
     }
     if (attacker.hasAbility('Formation') && move.category !== 'Status' && !move.hits) {
         move.hits = 3;
@@ -864,13 +869,10 @@ function calculateBPModsSMSSSV(gen, attacker, defender, move, field, desc, baseP
             ? move.hits
             : (attacker.hasAbility('Skill Link') ? 6 : 3);
         if (n > 1) {
-            var W = 1.0;
-            if (n >= 2)
-                W += 0.7;
-            if (n >= 3)
-                W += 0.5;
-            if (n >= 4)
-                W += 0.4 * (n - 3);
+            var weights = [1.0, 0.8, 0.7, 0.5];
+            var W = 0;
+            for (var i = 0; i < n; i++)
+                W += i < weights.length ? weights[i] : 0.4;
             var perHit = W / n;
             var FP = Math.max(1, Math.round(0x1000 * perHit));
             bpMods.push(FP);
@@ -1105,21 +1107,6 @@ function calculateDfModsSMSSSV(gen, attacker, defender, move, field, desc, isCri
     if (defender.hasAbility('Marvel Scale') && defender.status && hitsPhysical) {
         dfMods.push(6144);
         desc.defenderAbility = defender.ability;
-    }
-    else if (defender.named('Cherrim') &&
-        defender.hasAbility('Flower Gift') &&
-        field.hasWeather('Sun', 'Harsh Sunshine') &&
-        !hitsPhysical) {
-        dfMods.push(6144);
-        desc.defenderAbility = defender.ability;
-        desc.weather = field.weather;
-    }
-    else if (field.defenderSide.isFlowerGift &&
-        field.hasWeather('Sun', 'Harsh Sunshine') &&
-        !hitsPhysical) {
-        dfMods.push(6144);
-        desc.weather = field.weather;
-        desc.isFlowerGiftDefender = true;
     }
     else if (defender.hasAbility('Grass Pelt') &&
         field.hasTerrain('Grassy') &&

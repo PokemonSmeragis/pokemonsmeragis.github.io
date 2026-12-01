@@ -3176,6 +3176,9 @@ exports.BattleLearnsets = {
             ],
             "electroweb": [
                 "M"
+            ],
+            "snore": [
+                "T"
             ]
         }
     },
@@ -3646,6 +3649,9 @@ exports.BattleLearnsets = {
             "brickbreak": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "drillrun": [
                 "M"
             ],
@@ -3830,6 +3836,9 @@ exports.BattleLearnsets = {
                 "L44"
             ],
             "brickbreak": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "drillrun": [
@@ -11855,6 +11864,9 @@ exports.BattleLearnsets = {
             "bodypress": [
                 "T"
             ],
+            "deterio": [
+                "T"
+            ],
             "dragonpulse": [
                 "T"
             ],
@@ -12427,6 +12439,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "bodypress": [
+                "T"
+            ],
+            "deterio": [
                 "T"
             ],
             "direclaw": [
@@ -15162,6 +15177,9 @@ exports.BattleLearnsets = {
             "crunch": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "darkpulse": [
                 "M"
             ],
@@ -15629,6 +15647,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "acidspray": [
+                "T"
+            ],
+            "deterio": [
                 "T"
             ],
             "energyball": [
@@ -16460,6 +16481,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "confuseray": [
+                "T"
+            ],
+            "deterio": [
                 "T"
             ],
             "endeavor": [
@@ -18246,6 +18270,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "crunch": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "darkpulse": [
@@ -27787,7 +27814,8 @@ exports.BattleLearnsets = {
                 "L15"
             ],
             "cut": [
-                "L15"
+                "L15",
+                "M"
             ],
             "aerialace": [
                 "L20"
@@ -28008,6 +28036,9 @@ exports.BattleLearnsets = {
             "closecombat": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dualwingbeat": [
                 "M"
             ],
@@ -28155,6 +28186,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "coaching": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dualwingbeat": [
@@ -32548,6 +32582,9 @@ exports.BattleLearnsets = {
             "brickbreak": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dig": [
                 "M"
             ],
@@ -32747,6 +32784,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "brickbreak": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -39661,22 +39701,27 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "swift": [
-                "L1"
+                "L1",
+                "T"
             ],
             "psybeam": [
                 "L1"
             ],
             "brine": [
-                "L1"
+                "L1",
+                "T"
             ],
             "lightscreen": [
-                "L1"
+                "L1",
+                "M"
             ],
             "powergem": [
-                "L1"
+                "L1",
+                "T"
             ],
             "psychic": [
-                "L1"
+                "L1",
+                "M"
             ],
             "surf": [
                 "L1",
@@ -39686,10 +39731,12 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "cosmicpower": [
-                "L1"
+                "L1",
+                "T"
             ],
             "hydropump": [
-                "L1"
+                "L1",
+                "T"
             ],
             "tackle": [
                 "L1"
@@ -39706,22 +39753,130 @@ exports.BattleLearnsets = {
             "psystrike": [
                 "L68"
             ],
+            "agility": [
+                "M"
+            ],
+            "blizzard": [
+                "M"
+            ],
+            "dazzlinggleam": [
+                "M"
+            ],
             "dive": [
+                "M"
+            ],
+            "facade": [
                 "M"
             ],
             "flash": [
                 "M"
             ],
+            "flashcannon": [
+                "M"
+            ],
+            "flipturn": [
+                "M"
+            ],
+            "grassknot": [
+                "M"
+            ],
+            "hyperbeam": [
+                "M"
+            ],
+            "icebeam": [
+                "M"
+            ],
+            "meteorbeam": [
+                "M"
+            ],
+            "psyshock": [
+                "M"
+            ],
             "reflect": [
+                "M"
+            ],
+            "rest": [
+                "M"
+            ],
+            "skillswap": [
+                "M"
+            ],
+            "thunder": [
+                "M"
+            ],
+            "thunderbolt": [
                 "M"
             ],
             "waterfall": [
                 "M"
             ],
+            "thunderwave": [
+                "M"
+            ],
+            "allyswitch": [
+                "T"
+            ],
+            "avalanche": [
+                "T"
+            ],
             "electroshot": [
                 "T"
             ],
             "expandingforce": [
+                "T"
+            ],
+            "gigaimpact": [
+                "T"
+            ],
+            "gyroball": [
+                "T"
+            ],
+            "hail": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "psychocut": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "scald": [
+                "T"
+            ],
+            "trick": [
+                "T"
+            ],
+            "trickroom": [
+                "T"
+            ],
+            "triattack": [
+                "T"
+            ],
+            "whirlpool": [
+                "T"
+            ],
+            "wonderroom": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "icywind": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "snore": [
+                "T"
+            ],
+            "substitute": [
                 "T"
             ]
         }
@@ -41003,6 +41158,9 @@ exports.BattleLearnsets = {
             "closecombat": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dualwingbeat": [
                 "M"
             ],
@@ -41204,6 +41362,9 @@ exports.BattleLearnsets = {
             "closecombat": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dualwingbeat": [
                 "M"
             ],
@@ -41392,6 +41553,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "closecombat": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dualwingbeat": [
@@ -52583,6 +52747,9 @@ exports.BattleLearnsets = {
             "charm": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -52767,6 +52934,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "charm": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "earthquake": [
@@ -52974,6 +53144,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "charm": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "earthquake": [
@@ -57622,7 +57795,8 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "storedpower": [
-                "L5"
+                "L5",
+                "T"
             ],
             "confusion": [
                 "L7"
@@ -57646,22 +57820,26 @@ exports.BattleLearnsets = {
                 "L26"
             ],
             "powerswap": [
-                "L30"
+                "L30",
+                "T"
             ],
             "healpulse": [
                 "L32"
             ],
             "guardswap": [
-                "L35"
+                "L35",
+                "T"
             ],
             "psychic": [
-                "L35"
+                "L35",
+                "M"
             ],
             "wish": [
                 "L40"
             ],
             "futuresight": [
-                "L45"
+                "L45",
+                "T"
             ],
             "hurricane": [
                 "L50"
@@ -57669,19 +57847,52 @@ exports.BattleLearnsets = {
             "calmmind": [
                 "M"
             ],
+            "dazzlinggleam": [
+                "M"
+            ],
+            "dualwingbeat": [
+                "M"
+            ],
+            "facade": [
+                "M"
+            ],
             "flash": [
+                "M"
+            ],
+            "gigadrain": [
+                "M"
+            ],
+            "grassknot": [
+                "M"
+            ],
+            "lightscreen": [
                 "M"
             ],
             "psychicnoise": [
                 "M"
             ],
+            "psyshock": [
+                "M"
+            ],
             "reflect": [
+                "M"
+            ],
+            "rest": [
                 "M"
             ],
             "roost": [
                 "M"
             ],
+            "shadowball": [
+                "M"
+            ],
+            "skillswap": [
+                "M"
+            ],
             "snarl": [
+                "M"
+            ],
+            "solarbeam": [
                 "M"
             ],
             "steelwing": [
@@ -57693,10 +57904,82 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "thief": [
+                "M"
+            ],
+            "zenheadbutt": [
+                "M"
+            ],
+            "thunderwave": [
+                "M"
+            ],
+            "airslash": [
+                "T"
+            ],
+            "allyswitch": [
+                "T"
+            ],
+            "attract": [
+                "T"
+            ],
+            "batonpass": [
+                "T"
+            ],
+            "cosmicpower": [
+                "T"
+            ],
+            "expandingforce": [
+                "T"
+            ],
             "freezingglare": [
                 "T"
             ],
+            "heatwave": [
+                "T"
+            ],
+            "imprison": [
+                "T"
+            ],
+            "magicroom": [
+                "T"
+            ],
             "nastyplot": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "sunnyday": [
+                "T"
+            ],
+            "trick": [
+                "T"
+            ],
+            "trickroom": [
+                "T"
+            ],
+            "uturn": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "snore": [
+                "T"
+            ],
+            "substitute": [
+                "T"
+            ],
+            "swift": [
                 "T"
             ]
         }
@@ -57704,7 +57987,8 @@ exports.BattleLearnsets = {
     "xatu": {
         "learnset": {
             "airslash": [
-                "L0"
+                "L0",
+                "T"
             ],
             "tailwind": [
                 "L1",
@@ -57717,7 +58001,8 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "storedpower": [
-                "L1"
+                "L1",
+                "T"
             ],
             "teleport": [
                 "L1"
@@ -57738,19 +58023,23 @@ exports.BattleLearnsets = {
                 "L32"
             ],
             "powerswap": [
-                "L34"
+                "L34",
+                "T"
             ],
             "guardswap": [
-                "L34"
+                "L34",
+                "T"
             ],
             "psychic": [
-                "L41"
+                "L41",
+                "M"
             ],
             "wish": [
                 "L48"
             ],
             "futuresight": [
-                "L55"
+                "L55",
+                "T"
             ],
             "nastyplot": [
                 "L62",
@@ -57762,22 +58051,58 @@ exports.BattleLearnsets = {
             "calmmind": [
                 "M"
             ],
+            "dazzlinggleam": [
+                "M"
+            ],
+            "dualwingbeat": [
+                "M"
+            ],
+            "facade": [
+                "M"
+            ],
             "flash": [
                 "M"
             ],
             "fly": [
                 "M"
             ],
+            "gigadrain": [
+                "M"
+            ],
+            "grassknot": [
+                "M"
+            ],
+            "hyperbeam": [
+                "M"
+            ],
+            "lightscreen": [
+                "M"
+            ],
             "psychicnoise": [
+                "M"
+            ],
+            "psyshock": [
                 "M"
             ],
             "reflect": [
                 "M"
             ],
+            "rest": [
+                "M"
+            ],
             "roost": [
                 "M"
             ],
+            "shadowball": [
+                "M"
+            ],
+            "skillswap": [
+                "M"
+            ],
             "snarl": [
+                "M"
+            ],
+            "solarbeam": [
                 "M"
             ],
             "steelwing": [
@@ -57786,7 +58111,82 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "thief": [
+                "M"
+            ],
+            "zenheadbutt": [
+                "M"
+            ],
+            "thunderwave": [
+                "M"
+            ],
+            "allyswitch": [
+                "T"
+            ],
+            "attract": [
+                "T"
+            ],
+            "batonpass": [
+                "T"
+            ],
+            "cosmicpower": [
+                "T"
+            ],
+            "expandingforce": [
+                "T"
+            ],
+            "foulplay": [
+                "T"
+            ],
             "freezingglare": [
+                "T"
+            ],
+            "gigaimpact": [
+                "T"
+            ],
+            "heatwave": [
+                "T"
+            ],
+            "imprison": [
+                "T"
+            ],
+            "magicroom": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "sunnyday": [
+                "T"
+            ],
+            "trick": [
+                "T"
+            ],
+            "trickroom": [
+                "T"
+            ],
+            "uturn": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "snore": [
+                "T"
+            ],
+            "substitute": [
+                "T"
+            ],
+            "swift": [
                 "T"
             ]
         }
@@ -60057,6 +60457,9 @@ exports.BattleLearnsets = {
             "chillingwater": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dig": [
                 "M"
             ],
@@ -60262,6 +60665,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "chillingwater": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -64346,6 +64752,9 @@ exports.BattleLearnsets = {
             "crunch": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "darkpulse": [
                 "M"
             ],
@@ -64591,6 +65000,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "crunch": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "darkpulse": [
@@ -69786,13 +70198,16 @@ exports.BattleLearnsets = {
                 "L0"
             ],
             "gunkshot": [
-                "L1"
+                "L1",
+                "M"
             ],
             "rockblast": [
-                "L1"
+                "L1",
+                "T"
             ],
             "helpinghand": [
-                "L1"
+                "L1",
+                "T"
             ],
             "watergun": [
                 "L1"
@@ -69804,7 +70219,8 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "focusenergy": [
-                "L1"
+                "L1",
+                "T"
             ],
             "psybeam": [
                 "L12"
@@ -69819,24 +70235,31 @@ exports.BattleLearnsets = {
                 "L24"
             ],
             "bulletseed": [
-                "L30"
+                "L30",
+                "M"
             ],
             "snarl": [
                 "L32"
             ],
             "icebeam": [
-                "L36"
+                "L36",
+                "M"
             ],
             "hydropump": [
-                "L42"
+                "L42",
+                "T"
             ],
             "soak": [
                 "L48"
             ],
             "hyperbeam": [
-                "L54"
+                "L54",
+                "M"
             ],
             "aurasphere": [
+                "M"
+            ],
+            "blizzard": [
                 "M"
             ],
             "darkpulse": [
@@ -69845,11 +70268,113 @@ exports.BattleLearnsets = {
             "dive": [
                 "M"
             ],
+            "facade": [
+                "M"
+            ],
+            "fireblast": [
+                "M"
+            ],
+            "flamethrower": [
+                "M"
+            ],
+            "flashcannon": [
+                "M"
+            ],
+            "liquidation": [
+                "M"
+            ],
+            "psychic": [
+                "M"
+            ],
+            "rest": [
+                "M"
+            ],
+            "sludgebomb": [
+                "M"
+            ],
+            "sludgewave": [
+                "M"
+            ],
             "surf": [
+                "M"
+            ],
+            "thief": [
                 "M"
             ],
             "waterfall": [
                 "M"
+            ],
+            "thunderwave": [
+                "M"
+            ],
+            "assurance": [
+                "T"
+            ],
+            "attract": [
+                "T"
+            ],
+            "bounce": [
+                "T"
+            ],
+            "brine": [
+                "T"
+            ],
+            "energyball": [
+                "T"
+            ],
+            "gigaimpact": [
+                "T"
+            ],
+            "mudshot": [
+                "T"
+            ],
+            "payback": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "scald": [
+                "T"
+            ],
+            "screech": [
+                "T"
+            ],
+            "seedbomb": [
+                "T"
+            ],
+            "skittersmack": [
+                "T"
+            ],
+            "sunnyday": [
+                "T"
+            ],
+            "whirlpool": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "icywind": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "snore": [
+                "T"
+            ],
+            "substitute": [
+                "T"
+            ],
+            "swift": [
+                "T"
             ]
         }
     },
@@ -74327,7 +74852,8 @@ exports.BattleLearnsets = {
                 "L15"
             ],
             "dazzlinggleam": [
-                "L25"
+                "L25",
+                "M"
             ],
             "decorate": [
                 "L35"
@@ -74338,19 +74864,187 @@ exports.BattleLearnsets = {
             "alluringvoice": [
                 "M"
             ],
+            "aurasphere": [
+                "M"
+            ],
             "calmmind": [
+                "M"
+            ],
+            "dualwingbeat": [
+                "M"
+            ],
+            "earthpower": [
+                "M"
+            ],
+            "facade": [
                 "M"
             ],
             "flash": [
                 "M"
             ],
+            "gigadrain": [
+                "M"
+            ],
+            "grassknot": [
+                "M"
+            ],
+            "hyperbeam": [
+                "M"
+            ],
+            "lightscreen": [
+                "M"
+            ],
+            "pollenpuff": [
+                "M"
+            ],
+            "psychic": [
+                "M"
+            ],
             "reflect": [
+                "M"
+            ],
+            "rest": [
+                "M"
+            ],
+            "shadowball": [
                 "M"
             ],
             "shockwave": [
                 "M"
             ],
+            "skillswap": [
+                "M"
+            ],
+            "solarbeam": [
+                "M"
+            ],
+            "zenheadbutt": [
+                "M"
+            ],
+            "thunderwave": [
+                "M"
+            ],
+            "allyswitch": [
+                "T"
+            ],
+            "batonpass": [
+                "T"
+            ],
+            "energyball": [
+                "T"
+            ],
+            "expandingforce": [
+                "T"
+            ],
+            "fling": [
+                "T"
+            ],
+            "futuresight": [
+                "T"
+            ],
+            "gigaimpact": [
+                "T"
+            ],
+            "grassyglide": [
+                "T"
+            ],
+            "grassyterrain": [
+                "T"
+            ],
+            "helpinghand": [
+                "T"
+            ],
+            "imprison": [
+                "T"
+            ],
+            "leafblade": [
+                "T"
+            ],
+            "leafstorm": [
+                "T"
+            ],
+            "magicalleaf": [
+                "T"
+            ],
+            "magicroom": [
+                "T"
+            ],
             "moonblast": [
+                "T"
+            ],
+            "nastyplot": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "psychicterrain": [
+                "T"
+            ],
+            "psychocut": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "safeguard": [
+                "T"
+            ],
+            "sandstorm": [
+                "T"
+            ],
+            "seedbomb": [
+                "T"
+            ],
+            "solarblade": [
+                "T"
+            ],
+            "stealthrock": [
+                "T"
+            ],
+            "sunnyday": [
+                "T"
+            ],
+            "trick": [
+                "T"
+            ],
+            "trickroom": [
+                "T"
+            ],
+            "uproar": [
+                "T"
+            ],
+            "uturn": [
+                "T"
+            ],
+            "weatherball": [
+                "T"
+            ],
+            "wonderroom": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "metronome": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "snore": [
+                "T"
+            ],
+            "substitute": [
+                "T"
+            ],
+            "swift": [
+                "T"
+            ],
+            "swordsdance": [
                 "T"
             ]
         }
@@ -82280,8 +82974,19 @@ exports.BattleLearnsets = {
                 "L22",
                 "T"
             ],
+            "waterpulse": [
+                "L24",
+                "T"
+            ],
             "stunspore": [
                 "L26"
+            ],
+            "bubblebeam": [
+                "L29"
+            ],
+            "scald": [
+                "L30",
+                "T"
             ],
             "airslash": [
                 "L32",
@@ -82297,6 +83002,14 @@ exports.BattleLearnsets = {
             ],
             "quiverdance": [
                 "L52"
+            ],
+            "hydropump": [
+                "L54",
+                "T"
+            ],
+            "hurricane": [
+                "L56",
+                "T"
             ],
             "agility": [
                 "M"
@@ -82317,6 +83030,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "flash": [
+                "M"
+            ],
+            "flipturn": [
                 "M"
             ],
             "hyperbeam": [
@@ -82382,12 +83098,6 @@ exports.BattleLearnsets = {
             "helpinghand": [
                 "T"
             ],
-            "hurricane": [
-                "T"
-            ],
-            "hydropump": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
@@ -82416,9 +83126,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uturn": [
-                "T"
-            ],
-            "waterpulse": [
                 "T"
             ],
             "weatherball": [
@@ -83051,6 +83758,9 @@ exports.BattleLearnsets = {
             "chillingwater": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dig": [
                 "M"
             ],
@@ -83297,6 +84007,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "chillingwater": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -83687,6 +84400,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "bugbuzz": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dualwingbeat": [
@@ -94197,6 +94913,9 @@ exports.BattleLearnsets = {
             "brickbreak": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dig": [
                 "M"
             ],
@@ -96511,6 +97230,9 @@ exports.BattleLearnsets = {
             "brickbreak": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dig": [
                 "M"
             ],
@@ -96641,6 +97363,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bulldoze": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -99713,6 +100438,9 @@ exports.BattleLearnsets = {
             "closecombat": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "darkpulse": [
                 "M"
             ],
@@ -99941,6 +100669,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "closecombat": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "darkpulse": [
@@ -100820,37 +101551,55 @@ exports.BattleLearnsets = {
                 "L15"
             ],
             "rest": [
-                "L16"
+                "L16",
+                "M"
             ],
             "snore": [
-                "L20"
+                "L20",
+                "T"
             ],
             "brine": [
-                "L24"
+                "L24",
+                "T"
             ],
             "aurorabeam": [
                 "L28"
             ],
             "encore": [
-                "L33"
+                "L33",
+                "T"
             ],
             "bodyslam": [
-                "L36"
+                "L36",
+                "T"
             ],
             "surf": [
                 "L40",
                 "M"
             ],
             "blizzard": [
-                "L44"
+                "L44",
+                "M"
             ],
             "sheercold": [
                 "L52"
             ],
+            "bulldoze": [
+                "M"
+            ],
             "dive": [
                 "M"
             ],
+            "earthquake": [
+                "M"
+            ],
+            "facade": [
+                "M"
+            ],
             "hoarfrost": [
+                "M"
+            ],
+            "icebeam": [
                 "M"
             ],
             "irontail": [
@@ -100859,13 +101608,52 @@ exports.BattleLearnsets = {
             "rocksmash": [
                 "M"
             ],
+            "rocktomb": [
+                "M"
+            ],
             "waterfall": [
                 "M"
+            ],
+            "attract": [
+                "T"
+            ],
+            "hail": [
+                "T"
             ],
             "hyperfang": [
                 "T"
             ],
             "poisonfang": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "steelroller": [
+                "T"
+            ],
+            "whirlpool": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "icywind": [
+                "T"
+            ],
+            "rockslide": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "substitute": [
                 "T"
             ]
         }
@@ -100891,16 +101679,19 @@ exports.BattleLearnsets = {
                 "L12"
             ],
             "rest": [
-                "L16"
+                "L16",
+                "M"
             ],
             "snore": [
-                "L20"
+                "L20",
+                "T"
             ],
             "iceshard": [
                 "L20"
             ],
             "brine": [
-                "L24"
+                "L24",
+                "T"
             ],
             "aurorabeam": [
                 "L28"
@@ -100909,10 +101700,12 @@ exports.BattleLearnsets = {
                 "L34"
             ],
             "encore": [
-                "L35"
+                "L35",
+                "T"
             ],
             "bodyslam": [
-                "L40"
+                "L40",
+                "T"
             ],
             "surf": [
                 "L46",
@@ -100922,15 +101715,28 @@ exports.BattleLearnsets = {
                 "L50"
             ],
             "blizzard": [
-                "L52"
+                "L52",
+                "M"
             ],
             "sheercold": [
                 "L64"
             ],
+            "bulldoze": [
+                "M"
+            ],
             "dive": [
                 "M"
             ],
+            "earthquake": [
+                "M"
+            ],
+            "facade": [
+                "M"
+            ],
             "hoarfrost": [
+                "M"
+            ],
+            "icebeam": [
                 "M"
             ],
             "irontail": [
@@ -100942,13 +101748,55 @@ exports.BattleLearnsets = {
             "rocksmash": [
                 "M"
             ],
+            "rocktomb": [
+                "M"
+            ],
             "waterfall": [
                 "M"
+            ],
+            "attract": [
+                "T"
+            ],
+            "hail": [
+                "T"
             ],
             "hyperfang": [
                 "T"
             ],
+            "iciclespear": [
+                "T"
+            ],
             "poisonfang": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "steelroller": [
+                "T"
+            ],
+            "whirlpool": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "icywind": [
+                "T"
+            ],
+            "rockslide": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "substitute": [
                 "T"
             ]
         }
@@ -100959,10 +101807,12 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "crunch": [
-                "L1"
+                "L1",
+                "M"
             ],
             "icefang": [
-                "L1"
+                "L1",
+                "T"
             ],
             "rollout": [
                 "L1"
@@ -100980,13 +101830,16 @@ exports.BattleLearnsets = {
                 "L12"
             ],
             "rest": [
-                "L16"
+                "L16",
+                "M"
             ],
             "snore": [
-                "L20"
+                "L20",
+                "T"
             ],
             "brine": [
-                "L24"
+                "L24",
+                "T"
             ],
             "aurorabeam": [
                 "L28"
@@ -100995,10 +101848,12 @@ exports.BattleLearnsets = {
                 "L30"
             ],
             "encore": [
-                "L35"
+                "L35",
+                "T"
             ],
             "bodyslam": [
-                "L40"
+                "L40",
+                "T"
             ],
             "snowslide": [
                 "L44"
@@ -101011,7 +101866,8 @@ exports.BattleLearnsets = {
                 "L52"
             ],
             "blizzard": [
-                "L56"
+                "L56",
+                "M"
             ],
             "wavecrash": [
                 "L60"
@@ -101022,13 +101878,34 @@ exports.BattleLearnsets = {
             "fishiousrend": [
                 "L80"
             ],
+            "bulldoze": [
+                "M"
+            ],
             "dive": [
+                "M"
+            ],
+            "earthquake": [
+                "M"
+            ],
+            "facade": [
                 "M"
             ],
             "hoarfrost": [
                 "M"
             ],
+            "hyperbeam": [
+                "M"
+            ],
+            "icebeam": [
+                "M"
+            ],
+            "ironhead": [
+                "M"
+            ],
             "irontail": [
+                "M"
+            ],
+            "liquidation": [
                 "M"
             ],
             "roar": [
@@ -101037,13 +101914,76 @@ exports.BattleLearnsets = {
             "rocksmash": [
                 "M"
             ],
+            "rocktomb": [
+                "M"
+            ],
             "waterfall": [
                 "M"
+            ],
+            "attract": [
+                "T"
+            ],
+            "avalanche": [
+                "T"
+            ],
+            "bodypress": [
+                "T"
+            ],
+            "gigaimpact": [
+                "T"
+            ],
+            "hail": [
+                "T"
+            ],
+            "heavyslam": [
+                "T"
+            ],
+            "hydropump": [
+                "T"
             ],
             "hyperfang": [
                 "T"
             ],
+            "iciclespear": [
+                "T"
+            ],
             "poisonfang": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "steelroller": [
+                "T"
+            ],
+            "stompingtantrum": [
+                "T"
+            ],
+            "whirlpool": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "icywind": [
+                "T"
+            ],
+            "rockslide": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "substitute": [
+                "T"
+            ],
+            "swordsdance": [
                 "T"
             ]
         }
@@ -135389,7 +136329,8 @@ exports.BattleLearnsets = {
                 "L0"
             ],
             "imprison": [
-                "L1"
+                "L1",
+                "T"
             ],
             "moonlight": [
                 "L1"
@@ -135398,7 +136339,8 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "zenheadbutt": [
-                "L1"
+                "L1",
+                "M"
             ],
             "calmmind": [
                 "L1",
@@ -135408,7 +136350,8 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "psychic": [
-                "L1"
+                "L1",
+                "M"
             ],
             "moonblast": [
                 "L1"
@@ -135417,13 +136360,16 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "futuresight": [
-                "L1"
+                "L1",
+                "T"
             ],
             "wonderroom": [
-                "L1"
+                "L1",
+                "T"
             ],
             "storedpower": [
-                "L1"
+                "L1",
+                "T"
             ],
             "defensecurl": [
                 "L1"
@@ -135440,17 +136386,116 @@ exports.BattleLearnsets = {
             "dazzlinggleam": [
                 "M"
             ],
+            "facade": [
+                "M"
+            ],
             "flash": [
+                "M"
+            ],
+            "hyperbeam": [
+                "M"
+            ],
+            "lightscreen": [
+                "M"
+            ],
+            "mistyexplosion": [
+                "M"
+            ],
+            "psyshock": [
                 "M"
             ],
             "reflect": [
                 "M"
             ],
+            "rest": [
+                "M"
+            ],
+            "rocktomb": [
+                "M"
+            ],
+            "shadowball": [
+                "M"
+            ],
             "shockwave": [
+                "M"
+            ],
+            "skillswap": [
                 "M"
             ],
             "torment": [
                 "M"
+            ],
+            "thunderwave": [
+                "M"
+            ],
+            "allyswitch": [
+                "T"
+            ],
+            "amnesia": [
+                "T"
+            ],
+            "attract": [
+                "T"
+            ],
+            "energyball": [
+                "T"
+            ],
+            "expandingforce": [
+                "T"
+            ],
+            "gigaimpact": [
+                "T"
+            ],
+            "guardswap": [
+                "T"
+            ],
+            "gyroball": [
+                "T"
+            ],
+            "helpinghand": [
+                "T"
+            ],
+            "powerswap": [
+                "T"
+            ],
+            "protect": [
+                "T"
+            ],
+            "psychicterrain": [
+                "T"
+            ],
+            "raindance": [
+                "T"
+            ],
+            "round": [
+                "T"
+            ],
+            "safeguard": [
+                "T"
+            ],
+            "trick": [
+                "T"
+            ],
+            "trickroom": [
+                "T"
+            ],
+            "endure": [
+                "T"
+            ],
+            "rockslide": [
+                "T"
+            ],
+            "sleeptalk": [
+                "T"
+            ],
+            "snore": [
+                "T"
+            ],
+            "substitute": [
+                "T"
+            ],
+            "swift": [
+                "T"
             ]
         }
     },
@@ -136941,6 +137986,9 @@ exports.BattleLearnsets = {
             "bulldoze": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "earthpower": [
                 "M"
             ],
@@ -137082,6 +138130,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bulldoze": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "earthpower": [
@@ -139744,6 +140795,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "bulldoze": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -143468,6 +144522,9 @@ exports.BattleLearnsets = {
             "bulldoze": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dig": [
                 "M"
             ],
@@ -143592,6 +144649,9 @@ exports.BattleLearnsets = {
                 "L56"
             ],
             "bulldoze": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -145697,6 +146757,9 @@ exports.BattleLearnsets = {
                 "L51"
             ],
             "bulldoze": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -150734,6 +151797,9 @@ exports.BattleLearnsets = {
             "closecombat": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "drillrun": [
                 "M"
             ],
@@ -154239,6 +155305,9 @@ exports.BattleLearnsets = {
             "closecombat": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dig": [
                 "M"
             ],
@@ -154634,6 +155703,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "crunch": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -156670,6 +157742,9 @@ exports.BattleLearnsets = {
             "brickbreak": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "darkpulse": [
                 "M"
             ],
@@ -156838,6 +157913,9 @@ exports.BattleLearnsets = {
                 "L71"
             ],
             "brickbreak": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "darkpulse": [
@@ -157025,6 +158103,9 @@ exports.BattleLearnsets = {
                 "L71"
             ],
             "brickbreak": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "darkpulse": [
@@ -158433,6 +159514,9 @@ exports.BattleLearnsets = {
             "guillotine": [
                 "L56"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -159443,6 +160527,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "coaching": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [
@@ -163074,6 +164161,9 @@ exports.BattleLearnsets = {
             "bugbite": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "darkpulse": [
                 "M"
             ],
@@ -163262,6 +164352,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bugbite": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "darkpulse": [
@@ -163454,6 +164547,9 @@ exports.BattleLearnsets = {
             "bugbite": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "darkpulse": [
                 "M"
             ],
@@ -163644,6 +164740,9 @@ exports.BattleLearnsets = {
             "bugbite": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "darkpulse": [
                 "M"
             ],
@@ -163832,6 +164931,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bugbite": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "darkpulse": [
@@ -169970,6 +171072,9 @@ exports.BattleLearnsets = {
             "closecombat": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -170105,6 +171210,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "closecombat": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [
@@ -170257,6 +171365,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "closecombat": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [
@@ -171557,6 +172668,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bulldoze": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dig": [
@@ -186156,6 +187270,9 @@ exports.BattleLearnsets = {
             "surf": [
                 "M"
             ],
+            "deterio": [
+                "T"
+            ],
             "gigaimpact": [
                 "T"
             ],
@@ -186681,6 +187798,9 @@ exports.BattleLearnsets = {
             "chillingwater": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "dive": [
                 "M"
             ],
@@ -186823,6 +187943,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "chillingwater": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dive": [
@@ -187082,6 +188205,9 @@ exports.BattleLearnsets = {
             "bulletseed": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -187232,6 +188358,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bulletseed": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [
@@ -199235,6 +200364,9 @@ exports.BattleLearnsets = {
             "headsmash": [
                 "L70"
             ],
+            "deterio": [
+                "L75"
+            ],
             "dazzlinggleam": [
                 "M"
             ],
@@ -200051,7 +201183,8 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "cut": [
-                "L15"
+                "L15",
+                "M"
             ],
             "aircutter": [
                 "L20"
@@ -202057,6 +203190,9 @@ exports.BattleLearnsets = {
             ],
             "dragonrush": [
                 "L70"
+            ],
+            "deterio": [
+                "L75"
             ],
             "darkpulse": [
                 "M"
@@ -208500,6 +209636,15 @@ exports.BattleLearnsets = {
             ],
             "withdraw": [
                 "L1"
+            ],
+            "attract": [
+                "T"
+            ],
+            "dracometeor": [
+                "T"
+            ],
+            "grassyglide": [
+                "T"
             ],
             "pounce": [
                 "T"
@@ -225753,6 +226898,10 @@ exports.BattleLearnsets = {
             "megadrain": [
                 "L20"
             ],
+            "gigadrain": [
+                "L24",
+                "M"
+            ],
             "seedbomb": [
                 "L29",
                 "T"
@@ -225777,9 +226926,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "facade": [
-                "M"
-            ],
-            "gigadrain": [
                 "M"
             ],
             "grassknot": [
@@ -225862,6 +227008,10 @@ exports.BattleLearnsets = {
             "megadrain": [
                 "L20"
             ],
+            "gigadrain": [
+                "L24",
+                "M"
+            ],
             "seedbomb": [
                 "L29",
                 "T"
@@ -225899,9 +227049,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "facade": [
-                "M"
-            ],
-            "gigadrain": [
                 "M"
             ],
             "grassknot": [
@@ -227319,6 +228466,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "closecombat": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "dragonclaw": [
@@ -232452,6 +233602,9 @@ exports.BattleLearnsets = {
             "confuseray": [
                 "T"
             ],
+            "deterio": [
+                "T"
+            ],
             "energyball": [
                 "T"
             ],
@@ -232806,7 +233959,7 @@ exports.BattleLearnsets = {
             "peck": [
                 "L1"
             ],
-            "copycat": [
+            "focusenergy": [
                 "L1"
             ],
             "doublekick": [
@@ -232818,35 +233971,37 @@ exports.BattleLearnsets = {
             "wingattack": [
                 "L12"
             ],
-            "focusenergy": [
+            "rollingkick": [
                 "L15"
             ],
-            "lowkick": [
-                "L18",
-                "T"
+            "stomp": [
+                "L18"
             ],
-            "feint": [
+            "jumpkick": [
                 "L21"
             ],
-            "payback": [
+            "bulkup": [
+                "L24",
+                "T"
+            ],
+            "blazekick": [
                 "L27"
             ],
             "roost": [
                 "L31"
             ],
-            "airslash": [
-                "L35",
-                "T"
-            ],
-            "megakick": [
-                "L39"
+            "axekick": [
+                "L35"
             ],
             "wideguard": [
-                "L44"
+                "L42"
             ],
             "throatchop": [
-                "L48",
+                "L44",
                 "M"
+            ],
+            "megakick": [
+                "L48"
             ],
             "bravebird": [
                 "L54",
@@ -232897,6 +234052,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "tripleaxel": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -232906,7 +234064,7 @@ exports.BattleLearnsets = {
             "aircutter": [
                 "T"
             ],
-            "bulkup": [
+            "airslash": [
                 "T"
             ],
             "endeavor": [
@@ -232921,7 +234079,13 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
+            "highjumpkick": [
+                "T"
+            ],
             "hurricane": [
+                "T"
+            ],
+            "lowkick": [
                 "T"
             ],
             "lowsweep": [
@@ -239464,6 +240628,9 @@ exports.BattleLearnsets = {
             "charm": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -239651,6 +240818,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "charm": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [
@@ -239842,6 +241012,9 @@ exports.BattleLearnsets = {
             "charm": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -240029,6 +241202,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "charm": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [
@@ -240220,6 +241396,9 @@ exports.BattleLearnsets = {
             "charm": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -240407,6 +241586,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "charm": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [
@@ -240598,6 +241780,9 @@ exports.BattleLearnsets = {
             "charm": [
                 "M"
             ],
+            "cut": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -240785,6 +241970,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "charm": [
+                "M"
+            ],
+            "cut": [
                 "M"
             ],
             "facade": [

@@ -685,7 +685,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 20
                 },
                 {
-                    "species": "electrike",
+                    "species": "grubbin",
                     "minLvl": 12,
                     "maxLvl": 20
                 },
@@ -1337,7 +1337,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 14
                 },
                 {
-                    "species": "venonat",
+                    "species": "oddish",
                     "minLvl": 12,
                     "maxLvl": 14
                 },
@@ -1347,12 +1347,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 14
                 },
                 {
-                    "species": "farfetchdgalar",
+                    "species": "farfetchd",
                     "minLvl": 12,
                     "maxLvl": 14
                 },
                 {
-                    "species": "oddish",
+                    "species": "grubbin",
                     "minLvl": 12,
                     "maxLvl": 14
                 },
@@ -1418,12 +1418,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 30
                 },
                 {
-                    "species": "natu",
+                    "species": "ledian",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
                 {
-                    "species": "natu",
+                    "species": "ledian",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
@@ -1747,7 +1747,7 @@ exports.BattleLocationdex = {
             "baseRate": 20,
             "encs": [
                 {
-                    "species": "caterpie",
+                    "species": "paras",
                     "minLvl": 10,
                     "maxLvl": 13
                 },
@@ -1757,7 +1757,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 13
                 },
                 {
-                    "species": "wurmple",
+                    "species": "burmy",
                     "minLvl": 10,
                     "maxLvl": 13
                 },
@@ -1787,7 +1787,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 13
                 },
                 {
-                    "species": "wurmple",
+                    "species": "oddish",
                     "minLvl": 10,
                     "maxLvl": 13
                 },
@@ -1797,12 +1797,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 13
                 },
                 {
-                    "species": "paras",
+                    "species": "grubbin",
                     "minLvl": 10,
                     "maxLvl": 13
                 },
                 {
-                    "species": "paras",
+                    "species": "grubbin",
                     "minLvl": 10,
                     "maxLvl": 13
                 }
@@ -3323,63 +3323,63 @@ exports.BattleLocationdex = {
             "encs": [
                 {
                     "species": "parasect",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "tropius",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
-                    "species": "parasect",
-                    "minLvl": 27,
-                    "maxLvl": 27
+                    "species": "ariados",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "applin",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "tropius",
-                    "minLvl": 27,
-                    "maxLvl": 27
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "applin",
-                    "minLvl": 26,
-                    "maxLvl": 26
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
-                    "species": "oddish",
-                    "minLvl": 27,
-                    "maxLvl": 27
+                    "species": "gloom",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
-                    "species": "oddish",
-                    "minLvl": 24,
-                    "maxLvl": 24
+                    "species": "shiinotic",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
-                    "species": "grovyle",
-                    "minLvl": 25,
-                    "maxLvl": 25
-                },
-                {
-                    "species": "grovyle",
-                    "minLvl": 26,
-                    "maxLvl": 26
+                    "species": "gloom",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "grovyle",
-                    "minLvl": 27,
-                    "maxLvl": 27
+                    "minLvl": 40,
+                    "maxLvl": 45
+                },
+                {
+                    "species": "shiinotic",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "grovyle",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 }
             ]
         },
@@ -3477,63 +3477,63 @@ exports.BattleLocationdex = {
             "encs": [
                 {
                     "species": "kecleon",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "taillow",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "pidgeotto",
-                    "minLvl": 27,
-                    "maxLvl": 27
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
-                    "species": "pidgeotto",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "species": "butterfree",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "rufflet",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "ninjask",
-                    "minLvl": 26,
-                    "maxLvl": 26
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
-                    "species": "burmy",
-                    "minLvl": 27,
-                    "maxLvl": 27
+                    "species": "beedrill",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
-                    "species": "burmy",
-                    "minLvl": 27,
-                    "maxLvl": 27
-                },
-                {
-                    "species": "absol",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "species": "beedrill",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "absol",
-                    "minLvl": 27,
-                    "maxLvl": 27
+                    "minLvl": 40,
+                    "maxLvl": 45
+                },
+                {
+                    "species": "absol",
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "bulbasaur",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 },
                 {
                     "species": "bulbasaur",
-                    "minLvl": 25,
-                    "maxLvl": 25
+                    "minLvl": 40,
+                    "maxLvl": 45
                 }
             ]
         },
@@ -12168,7 +12168,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 30
                 },
                 {
-                    "species": "audino",
+                    "species": "wurmple",
                     "minLvl": 20,
                     "maxLvl": 30
                 },

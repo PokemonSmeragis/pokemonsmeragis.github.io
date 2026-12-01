@@ -126,6 +126,7 @@ export interface Specie extends Data<SpeciesName> {
     readonly abilities?: {
         0: AbilityName | '';
     };
+    readonly arms?: number;
 }
 export interface Types {
     get(id: ID): Type | undefined;

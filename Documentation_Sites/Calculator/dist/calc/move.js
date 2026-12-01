@@ -39,7 +39,11 @@ var Move = (function () {
             });
         }
         else {
-            if (options.ability === 'Formation' && data.category !== 'Status' && !data.multihit) {
+            if (data.name === 'Combo Punch') {
+                this.isMultiHit = true;
+                this.hits = getArms(gen, options.species);
+            }
+            else if (options.ability === 'Formation' && data.category !== 'Status' && !data.multihit) {
                 this.isMultiHit = false;
                 if (typeof data.multihit === 'number') {
                     this.hits = data.multihit;
@@ -139,6 +143,12 @@ var Move = (function () {
     return Move;
 }());
 exports.Move = Move;
+function getArms(gen, species) {
+    var _a;
+    var arms = species ? (_a = gen.species.get((0, util_1.toID)(species))) === null || _a === void 0 ? void 0 : _a.arms : undefined;
+    return arms && arms > 0 ? arms : 2;
+}
+exports.getArms = getArms;
 function getZMoveName(moveName, moveType, item) {
     item = item || '';
     if (moveName.includes('Hidden Power'))

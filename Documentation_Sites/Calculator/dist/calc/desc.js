@@ -15,6 +15,26 @@ var __read = (this && this.__read) || function (o, n) {
     }
     return ar;
 };
+var __values = (this && this.__values) || function(o) {
+    var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
+    if (m) return m.call(o);
+    if (o && typeof o.length === "number") return {
+        next: function () {
+            if (o && i >= o.length) o = void 0;
+            return { value: o && o[i++], done: !o };
+        }
+    };
+    throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
 exports.__esModule = true;
 
 var result_1 = require("./result");
@@ -184,7 +204,8 @@ function getKOChance(gen, attacker, defender, move, field, damage, err) {
     }
     var hazards = getHazards(gen, defender, field.defenderSide);
     var eot = getEndOfTurn(gen, attacker, defender, move, field);
-    var toxicCounter = defender.hasStatus('tox') && !defender.hasAbility('Magic Guard') ? defender.toxicCounter : 0;
+    var toxicCounter = defender.hasStatus('tox') && !defender.hasAbility('Magic Guard', 'Poison Heal', 'Toxic Boost')
+        ? defender.toxicCounter : 0;
     var qualifier = '';
     if (move.hits > 1) {
         qualifier = 'approx. ';
@@ -429,7 +450,7 @@ function getEndOfTurn(gen, attacker, defender, move, field) {
             damage += Math.floor(defender.maxHP() / 8);
             texts.push('Poison Heal');
         }
-        else if (!defender.hasAbility('Magic Guard')) {
+        else if (!defender.hasAbility('Magic Guard', 'Toxic Boost')) {
             damage -= Math.floor(defender.maxHP() / (gen.num === 1 ? 16 : 8));
             texts.push('poison damage');
         }
@@ -439,7 +460,7 @@ function getEndOfTurn(gen, attacker, defender, move, field) {
             damage += Math.floor(defender.maxHP() / 8);
             texts.push('Poison Heal');
         }
-        else if (!defender.hasAbility('Magic Guard')) {
+        else if (!defender.hasAbility('Magic Guard', 'Toxic Boost')) {
             texts.push('toxic damage');
         }
     }
@@ -561,6 +582,66 @@ function predictTotal(damage, eot, hits, timesUsed, toxicCounter, maxHP) {
     }
     return total;
 }
+function squashMultihitGeneric(d, hits) {
+    var e_1, _a, e_2, _b, e_3, _c;
+    var dist = new Map([[0, 1]]);
+    for (var h = 0; h < hits; h++) {
+        var next = new Map();
+        try {
+            for (var dist_1 = (e_1 = void 0, __values(dist)), dist_1_1 = dist_1.next(); !dist_1_1.done; dist_1_1 = dist_1.next()) {
+                var _d = __read(dist_1_1.value, 2), sum = _d[0], count = _d[1];
+                try {
+                    for (var d_1 = (e_2 = void 0, __values(d)), d_1_1 = d_1.next(); !d_1_1.done; d_1_1 = d_1.next()) {
+                        var v = d_1_1.value;
+                        next.set(sum + v, (next.get(sum + v) || 0) + count);
+                    }
+                }
+                catch (e_2_1) { e_2 = { error: e_2_1 }; }
+                finally {
+                    try {
+                        if (d_1_1 && !d_1_1.done && (_b = d_1["return"])) _b.call(d_1);
+                    }
+                    finally { if (e_2) throw e_2.error; }
+                }
+            }
+        }
+        catch (e_1_1) { e_1 = { error: e_1_1 }; }
+        finally {
+            try {
+                if (dist_1_1 && !dist_1_1.done && (_a = dist_1["return"])) _a.call(dist_1);
+            }
+            finally { if (e_1) throw e_1.error; }
+        }
+        dist = next;
+    }
+    var sums = __spreadArray([], __read(dist.keys()), false).sort(function (a, b) { return a - b; });
+    var total = Math.pow(d.length, hits);
+    var r = [];
+    for (var k = 0; k < 16; k++) {
+        var target = (k / 15) * total;
+        var acc = 0;
+        var value = sums[sums.length - 1];
+        try {
+            for (var sums_1 = (e_3 = void 0, __values(sums)), sums_1_1 = sums_1.next(); !sums_1_1.done; sums_1_1 = sums_1.next()) {
+                var s = sums_1_1.value;
+                acc += dist.get(s);
+                if (acc >= target) {
+                    value = s;
+                    break;
+                }
+            }
+        }
+        catch (e_3_1) { e_3 = { error: e_3_1 }; }
+        finally {
+            try {
+                if (sums_1_1 && !sums_1_1.done && (_c = sums_1["return"])) _c.call(sums_1);
+            }
+            finally { if (e_3) throw e_3.error; }
+        }
+        r.push(value);
+    }
+    return r;
+}
 function squashMultihit(gen, d, hits, err) {
     if (err === void 0) { err = true; }
     if (d.length === 1) {
@@ -612,8 +693,7 @@ function squashMultihit(gen, d, hits, err) {
                     10 * d[15],
                 ];
             default:
-                (0, util_1.error)(err, "Unexpected # of hits: ".concat(hits));
-                return d;
+                return squashMultihitGeneric(d, hits);
         }
     }
     else if (d.length === 39) {
@@ -650,8 +730,7 @@ function squashMultihit(gen, d, hits, err) {
                     10 * d[23], 10 * d[25], 10 * d[27], 10 * d[38],
                 ];
             default:
-                (0, util_1.error)(err, "Unexpected # of hits: ".concat(hits));
-                return d;
+                return squashMultihitGeneric(d, hits);
         }
     }
     else if (d.length === 256) {

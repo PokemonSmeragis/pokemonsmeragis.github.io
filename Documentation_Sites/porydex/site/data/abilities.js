@@ -2752,8 +2752,8 @@ exports.BattleAbilities = {
         "name": "Toxic Boost",
         "rating": 3,
         "num": 137,
-        "desc": "Ups Attack if poisoned.",
-        "shortDesc": "Ups Attack if poisoned."
+        "desc": "Ups Attack if poisoned. No poison damage.",
+        "shortDesc": "Ups Attack if poisoned. No poison damage."
     },
     "toxicchain": {
         "flags": {},

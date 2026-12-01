@@ -719,8 +719,10 @@
 	function secondaryDamage(ctx, b) {
 		if (hasAbility(b, 'magicguard')) return 0;
 		var dmg = 0;
-		if (b.status === 'psn') dmg += Math.floor(b.maxHP / 8);
-		if (b.status === 'tox') dmg += Math.floor(b.maxHP / 16);
+		// GetPoisonDamage: Poison Heal and Toxic Boost (custom) take no poison damage
+		var noPoisonDmg = hasAbility(b, 'poisonheal') || hasAbility(b, 'toxicboost');
+		if (b.status === 'psn' && !noPoisonDmg) dmg += Math.floor(b.maxHP / 8);
+		if (b.status === 'tox' && !noPoisonDmg) dmg += Math.floor(b.maxHP / 16);
 		if (b.status === 'brn' || b.status === 'frz') dmg += Math.floor(b.maxHP / 16);
 		var w = weatherActive(ctx);
 		if (w === 'SAND' && !isType(b, 'Rock') && !isType(b, 'Ground') && !isType(b, 'Steel')

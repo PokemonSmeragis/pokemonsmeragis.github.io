@@ -1070,11 +1070,13 @@ $(".move-selector").change(function () {
     	$sel.val(cur);
    }
 
+  // Pesi per colpo come GetFalinksModifier nella ROM: 100/80/70/50% poi 40% per i successivi
   function totalFactorFor(n) {
     if (n <= 1) return 1;
-    if (n === 2) return (1 + 0.7) / 2;
-    if (n === 3) return (1 + 0.7 + 0.5) / 3;
-    return (1 + 0.7 + 0.5 + 0.4 * (n - 3)) / n;
+    var weights = [1, 0.8, 0.7, 0.5];
+    var total = 0;
+    for (var i = 0; i < n; i++) total += i < weights.length ? weights[i] : 0.4;
+    return total / n;
   }
   	var hintEl = moveGroupObj.children(".formation-hint");
   	if (!hintEl.length) {
@@ -1083,7 +1085,8 @@ $(".move-selector").change(function () {
   	}
 
   	var isFormation = (ability === 'Formation');
-  	var isNonStatusWithBP = (move.category !== 'Status' && move.bp > 0);
+  	// Combo Punch colpisce una volta per braccio (.arms): il numero di colpi lo decide il calc, non la UI
+  	var isNonStatusWithBP = (move.category !== 'Status' && move.bp > 0 && moveName !== 'Combo Punch');
   	var isNativeMulti = Array.isArray(move.multihit);
 
   	var showHits = isNativeMulti || (isFormation && isNonStatusWithBP);
@@ -1099,16 +1102,14 @@ $(".move-selector").change(function () {
 
       // hint con pesi e media
       var n = parseInt($hitsSel.val(), 10) || 3;
-      hintEl.text("Formation: 100/70/50/40% (avg x" + totalFactorFor(n).toFixed(2) + ")").show();
+      hintEl.text("Formation: 100/80/70/50/40% (avg x" + totalFactorFor(n).toFixed(2) + ")").show();
 
       // aggiorna l’hint quando l’utente cambia i colpi
       $hitsSel.off("change.formationHint").on("change.formationHint", function () {
         var n2 = parseInt($(this).val(), 10) || 3;
-        hintEl.text("Formation: 100/70/50/40% (avg x" + totalFactorFor(n2).toFixed(2) + ")").show();
+        hintEl.text("Formation: 100/80/70/50/40% (avg x" + totalFactorFor(n2).toFixed(2) + ")").show();
       });
 
-      // opzionale: marca la mossa come multihit anche lato UI per coerenza visuale
-      move.multihit = [2, 6];
     } else {
       // MULTI-HIT NATIVE: range dai dati (se manca, fallback 2..5)
       var range =  [2, 5];

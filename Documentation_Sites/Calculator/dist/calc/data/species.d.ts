@@ -14,6 +14,7 @@ export interface SpeciesData {
     readonly nfe?: boolean;
     readonly gender?: I.GenderName;
     readonly otherFormes?: string[];
+    readonly arms?: number;
     readonly baseSpecies?: string;
     readonly abilities?: {
         0: string;
@@ -43,6 +44,7 @@ declare class Specie implements I.Specie {
     readonly abilities?: {
         0: I.AbilityName;
     };
+    readonly arms?: number;
     private static readonly EXCLUDE;
     constructor(name: string, data: SpeciesData);
 }

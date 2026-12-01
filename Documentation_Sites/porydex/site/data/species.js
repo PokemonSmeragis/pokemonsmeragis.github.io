@@ -40919,7 +40919,7 @@ exports.BattlePokedex = {
         "prevo": "Charjabug",
         "evoLevel": 0,
         "evoType": "level",
-        "evoCondition": "in mapsec or use Thunder Stone"
+        "evoCondition": "in mapsec"
     },
     "vikavolttotem": {
         "num": 738,
