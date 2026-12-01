@@ -417,6 +417,10 @@ body.doubles-format .battle-panels .right-side-pannel { order: 3; }
     body.doubles-format .battle-panels .field-info-region {
         order: -1;
         flex-basis: 100%;
+        /* never wider than the window: a too-long row pushed the "Field" button off screen */
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
         margin-bottom: 12px;
         border: 1px solid #6e92c4;
         border-radius: 6px;
@@ -485,21 +489,29 @@ body.doubles-format .battle-panels .right-side-pannel { order: 3; }
         margin: 0 !important;
         width: auto !important;
     }
-    /* side effects: P1/P3 side on the top row, P2/P4 side on the bottom row */
+    /* side effects: the P1/P3 side, then the P2/P4 side; each side wraps on more lines
+       when it does not fit the window */
     body.doubles-format .field-info-region table.field {
+        display: block;
         flex-basis: 100%;
+        min-width: 0;
         margin-top: 4px;
     }
     body.doubles-format .field-info-region table.field thead {
         display: none;
     }
     body.doubles-format .field-info-region table.field tbody {
-        display: grid;
-        grid-template-rows: auto auto;
-        grid-auto-flow: column;
+        display: flex;
+        flex-wrap: wrap;
         justify-content: center;
         align-items: center;
         gap: 6px 8px;
+    }
+    body.doubles-format .field-info-region table.field td:first-child {
+        order: 1;
+    }
+    body.doubles-format .field-info-region table.field td:last-child {
+        order: 3;
     }
     body.doubles-format .field-info-region table.field tbody > tr:not(.hide):not([style*="none"]) {
         display: contents !important;
@@ -514,19 +526,20 @@ body.doubles-format .battle-panels .right-side-pannel { order: 3; }
     }
     body.doubles-format .field-info-region table.field tbody::before,
     body.doubles-format .field-info-region table.field tbody::after {
-        grid-column: 1;
+        flex-basis: 100%;
         font-weight: bold;
-        text-align: right;
+        text-align: center;
         white-space: nowrap;
     }
     body.doubles-format .field-info-region table.field tbody::before {
         content: "P1/P3 side";
-        grid-row: 1;
+        order: 0;
         color: #1abc9c;
     }
     body.doubles-format .field-info-region table.field tbody::after {
         content: "P2/P4 side";
-        grid-row: 2;
+        order: 2;
+        margin-top: 4px;
         color: #e74c3c;
     }
 }

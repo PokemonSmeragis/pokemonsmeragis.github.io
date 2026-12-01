@@ -1384,11 +1384,17 @@
 		return 0;
 	}
 
-	// ShouldPivot (singolo; l'AI non prevede cambi del giocatore)
+	// ShouldPivot (l'AI non prevede cambi del giocatore). In doppio la ROM restituisce sempre DONT_PIVOT.
 	Scorer.prototype.shouldPivot = function (m) {
 		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player;
 		var hasStatBoost = ['atk', 'spa', 'spe'].some(function (s) { return ai.stages[s] > 6; }) || pl.stages.eva >= 9;
+		if (ctx.doubles) return 'DONT';
 		if (!ctx.aiPartyLeft) return 'CAN_TRY';
+		// Custom della hack: se la mossa pivot manda KO la si usa, salvo perdere un boost utile
+		// quando anche una mossa non pivot (ne Explosion/Final Gambit) manda KO (OtherNonPivotMoveCanFaintTarget).
+		if (canIndexMoveFaintTarget(ctx, m) && !(hasStatBoost && ai.moves.some(function (x) {
+			return x && x !== m && SWITCH_OUT_EFFECTS.indexOf(x.effect) < 0 && x.effect !== 'EXPLOSION' && x.effect !== 'FINAL_GAMBIT' && canIndexMoveFaintTarget(ctx, x);
+		}))) return 'CAN_TRY';
 		var breaker = atMaxHp(pl) &&(pl.hold === 'FOCUS_SASH' || hasAbility(pl, 'sturdy') || hasAbility(pl, 'multiscale') || hasAbility(pl, 'shadowshield'));
 		if (aiIsFaster(ctx, m)) {
 			if (!canAIFaintTarget(ctx, 0)) {
@@ -1412,10 +1418,13 @@
 			} else if (canAIFaintTarget(ctx, 2)) {
 				if (m.category === 'S' && pl.hold === 'FOCUS_SASH' && atMaxHp(pl)) return 'DONT';
 				return 'CAN_TRY';
+			} else if (!hasStatBoost) {
+				return 'CAN_TRY';
 			}
 		}
-		return 'CAN_TRY';
+		return 'DONT';
 	};
+	var SWITCH_OUT_EFFECTS = ['TELEPORT', 'HIT_ESCAPE', 'PARTING_SHOT', 'BATON_PASS', 'CHILLY_RECEPTION', 'SHED_TAIL'];
 
 	// IncreaseStatUpScore(Internal). GetStatBeingChanged: l'enum StatChange viene convertito
 	// nella statistica vera prima di leggere statStages (fix della ROM, commit 3bc6906e18).
@@ -1592,6 +1601,7 @@
 			if (!hasDamagingMove(pl) || ai.hold === 'BIG_ROOT') adj(DECENT_EFFECT, 'passive target / Big Root');
 			break;
 		case 'HIT_ESCAPE': case 'PARTING_SHOT': case 'CHILLY_RECEPTION':
+			if (ctx.doubles) break; // la ROM valuta il pivot solo in singolo
 			var piv = this.shouldPivot(m);
 			if (piv === 'DONT') adj(-10, 'shouldn\'t pivot');
 			else if (piv === 'SHOULD') adj(BEST_EFFECT, 'should pivot');
