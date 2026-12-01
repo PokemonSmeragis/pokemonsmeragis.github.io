@@ -53,6 +53,8 @@ export declare namespace State {
     }
     interface Side {
         spikes?: number;
+        toxicSpikes?: number;
+        isStickyWeb?: boolean;
         steelsurge?: boolean;
         vinelash?: boolean;
         wildfire?: boolean;

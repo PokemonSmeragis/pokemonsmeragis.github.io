@@ -225,6 +225,9 @@
 		var playerSide = (opts.aiField && opts.aiField.defenderSide) || {};
 		return {
 			omniscient: fullyKnown,
+			// AI_FLAG_OMNISCIENT dell'allenatore (IncreaseBurnScore / IncreaseFrostbiteScore guardano il flag, non
+			// quanto l'AI sa del bersaglio: contro il partner in-game noto vale comunque la stima sulle statistiche).
+			aiOmniscient: !!opts.omniscient,
 			doubles: !!opts.doubles,
 			allyAlive: !!opts.allyAlive,
 			// Pokemon del giocatore ancora in campo (i bersagli vengono creati solo per quelli vivi).
@@ -285,6 +288,10 @@
 	function weatherActive(ctx) {
 		if (hasAbility(ctx.ai, 'cloudnine') || hasAbility(ctx.ai, 'airlock') || hasAbility(ctx.player, 'cloudnine') || hasAbility(ctx.player, 'airlock')) return '';
 		return ctx.weather;
+	}
+	// SIDE_STATUS_HAZARDS_ANY: Spikes, Stealth Rock, Toxic Spikes, Sticky Web, Steelsurge
+	function hasHazards(side) {
+		return !!(side && (side.spikes || side.isSR || side.toxicSpikes || side.isStickyWeb || side.steelsurge));
 	}
 	function isWeather(ctx, list) {
 		var w = weatherActive(ctx);
@@ -607,10 +614,12 @@
 			stage = CRIT_ALWAYS;
 		} else {
 			var species = id(ai.name);
+			// AI_DecideHoldEffectForTurn: Magic Room e Klutz annullano l'effetto dello strumento
+			var hold = (ctx.magicRoom || hasAbility(ai, 'klutz')) ? '' : ai.hold;
 			stage = (m.crit || 0) + (hasAbility(ai, 'superluck') ? 1 : 0);
-			if (ai.hold === 'SCOPE_LENS') stage += 1;
-			else if (ai.hold === 'LUCKY_PUNCH' && species === 'chansey') stage += 2;
-			else if (ai.hold === 'LEEK' && (/^farfetchd/.test(species) || species === 'sirfetchd')) stage += 2;
+			if (hold === 'SCOPE_LENS') stage += 1;
+			else if (hold === 'LUCKY_PUNCH' && species === 'chansey') stage += 2;
+			else if (hold === 'LEEK' && (/^farfetchd/.test(species) || species === 'sirfetchd')) stage += 2;
 			stage = Math.min(stage, CRIT_ODDS.length - 1);
 		}
 		if (['battlearmor', 'shellarmor', 'magmaarmor'].indexOf(pl.ability) >= 0) return CRIT_BLOCKED;
@@ -1139,8 +1148,10 @@
 		case 'SAFEGUARD':
 			break;
 		case 'TOXIC_SPIKES':
+			if ((ctx.playerSide.toxicSpikes || 0) >= 2) adj(-10, 'Toxic Spikes maxed');
 			break;
 		case 'STICKY_WEB':
+			if (ctx.playerSide.isStickyWeb) adj(-10, 'Sticky Web already up');
 			break;
 		case 'FORESIGHT':
 			if (pl.stages.eva <= 4 || !isType(pl, 'Ghost')) adj(-9, 'useless');
@@ -1735,7 +1746,7 @@
 			if (!aiIsFaster(ctx, m) && !canTargetFaintAi(ctx)) adj(DECENT_EFFECT, 'Endeavor');
 			break;
 		case 'RAPID_SPIN':
-			if (((ctx.aiSide.isSR || ctx.aiSide.spikes) && ctx.aiPartyLeft) || ctx.aiSide.isSeeded) adj(GOOD_EFFECT, 'removes hazards/Leech Seed');
+			if ((hasHazards(ctx.aiSide) && ctx.aiPartyLeft) || ctx.aiSide.isSeeded) adj(GOOD_EFFECT, 'removes hazards/Leech Seed');
 			break;
 		case 'KNOCK_OFF':
 			if (pl.item && !hasAbility(pl, 'stickyhold') && pl.hold !== 'LAGGING_TAIL' && pl.hold !== 'STICKY_BARB') adj(DECENT_EFFECT, 'removes item');
@@ -1842,7 +1853,7 @@
 		var ctx = this.ctx, pl = ctx.player;
 		if (tryFaint || pl.hold === 'CURE_BRN' || pl.hold === 'CURE_STATUS') return;
 		if (!aiCanBurn(ctx, m)) return;
-		var physical = hasMoveWithCategory(pl, 'P') || (!ctx.omniscient && (pl.baseStats.atk || 0) >= (pl.baseStats.spa || 0) + 10);
+		var physical = hasMoveWithCategory(pl, 'P') || (!ctx.aiOmniscient && (pl.baseStats.atk || 0) >= (pl.baseStats.spa || 0) + 10);
 		if (physical) {
 			var best = bestDmgMove(pl);
 			if (best && best.category === 'P') adj(DECENT_EFFECT, 'burns a physical attacker');
@@ -1872,7 +1883,7 @@
 		var ctx = this.ctx, pl = ctx.player;
 		if (tryFaint) return;
 		if (!aiCanFrostbite(ctx, m)) return;
-		var special = hasMoveWithCategory(pl, 'X') || (!ctx.omniscient && (pl.baseStats.spa || 0) >= (pl.baseStats.atk || 0) + 10);
+		var special = hasMoveWithCategory(pl, 'X') || (!ctx.aiOmniscient && (pl.baseStats.spa || 0) >= (pl.baseStats.atk || 0) + 10);
 		if (special) {
 			var best = bestDmgMove(pl);
 			adj(best && best.category === 'X' ? DECENT_EFFECT : WEAK_EFFECT, 'freezes');

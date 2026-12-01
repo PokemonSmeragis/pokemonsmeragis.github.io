@@ -454,6 +454,10 @@ function updateFieldTabSummary() {
 			if (this.value === "0") return;
 			label = "Spikes " + this.value;
 		}
+		if (/^toxicSpikes[LR]$/.test(this.name)) {
+			if (this.value === "0") return;
+			label = "Toxic Spikes " + this.value;
+		}
 		if (!label) return;
 		var side = $(this).closest(".left").length ? "left" : $(this).closest(".right").length ? "right" : "";
 		if (side) {
@@ -1622,7 +1626,7 @@ $(".set-selector").change(function () {
 			if (regSets) {
 				pokeObj.find(".teraType").val(set.teraType || pokemon.types[0]);
 			}
-			pokeObj.find(".level").val(set.level);
+			pokeObj.find(".level").val(regSets ? resolveSetLevel(set) : set.level);
 			pokeObj.find(".hp .evs").val((set.evs && set.evs.hp !== undefined) ? set.evs.hp : 0);
 			pokeObj.find(".hp .ivs").val((set.ivs && set.ivs.hp !== undefined) ? set.ivs.hp : 31);
 			pokeObj.find(".hp .dvs").val((set.dvs && set.dvs.hp !== undefined) ? set.dvs.hp : 15);
@@ -1977,12 +1981,77 @@ function correctHiddenPower(pokemon) {
 	return pokemon;
 }
 
+/* ---------- Livello dinamico degli allenatori opzionali ----------
+   Nella ROM (SetTrainerLevelIfDynamic, battle_util.c) i Pokemon degli allenatori opzionali
+   prendono il livello piu' alto della squadra del giocatore. Nei set del calc questi
+   allenatori hanno "level": "1": lo sostituiamo con il livello massimo del Team. */
+var PLAYER_TEAM_ZONES = '[data-box-role="team"], #team-poke-list';
+
+function isDynamicLevelSet(set) {
+	return !!set && !set.isCustomSet && set.index !== undefined && ~~set.level === 1;
+}
+
+function getSetFromId(setId) {
+	var open = (setId || "").indexOf(" (");
+	if (open < 0 || typeof setdex === "undefined") return null;
+	var species = setId.substring(0, open);
+	var setName = setId.substring(open + 2, setId.lastIndexOf(")"));
+	return (setdex[species] && setdex[species][setName]) || null;
+}
+
+// Livello massimo della squadra del giocatore (Team); se il Team e' vuoto usa il Pokemon in #p1
+function getPlayerPartyMaxLevel() {
+	var max = 0;
+	var seen = {};
+	$(PLAYER_TEAM_ZONES).find(".trainer-pok.left-side").each(function () {
+		var id = this.dataset.id;
+		if (seen[id]) return; // in doppie ogni pannello ha una copia dello stesso set
+		seen[id] = true;
+		var set = getSetFromId(id);
+		var level = set ? ~~set.level : 0;
+		if (level > max) max = level;
+	});
+	if (!max) max = ~~$("#p1 .level").val();
+	return Math.min(100, max) || 1;
+}
+
+function resolveSetLevel(set) {
+	return isDynamicLevelSet(set) ? getPlayerPartyMaxLevel() : set.level;
+}
+
+// Quando la squadra cambia, aggiorna il livello dei pannelli che mostrano un opzionale
+function refreshDynamicSetLevels() {
+	$(".poke-info").each(function () {
+		var $poke = $(this);
+		var set = getSetFromId($poke.find("input.set-selector").val());
+		if (!isDynamicLevelSet(set)) return;
+		var level = getPlayerPartyMaxLevel();
+		if (~~$poke.find(".level").val() === level) return;
+		$poke.find(".level").val(level).keyup();
+	});
+}
+
+$(function () {
+	if (typeof MutationObserver === "undefined") return;
+	var pending = null;
+	new MutationObserver(function (mutations) {
+		for (var i = 0; i < mutations.length; i++) {
+			if ($(mutations[i].target).is(PLAYER_TEAM_ZONES)) {
+				clearTimeout(pending);
+				pending = setTimeout(refreshDynamicSetLevels, 50);
+				return;
+			}
+		}
+	}).observe(document.body, {childList: true, subtree: true});
+});
+
 function createPokemon(pokeInfo) {
 	if (typeof pokeInfo === "string") { // in this case, pokeInfo is the id of an individual setOptions value whose moveset's tier matches the selected tier(s)
 		var name = pokeInfo.substring(0, pokeInfo.indexOf(" ("));
 		var setName = pokeInfo.substring(pokeInfo.indexOf("(") + 1, pokeInfo.lastIndexOf(")"));
 		var isRandoms = $("#randoms").prop("checked");
 		var set = isRandoms ? randdex[name] : correctHiddenPower(setdex[name][setName]);
+		if (!isRandoms && isDynamicLevelSet(set)) set = $.extend({}, set, {level: resolveSetLevel(set)});
 
 		var ivs = {};
 		var evs = {};
@@ -2007,7 +2076,7 @@ function createPokemon(pokeInfo) {
 		var pokemonMoves = [];
 		for (var i = 0; i < 4; i++) {
 			var moveName = moveNames[i];
-			var isCrit = $('.move-crit')[i].checked;
+			var isCrit = $('.move-crit')[i].checked || romGuaranteedCrit(name, set.ability, set.item, moveName);
 			pokemonMoves.push(new calc.Move(gen, moves[moveName] ? moveName : "(No Move)", { ability: ability, item: item, isCrit: isCrit, }));
 		}
 
@@ -2118,10 +2187,86 @@ function getGender(gender) {
 	return 'F';
 }
 
+// Smeragis: CalcCritChanceStage della ROM (src/battle_script_commands.c), con lo stadio di brutto
+// colpo e il flag alwaysCriticalHit delle mosse presi da moves_info.h (js/data/ai_moves.js).
+// Focus Energy, Dragon Cheer, Laser Focus e Lucky Chant non sono noti al calc (contano come assenti).
+var ROM_CRIT_ODDS = [24, 8, 2, 1, 1]; // sGen7CriticalHitOdds (B_CRIT_CHANCE = GEN_LATEST)
+var ROM_CRIT_BLOCKED = -1;
+var ROM_CRIT_ALWAYS = -2;
+
+function romCritId(text) {
+	return String(text || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+function romCritMoveData(moveName) {
+	var data = typeof window !== "undefined" ? window.AI_MOVE_DATA : null;
+	var key = romCritId(moveName);
+	if (!data || !key) return null;
+	return data[key] || (/^hiddenpower/.test(key) ? data.hiddenpower : null) || null;
+}
+
+// attacker: {species, ability, item}; defender: {ability, status} oppure null (in quel caso il
+// bersaglio non e considerato: Merciless e Battle Armor & co. li gestisce gia il calc).
+// magicRoom: Magic Room annulla lo strumento (GetBattlerHoldEffect / AI_DecideHoldEffectForTurn).
+// Restituisce lo stadio (0-4), ROM_CRIT_ALWAYS o ROM_CRIT_BLOCKED; null se la mossa non e nota.
+function romCritStage(attacker, defender, moveName, magicRoom) {
+	var rom = romCritMoveData(moveName);
+	if (!rom) return null;
+	var atkAbility = romCritId(attacker.ability);
+	var stage;
+	if ((rom.f && rom.f.indexOf("alwaysCrit") >= 0) ||
+		(defender && atkAbility === "merciless" && (defender.status === "psn" || defender.status === "tox"))) {
+		stage = ROM_CRIT_ALWAYS;
+	} else {
+		var species = romCritId(attacker.species);
+		var item = (magicRoom || atkAbility === "klutz") ? "" : romCritId(attacker.item);
+		stage = (rom.crit || 0) + (atkAbility === "superluck" ? 1 : 0);
+		if (item === "scopelens" || item === "razorclaw") stage += 1;
+		else if (item === "luckypunch" && species === "chansey") stage += 2;
+		else if ((item === "leek" || item === "stick") && (/^farfetchd/.test(species) || species === "sirfetchd")) stage += 2;
+		if (stage > ROM_CRIT_ODDS.length - 1) stage = ROM_CRIT_ODDS.length - 1;
+	}
+	if (defender && ["battlearmor", "shellarmor", "magmaarmor"].indexOf(romCritId(defender.ability)) >= 0) {
+		return ROM_CRIT_BLOCKED;
+	}
+	return stage;
+}
+
+// Brutto colpo certo: sempre critico o probabilita 1/1 (stadio >= 3 con le probabilita Gen 7+).
+function romCritIsGuaranteed(stage) {
+	return stage === ROM_CRIT_ALWAYS || (stage !== null && stage >= 0 && ROM_CRIT_ODDS[stage] === 1);
+}
+
+// Danno mostrato dal calc: come nel gioco, un brutto colpo certo e sempre applicato.
+function romGuaranteedCrit(species, ability, item, moveName) {
+	return romCritIsGuaranteed(romCritStage({species: species, ability: ability, item: item}, null, moveName,
+		$("#magicroom").prop("checked")));
+}
+
+// ShouldCalcCritDamage (src/battle_ai_util.c): l'AI calcola il danno come critico solo se il brutto
+// colpo e certo (AI_FLAG_RISKY non e usato dagli allenatori). Abilita e strumenti sono quelli che
+// l'AI conosce (aiData->abilities / holdEffects), senza Mold Breaker sul controllo di Battle Armor.
+function romAiShouldCalcCrit(attacker, defender, moveName, magicRoom) {
+	return romCritIsGuaranteed(romCritStage(
+		{species: attacker.name, ability: attacker.ability, item: attacker.item},
+		{ability: defender.ability, status: defender.status},
+		moveName, magicRoom));
+}
+
+// Il calc con l'isCrit deciso dall'AI: ignora la spunta "Crit" della UI. isCrit e impostato dopo la
+// costruzione perche il costruttore di Move lo forza a true per le mosse willCrit.
+function romAiCalculate(attacker, defender, move, field) {
+	if (move && move.name && move.name !== "(No Move)") {
+		move = move.clone();
+		move.isCrit = romAiShouldCalcCrit(attacker, defender, move.originalName || move.name, field && field.isMagicRoom);
+	}
+	return calc.calculate(gen, attacker, defender, move, field);
+}
+
 function getMoveDetails(moveInfo, species, ability, item, useMax) {
 	var moveName = moveInfo.find("select.move-selector").val();
 	var isZMove = gen > 6 && moveInfo.find("input.move-z").prop("checked");
-	var isCrit = moveInfo.find(".move-crit").prop("checked");
+	var isCrit = moveInfo.find(".move-crit").prop("checked") || romGuaranteedCrit(species, ability, item, moveName);
 	var hits = +moveInfo.find(".move-hits").val();
 	var timesUsed = +moveInfo.find(".stat-drops").val();
 	var timesUsedWithMetronome = moveInfo.find(".metronome").is(':visible') ? +moveInfo.find(".metronome").val() : 1;
@@ -2197,6 +2342,8 @@ function createField() {
 		weather = $("input:radio[name='weather']:checked").val();
 		spikes = [~~$("input:radio[name='spikesL']:checked").val(), ~~$("input:radio[name='spikesR']:checked").val()];
 	}
+	var toxicSpikes = gen >= 4 ? [~~$("input:radio[name='toxicSpikesL']:checked").val(), ~~$("input:radio[name='toxicSpikesR']:checked").val()] : [0, 0];
+	var isStickyWeb = gen >= 6 ? [$("#stickyWebL").prop("checked"), $("#stickyWebR").prop("checked")] : [false, false];
 	var steelsurge = [$("#steelsurgeL").prop("checked"), $("#steelsurgeR").prop("checked")];
 	var vinelash = [$("#vinelashL").prop("checked"), $("#vinelashR").prop("checked")];
 	var wildfire = [$("#wildfireL").prop("checked"), $("#wildfireR").prop("checked")];
@@ -2225,6 +2372,7 @@ function createField() {
 	var createSide = function (i) {
 		return new calc.Side({
 			spikes: spikes[i], isSR: isSR[i], steelsurge: steelsurge[i],
+			toxicSpikes: toxicSpikes[i], isStickyWeb: !!isStickyWeb[i],
 			vinelash: vinelash[i], wildfire: wildfire[i], cannonade: cannonade[i], volcalith: volcalith[i],
 			isReflect: isReflect[i], isLightScreen: isLightScreen[i],
 			isProtected: isProtected[i], isSeeded: isSeeded[i], isForesight: isForesight[i],
@@ -2403,6 +2551,10 @@ function clearField() {
 	$("#spikesR0").prop("checked", true);
 	$("#gscSpikesL").prop("checked", false);
 	$("#gscSpikesR").prop("checked", false);
+	$("#toxicSpikesL0").prop("checked", true);
+	$("#toxicSpikesR0").prop("checked", true);
+	$("#stickyWebL").prop("checked", false);
+	$("#stickyWebR").prop("checked", false);
 	$("#steelsurgeL").prop("checked", false);
 	$("#steelsurgeR").prop("checked", false);
 	$("#vinelashL").prop("checked", false);

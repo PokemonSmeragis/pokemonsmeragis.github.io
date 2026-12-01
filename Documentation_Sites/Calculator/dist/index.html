@@ -903,6 +903,17 @@
                                 <label class="btn btn-xwide" for="srR">Stealth Rock</label>
                             </div></td>
                         </tr>
+                        <tr class="gen-specific g6 g7 g8 g9">
+                            <div hidden id="selectStickyWebInstruction">Is Sticky Web affecting this side of the field?</div>
+                            <td><div class="left" title="Is Sticky Web affecting this side of the field?">
+                                <input aria-describedby="selectStickyWebInstruction" class="visually-hidden calc-trigger" type="checkbox" id="stickyWebL" />
+                                <label class="btn btn-xwide" for="stickyWebL">Sticky Web</label>
+                            </div></td>
+                            <td><div class="right" title="Is Sticky Web affecting this side of the field?">
+                                <input aria-describedby="selectStickyWebInstruction" class="visually-hidden calc-trigger" type="checkbox" id="stickyWebR" />
+                                <label class="btn btn-xwide" for="stickyWebR">Sticky Web</label>
+                            </div></td>
+                        </tr>
                         <tr class="gen-specific g8 hide">
                             <div hidden id="selectSteelsurgeInstruction">Is Steelsurge affecting this side of the field?</div>
                             <td><div class="left" title="Is Steelsurge affecting this side of the field?">
@@ -965,6 +976,25 @@
                                 <label class="btn btn-xsmall btn-mid" for="spikesR1">1</label>
                                 <input class="visually-hidden calc-trigger" type="radio" name="spikesR" value="0" id="spikesR0" checked="checked" />
                                 <label class="btn btn-xsmall btn-right" for="spikesR0">0</label>
+                            </div></td>
+                        </tr>
+                        <tr class="gen-specific g4 g5 g6 g7 g8 g9">
+                            <div hidden id="selectToxicSpikesInstruction">Are there Toxic Spikes on this side of the field?</div>
+                            <td><div aria-labelledby="selectToxicSpikesInstruction" class="left" role="radiogroup" title="Are there Toxic Spikes on this side of the field?">
+                                <input class="visually-hidden calc-trigger" type="radio" name="toxicSpikesL" value="0" id="toxicSpikesL0" checked="checked" />
+                                <label class="btn btn-xsmall btn-left" for="toxicSpikesL0">0</label>
+                                <input class="visually-hidden calc-trigger" type="radio" name="toxicSpikesL" value="1" id="toxicSpikesL1" />
+                                <label class="btn btn-xsmall btn-mid" for="toxicSpikesL1">1</label>
+                                <input class="visually-hidden calc-trigger" type="radio" name="toxicSpikesL" value="2" id="toxicSpikesL2" />
+                                <label class="btn btn-xxwide btn-right" for="toxicSpikesL2">2 Toxic Spikes</label>
+                            </div></td>
+                            <td><div aria-labelledby="selectToxicSpikesInstruction" class="right" role="radiogroup" title="Are there Toxic Spikes on this side of the field?">
+                                <input class="visually-hidden calc-trigger" type="radio" name="toxicSpikesR" value="2" id="toxicSpikesR2" />
+                                <label class="btn btn-xxwide btn-left" for="toxicSpikesR2">2 Toxic Spikes</label>
+                                <input class="visually-hidden calc-trigger" type="radio" name="toxicSpikesR" value="1" id="toxicSpikesR1" />
+                                <label class="btn btn-xsmall btn-mid" for="toxicSpikesR1">1</label>
+                                <input class="visually-hidden calc-trigger" type="radio" name="toxicSpikesR" value="0" id="toxicSpikesR0" checked="checked" />
+                                <label class="btn btn-xsmall btn-right" for="toxicSpikesR0">0</label>
                             </div></td>
                         </tr>
                         <tr class="gen-specific g2">
@@ -1755,7 +1785,7 @@
     <script type="text/javascript" src="./calc/data/index.js?083d2bc9"></script>
     <script type="text/javascript" src="./calc/move.js?e0d9356b"></script>
     <script type="text/javascript" src="./calc/pokemon.js?32e1edd4"></script>
-    <script type="text/javascript" src="./calc/field.js?a68b51da"></script>
+    <script type="text/javascript" src="./calc/field.js?6bd7349e"></script>
     <script type="text/javascript" src="./calc/items.js?3cbea98f"></script>
     <script type="text/javascript" src="./calc/mechanics/util.js?38cd2e54"></script>
     <script type="text/javascript" src="./calc/mechanics/gen789.js?fc2482ac"></script>
@@ -1769,10 +1799,10 @@
     <script type="text/javascript" src="./calc/adaptable.js?afeb3759"></script>
     <script type="text/javascript" src="./calc/index.js?2377cbc8"></script>
     <script type="text/javascript" src="./js/data/ai_moves.js?a1b2544a"></script>
-    <script type="text/javascript" src="./js/ai_move_predictor.js?061036dc"></script>
+    <script type="text/javascript" src="./js/ai_move_predictor.js?e1d8a89c"></script>
     <script type="text/javascript" src="./js/data/mega_data.js?22ead2f3"></script>
-    <script type="text/javascript" src="./js/shared_controls.js?4ccc63f0"></script>
-    <script type="text/javascript" src="./js/index_randoms_controls.js?9d03f12d"></script>
+    <script type="text/javascript" src="./js/shared_controls.js?e8233f5e"></script>
+    <script type="text/javascript" src="./js/index_randoms_controls.js?eec427b0"></script>
     <script type="text/javascript" src="./js/moveset_import.js?1e46089f"></script>
     <script type="text/javascript" src="./js/data/save_import_data.js?bc604d77"></script>
     <script type="text/javascript" src="./js/live_save_file.js?8f7325a0"></script>

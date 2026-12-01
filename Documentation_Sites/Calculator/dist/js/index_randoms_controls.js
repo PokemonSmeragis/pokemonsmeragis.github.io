@@ -262,14 +262,14 @@ function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscie
 		checkStatBoost(seen, ai);
 		var playerResults = [], aiResults = [];
 		for (var i = 0; i < 4; i++) {
-			playerResults.push(calc.calculate(gen, seen, ai, seen.moves[i], playerField));
-			aiResults.push(calc.calculate(gen, ai, seen, ai.moves[i], aiField));
+			playerResults.push(romAiCalculate(seen, ai, seen.moves[i], playerField));
+			aiResults.push(romAiCalculate(ai, seen, ai.moves[i], aiField));
 		}
 		var vsAllyResults = null;
 		if (ally) {
 			vsAllyResults = [];
 			for (var j = 0; j < 4; j++) {
-				vsAllyResults.push(calc.calculate(gen, seen, ally, seen.moves[j], playerField));
+				vsAllyResults.push(romAiCalculate(seen, ally, seen.moves[j], playerField));
 			}
 		}
 		return {player: seen, playerResults: playerResults, aiResults: aiResults, vsAllyResults: vsAllyResults};
@@ -315,7 +315,7 @@ function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerMove) {
 		var allyField = p2field.clone();
 		allyField.defenderSide = allyField.attackerSide;
 		for (var m = 0; m < 4; m++) {
-			allyResults.push(calc.calculate(gen, aiMon, ally, aiMon.moves[m], allyField));
+			allyResults.push(romAiCalculate(aiMon, ally, aiMon.moves[m], allyField));
 		}
 	}
 	return window.AiMovePredictor.predict({

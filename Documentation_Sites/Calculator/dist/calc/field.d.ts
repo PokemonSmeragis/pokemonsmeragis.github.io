@@ -26,6 +26,8 @@ export declare class Field implements State.Field {
 }
 export declare class Side implements State.Side {
     spikes: number;
+    toxicSpikes: number;
+    isStickyWeb: boolean;
     steelsurge: boolean;
     vinelash: boolean;
     wildfire: boolean;
