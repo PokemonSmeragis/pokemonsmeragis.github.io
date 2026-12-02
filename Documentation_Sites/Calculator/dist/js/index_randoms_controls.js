@@ -390,7 +390,7 @@ function updateAiPrediction(pair, p1, p2, p1field, p2field) {
 		}
 		$span.text("AI " + formatAiPercent(entry.chance) + (doubles && entry.chance > 0 ? " → " + aiTargetLabel(entry) : ""));
 		$span.addClass(entry.chance >= 0.5 ? "ai-chance-top" : entry.chance > 0 ? "ai-chance-some" : "ai-chance-none");
-		$span.attr("title", aiPredictionTooltip(entry, doubles));
+		$span.attr("title", aiPredictionTooltip(entry, doubles, prediction.playerPrediction));
 	}
 }
 
@@ -409,9 +409,18 @@ function formatAiPercent(chance) {
 	return (chance > 0 && pct === 0 ? "<1" : String(pct)) + "%";
 }
 
-// Tooltip: solo il punteggio e i modificatori applicati.
-function aiPredictionTooltip(entry, doubles) {
+// Tooltip: la mossa che un Boss si aspetta dal giocatore (AI_FLAG_PREDICT_MOVE), poi il punteggio
+// e i modificatori applicati.
+function aiPredictionTooltip(entry, doubles, playerPrediction) {
 	var lines = [];
+	(playerPrediction || []).forEach(function (target) {
+		if (!target.moves.length) {
+			return;
+		}
+		lines.push("Boss expects " + (doubles ? target.label + ": " : "") + target.moves.map(function (move) {
+			return move.name + " " + formatAiPercent(move.chance);
+		}).join(", "));
+	});
 	entry.byTarget.forEach(function (target) {
 		var score = target.scoreMin === target.scoreMax ? String(target.scoreMin) : target.scoreMin + "-" + target.scoreMax;
 		lines.push((doubles ? "vs " + target.label + ": " : "Score: ") + score);

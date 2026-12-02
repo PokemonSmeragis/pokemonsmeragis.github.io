@@ -24,7 +24,15 @@
  * - Counter / Mirror Coat solo contro un attacco migliore della categoria giusta, se l'AI regge;
  * - AI_CalcCalculatedRiskScore: crit potenziati, Memento, Revenge, Belly Drum, Counter;
  * - in doppio i cali garantiti di Bulldoze/Icy Wind... attivano Defiant/Competitive dell'alleato
- *   e Volt/Water Absorb e Dry Skin dell'alleato contano solo se e sotto il 70% dei PS.
+ *   e Volt/Water Absorb e Dry Skin dell'alleato contano solo se e sotto il 70% dei PS;
+ * - hazard senza bonus se l'AI manda KO in 2 colpi o meno (commit 27911b2f12).
+ *
+ * Boss (allenatori Omniscient, che nella ROM hanno anche AI_FLAG_PREDICT_MOVE): a ogni estrazione
+ * viene simulata la mossa del giocatore con la stessa AI a ruoli invertiti (buildPlayerSims) e salvata
+ * in player.predicted. Cambia: chi si muove prima (priorita della mossa prevista), Sucker Punch,
+ * Upper Hand, Protect/Quick Guard/Wide Guard/Crafty Shield, Counter/Mirror Coat, Disable/Encore,
+ * Taunt, Magic Coat, Snatch, Imprison, Powder, Electrify, Me First, Fly/Dig..., Feint, Focus Punch.
+ * Per gli allenatori normali la ROM usa l'ultima mossa del giocatore, che il calc non conosce (null).
  */
 (function () {
 	'use strict';
@@ -309,12 +317,18 @@
 		return p;
 	}
 
-	// AI_WhoStrikesFirst: la mossa prevista del giocatore e sconosciuta (priorita 0).
+	// Mossa prevista del giocatore (GetIncomingMove). Solo i Boss (AI_FLAG_PREDICT_MOVE, dato a ogni
+	// allenatore Omniscient) la conoscono: predict() la simula a ogni estrazione e la salva in b.predicted.
+	// Per gli altri sarebbe l'ultima mossa usata, che il calc non conosce: null (come al primo turno).
+	function predictedMove(b) { return (b && b.predicted) || null; }
+
+	// AI_WhoStrikesFirst: priorita della mossa dell'AI contro quella della mossa prevista del giocatore.
 	function aiIsFaster(ctx, m) {
 		var ai = ctx.ai, pl = ctx.player;
 		var aiPrio = m ? movePriority(ai, m) : 0;
-		if (aiPrio > 0) return true;
-		if (aiPrio < 0) return false;
+		var plPrio = movePriority(pl, predictedMove(pl));
+		if (aiPrio > plPrio) return true;
+		if (aiPrio < plPrio) return false;
 		if (ai.hold === 'LAGGING_TAIL' && pl.hold !== 'LAGGING_TAIL') return false;
 		if (ai.hold !== 'LAGGING_TAIL' && pl.hold === 'LAGGING_TAIL') return true;
 		if (hasAbility(ai, 'stall') && !hasAbility(pl, 'stall')) return false;
@@ -541,15 +555,20 @@
 	}
 	// IsMoveCloseToBestDamage: gli effetti aggiuntivi contano solo se la mossa manda KO
 	// quasi in fretta quanto la migliore.
-	function isMoveCloseToBestDamage(ctx, m) {
-		var hits = aiHitsToKO(ctx, m);
-		if (!hits) return false;
+	// GetBestNoOfHitsToKO: meno colpi per il KO tra le mosse d'attacco dell'AI (0 se nessuna fa danno).
+	function bestNoOfHitsToKO(ctx) {
 		var best = 0;
 		ctx.ai.moves.forEach(function (x) {
 			if (!x || !x.power) return;
 			var h = aiHitsToKO(ctx, x);
 			if (h && (!best || h < best)) best = h;
 		});
+		return best;
+	}
+	function isMoveCloseToBestDamage(ctx, m) {
+		var hits = aiHitsToKO(ctx, m);
+		if (!hits) return false;
+		var best = bestNoOfHitsToKO(ctx);
 		if (best <= 2) return hits <= best;
 		return hits <= best + Math.max(1, Math.floor(best / 4));
 	}
@@ -810,6 +829,14 @@
 		if (m.effect === 'TWO_TURNS_ATTACK' || m.effect === 'SOLAR_BEAM') {
 			if (isTwoTurn(ctx, m) && canTargetFaintAi(ctx)) { adj(-10, 'two-turn move while AI can be KOed'); return score; }
 		}
+		// "Don't setup into expected Focus Punch" (STATUS_MOVE_FOCUS_PUNCH_CHANCE 50%). Se un Boss prevede
+		// proprio Focus Punch la ROM salta la penalita (condizione sulla mossa prevista).
+		if (m.category === 'S' && m.nvs !== 'SLEEP') {
+			var plBest = bestDmgMove(pl), plPred = predictedMove(pl);
+			if (plBest && plBest.effect === 'FOCUS_PUNCH' && !(plPred && plPred.effect === 'FOCUS_PUNCH') && this.rand() % 100 < 50) {
+				adj(-20, 'target\'s best attack is Focus Punch (50%)'); return score;
+			}
+		}
 		if ((m.type === 'Fire' && m.power) && eff < 2 && pl.status === 'frz') {
 			if (ai.moves.some(function (x) { return x && x.type !== 'Fire' && x.power; })) adj(-1, 'would thaw the target');
 		}
@@ -974,7 +1001,7 @@
 			// Custom (f70fbabf31): fallisce se l'AI va KO prima; altrimenti serve un attacco
 			// migliore noto della categoria giusta (la mossa prevista del giocatore e sconosciuta).
 			if (canTargetFaintAi(ctx)) adj(-10, 'AI faints before it can counter');
-			else if (!shouldUseCounterMove(ctx, m)) adj(-10, 'no matching attack to counter');
+			else if (!shouldUseCounterMove(ctx, m) && !(predictedMove(pl) && predictedMove(pl).category !== 'S')) adj(-10, 'no matching attack to counter');
 			break;
 		case 'ROAR':
 			if (!ctx.playerPartyLeft) adj(-10, 'player has no other Pokemon');
@@ -1007,8 +1034,22 @@
 			else if (hasAbility(pl, 'liquidooze')) adj(-3, 'Liquid Ooze');
 			break;
 		case 'DISABLE': case 'ENCORE': case 'SPITE': case 'MIMIC':
-			// nessuna mossa precedente nota del giocatore
-			adj(-10, 'no previous player move');
+			// Se l'AI e piu veloce serve l'ultima mossa del giocatore (sconosciuta al calc); se e piu
+			// lenta basta la mossa prevista, che solo un Boss conosce.
+			if ((e === 'DISABLE' || e === 'ENCORE') && pl.hold === 'MENTAL_HERB') adj(-10, 'Mental Herb');
+			else if (aiIsFaster(ctx, m)) adj(-10, 'no previous player move');
+			else if (!predictedMove(pl)) adj(-10, 'no predicted player move');
+			break;
+		case 'SEMI_INVULNERABLE':
+			if (predictedMove(pl) && !aiIsFaster(ctx, m) && predictedMove(pl).effect === 'SEMI_INVULNERABLE') adj(-10, 'target is predicted to go semi-invulnerable first');
+			break;
+		case 'ME_FIRST':
+			if (!predictedMove(pl)) adj(-10, 'no predicted player move');
+			else if (!aiIsFaster(ctx, m)) adj(-10, 'target moves first');
+			break;
+		case 'UPPER_HAND':
+			var uhPred = predictedMove(pl), uhPrio = movePriority(pl, uhPred);
+			if (!uhPred || uhPred.category === 'S' || !aiIsFaster(ctx, m) || uhPrio < 1 || uhPrio > 3) adj(-10, 'target not predicted to use a priority attack');
 			break;
 		case 'SNORE': case 'SLEEP_TALK':
 			if (ai.status !== 'slp' && !hasAbility(ai, 'comatose')) adj(-10, 'not asleep');
@@ -1133,6 +1174,8 @@
 			else if (ai.speed >= pl.speed) adj(-10, 'AI already faster');
 			break;
 		case 'SUCKER_PUNCH':
+			// Senza mossa prevista (allenatori normali, primo turno) Sucker Punch viene usato alla cieca.
+			if (predictedMove(pl) && (predictedMove(pl).category === 'S' || !aiIsFaster(ctx, m))) adj(-10, 'target predicted to use a status move or to move first');
 			break;
 		case 'TAILWIND':
 			if (ctx.aiSide.isTailwind) adj(-10, 'Tailwind already up');
@@ -1622,8 +1665,17 @@
 			else { adj(this.statUpScore('atk', true), 'Atk boost'); adj(this.statUpScore('def', true), 'Def boost'); }
 			break;
 		case 'PROTECT':
-			if (['quickguard', 'wideguard', 'craftyshield', 'matblock'].indexOf(m.id) >= 0) break;
-			this.protectChecks(m, adj);
+			var prPred = predictedMove(pl);
+			if (m.id === 'quickguard') {
+				if (prPred && movePriority(pl, prPred) > 0) this.protectChecks(m, adj);
+			} else if (m.id === 'wideguard') {
+				if (prPred && (prPred.target === 'FOES_AND_ALLY' || prPred.target === 'BOTH')) this.protectChecks(m, adj);
+				else if (ctx.doubles && ctx.partnerMove && ctx.partnerMove.target === 'FOES_AND_ALLY' && !hasAbility(ai, 'telepathy')) this.protectChecks(m, adj);
+			} else if (m.id === 'craftyshield') {
+				if (prPred && prPred.category === 'S' && prPred.target !== 'USER') this.protectChecks(m, adj);
+			} else if (m.id !== 'matblock') {
+				this.protectChecks(m, adj);
+			}
 			break;
 		case 'ENDURE':
 			if (canTargetFaintAi(ctx)) {
@@ -1632,7 +1684,9 @@
 			}
 			break;
 		case 'SPIKES': case 'STEALTH_ROCK': case 'STICKY_WEB': case 'TOXIC_SPIKES':
-			if (this.shouldSetHazards()) adj(ctx.firstTurn ? BEST_EFFECT : DECENT_EFFECT, ctx.firstTurn ? 'hazard on first turn' : 'hazard');
+			// Custom (27911b2f12): niente bonus se l'AI manda KO in 2 colpi o meno (GetBestNoOfHitsToKO)
+			var hzBest = bestNoOfHitsToKO(ctx);
+			if (this.shouldSetHazards() && (hzBest === 0 || hzBest > 2)) adj(ctx.firstTurn ? BEST_EFFECT : DECENT_EFFECT, ctx.firstTurn ? 'hazard on first turn' : 'hazard');
 			break;
 		case 'FORESIGHT':
 			if (hasAbility(ai, 'scrappy') || hasAbility(ai, 'mindseye')) break;
@@ -1705,7 +1759,40 @@
 			adj(this.statUpScore('spd', true), 'SpD boost');
 			break;
 		case 'TAUNT':
-			if (hasMoveWithCategory(pl, 'S')) adj(DECENT_EFFECT, 'target has status moves');
+			if (predictedMove(pl) && predictedMove(pl).category === 'S') adj(GOOD_EFFECT, 'status move predicted');
+			else if (hasMoveWithCategory(pl, 'S')) adj(DECENT_EFFECT, 'target has status moves');
+			break;
+		// Effetti che dipendono dalla mossa prevista del giocatore: contano solo per i Boss.
+		case 'MAGIC_COAT':
+			var mcPred = predictedMove(pl);
+			if (mcPred && mcPred.category === 'S' && ['SELECTED', 'OPPONENTS_FIELD', 'BOTH'].indexOf(mcPred.target) >= 0) adj(GOOD_EFFECT, 'bounces the predicted status move');
+			break;
+		case 'SNATCH':
+			if (predictedMove(pl) && predictedMove(pl).flags.snatch) adj(GOOD_EFFECT, 'steals the predicted move');
+			break;
+		case 'IMPRISON':
+			var imPred = predictedMove(pl);
+			if (imPred && ai.moves.some(function (x) { return x && x.id === imPred.id; })) adj(DECENT_EFFECT, 'locks the predicted move');
+			else if (!ctx.firstTurn) adj(WEAK_EFFECT, 'Imprison');
+			break;
+		case 'POWDER':
+			if (predictedMove(pl) && predictedMove(pl).category !== 'S' && predictedMove(pl).type === 'Fire') adj(DECENT_EFFECT, 'Fire move predicted');
+			break;
+		case 'ELECTRIFY':
+			if (predictedMove(pl) && (hasAbility(ai, 'voltabsorb') || hasAbility(ai, 'motordrive') || hasAbility(ai, 'lightningrod'))) adj(DECENT_EFFECT, 'absorbs the electrified move');
+			break;
+		case 'SEMI_INVULNERABLE':
+			var siPred = predictedMove(pl);
+			if (siPred && !ctx.doubles) {
+				if (aiIsFaster(ctx, m) && (siPred.effect === 'EXPLOSION' || siPred.effect === 'PROTECT')) adj(GOOD_EFFECT, 'dodges the predicted Explosion/Protect');
+				else if (siPred.effect === 'SEMI_INVULNERABLE') adj(GOOD_EFFECT, 'target predicted to go semi-invulnerable');
+			}
+			break;
+		case 'COUNTER': case 'MIRROR_COAT':
+			var ctPred = predictedMove(pl);
+			if (ctPred && !isIncapacitated(pl) && ctPred.category === (m.effect === 'MIRROR_COAT' ? 'X' : 'P') && hitsToKO(ctPred.dmg.med, ai.hp) >= 2) {
+				adj(GOOD_EFFECT, 'predicted attack can be countered');
+			}
 			break;
 		case 'TRICK': case 'BESTOW':
 			this.trickScore(m, adj); break;
@@ -1824,6 +1911,9 @@
 					if (!hasAbility(pl, 'stickyhold') && (/berry$/.test(pl.item) || /gem$/.test(pl.item))) adj(DECENT_EFFECT, 'burns the berry'); break;
 				case 'STEALTH_ROCK': case 'SPIKES':
 					adj(ctx.firstTurn ? BEST_EFFECT : DECENT_EFFECT, 'sets hazard'); break; // nel C manca il controllo (if con ';')
+				case 'FEINT':
+					if (predictedMove(pl) && predictedMove(pl).effect === 'PROTECT') adj(GOOD_EFFECT, 'breaks the predicted Protect');
+					break;
 				case 'THROAT_CHOP':
 					var best = bestDmgMove(pl);
 					if (best && best.flags.sound) adj(aiIsFaster(ctx, m) ? GOOD_EFFECT : DECENT_EFFECT, 'blocks sound moves');
@@ -1910,8 +2000,10 @@
 	Scorer.prototype.protectChecks = function (m, adj) {
 		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player;
 		var uses = ctx.protectUses;
+		var pred = predictedMove(pl);
 		if (uses === 0) {
-			if (this.rand() % 256 < 100) adj(WEAK_EFFECT, 'Protect (random 39%)');
+			if (pred && pred.category !== 'S') adj(DECENT_EFFECT, 'Protect: attack predicted');
+			else if (this.rand() % 256 < 100) adj(WEAK_EFFECT, 'Protect (random 39%)');
 		} else {
 			adj(-(ctx.doubles ? 2 : 1) * Math.min(uses, 3), 'recent Protect');
 		}
@@ -2113,11 +2205,12 @@
 	}
 	// DoesBattlerIgnoreAbilityChecks
 	function ignoresAbilityChecks(atk, m) { return moldBreaker(atk) || !!m.flags.ignAbility; }
-	// AI_WhoStrikesFirst(a, b, m) == AI_IS_FASTER; la mossa prevista di b e sconosciuta (priorita 0).
+	// AI_WhoStrikesFirst(a, b, m) == AI_IS_FASTER; mossa prevista di b solo se e un avversario di un Boss.
 	function strikesFirst(ctx, a, b, m) {
 		var p = m ? movePriority(a, m) : 0;
-		if (p > 0) return true;
-		if (p < 0) return false;
+		var pb = movePriority(b, predictedMove(b));
+		if (p > pb) return true;
+		if (p < pb) return false;
 		if (a.hold === 'LAGGING_TAIL' && b.hold !== 'LAGGING_TAIL') return false;
 		if (a.hold !== 'LAGGING_TAIL' && b.hold === 'LAGGING_TAIL') return true;
 		if (hasAbility(a, 'stall') && !hasAbility(b, 'stall')) return false;
@@ -2591,6 +2684,41 @@
 	 * sceglie la mossa migliore (l'alleato conta solo se arriva ad almeno 100 punti), poi vince il
 	 * bersaglio con il punteggio piu alto (parita: a caso).
 	 */
+	// Boss (Omniscient => AI_FLAG_PREDICT_MOVE): prima di scegliere, la ROM simula la mossa di ogni
+	// avversario (SetupAIPredictionData -> BattleAI_ChooseMoveIndex sul battler del giocatore) con i flag
+	// del Boss e la usa come mossa in arrivo (GetIncomingMove). Qui: contesto a ruoli invertiti, il
+	// giocatore fa da "AI" e il Pokemon dell'AI da bersaglio. Nella simulazione la mossa in arrivo
+	// dell'AI e sconosciuta e i flag letti sul giocatore (es. Omniscient) sono 0.
+	// In doppio il giocatore viene valutato solo contro questo Pokemon dell'AI (approssimazione: la ROM
+	// considera anche l'altro Pokemon dell'AI e il proprio alleato; conta soprattutto il tipo di mossa).
+	function buildPlayerSims(opts, targets, foeCount) {
+		var aiField = opts.aiField || {};
+		var sims = [];
+		for (var t = 0; t < foeCount; t++) {
+			var v = targets[t].variants[0];
+			var aiMon = v.aiResults && v.aiResults[0] && v.aiResults[0].attacker;
+			if (!v.playerResults || !v.aiResults || !aiMon) { sims.push(null); continue; }
+			var revOpts = {
+				ai: v.player,
+				omniscient: true,
+				playerMovesKnown: true,
+				firstTurn: opts.firstTurn,
+				protectUses: 0,
+				aiPartyLeft: opts.playerPartyLeft,
+				playerPartyLeft: opts.aiPartyLeft,
+				doubles: false,
+				allyAlive: false,
+				field: opts.field,
+				aiField: {attackerSide: aiField.defenderSide || {}, defenderSide: aiField.attackerSide || {}},
+				typeChart: opts.typeChart
+			};
+			var ctx = buildContext(revOpts, {player: aiMon, playerResults: v.aiResults, aiResults: v.playerResults}, {fullyKnown: true});
+			ctx.aiOmniscient = false;
+			sims.push(ctx);
+		}
+		return sims;
+	}
+
 	function predict(opts) {
 		var targets = (opts.targets || []).filter(function (t) { return t && t.variants && t.variants.length; });
 		if (!targets.length) return null;
@@ -2635,6 +2763,8 @@
 		});
 		var aiMoves = contexts[0][0].ai.moves;
 		if (!aiMoves.some(function (m) { return !!m; })) return null;
+		var playerSims = opts.omniscient ? buildPlayerSims(opts, targets, foeCount) : null;
+		var predCounts = targets.map(function () { return {}; });
 
 		var counts = targets.map(function () { return [0, 0, 0, 0]; });
 		var minScore = targets.map(function () { return [Infinity, Infinity, Infinity, Infinity]; });
@@ -2643,6 +2773,16 @@
 		var rng = makeRng(0x5EED1234);
 
 		for (var s = 0; s < SAMPLES; s++) {
+			if (playerSims) {
+				for (var ps = 0; ps < playerSims.length; ps++) {
+					if (!playerSims[ps]) continue;
+					var sim = new Scorer(playerSims[ps], rng, null);
+					var predIdx = sim.choose(sim.scoreAll());
+					contexts[ps].forEach(function (c) { c.player.predicted = c.player.moves[predIdx] || null; });
+					var predName = contexts[ps][0].player.moves[predIdx] ? contexts[ps][0].player.moves[predIdx].name : '';
+					if (predName) predCounts[ps][predName] = (predCounts[ps][predName] || 0) + 1;
+				}
+			}
 			var picks = [];
 			for (var t = 0; t < targets.length; t++) {
 				var list = contexts[t];
@@ -2668,7 +2808,7 @@
 			counts[chosen.target][chosen.move]++;
 		}
 
-		return aiMoves.map(function (m, idx) {
+		var result = aiMoves.map(function (m, idx) {
 			if (!m) return null;
 			var byTarget = targets.map(function (tgt, t) {
 				return {
@@ -2691,6 +2831,16 @@
 				estimated: !m.known
 			};
 		});
+		// Mossa che il Boss si aspetta da ogni Pokemon del giocatore (null per gli allenatori normali).
+		result.playerPrediction = playerSims ? targets.slice(0, foeCount).map(function (tgt, t) {
+			return {
+				label: tgt.label,
+				moves: Object.keys(predCounts[t]).map(function (name) {
+					return {name: name, chance: predCounts[t][name] / SAMPLES};
+				}).sort(function (a, b) { return b.chance - a.chance; })
+			};
+		}) : null;
+		return result;
 	}
 
 	window.AiMovePredictor = {
