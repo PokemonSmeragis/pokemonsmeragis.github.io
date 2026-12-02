@@ -6072,7 +6072,7 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Treecko)": {
       "index": 57,
-      "slot": 0,
+      "slot": 3,
       "level": "29",
       "ivs": {
         "hp": 31,
@@ -6120,7 +6120,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Treecko)": {
       "index": 60,
-      "slot": 0,
+      "slot": 3,
       "level": "29",
       "ivs": {
         "hp": 31,
@@ -6291,7 +6291,7 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Treecko)": {
       "index": 57,
-      "slot": 1,
+      "slot": 2,
       "level": "30",
       "ivs": {
         "hp": 31,
@@ -6315,7 +6315,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Treecko)": {
       "index": 60,
-      "slot": 1,
+      "slot": 2,
       "level": "30",
       "ivs": {
         "hp": 31,
@@ -6533,7 +6533,7 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Torchic)": {
       "index": 58,
-      "slot": 1,
+      "slot": 3,
       "level": "30",
       "ivs": {
         "hp": 31,
@@ -6557,7 +6557,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Torchic)": {
       "index": 61,
-      "slot": 1,
+      "slot": 3,
       "level": "30",
       "ivs": {
         "hp": 31,
@@ -8529,8 +8529,8 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": null,
-      "ability": "Guts  @ Flame Orb",
+      "item": "Flame Orb",
+      "ability": "Guts",
       "nature": null,
       "moves": [
         "Quick Attack",
@@ -11883,6 +11883,30 @@ var SETDEX_SV = {
       ],
       "aiOmniscient": true
     },
+    "Rival MAY (Route 110 Treecko)": {
+      "index": 57,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
     "Rival MAY (Route 110 Torchic)": {
       "index": 58,
       "slot": 0,
@@ -11909,6 +11933,30 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Mudkip)": {
       "index": 59,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 110 Treecko)": {
+      "index": 60,
       "slot": 0,
       "level": "29",
       "ivs": {
@@ -11983,7 +12031,7 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Torchic)": {
       "index": 58,
-      "slot": 4,
+      "slot": 2,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12031,7 +12079,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Torchic)": {
       "index": 61,
-      "slot": 4,
+      "slot": 2,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12102,7 +12150,7 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Treecko)": {
       "index": 57,
-      "slot": 2,
+      "slot": 4,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12126,7 +12174,7 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Torchic)": {
       "index": 58,
-      "slot": 2,
+      "slot": 4,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12317,7 +12365,55 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Treecko)": {
       "index": 57,
-      "slot": 3,
+      "slot": 5,
+      "level": "28",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Eviolite",
+      "ability": "Defiant",
+      "nature": "Adamant",
+      "moves": [
+        "Sucker Punch",
+        "Iron Head",
+        "Psycho Cut",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Route 110 Torchic)": {
+      "index": 58,
+      "slot": 5,
+      "level": "28",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Eviolite",
+      "ability": "Defiant",
+      "nature": "Adamant",
+      "moves": [
+        "Sucker Punch",
+        "Iron Head",
+        "Psycho Cut",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 110 Mudkip)": {
+      "index": 59,
+      "slot": 5,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12341,7 +12437,31 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Treecko)": {
       "index": 60,
-      "slot": 3,
+      "slot": 5,
+      "level": "28",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Eviolite",
+      "ability": "Defiant",
+      "nature": "Adamant",
+      "moves": [
+        "Sucker Punch",
+        "Iron Head",
+        "Psycho Cut",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 110 Torchic)": {
+      "index": 61,
+      "slot": 5,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12413,7 +12533,7 @@ var SETDEX_SV = {
   "Electrode-Hisui": {
     "Rival MAY (Route 110 Treecko)": {
       "index": 57,
-      "slot": 4,
+      "slot": 1,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12436,7 +12556,7 @@ var SETDEX_SV = {
     },
     "Rival MAY (Route 110 Torchic)": {
       "index": 58,
-      "slot": 3,
+      "slot": 1,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12459,7 +12579,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Treecko)": {
       "index": 60,
-      "slot": 4,
+      "slot": 1,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12482,7 +12602,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Torchic)": {
       "index": 61,
-      "slot": 3,
+      "slot": 1,
       "level": "28",
       "ivs": {
         "hp": 31,
@@ -12576,7 +12696,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Treecko)": {
       "index": 60,
-      "slot": 2,
+      "slot": 4,
       "level": "29",
       "ivs": {
         "hp": 31,
@@ -12600,7 +12720,7 @@ var SETDEX_SV = {
     },
     "Rival BRENDAN (Route 110 Torchic)": {
       "index": 61,
-      "slot": 2,
+      "slot": 4,
       "level": "29",
       "ivs": {
         "hp": 31,

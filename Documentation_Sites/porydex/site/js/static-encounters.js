@@ -114,11 +114,11 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-702",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 7"
+            "note": "Random: 1 of 8"
         }
     ],
     "barboach": [
@@ -127,7 +127,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -195,6 +195,19 @@ Object.assign(window.BattleStaticEncounters, {
             "area": "Lavaridge Town"
         }
     ],
+    "charmander": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
     "chikorita": [
         {
             "name": "Littleroot Town (Gift)",
@@ -224,11 +237,11 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-702",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 7"
+            "note": "Random: 1 of 8"
         }
     ],
     "crabrawler": [
@@ -308,7 +321,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -321,7 +334,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -359,7 +372,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -383,7 +396,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -396,7 +409,20 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
+    "fletchling": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -421,11 +447,11 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-702",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 7"
+            "note": "Random: 1 of 8"
         }
     ],
     "gulpin": [
@@ -446,7 +472,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -511,6 +537,19 @@ Object.assign(window.BattleStaticEncounters, {
             "area": "Route 120"
         }
     ],
+    "klink": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
     "kyogre": [
         {
             "name": "Marine Cave (Static)",
@@ -553,7 +592,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -598,17 +637,6 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "magby": [
         {
-            "name": "Mauville City (Egg)",
-            "level": 1,
-            "rate": "Egg",
-            "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-702",
-            "kind": "Egg",
-            "location": "Mauville City",
-            "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 7"
-        },
-        {
             "name": "Route 117 (Egg)",
             "level": 5,
             "rate": "Egg",
@@ -626,7 +654,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -688,7 +716,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -781,6 +809,32 @@ Object.assign(window.BattleStaticEncounters, {
             "note": "Random: 1 of 8"
         }
     ],
+    "pikachu": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
+    "ponyta": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
     "pyukumuku": [
         {
             "name": "Route 109 (Overworld)",
@@ -859,7 +913,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -886,6 +940,19 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Overworld",
             "location": "Route 109",
             "area": "Route 109"
+        }
+    ],
+    "scyther": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
         }
     ],
     "shieldon": [
@@ -924,6 +991,19 @@ Object.assign(window.BattleStaticEncounters, {
             "area": "Fortree City - House 2"
         }
     ],
+    "skarmory": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
     "smoochum": [
         {
             "name": "Route 117 (Egg)",
@@ -937,13 +1017,26 @@ Object.assign(window.BattleStaticEncounters, {
             "note": "Random: 1 of 8"
         }
     ],
+    "sneasel": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
     "sneaselhisui": [
         {
             "name": "Mauville City (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -956,7 +1049,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -969,7 +1062,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -994,11 +1087,24 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-702",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 7"
+            "note": "Random: 1 of 8"
+        }
+    ],
+    "swinub": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
         }
     ],
     "tauros": [
@@ -1053,6 +1159,19 @@ Object.assign(window.BattleStaticEncounters, {
             "note": "Random: 1 of 5"
         }
     ],
+    "tinkatink": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
+        }
+    ],
     "tirtouga": [
         {
             "name": "Desert Underpass (Fossil)",
@@ -1075,6 +1194,19 @@ Object.assign(window.BattleStaticEncounters, {
             "location": "Rustboro City",
             "area": "Rustboro City - Devon Corp - 2F",
             "note": "Revive Cover Fossil"
+        }
+    ],
+    "togedemaru": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-763",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
         }
     ],
     "togepi": [
@@ -1157,7 +1289,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-724",
+            "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
@@ -1200,30 +1332,17 @@ Object.assign(window.BattleStaticEncounters, {
             "area": "New Mauville - Inside"
         }
     ],
-    "vulpix": [
+    "wailmer": [
         {
             "name": "Mauville City (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-702",
+            "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 7"
-        }
-    ],
-    "wooper": [
-        {
-            "name": "Mauville City (Egg)",
-            "level": 1,
-            "rate": "Egg",
-            "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-702",
-            "kind": "Egg",
-            "location": "Mauville City",
-            "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 7"
+            "note": "Random: 1 of 8"
         }
     ],
     "wooperpaldea": [
@@ -1232,7 +1351,7 @@ Object.assign(window.BattleStaticEncounters, {
             "level": 1,
             "rate": "Egg",
             "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-676",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
