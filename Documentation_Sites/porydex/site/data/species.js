@@ -2473,7 +2473,8 @@ exports.BattlePokedex = {
             "spd": 95
         },
         "types": [
-            "Electric"
+            "Electric",
+            "Fighting"
         ],
         "evYields": {
             "spe": 3
@@ -2490,7 +2491,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Electric Surge"
+            "0": "Iron Fist"
         },
         "color": "Yellow",
         "name": "Raichu-Mega-X",
@@ -19843,7 +19844,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Intimidate"
+            "0": "Sheer Force"
         },
         "color": "Yellow",
         "name": "Manectric-Mega",
@@ -51595,8 +51596,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Seed Sower",
-            "H": "Harvest"
+            "0": "Harvest",
+            "H": "Seed Sower"
         },
         "color": "Green",
         "name": "Arboliva",

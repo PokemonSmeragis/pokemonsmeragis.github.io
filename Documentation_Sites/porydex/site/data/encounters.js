@@ -645,7 +645,7 @@ exports.BattleLocationdex = {
             "baseRate": 20,
             "encs": [
                 {
-                    "species": "electrike",
+                    "species": "mareep",
                     "minLvl": 18,
                     "maxLvl": 20
                 },
@@ -690,7 +690,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 20
                 },
                 {
-                    "species": "vulpix",
+                    "species": "rowlet",
                     "minLvl": 12,
                     "maxLvl": 20
                 },
@@ -3266,7 +3266,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 50
                 },
                 {
-                    "species": "electrike",
+                    "species": "elekid",
                     "minLvl": 40,
                     "maxLvl": 50
                 },
@@ -3286,7 +3286,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 50
                 },
                 {
-                    "species": "elekid",
+                    "species": "electrike",
                     "minLvl": 40,
                     "maxLvl": 50
                 },
@@ -8829,12 +8829,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "smoliv",
+                    "species": "lillipup",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
                 {
-                    "species": "smoliv",
+                    "species": "wurmple",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
@@ -8849,12 +8849,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "meowth",
+                    "species": "glameow",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
                 {
-                    "species": "skwovet",
+                    "species": "smoliv",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
@@ -11417,12 +11417,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "murkrow",
+                    "species": "natu",
                     "minLvl": 6,
                     "maxLvl": 10
                 },
                 {
-                    "species": "murkrow",
+                    "species": "natu",
                     "minLvl": 6,
                     "maxLvl": 10
                 },

@@ -9777,6 +9777,15 @@ exports.BattleLearnsets = {
                 "L5",
                 "M"
             ],
+            "machpunch": [
+                "L40"
+            ],
+            "drainpunch": [
+                "L50"
+            ],
+            "closecombat": [
+                "L70"
+            ],
             "alluringvoice": [
                 "M"
             ],
@@ -9989,6 +9998,15 @@ exports.BattleLearnsets = {
                 "L5",
                 "M"
             ],
+            "machpunch": [
+                "L40"
+            ],
+            "drainpunch": [
+                "L50"
+            ],
+            "closecombat": [
+                "L70"
+            ],
             "alluringvoice": [
                 "M"
             ],
@@ -10200,6 +10218,15 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "L5",
                 "M"
+            ],
+            "machpunch": [
+                "L40"
+            ],
+            "drainpunch": [
+                "L50"
+            ],
+            "closecombat": [
+                "L70"
             ],
             "alluringvoice": [
                 "M"
@@ -11888,9 +11915,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "payday": [
-                "T"
-            ],
             "poweruppunch": [
                 "T"
             ],
@@ -12463,9 +12487,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "payday": [
                 "T"
             ],
             "poweruppunch": [
@@ -17198,9 +17219,6 @@ exports.BattleLearnsets = {
             "scratch": [
                 "L8"
             ],
-            "payday": [
-                "L12"
-            ],
             "bite": [
                 "L16"
             ],
@@ -17404,9 +17422,6 @@ exports.BattleLearnsets = {
             "feint": [
                 "L1"
             ],
-            "payday": [
-                "L12"
-            ],
             "bite": [
                 "L16"
             ],
@@ -17433,6 +17448,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "L54",
                 "M"
+            ],
+            "payday": [
+                "L99"
             ],
             "agility": [
                 "M"
@@ -17608,9 +17626,6 @@ exports.BattleLearnsets = {
             ],
             "scratch": [
                 "L8"
-            ],
-            "payday": [
-                "L12"
             ],
             "bite": [
                 "L16"
@@ -17809,9 +17824,6 @@ exports.BattleLearnsets = {
             "quash": [
                 "L1"
             ],
-            "payday": [
-                "L12"
-            ],
             "bite": [
                 "L16"
             ],
@@ -17838,6 +17850,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "L54",
                 "M"
+            ],
+            "payday": [
+                "L99"
             ],
             "agility": [
                 "M"
@@ -18016,9 +18031,6 @@ exports.BattleLearnsets = {
             ],
             "scratch": [
                 "L8"
-            ],
-            "payday": [
-                "L12"
             ],
             "metalclaw": [
                 "L16",
@@ -18227,9 +18239,6 @@ exports.BattleLearnsets = {
             "honeclaws": [
                 "L1"
             ],
-            "payday": [
-                "L12"
-            ],
             "metalclaw": [
                 "L16",
                 "T"
@@ -18256,6 +18265,9 @@ exports.BattleLearnsets = {
             ],
             "thrash": [
                 "L54"
+            ],
+            "payday": [
+                "L99"
             ],
             "brickbreak": [
                 "M"
@@ -18440,9 +18452,6 @@ exports.BattleLearnsets = {
             ],
             "scratch": [
                 "L8"
-            ],
-            "payday": [
-                "L12"
             ],
             "bite": [
                 "L16"
@@ -25148,9 +25157,6 @@ exports.BattleLearnsets = {
             "mysticalfire": [
                 "T"
             ],
-            "payday": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -25486,9 +25492,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "payday": [
                 "T"
             ],
             "protect": [
@@ -134721,9 +134724,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "payday": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -134900,9 +134900,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "payday": [
                 "T"
             ],
             "protect": [
@@ -186169,9 +186166,6 @@ exports.BattleLearnsets = {
             "accelerock": [
                 "L1"
             ],
-            "suckerpunch": [
-                "L1"
-            ],
             "quickguard": [
                 "L1"
             ],
@@ -186401,9 +186395,8 @@ exports.BattleLearnsets = {
                 "L24",
                 "M"
             ],
-            "roar": [
-                "L30",
-                "M"
+            "suckerpunch": [
+                "L30"
             ],
             "obstruct": [
                 "L33"
@@ -186474,6 +186467,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "rest": [
+                "M"
+            ],
+            "roar": [
                 "M"
             ],
             "snarl": [
@@ -186585,16 +186581,13 @@ exports.BattleLearnsets = {
     },
     "lycanrocdusk": {
         "learnset": {
-            "lowkick": [
+            "doublekick": [
                 "L0"
             ],
             "crushclaw": [
                 "L1"
             ],
             "accelerock": [
-                "L1"
-            ],
-            "suckerpunch": [
                 "L1"
             ],
             "taunt": [
@@ -186643,7 +186636,7 @@ exports.BattleLearnsets = {
                 "L24",
                 "M"
             ],
-            "doublekick": [
+            "lowkick": [
                 "L28"
             ],
             "rockslide": [
@@ -203842,9 +203835,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "payday": [
                 "T"
             ],
             "protect": [

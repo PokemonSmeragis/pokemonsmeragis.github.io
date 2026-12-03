@@ -4566,14 +4566,14 @@ exports.BattleMovedex = {
             "mirror": 1
         },
         "name": "Memento",
-        "shortDesc": "The user faints and harshly lowers foes Atk and Sp.Atk.",
-        "desc": "The user faints and harshly lowers foes Atk and Sp.Atk.",
-        "basePower": 0,
+        "shortDesc": "Explodes in a dark blast, making the user faint.",
+        "desc": "Explodes in a dark blast, making the user faint.",
+        "basePower": 250,
         "type": "Dark",
         "accuracy": 100,
-        "pp": 10,
+        "pp": 5,
         "priority": 0,
-        "category": "Status",
+        "category": "Special",
         "contestType": "Tough"
     },
     "facade": {

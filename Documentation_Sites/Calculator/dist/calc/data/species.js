@@ -1687,7 +1687,7 @@ var ROM_SPECIES = {
     'Mismagius': { types: ['Ghost', 'Fairy'], bs: { hp: 60, at: 60, df: 60, sa: 105, sd: 105, sp: 105 }, weightkg: 4.4 },
     'Pineco': { types: ['Bug'], bs: { hp: 60, at: 65, df: 90, sa: 35, sd: 35, sp: 15 }, weightkg: 7.2 },
     'Pyukumuku': { types: ['Water'], bs: { hp: 70, at: 60, df: 130, sa: 30, sd: 130, sp: 5 }, weightkg: 1.2 },
-    'Raichu-Mega-X': { types: ['Electric'], bs: { hp: 60, at: 155, df: 95, sa: 90, sd: 95, sp: 110 }, weightkg: 38.0 },
+    'Raichu-Mega-X': { types: ['Electric', 'Fighting'], bs: { hp: 60, at: 155, df: 95, sa: 90, sd: 95, sp: 110 }, weightkg: 38.0 },
     'Raichu-Mega-Y': { types: ['Electric'], bs: { hp: 60, at: 120, df: 55, sa: 160, sd: 80, sp: 130 }, weightkg: 26.0 },
     'Whimsicott': { types: ['Grass', 'Fairy'], bs: { hp: 60, at: 67, df: 85, sa: 77, sd: 75, sp: 116 }, weightkg: 6.6 },
     'Wigglytuff': { types: ['Normal', 'Fairy'], bs: { hp: 140, at: 70, df: 45, sa: 85, sd: 50, sp: 45 }, weightkg: 12.0 }

@@ -3694,7 +3694,7 @@ var ROM_MOVES = {
     'Mega Punch': { bp: 80, type: 'Normal', category: 'Physical', priority: 0, makesContact: true, isPunch: true, target: 'normal' },
     'Megahorn': { bp: 120, type: 'Bug', category: 'Physical', priority: 0, makesContact: true, target: 'normal' },
     'Meltdown': { bp: 65, type: 'Steel', category: 'Physical', priority: 0, makesContact: true, isPunch: true, secondaries: true, target: 'allAdjacentFoes' },
-    'Memento': { type: 'Dark', category: 'Status', priority: 0, target: 'normal' },
+    'Memento': { bp: 250, type: 'Dark', category: 'Special', priority: 0, target: 'allAdjacent' },
     'Menacing Moonraze Maelstrom': { bp: 200, type: 'Ghost', category: 'Special', priority: 0, target: 'normal' },
     'Metal Burst': { type: 'Steel', category: 'Physical', priority: 0, target: 'scripted' },
     'Metal Claw': { bp: 50, type: 'Steel', category: 'Physical', priority: 0, makesContact: true, secondaries: true, target: 'normal' },
