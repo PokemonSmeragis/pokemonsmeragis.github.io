@@ -102113,6 +102113,9 @@ exports.BattleLearnsets = {
             "brine": [
                 "L19"
             ],
+            "thunderfang": [
+                "L21"
+            ],
             "suckerpunch": [
                 "L23"
             ],
@@ -102129,6 +102132,9 @@ exports.BattleLearnsets = {
             "aquatail": [
                 "L39",
                 "T"
+            ],
+            "wildcharge": [
+                "L42"
             ],
             "coil": [
                 "L45"
@@ -102275,6 +102281,9 @@ exports.BattleLearnsets = {
             "batonpass": [
                 "L29"
             ],
+            "dazzlinggleam": [
+                "L31"
+            ],
             "psychic": [
                 "L34",
                 "M"
@@ -102285,6 +102294,9 @@ exports.BattleLearnsets = {
             ],
             "coil": [
                 "L45"
+            ],
+            "moonblast": [
+                "L47"
             ],
             "hydropump": [
                 "L50"

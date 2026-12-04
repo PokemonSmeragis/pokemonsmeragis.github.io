@@ -97,17 +97,12 @@ window.PorydexLocationSplits = [
     ]
   },
   {
-    name: 'Surf Routes',
+    name: 'Abandoned Ship',
     locations: [
       'Route 105',
       'Route 108',
       'Island Cave', // ingresso su Route 105, serve Surf
-      'New Mauville'
-    ]
-  },
-  {
-    name: 'Abandoned Ship',
-    locations: [
+      'New Mauville',
       'Abandoned Ship'
     ]
   },

@@ -628,7 +628,7 @@ var MEGA_STONE_DATA = {
  "Manectite": {
   "base": "Manectric",
   "mega": "Manectric-Mega",
-  "ability": "Intimidate",
+  "ability": "Sheer Force",
   "types": [
    "Electric"
   ],
@@ -788,9 +788,10 @@ var MEGA_STONE_DATA = {
  "Raichunite X": {
   "base": "Raichu",
   "mega": "Raichu-Mega-X",
-  "ability": "Electric Surge",
+  "ability": "Iron Fist",
   "types": [
-   "Electric"
+   "Electric",
+   "Fighting"
   ],
   "bs": {
    "hp": 60,
