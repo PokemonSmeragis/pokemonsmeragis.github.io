@@ -134,7 +134,6 @@ main#sheet { max-width: 1200px; margin: 22px auto 40px; padding: 0 18px; }
 .content-table tbody tr.row-level   { background: #e9edf3; --row-accent: #475569; }
 .content-table tbody tr.row-item    { background: #fff1c9; --row-accent: #8a5a00; }
 .content-table tbody tr.row-ability { background: #dfe8ff; --row-accent: #2f4fb5; }
-.content-table tbody tr.row-ivs     { background: #f0e5ff; --row-accent: #6d3bb0; }
 .content-table tbody tr.row-nature  { background: #dff3e4; --row-accent: #1f7a3a; }
 .content-table tbody tr.row-move    { background: #ffffff; }
 /* Etichetta sopra il valore; solo il livello resta sulla stessa riga */

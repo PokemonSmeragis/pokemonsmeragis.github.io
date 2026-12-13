@@ -12007,7 +12007,7 @@ exports.BattlePokedex = {
             "hp": 80,
             "atk": 82,
             "def": 110,
-            "spe": 80,
+            "spe": 95,
             "spa": 153,
             "spd": 110
         },
@@ -12249,7 +12249,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Drought"
+            "0": "Ignis Terra"
         },
         "color": "Yellow",
         "name": "Typhlosion-Mega",
@@ -38603,7 +38603,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Refrigerate",
-            "H": "Snow Warning"
+            "H": "Ice Scales"
         },
         "color": "Blue",
         "name": "Amaura",

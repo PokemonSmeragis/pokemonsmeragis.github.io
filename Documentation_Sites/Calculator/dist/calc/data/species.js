@@ -1683,7 +1683,7 @@ var ROM_SPECIES = {
     'Machamp-Gigantamax': { types: ['Fighting'], bs: { hp: 90, at: 130, df: 80, sa: 65, sd: 85, sp: 55 }, weightkg: 0.0, arms: 4 },
     'Mawile': { types: ['Steel', 'Fairy'], bs: { hp: 70, at: 90, df: 100, sa: 55, sd: 55, sp: 50 }, weightkg: 11.5 },
     'Mawile-Mega': { types: ['Steel', 'Fairy'], bs: { hp: 70, at: 105, df: 125, sa: 55, sd: 95, sp: 50 }, weightkg: 23.5 },
-    'Meganium-Mega': { types: ['Grass', 'Fairy'], bs: { hp: 80, at: 82, df: 110, sa: 153, sd: 110, sp: 80 }, weightkg: 100.5 },
+    'Meganium-Mega': { types: ['Grass', 'Fairy'], bs: { hp: 80, at: 82, df: 110, sa: 153, sd: 110, sp: 95 }, weightkg: 100.5 },
     'Mismagius': { types: ['Ghost', 'Fairy'], bs: { hp: 60, at: 60, df: 60, sa: 105, sd: 105, sp: 105 }, weightkg: 4.4 },
     'Pineco': { types: ['Bug'], bs: { hp: 60, at: 65, df: 90, sa: 35, sd: 35, sp: 15 }, weightkg: 7.2 },
     'Pyukumuku': { types: ['Water'], bs: { hp: 70, at: 60, df: 130, sa: 30, sd: 130, sp: 5 }, weightkg: 1.2 },

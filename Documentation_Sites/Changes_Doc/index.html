@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smeragis Changes</title>
+<meta name="description" content="What Pokémon Smeragis changes compared with Gen 9: mechanics, Pokémon, abilities, moves and items.">
+<style>
+  :root{
+    --bg:#0b0e14; --card:rgba(15,23,48,.92); --soft:rgba(12,20,42,.80); --line:rgba(255,255,255,.10);
+    --text:#e7edf6; --muted:#a7b4c8; --accent:#7bd8ff; --plus:#86efac; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);
+    font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+  h1{font-size:1.9rem;margin:0 0 6px}
+  h2{font-size:1.35rem;margin:36px 0 10px;padding-top:8px;border-top:1px solid var(--line);color:var(--accent)}
+  h3{font-size:1.08rem;margin:22px 0 8px}
+  p.lead{color:var(--muted);margin-top:0}
+  a{color:var(--accent)} code{background:var(--soft);padding:1px 5px;border-radius:6px;font-size:.9em}
+  strong{color:var(--plus);font-weight:600}
+  blockquote{margin:10px 0;padding:8px 14px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0;color:var(--muted)}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 18px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:4px} nav.toc ul{margin:0;padding-left:18px;columns:2 220px}
+  nav.toc a{text-decoration:none}
+  .table-wrap{overflow-x:auto;margin:8px 0 14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{padding:6px 10px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line)}
+  th{background:#111a33;color:var(--muted);font-weight:600;white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  td:first-child{font-weight:500}
+  /* Pokémon cells: sprite + name */
+  .mons{display:flex;flex-wrap:wrap;gap:2px 10px}
+  .mon{display:flex;align-items:center;gap:4px;white-space:nowrap}
+  .mon img{width:40px;height:40px;margin:-4px 0;image-rendering:pixelated;object-fit:contain;flex:none}
+  .megas .mon img{width:64px;height:64px;margin:-6px 0}
+  a.ab{color:inherit;text-decoration:underline dotted rgba(123,216,255,.7);text-underline-offset:3px}
+  a.ab:hover{color:var(--accent)}
+  tr:target td{background:rgba(123,216,255,.12)}
+  .new{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;background:#fbbf24;color:#1a1300;font-size:.72rem;font-weight:700;letter-spacing:.04em}
+  /* Type badges */
+  .types{display:flex;flex-direction:column;gap:3px}
+  .types .now{display:flex;gap:4px;flex-wrap:nowrap}
+  .down{color:#fca5a5;font-weight:600}
+  .t{display:inline-block;min-width:64px;padding:2px 8px;border-radius:6px;color:#fff;font-size:.75rem;font-weight:700;text-align:center;
+     text-transform:uppercase;letter-spacing:.03em;text-shadow:0 1px 1px rgba(0,0,0,.45)}
+  .t.added{outline:2px solid #fde047;outline-offset:1px;box-shadow:0 0 10px rgba(253,224,71,.55)}
+  .t-normal{background:#9fa19f}.t-fire{background:#e62829}.t-water{background:#2980ef}.t-grass{background:#3fa129}
+  .t-electric{background:#e0b000}.t-ice{background:#3dcef3}.t-fighting{background:#ff8000}.t-poison{background:#9141cb}
+  .t-ground{background:#915121}.t-flying{background:#81b9ef}.t-psychic{background:#ef4179}.t-bug{background:#91a119}
+  .t-rock{background:#afa981}.t-ghost{background:#704170}.t-dragon{background:#5060e1}.t-dark{background:#624d4e}
+  .t-steel{background:#60a1b8}.t-fairy{background:#ef70ef}
+  #raw{white-space:pre-wrap;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap" id="out"></div>
+
+<!--
+  HOW TO EDIT
+  The page content is the Markdown below (between the <script> tags). Edit it by hand:
+    # / ## / ###   headings (each ## section is listed in the contents box)
+    | a | b |       table rows (first row = header, second row = | --- | --- |)
+    **text**        highlight (green), `code`, [text](link), > note
+  Special columns:
+    "Pokémon" column  the sprite is added automatically from the name (porydex/site/sprites/front).
+                      Write [NEW] after the name for a "NEW" badge.
+    "Type" column     write "Fire/Ground", or "Fire → Fire/Ground" for a type change:
+                      the types become badges and the added type is highlighted.
+    Abilities         in the Pokémon / Megas tables, abilities listed in "Changed abilities" or
+                      "New abilities" become links (new ones get a NEW badge) automatically.
+-->
+<script type="text/markdown" id="doc">
+# Pokémon Smeragis — Changes
+
+Full data (learnsets, encounters, descriptions) is in the [Pokédex].
+
+## Battle mechanics
+
+| Mechanic | Smeragis |
+| --- | --- |
+| Weather from abilities | **Permanent** until replaced (Drizzle, Drought, Sand Stream, Snow Warning…) |
+| Overworld weather in battle | **Can't be replaced**, except by Primordial Sea, Desolate Land and Delta Stream |
+| Sandstorm | **Meteor Beam** skips its charging turn |
+| Overworld thunderstorm / fog | Thunderstorm only sets rain (no Electric Terrain); fog sets no Misty Terrain |
+| Sound moves | **Never miss** (Supersonic, Screech, Metal Sound, Snarl…). Sing and Grass Whistle don't count: they can still miss |
+| Tailwind | Wind moves **never miss** under the user's Tailwind; Razor Wind skips its charging turn |
+| Type-based status moves | Like Toxic for Poison users, Thunder Wave (Electric), Will-O-Wisp (Fire) and Hoarfrost (Ice) **never miss** when used by a Pokémon of that type |
+| Infatuation | Works between **any two gendered Pokémon**, same gender included (Attract, Captivate, Cute Charm) |
+| Explosion / Self-Destruct | Halve the target's Defense (Gen 3 rule) |
+| Water Sport / Mud Sport | −50% damage instead of −67% (Gen 3 rule) |
+| Protean / Libero | Trigger on **every move** (Gen 8 rule) |
+| Intrepid Sword / Dauntless Shield | Trigger on **every switch-in** (Gen 8 rule) |
+| Emergency Exit / Wimp Out | Switch out **after the holder has moved**, not as soon as HP drops below half |
+
+## Training and items
+
+| Feature | Smeragis |
+| --- | --- |
+| EVs | **Removed**: Pokémon never gain EVs |
+| Level cap | Tied to story progress. Rare Candies can't go past it; Pokémon under the cap gain extra EXP |
+| Obedience | **No Pokémon ever disobeys** |
+| Friendship evolutions | No friendship needed |
+| TMs / HMs | TMs are reusable; HMs can be forgotten |
+
+| Item | Smeragis |
+| --- | --- |
+| Max Mushrooms | No longer a battle item: a tutor accepts them for special moves |
+| Hisuian Amulet | **New**: hold it to evolve into the Hisuian forms of Typhlosion, Samurott, Lilligant, Braviary, Sliggoo, Avalugg and Decidueye |
+
+## Megas from Z-A
+
+| Pokémon | Stone | Type | Ability | HP / Atk / Def / SpA / SpD / Spe | BST |
+| --- | --- | --- | --- | --- | --- |
+| Raichu-Mega-X | Raichunite X | Electric/Fighting | Iron Fist | 60 / 155 / 95 / 90 / 95 / 110 | 605 |
+| Raichu-Mega-Y | Raichunite Y | Electric | No Guard | 60 / 120 / 55 / 160 / 80 / 130 | 605 |
+| Dragonite-Mega | Dragoninite | Dragon/Flying | Multiscale | 91 / 124 / 115 / 145 / 125 / 100 | 700 |
+| Meganium-Mega | Meganiumite | Grass/Fairy | Mega Sol | 80 / 82 / 110 / 153 / 110 / 80 | 615 |
+| Typhlosion-Mega [NEW] | Typhlosionite | Fire/Ground | Ignis Terra | 78 / 64 / 108 / 169 / 105 / 110 | 634 |
+| Feraligatr-Mega | Feraligatite | Water/Dark | Swift Swim | 85 / 160 / 125 / 49 / 93 / 118 | 630 |
+| Skarmory-Mega | Skarmorite | Steel/Flying | Tough Claws | 65 / 150 / 110 / 40 / 100 / 110 | 575 |
+| Chesnaught-Mega | Chesnaughtite | Grass/Fighting | Bulletproof | 88 / 137 / 172 / 74 / 115 / 44 | 630 |
+| Delphox-Mega | Delphoxite | Fire/Psychic | Levitate | 75 / 69 / 72 / 159 / 125 / 134 | 634 |
+| Crabominable-Mega | Crabominablite | Fighting/Ice | Iron Fist | 97 / 157 / 122 / 62 / 107 / 33 | 578 |
+| Golisopod-Mega | Golisopodite | Bug/Steel | Stamina | 85 / 150 / 175 / 70 / 120 / 40 | 640 |
+
+## Abilities
+
+### Changed abilities
+
+| Ability | Gen 9 | Smeragis |
+| --- | --- | --- |
+| Corrosion | Can poison Steel and Poison types | Also lets Poison moves **hit Steel** types |
+| Cute Charm | Contact may infatuate | Same, and kissing moves **never miss** |
+| Damp | Prevents explosions | Also **weakens Fire moves** on the field (like Water Sport) |
+| Emergency Exit / Wimp Out | Switches out when HP drops below half | Switches out **after moving** that turn |
+| Flower Gift | Sun: allies get ×1.5 Attack and Sp. Def | Sun: allies get ×1.5 Attack and **Speed** (no Sp. Def) |
+| Illuminate | Prevents accuracy drops, ignores evasion | Also **non-Electric attackers lose 10% accuracy** against it |
+| Leaf Guard | No status in sun | Also **immune to critical hits** |
+| Liquid Voice | Sound moves become Water | Sound moves become Water and are **20% stronger** |
+| Long Reach | Moves don't make contact | Also contact moves deal **×1.3** damage |
+| Magma Armor | Can't be frozen | Also **immune to critical hits** |
+| Rivalry | ×1.25 vs same gender, ×0.75 vs opposite gender | ×1.25 vs same gender, **no penalty** otherwise |
+| Rock Head | No recoil damage | Also recoil moves are **more accurate** |
+| Toxic Boost | ×1.5 Attack when poisoned | Also **no poison damage** |
+| Trace | Copies a random foe's ability | Copies the **foe facing it** |
+| Truant | Can't act every other turn | On loaf turns it can still use **status moves**; any other move loafs |
+| Water Compaction | Hit by Water: Defense +2 | **Absorbs** Water moves and raises Defense by 2 |
+| Wind Power | Charged when hit by a wind move or when Tailwind starts | Still charged when hit by a wind move, and **stays charged for the whole Tailwind** |
+
+### New abilities
+
+| Ability | Effect |
+| --- | --- |
+| Electric Pelt | Electric Terrain boosts Attack |
+| Formation | Moves hit 2–6 times, each hit weaker |
+| Ignis Terra | Boosts Fire moves in sun and Ground moves in sandstorm (×1.3) |
+| Ignite | Normal moves become Fire type |
+| Iron Kick | Boosts kicking moves |
+| Life Drainer | Boosts draining moves |
+| Mind Power | Boosts Psychic moves |
+| Misty Pelt | Misty Terrain boosts Sp. Def |
+| Psychic Pelt | Psychic Terrain boosts Sp. Atk |
+| Spirit Body | Immune to contact moves, except Ghost and Dark ones (or Scrappy users) |
+| Wind Glider | Sets Tailwind on entry; boosts wind moves |
+
+## Moves
+
+### Changed moves
+
+| Move | Change |
+| --- | --- |
+| Blast Burn / Frenzy Plant / Hydro Cannon | No recharge turn: **harshly lowers the user's Sp. Atk** instead |
+| Copycat / Me First | **+1 priority**, PP 20 → 5 |
+| Covet | Type Normal → **Fairy** |
+| Cut | Type Normal → **Bug**, power 50 → 60, high critical-hit ratio |
+| Double Team / Minimize / Sand Attack / Smokescreen / Kinesis | PP → **1** |
+| Dragon Rush | Power 100 → 120, accuracy 75 → 90, **recoil** instead of flinch |
+| Flash | Now an **Electric special attack**: 50 power, 5 PP |
+| Memento | Now a **250-power Dark explosion** that hits everyone (the user faints) |
+| Meteor Assault | Recoil instead of a recharge turn |
+| Meteor Beam | **No charging turn in sandstorm** |
+| Mud Bomb | Accuracy 85 → 95 |
+| Mud-Slap | Power 20 → 40, PP 10 → 5 |
+| Mystical Fire | Power 75 → 80 |
+| Needle Arm | Power 60 → 80 |
+| Play Rough | Accuracy 90 → 95 |
+| Rock Slide | Accuracy 90 → 95 |
+| Rock Smash | **Always** lowers Defense |
+| Sheer Cold | **No longer OHKO**: 110 power, always inflicts frostbite, never misses in Snow |
+| Stone Axe | Accuracy 90 → 100 |
+| Strength | Type Normal → **Fighting** |
+
+### New moves
+
+> Every G-Max move is now a **signature move** of its Pokémon, with the same effect it has in the original games.
+
+| Move | Type | Cat. | Power | Acc. | PP | Effect |
+| --- | --- | --- | --- | --- | --- | --- |
+| Combo Punch | Fighting | Phys. | 25 | 100 | 10 | Punches once for each arm the user has. |
+| Deterio | Poison | Spec. | 80 | 100 | 10 | Super effective on Steel-types. May poison the foe. |
+| Hoarfrost | Ice | Status | — | 85 | 15 | Inflicts frostbite. Never misses if user is Ice-type. |
+| Iron Grip (Kingler) | Steel | Phys. | 50 | 90 | 10 | Traps and squeezes the foe for 4 or 5 turns. |
+| Pixie Drain (Meganium) | Fairy | Spec. | 75 | 100 | 10 | An attack that steals half the damage inflicted. |
+| Pixie Fangs (Granbull) | Fairy | Phys. | 75 | 95 | 15 | Locks the foe in its jaws. May cause flinching. |
+| Poison Drain | Poison | Spec. | 75 | 100 | 10 | Drains half the damage dealt. May poison the foe. |
+| Poison Drill (Nidoking) | Poison | Phys. | 95 | 100 | 5 | Rams the foe with a drill. May badly poison the foe. |
+| Purifying Water (Suicune) | Water | Spec. | 70 | 100 | 15 | Damages the foe, but heals Water-types by half instead. |
+| Royal Guard (Sirfetch'd) | Fighting | Status | — | — | 10 | +4 priority. Evades attacks, raises Def if hit. Fails if used in a row. |
+| Season Power (Sawsbuck) | Normal | Phys. | 90 | 100 | 5 | Its type changes with the user's seasonal form. |
+| Sisma (Typhlosion) | Ground | Spec. | 100 | 100 | 10 | A powerful quake, but has no effect on flying foes. |
+| Snow Slide | Ice | Phys. | 75 | 95 | 10 | Large frozen boulders are hurled. May cause flinching. |
+| Soul Drain | Ghost | Spec. | 75 | 100 | 10 | An attack that steals life. Heal half damage inflicted. |
+| Tectonic Power (Nidoqueen) | Ground | Spec. | 95 | 100 | 5 | Makes the ground shake with power. May lower Sp. Def. |
+| Water Fangs | Water | Phys. | 75 | 95 | 15 | Locks the foe in its jaws. May cause flinching. |
+| Wisdom of Change (Lugia) | Water | Spec. | 80 | 100 | 15 | Hits the foes, then clears hazards and terrain. |
+
+## Pokémon
+
+Types, base stats and abilities that differ from Gen 9. The added type has a yellow outline, abilities not in the Gen 9 set are **green** (click a changed or new ability to see what it does), stats are shown as `Gen 9→Smeragis`.
+
+| Pokémon | Type | Base stats | Abilities |
+| --- | --- | --- | --- |
+| Bulbasaur, Ivysaur, Venusaur | Grass/Poison |  | Overgrow / Chlorophyll / **Thick Fat** |
+| Charizard-Mega-X | Fire/Dragon | Atk 130→140, SpA 130→120 |  |
+| Squirtle, Wartortle, Blastoise | Water |  | Torrent / Rain Dish / **Mega Launcher** |
+| Beedrill | Bug/Poison | Spe 75→80 (BST 395→400) | Swarm / Sniper / **Adaptability** |
+| Beedrill-Mega | Bug/Poison | Spe 145→150 (BST 495→500) |  |
+| Pidgey | Normal/Flying | SpA 35→45, SpD 35→40 (BST 251→266) |  |
+| Pidgeotto | Normal/Flying | Def 55→60, SpA 50→70, SpD 50→60 (BST 349→384) |  |
+| Pidgeot | Normal/Flying | Def 75→80, SpA 70→95, SpD 70→80 (BST 479→519) |  |
+| Pidgeot-Mega | Normal/Flying | Def 80→85, SpA 135→145, SpD 80→90 (BST 579→604) | **Wind Glider** |
+| Arbok | Poison → Poison/Dark |  |  |
+| Raichu | Electric | Atk 90→110 (BST 485→505) |  |
+| Raichu-Alola | Electric/Psychic | SpA 95→110 (BST 485→500) |  |
+| Sandshrew | Ground | Spe 40→65 (BST 300→325) | Sand Veil / Sand Rush / **Sand Force** |
+| Sandshrew-Alola | Ice/Steel | SpD 35→65 (BST 300→330) |  |
+| Sandslash | Ground | Spe 65→100 (BST 450→485) | Sand Veil / Sand Rush / **Sand Force** |
+| Sandslash-Alola | Ice/Steel | SpD 65→100 (BST 450→485) |  |
+| Nidoran-F | Poison | Def 52→47, SpA 40→50, SpD 40→50 (BST 275→290) |  |
+| Nidorina | Poison | Atk 62→55, Def 67→55, SpA 55→65, SpD 55→65, Spe 56→60 (BST 365→370) |  |
+| Nidoqueen | Poison/Ground | Atk 92→77, Def 87→92, SpA 75→95, SpD 85→90 (BST 505→520) |  |
+| Nidoking | Poison/Ground | Atk 102→110, SpA 85→77 |  |
+| Vulpix | Fire | SpA 50→60, SpD 65→55 |  |
+| Vulpix-Alola | Ice | SpA 50→65, SpD 65→60 (BST 299→309) |  |
+| Ninetales | Fire → Fire/Fairy | SpA 81→100, SpD 100→90, Spe 100→109 (BST 505→523) |  |
+| Ninetales-Alola | Ice/Fairy | Atk 67→55, Def 75→90, SpA 81→100, SpD 100→90 (BST 505→517) |  |
+| Vileplume | Grass/Poison | HP 75→85, Atk 80→60, Def 85→95, SpA 110→100, SpD 90→95 (BST 490→485) |  |
+| Paras | Bug/Grass | HP 35→50 (BST 285→300) |  |
+| Parasect | Bug/Grass | HP 60→80 (BST 405→425) |  |
+| Psyduck | Water | SpA 65→70, Spe 55→60 (BST 320→330) |  |
+| Golduck | Water → Water/Psychic | SpA 95→105, SpD 80→85, Spe 85→95 (BST 500→525) |  |
+| Arcanine | Fire | Spe 95→100 (BST 555→560) |  |
+| Poliwag | Water | SpA 40→50 (BST 300→310) |  |
+| Poliwhirl | Water | SpA 50→65 (BST 385→400) |  |
+| Poliwrath | Water/Fighting | Atk 95→115, SpA 70→50, Spe 70→85 (BST 510→525) | Water Absorb / **Iron Fist** / Swift Swim |
+| Machoke | Fighting | Spe 45→70 (BST 405→430) |  |
+| Machamp | Fighting | Spe 55→85 (BST 505→535) |  |
+| Bellsprout, Weepinbell | Grass/Poison |  | Chlorophyll / **Life Drainer** / Gluttony |
+| Victreebel | Grass/Poison | SpA 100→105, SpD 70→100 (BST 490→525) | Chlorophyll / **Life Drainer** / Gluttony |
+| Tentacool | Water/Poison | SpA 50→70, SpD 100→80 |  |
+| Tentacruel | Water/Poison | SpA 80→100, SpD 120→100 |  |
+| Geodude-Alola | Rock/Electric | Atk 80→40, Def 100→45, SpA 30→80, SpD 30→95 (BST 300→320) |  |
+| Graveler-Alola | Rock/Electric | Atk 95→65, Def 115→70, SpA 45→100, SpD 45→115 (BST 390→440) |  |
+| Golem-Alola | Rock/Electric | Atk 120→55, Def 130→65, SpA 55→120, SpD 65→130 |  |
+| Ponyta | Fire → Fire/Normal | SpA 65→55, SpD 65→55, Spe 90→100 (BST 410→400) | Flame Body / Flash Fire / **Reckless** |
+| Ponyta-Galar | Psychic | Atk 85→65, SpA 65→85, SpD 65→55, Spe 90→100 | **Magic Bounce** / Pastel Veil / **Adaptability** |
+| Rapidash | Fire → Fire/Normal | Atk 100→105, SpA 80→70, SpD 80→70, Spe 105→120 | Flame Body / Flash Fire / **Reckless** |
+| Rapidash-Galar | Psychic/Fairy | Atk 100→80, SpA 80→110, SpD 80→70, Spe 105→115 (BST 500→510) | **Magic Bounce** / Pastel Veil / **Adaptability** |
+| Magnemite | Electric/Steel | SpD 55→60 (BST 325→330) |  |
+| Magneton | Electric/Steel | SpD 70→80 (BST 465→475) |  |
+| Farfetch'd | Normal/Flying → Fighting/Flying | HP 52→65, Atk 90→100, Spe 60→100 (BST 377→440) | **Technician** / Inner Focus / Defiant |
+| Farfetch'd-Galar | Fighting | HP 52→80, Def 55→60, SpA 58→30, SpD 62→52, Spe 55→70 (BST 377→387) | Steadfast / Scrappy / **Defiant** |
+| Dodrio | Normal/Flying |  | Run Away / Early Bird / **Adaptability** |
+| Seel | Water | HP 65→80 (BST 325→340) |  |
+| Dewgong | Water/Ice | HP 90→110, Atk 70→50 |  |
+| Grimer | Poison | Def 50→70 (BST 325→345) | Stench / Sticky Hold / **Corrosion** |
+| Grimer-Alola | Poison/Dark |  | **Corrosion** / Gluttony / Power Of Alchemy |
+| Muk | Poison | Def 75→100, SpD 100→75 | Stench / Sticky Hold / **Corrosion** |
+| Muk-Alola | Poison/Dark |  | **Corrosion** / Gluttony / Power Of Alchemy |
+| Gastly, Haunter | Ghost/Poison |  | Levitate / **Spirit Body** |
+| Gengar | Ghost/Poison |  | Cursed Body / **Spirit Body** |
+| Onix | Rock/Ground | HP 35→50, Atk 45→90 (BST 385→445) | Rock Head / Sturdy / **Sheer Force** |
+| Drowzee | Psychic → Psychic/Dark | SpA 43→63, SpD 90→80 (BST 328→338) | Insomnia / Forewarn / **Bad Dreams** |
+| Hypno | Psychic → Psychic/Dark | SpA 73→105, SpD 115→95 (BST 483→495) | Insomnia / Forewarn / **Bad Dreams** |
+| Krabby | Water | Atk 105→95, Def 90→100 |  |
+| Kingler | Water → Water/Steel | HP 55→80, Atk 130→110, Def 115→105 (BST 475→470) |  |
+| Voltorb | Electric | SpA 55→60 (BST 330→335) |  |
+| Voltorb-Hisui | Electric/Grass | SpA 55→60 (BST 330→335) |  |
+| Electrode | Electric → Electric/Steel | SpA 80→100 (BST 490→510) |  |
+| Electrode-Hisui | Electric/Grass | SpA 80→100 (BST 490→510) |  |
+| Exeggcute | Grass/Psychic | SpD 45→55 (BST 325→335) |  |
+| Exeggutor | Grass/Psychic | SpD 75→90 (BST 530→545) |  |
+| Cubone | Ground | Atk 50→65, Def 95→90 (BST 320→330) |  |
+| Marowak | Ground → Ground/Ghost | Atk 80→110, Def 110→90 (BST 425→435) |  |
+| Marowak-Alola, Marowak-Alola-Totem | Fire/Ghost | Atk 80→110, Def 110→90 (BST 425→435) |  |
+| Hitmonlee | Fighting |  | **Iron Kick** / Reckless / Unburden |
+| Lickitung | Normal |  | **Thick Fat** / Oblivious / Cloud Nine |
+| Koffing, Weezing | Poison |  | Levitate / Neutralizing Gas / **Corrosion** |
+| Tangela | Grass |  | Chlorophyll / **Thick Fat** / Regenerator |
+| Horsea | Water | HP 30→45, SpD 25→35 (BST 295→320) |  |
+| Seadra | Water | HP 55→65, SpD 45→55 (BST 440→460) |  |
+| Goldeen | Water → Water/Normal | Atk 67→102, Def 60→70, Spe 63→85 (BST 320→387) |  |
+| Seaking | Water → Water/Normal | Atk 92→102, Spe 68→90 (BST 450→482) |  |
+| Staryu | Water | SpA 70→75, SpD 55→65 (BST 340→355) |  |
+| Starmie | Water/Psychic | SpA 100→105, SpD 85→95 (BST 520→535) | **Regenerator** / Natural Cure / Analytic |
+| Mr. Mime | Psychic/Fairy | HP 40→70 (BST 460→490) | **Screen Cleaner** / Filter / Technician |
+| Scyther | Bug/Flying |  | Swarm / Technician / **Sharpness** |
+| Jynx | Ice/Psychic |  | Oblivious / **Cute Charm** / Dry Skin |
+| Electabuzz | Electric → Electric/Fighting | Atk 83→95 (BST 490→502) | Static / **Iron Fist** / Vital Spirit |
+| Magmar | Fire | Def 57→70 (BST 495→508) |  |
+| Pinsir | Bug → Bug/Fighting | Spe 85→90 (BST 500→505) |  |
+| Pinsir-Mega | Bug/Flying | Spe 105→115 (BST 600→610) |  |
+| Gyarados | Water/Flying | Spe 81→91 (BST 540→550) |  |
+| Gyarados-Mega | Water/Dark | Spe 81→91 (BST 640→650) |  |
+| Lapras | Water/Ice | SpA 85→95 (BST 535→545) |  |
+| Vaporeon | Water |  | Water Absorb / **Liquid Voice** / Hydration |
+| Jolteon | Electric |  | **Galvanize** / Volt Absorb / **Lightning Rod** |
+| Flareon | Fire | SpA 95→65, SpD 110→95, Spe 65→110 | **Ignite** / **Fur Coat** / **Toxic Boost** |
+| Omastar | Rock/Water |  | Swift Swim / Shell Armor / **Solid Rock** |
+| Kabuto, Kabutops | Rock/Water |  | Swift Swim / Battle Armor / **Sharpness** |
+| Articuno | Ice/Flying | Def 100→95, SpA 95→100, SpD 125→115 (BST 580→570) | Snow Cloak / **Snow Warning** |
+| Articuno-Galar | Psychic/Flying | Def 85→90, SpD 100→115, Spe 95→85 (BST 580→590) |  |
+| Zapdos | Electric/Flying |  | Static / **Drizzle** |
+| Moltres | Fire/Flying |  | Flame Body / **Drought** |
+| Dragonite | Dragon/Flying |  | Inner Focus / **Thick Fat** / Multiscale |
+| Chikorita | Grass | SpA 49→55 (BST 318→324) |  |
+| Bayleef | Grass | Def 80→75, SpA 63→75, SpD 80→75 (BST 405→407) |  |
+| Meganium | Grass → Grass/Fairy | Def 100→90, SpA 83→103, SpD 100→90 | Overgrow / Leaf Guard / **Triage** |
+| Cyndaquil | Fire | Atk 52→42, Spe 65→70 (BST 309→304) | Blaze / **Flame Body** / Flash Fire |
+| Quilava | Fire | Atk 64→54, SpA 80→95, Spe 80→90 (BST 405→420) | Blaze / **Flame Body** / Flash Fire |
+| Typhlosion | Fire → Fire/Ground | Atk 84→64, SpA 109→119, Spe 100→110 | Blaze / Flash Fire / **Sand Rush** |
+| Typhlosion-Hisui | Fire/Ghost | Atk 84→64, Spe 95→105 (BST 534→524) | Blaze / Frisk / **Spirit Body** |
+| Totodile, Croconaw | Water |  | Torrent / Sheer Force / **Intimidate** |
+| Feraligatr | Water → Water/Dark | Atk 105→115, SpA 79→49, Spe 78→98 | Torrent / Sheer Force / **Intimidate** |
+| Sentret, Furret | Normal |  | Run Away / **Adaptability** / **Iron Fist** |
+| Hoothoot | Normal/Flying | SpA 36→46 (BST 262→272) | Insomnia / Tinted Lens / **Mind Power** |
+| Noctowl | Normal/Flying → Dark/Flying | SpA 86→96 (BST 452→462) | Insomnia / Tinted Lens / **Mind Power** |
+| Ledian | Bug/Flying → Bug/Fighting | HP 55→80, Atk 35→100, Def 50→60, SpD 110→60 (BST 390→440) |  |
+| Spinarak | Bug/Poison | Spe 30→80 (BST 250→300) | **Adaptability** / Insomnia / Sniper |
+| Ariados | Bug/Poison | Spe 40→110 (BST 400→470) | **Adaptability** / Insomnia / Sniper |
+| Chinchou | Water/Electric | SpA 56→66 (BST 330→340) |  |
+| Lanturn | Water/Electric | SpA 76→86 (BST 460→470) |  |
+| Togepi | Fairy | Spe 20→35 (BST 245→260) | **Pixilate** / Serene Grace / Super Luck |
+| Togetic | Fairy/Flying | SpD 105→95, Spe 40→80 (BST 405→435) | **Pixilate** / Serene Grace / Super Luck |
+| Natu | Psychic/Flying | SpA 70→75, SpD 45→55 (BST 320→335) | Synchronize / **Insomnia** / Magic Bounce |
+| Xatu | Psychic/Flying | SpA 95→110, SpD 70→90, Spe 95→105 (BST 470→515) | Synchronize / **Insomnia** / Magic Bounce |
+| Mareep | Electric | Def 40→50 (BST 280→290) | Static / **Illuminate** / **Transistor** |
+| Flaaffy | Electric | Def 55→60 (BST 365→370) | Static / **Illuminate** / **Transistor** |
+| Ampharos | Electric | HP 90→100, Def 85→90 (BST 510→525) | Static / **Illuminate** / **Transistor** |
+| Ampharos-Mega | Electric/Dragon | HP 90→100, Def 105→110 (BST 610→625) | **Electric Surge** |
+| Bellossom | Grass → Grass/Fairy | HP 75→85, Def 95→85, SpA 90→100, SpD 100→90, Spe 50→110 (BST 490→550) | Chlorophyll / Healer / **Leaf Guard** |
+| Marill | Water/Fairy | Atk 20→25 (BST 250→255) |  |
+| Azumarill | Water/Fairy | Atk 50→55 (BST 420→425) |  |
+| Sudowoodo | Rock → Rock/Grass | HP 70→80, Atk 100→110 (BST 410→430) | Sturdy / Rock Head / **Water Absorb** |
+| Politoed | Water → Water/Grass | Def 75→90, Spe 70→50 (BST 500→495) |  |
+| Hoppip | Grass/Flying | Atk 35→40 (BST 250→255) | Chlorophyll / Leaf Guard / **Wind Rider** |
+| Skiploom | Grass/Flying | Atk 45→65 (BST 340→360) | Chlorophyll / Leaf Guard / **Wind Rider** |
+| Jumpluff | Grass/Flying | Atk 55→100 (BST 460→505) | Chlorophyll / Leaf Guard / **Wind Rider** |
+| Sunflora | Grass → Grass/Fire | HP 75→95, SpA 105→125, SpD 85→95 (BST 425→475) | Chlorophyll / Solar Power / **Drought** |
+| Yanma | Bug/Flying | SpD 45→55 (BST 390→400) |  |
+| Quagsire | Water/Ground | HP 95→130, Atk 85→45, Def 85→100, SpA 65→75, SpD 65→60, Spe 35→20 |  |
+| Misdreavus | Ghost → Ghost/Fairy |  |  |
+| Pineco | Bug | HP 50→60 (BST 290→300) |  |
+| Forretress | Bug/Steel | HP 75→90 (BST 465→480) | Sturdy / **Filter** / Overcoat |
+| Steelix | Steel/Ground | Atk 85→105 (BST 510→530) |  |
+| Snubbull | Fairy → Fairy/Normal |  | Intimidate / **Iron Fist** / **Strong Jaw** |
+| Granbull | Fairy → Fairy/Fighting | Def 75→90 (BST 450→465) | Intimidate / **Iron Fist** / **Strong Jaw** |
+| Heracross | Bug/Fighting | Spe 85→95 (BST 500→510) |  |
+| Magcargo | Fire/Rock | HP 60→80, SpA 90→105 (BST 430→465) |  |
+| Corsola | Water/Rock | HP 65→80, Def 95→115, SpD 95→115 (BST 410→465) | **Shell Armor** / **Rough Skin** / Regenerator |
+| Corsola-Galar | Ghost | HP 60→75, Def 100→120, SpD 100→120 (BST 410→465) |  |
+| Octillery | Water | Atk 105→80, SpA 105→120 (BST 480→470) | Suction Cups / Sniper / **Mega Launcher** |
+| Delibird | Ice/Flying | HP 45→80, Atk 55→90, Def 45→80, SpD 45→80, Spe 75→80 (BST 330→475) | Vital Spirit / Hustle / **Snow Cloak** |
+| Mantine | Water/Flying | SpA 80→90, SpD 140→110, Spe 70→110 (BST 485→505) |  |
+| Skarmory | Steel/Flying | Atk 80→90 (BST 465→475) | **Clear Body** / Sturdy / Weak Armor |
+| Houndour | Dark/Fire | Spe 65→70 (BST 330→335) | Unnerve / Flash Fire / **Berserk** |
+| Houndoom | Dark/Fire | Spe 95→100 (BST 500→505) | Unnerve / Flash Fire / **Berserk** |
+| Houndoom-Mega | Dark/Fire | Spe 115→120 (BST 600→605) | **Dark Aura** |
+| Kingdra | Water/Dragon | HP 75→95, SpA 95→105, Spe 85→115 (BST 540→600) |  |
+| Phanpy | Ground |  | Pickup / Sand Veil / **Rock Head** |
+| Donphan | Ground | Spe 50→70 (BST 500→520) | Sturdy / Sand Veil / **Rock Head** |
+| Hitmontop | Fighting | SpD 110→95, Spe 70→110 (BST 455→480) |  |
+| Smoochum | Ice/Psychic |  | Oblivious / **Cute Charm** / Hydration |
+| Magby | Fire |  | Flame Body / **Flash Fire** / Vital Spirit |
+| Miltank | Normal | Atk 80→90, Def 105→95, Spe 100→90 (BST 490→480) |  |
+| Raikou | Electric | SpA 115→120, SpD 100→95, Spe 115→130 (BST 580→595) | Pressure / Inner Focus / **Transistor** |
+| Suicune | Water | HP 100→120, Def 115→95, SpA 90→110, SpD 115→105 (BST 580→590) | Pressure / Inner Focus / **Hydration** |
+| Larvitar | Rock/Ground |  | Guts / **Battle Armor** / Sand Veil |
+| Pupitar | Rock/Ground |  | Shed Skin / **Battle Armor** / **Sand Veil** |
+| Tyranitar | Rock/Dark |  | Sand Stream / **Battle Armor** / Unnerve |
+| Lugia | Psychic/Flying → Psychic/Water |  |  |
+| Celebi | Psychic/Grass → Fairy/Grass |  |  |
+| Treecko | Grass | Atk 45→55, SpA 65→55 | Overgrow / **Technician** / Unburden |
+| Grovyle | Grass | Atk 65→85, SpA 85→65 | Overgrow / **Technician** / Unburden |
+| Sceptile | Grass → Grass/Dragon | Atk 85→105, SpA 105→85 | Overgrow / **Technician** / Unburden |
+| Sceptile-Mega | Grass/Dragon | Atk 110→135, SpA 145→110 (BST 630→620) | **Technician** |
+| Torchic | Fire | SpA 70→60, Spe 45→55 | Blaze / Speed Boost / **Defiant** |
+| Combusken | Fire/Fighting | SpA 85→70, Spe 55→75 (BST 405→410) | Blaze / Speed Boost / **Defiant** |
+| Blaziken | Fire/Fighting | SpA 110→90, Spe 80→100 | Blaze / Speed Boost / **Iron Kick** |
+| Blaziken-Mega | Fire/Fighting | SpA 130→110, Spe 100→120 | **Defiant** |
+| Mudkip | Water |  | Torrent / Damp / **Immunity** |
+| Marshtomp, Swampert | Water/Ground |  | Torrent / Damp / **Immunity** |
+| Poochyena | Dark | Spe 35→45 (BST 220→230) | Run Away / **Strong Jaw** / Rattled |
+| Mightyena | Dark | Spe 70→80 (BST 420→430) | Intimidate / **Strong Jaw** / Moxie |
+| Beautifly | Bug/Flying |  | Swarm / **Life Drainer** / Rivalry |
+| Dustox | Bug/Poison |  | Shield Dust / **Friend Guard** / Compound Eyes |
+| Ludicolo | Water/Grass | Atk 70→60, SpA 90→110, SpD 100→90 |  |
+| Gardevoir | Psychic/Fairy | Spe 80→100 (BST 518→538) |  |
+| Gardevoir-Mega | Psychic/Fairy | Spe 100→120 (BST 618→638) |  |
+| Masquerain | Bug/Flying → Bug/Water |  | Intimidate / **Swift Swim** / **Water Bubble** |
+| Slakoth, Slaking | Normal |  | Truant / **Slow Start** |
+| Ninjask | Bug/Flying | Atk 90→100 (BST 456→466) | Speed Boost / **Technician** / Infiltrator |
+| Whismur | Normal | Atk 51→41, Def 23→33 | Soundproof / **Punk Rock** |
+| Loudred | Normal | Atk 71→51, Def 43→53 (BST 360→350) | Soundproof / Scrappy / **Punk Rock** |
+| Exploud | Normal | Atk 91→71, Def 63→73, SpA 91→111 (BST 490→500) | Soundproof / Scrappy / **Punk Rock** |
+| Nosepass | Rock → Rock/Electric | HP 30→45, SpA 45→65 (BST 375→410) | Sturdy / Magnet Pull / **Lightning Rod** |
+| Skitty | Normal → Normal/Fairy | Atk 45→65 (BST 260→280) | Cute Charm / **Adaptability** / **Technician** |
+| Delcatty | Normal → Normal/Fairy |  | Cute Charm / **Adaptability** / **Technician** |
+| Mawile | Steel/Fairy | HP 50→70, Atk 85→90, Def 85→100 (BST 380→420) |  |
+| Mawile-Mega | Steel/Fairy | HP 50→70 (BST 480→500) |  |
+| Lairon | Steel/Rock | SpD 50→65 (BST 430→445) |  |
+| Aggron | Steel/Rock | HP 70→100, SpD 60→70 (BST 530→570) | Sturdy / Rock Head / **Filter** |
+| Aggron-Mega | Steel | HP 70→100, SpD 80→90 (BST 630→670) |  |
+| Electrike | Electric | Spe 65→70 (BST 295→300) |  |
+| Manectric | Electric | SpA 105→115, SpD 60→80, Spe 105→115 (BST 475→515) |  |
+| Manectric-Mega | Electric | Atk 75→95, SpD 80→100, Spe 135→155 (BST 575→635) | **Sheer Force** |
+| Volbeat | Bug → Bug/Fairy | Atk 73→93 (BST 430→450) |  |
+| Illumise | Bug → Bug/Fairy | SpA 73→93 (BST 430→450) |  |
+| Roselia | Grass/Poison | Spe 65→85 (BST 400→420) |  |
+| Swalot | Poison | SpD 83→103 (BST 467→487) |  |
+| Carvanha | Water/Dark |  | Rough Skin / Speed Boost / **Strong Jaw** |
+| Sharpedo | Water/Dark | Atk 120→130, Spe 95→115 (BST 460→490) |  |
+| Sharpedo-Mega | Water/Dark | Spe 105→120 (BST 560→575) |  |
+| Wailmer | Water | Def 35→55, SpD 35→45 (BST 400→430) | **Thick Fat** / **Rain Dish** / Oblivious |
+| Wailord | Water → Water/Normal | Atk 90→70, Def 45→90, SpA 90→100, SpD 45→60 (BST 500→550) | **Thick Fat** / **Rain Dish** / **Water Bubble** |
+| Camerupt | Fire/Ground | SpA 105→115 (BST 460→470) | Magma Armor / Solid Rock / **Sand Force** |
+| Camerupt-Mega | Fire/Ground | SpA 145→150 (BST 560→565) |  |
+| Grumpig | Psychic | SpA 90→100 (BST 470→480) |  |
+| Spinda | Normal | HP 60→70, Atk 60→70, Def 60→70, SpA 60→70, SpD 60→70, Spe 60→70 (BST 360→420) |  |
+| Vibrava | Ground/Dragon | Atk 70→100 (BST 340→370) |  |
+| Flygon | Ground/Dragon | Atk 100→110, Spe 100→105 (BST 520→535) | Levitate / **Sand Rush** / **Sand Veil** |
+| Cacnea | Grass | HP 50→60, Def 40→60 (BST 335→365) | Sand Veil / **Rough Skin** / Water Absorb |
+| Cacturne | Grass/Dark | HP 70→100, Def 60→100, SpA 115→60 (BST 475→490) | Sand Veil / **Rough Skin** / Water Absorb |
+| Swablu | Normal/Flying | HP 45→55 (BST 310→320) |  |
+| Altaria | Dragon/Flying | HP 75→80, Def 90→100, SpD 105→115 (BST 490→515) |  |
+| Altaria-Mega | Dragon/Fairy | HP 75→80, Def 110→120, SpD 105→125 (BST 590→625) |  |
+| Zangoose | Normal |  | Immunity / **Guts** |
+| Seviper | Poison | SpA 100→60, Spe 65→95 (BST 458→448) |  |
+| Lunatone | Rock/Psychic → Rock/Dark | SpA 95→105, Spe 70→85 (BST 460→485) | Levitate / **Dark Aura** |
+| Solrock | Rock/Psychic → Rock/Fire | Atk 95→100, Spe 70→85 (BST 460→480) | Levitate / **Drought** |
+| Barboach | Water/Ground |  | Oblivious / Hydration / **Unaware** |
+| Whiscash | Water/Ground | Atk 78→90, Def 73→83, SpD 71→81 (BST 468→500) | Oblivious / Hydration / **Unaware** |
+| Claydol | Ground/Psychic | SpA 70→85, Spe 75→60 |  |
+| Cradily | Rock/Grass | HP 86→96 (BST 495→505) |  |
+| Castform | Normal | HP 70→85, Atk 70→85, Def 70→85, SpA 70→85, SpD 70→85, Spe 70→85 (BST 420→510) |  |
+| Castform-Rainy | Water | HP 70→85, Atk 70→85, Def 70→85, SpA 70→110, SpD 70→110, Spe 70→110 (BST 420→585) |  |
+| Castform-Snowy | Ice | HP 70→110, Atk 70→85, Def 70→110, SpA 70→110, SpD 70→85, Spe 70→85 (BST 420→585) |  |
+| Castform-Sunny | Fire | HP 70→85, Atk 70→85, Def 70→85, SpA 70→110, SpD 70→110, Spe 70→110 (BST 420→585) |  |
+| Kecleon | Normal → Normal/Grass | HP 60→70, Atk 90→100, SpD 120→100 | Color Change / Protean / **Costar** |
+| Shuppet | Ghost | HP 44→54 (BST 295→305) | Cursed Body / **Prankster** / **Wandering Spirit** |
+| Banette | Ghost → Ghost/Normal | HP 64→84 (BST 455→475) | Cursed Body / **Prankster** / **Wandering Spirit** |
+| Banette-Mega | Ghost → Ghost/Normal | HP 64→84 (BST 555→575) | **Tough Claws** |
+| Tropius | Grass/Flying → Grass/Dragon | SpA 72→92, Spe 51→85 (BST 460→514) |  |
+| Chimecho | Psychic → Psychic/Ghost |  |  |
+| Absol | Dark → Dark/Fairy | Spe 75→110 (BST 465→500) | Super Luck / **Forewarn** / **Sharpness** |
+| Absol-Mega | Dark → Dark/Fairy | Spe 115→125 (BST 565→575) | **Sharpness** |
+| Glalie | Ice | HP 80→100, Atk 80→90, Def 80→90, SpA 80→70, SpD 80→70 (BST 480→500) | Ice Body / Moody / **Refrigerate** |
+| Glalie-Mega | Ice | HP 80→100, Atk 120→130, Def 80→90 (BST 580→620) | **Moody** |
+| Spheal | Ice/Water | Atk 40→65, SpA 55→40, SpD 50→55 (BST 290→305) |  |
+| Sealeo | Ice/Water | Atk 60→75, SpA 75→60, SpD 70→80 (BST 410→420) |  |
+| Walrein | Ice/Water | Atk 80→105, SpD 90→100 (BST 530→565) |  |
+| Huntail | Water → Water/Electric | Atk 104→114, SpA 94→84, Spe 52→82 (BST 485→515) | Swift Swim / Water Veil / **Adaptability** |
+| Gorebyss | Water → Water/Fairy | Def 105→75, SpD 75→105, Spe 52→82 (BST 485→515) | Swift Swim / Hydration / **Adaptability** |
+| Luvdisc | Water → Water/Fairy |  |  |
+| Turtwig, Grotle | Grass |  | Overgrow / Shell Armor / **Solid Rock** |
+| Torterra | Grass/Ground |  | Overgrow / Shell Armor / **Solid Rock** |
+| Chimchar | Fire |  | Blaze / **Flame Body** / Iron Fist |
+| Monferno, Infernape | Fire/Fighting |  | Blaze / **Flame Body** / Iron Fist |
+| Piplup, Prinplup | Water |  | Torrent / Competitive / **Filter** |
+| Empoleon | Water/Steel |  | Torrent / Competitive / **Filter** |
+| Kricketot | Bug | SpA 25→35 (BST 194→204) | Shed Skin / Run Away / **Punk Rock** |
+| Kricketune | Bug | SpA 55→80 (BST 384→409) | Swarm / Technician / **Punk Rock** |
+| Luxio | Electric → Electric/Dark | Spe 60→75 (BST 363→378) |  |
+| Luxray | Electric → Electric/Dark | Spe 70→105 (BST 523→558) |  |
+| Roserade | Grass/Poison | Spe 90→105 (BST 515→530) |  |
+| Rampardos | Rock → Rock/Dragon | Spe 58→85 (BST 495→522) | Mold Breaker / **Rock Head** / Sheer Force |
+| Mothim | Bug/Flying | SpD 50→70, Spe 66→105 (BST 424→483) |  |
+| Vespiquen | Bug/Flying → Bug/Poison | SpA 80→100, Spe 40→80 (BST 474→534) | **Tinted Lens** / **Levitate** / **Queenly Majesty** |
+| Cherrim-Sunshine | Grass → Grass/Fire | Atk 60→80 (BST 450→470) |  |
+| Lopunny | Normal → Normal/Fighting |  | Cute Charm / **Iron Kick** / **Scrappy** |
+| Mismagius | Ghost → Ghost/Fairy |  |  |
+| Purugly | Normal | HP 71→110, Spe 112→60 (BST 452→439) |  |
+| Bonsly | Rock → Rock/Grass | HP 50→60, Atk 80→90 (BST 290→310) |  |
+| Mime Jr. | Psychic/Fairy | HP 20→35 (BST 310→325) |  |
+| Chatot | Normal/Flying |  | **Punk Rock** / Tangled Feet / Big Pecks |
+| Garchomp | Dragon/Ground | Spe 102→112 (BST 600→610) |  |
+| Garchomp-Mega | Dragon/Ground | Spe 92→102 (BST 700→710) |  |
+| Hippopotas, Hippowdon | Ground |  | Sand Stream / **Strong Jaw** / Sand Force |
+| Carnivine | Grass → Grass/Poison | HP 74→104, Def 72→82, SpA 90→50 |  |
+| Finneon | Water | SpA 49→59 (BST 330→340) |  |
+| Lumineon | Water | SpA 69→89 (BST 460→480) |  |
+| Mantyke | Water/Flying | SpA 60→70, SpD 120→100, Spe 50→90 (BST 345→375) |  |
+| Abomasnow | Grass/Ice | HP 90→110, Atk 92→62, Def 75→90, SpA 92→102, SpD 85→90, Spe 60→80 (BST 494→534) | Snow Warning / **Ice Body** / Soundproof |
+| Abomasnow-Mega | Grass/Ice | HP 90→110, Atk 132→102, Def 105→125, SpA 132→142, SpD 105→120, Spe 30→40 (BST 594→639) |  |
+| Magnezone | Electric/Steel | SpD 90→100 (BST 535→545) | Magnet Pull / Sturdy / **Levitate** |
+| Lickilicky | Normal |  | **Thick Fat** / Oblivious / Cloud Nine |
+| Rhyperior | Ground/Rock → Ground/Steel | Atk 140→130, Def 130→120, SpD 55→80 (BST 535→540) |  |
+| Tangrowth | Grass |  | Chlorophyll / **Thick Fat** / Regenerator |
+| Electivire | Electric → Electric/Fighting | Spe 95→105 (BST 540→550) | Motor Drive / **Iron Fist** / Vital Spirit |
+| Magmortar | Fire | HP 75→100, Def 67→80, SpA 125→120 (BST 540→573) | Flame Body / Vital Spirit / **Mega Launcher** |
+| Togekiss | Fairy/Flying | SpD 115→105, Spe 80→100 (BST 545→555) | **Pixilate** / Serene Grace / Super Luck |
+| Yanmega | Bug/Flying | SpD 56→70, Spe 95→115 (BST 515→549) |  |
+| Leafeon | Grass | Atk 110→130, Def 130→95, Spe 95→110 | Chlorophyll / Leaf Guard / **Solar Power** |
+| Glaceon | Ice | Def 110→95, SpD 95→110 | Snow Cloak / Ice Body / **Slush Rush** |
+| Gallade | Psychic/Fighting | Spe 80→100 (BST 518→538) |  |
+| Gallade-Mega | Psychic/Fighting | Spe 110→120 (BST 618→628) |  |
+| Probopass | Rock/Steel | HP 60→80, SpA 75→85 (BST 525→555) |  |
+| Froslass | Ice/Ghost | SpA 80→100, SpD 70→80 (BST 480→510) |  |
+| Snivy | Grass |  | Overgrow / **Queenly Majesty** / Contrary |
+| Servine | Grass | SpA 60→75 (BST 413→428) | Overgrow / **Queenly Majesty** / Contrary |
+| Serperior | Grass → Grass/Dragon | Atk 75→45, SpA 75→105, Spe 113→117 (BST 528→532) | Overgrow / **Queenly Majesty** / Contrary |
+| Tepig | Fire |  | Blaze / Thick Fat / Thick Fat |
+| Pignite | Fire/Fighting |  | Blaze / Thick Fat / **Reckless** |
+| Emboar | Fire/Fighting | Def 65→85, SpA 100→65, SpD 65→70, Spe 65→70 (BST 528→523) | Blaze / **Thick Fat** / Reckless |
+| Oshawott, Dewott | Water |  | Torrent / **Justified** / Shell Armor |
+| Samurott | Water → Water/Steel |  | Torrent / **Justified** / Shell Armor |
+| Samurott-Hisui | Water/Dark |  | Torrent / **Justified** / Sharpness |
+| Watchog | Normal → Normal/Psychic |  | **Mind Power** / **Bad Dreams** / Analytic |
+| Stoutland | Normal | HP 85→100 (BST 500→515) |  |
+| Purrloin, Liepard | Dark |  | **Technician** / Unburden / Prankster |
+| Pansage | Grass |  | **Sap Sipper** / Overgrow |
+| Simisage | Grass | Def 63→98, SpA 98→63 | **Sap Sipper** / Overgrow |
+| Pansear | Fire |  | **Flash Fire** / Blaze |
+| Simisear | Fire | HP 75→98, Atk 98→75 | **Flash Fire** / Blaze |
+| Panpour | Water |  | **Water Absorb** / Torrent |
+| Simipour | Water | Atk 98→63, SpD 63→98 | **Water Absorb** / Torrent |
+| Munna | Psychic → Psychic/Fairy |  |  |
+| Musharna | Psychic → Psychic/Fairy |  | Forewarn / Synchronize / **Psychic Surge** |
+| Pidove | Normal/Flying | SpA 36→55 (BST 264→283) |  |
+| Tranquill | Normal/Flying | SpA 50→77 (BST 358→385) |  |
+| Unfezant | Normal/Flying | SpA 65→115, Spe 93→103 (BST 488→548) |  |
+| Blitzle, Zebstrika | Electric |  | Lightning Rod / **Iron Kick** / Sap Sipper |
+| Woobat | Psychic/Flying | SpA 55→65 (BST 323→333) | Unaware / **Magic Guard** / Simple |
+| Swoobat | Psychic/Flying | SpA 77→97 (BST 425→445) | Unaware / **Magic Guard** / Simple |
+| Audino-Mega | Normal/Fairy |  | **Regenerator** |
+| Sewaddle | Bug/Grass |  | Swarm / Chlorophyll / **Leaf Guard** |
+| Swadloon | Bug/Grass |  | Leaf Guard / Chlorophyll |
+| Leavanny | Bug/Grass |  | Swarm / Chlorophyll / **Leaf Guard** |
+| Lilligant | Grass → Grass/Fairy | Spe 90→100 (BST 480→490) |  |
+| Darmanitan | Fire |  | Sheer Force / **Gorilla Tactics** / Zen Mode |
+| Maractus | Grass → Grass/Ground | HP 75→100, Atk 86→56, SpD 67→100 (BST 461→489) | **Sand Force** / Chlorophyll / Storm Drain |
+| Crustle | Bug/Rock | HP 70→80 (BST 485→495) |  |
+| Cofagrigus | Ghost → Ghost/Steel |  |  |
+| Archen, Archeops | Rock/Flying |  | Defeatist / **Defiant** |
+| Garbodor | Poison | Def 82→100 (BST 474→492) |  |
+| Gothitelle | Psychic | SpA 95→110 (BST 490→505) |  |
+| Swanna | Water/Flying | SpA 87→107, Spe 98→108 (BST 473→503) |  |
+| Vanilluxe | Ice | Spe 79→91 (BST 535→547) |  |
+| Deerling | Normal/Grass → Fairy/Grass |  |  |
+| Deerling-Autumn | Normal/Grass → Fighting/Grass |  |  |
+| Deerling-Summer | Normal/Grass → Fire/Grass |  |  |
+| Deerling-Winter | Normal/Grass → Ice/Grass |  |  |
+| Sawsbuck | Normal/Grass → Fairy/Grass | Atk 100→105, Spe 95→105 (BST 475→490) |  |
+| Sawsbuck-Autumn | Normal/Grass → Fighting/Grass | Atk 100→105, Spe 95→105 (BST 475→490) |  |
+| Sawsbuck-Summer | Normal/Grass → Fire/Grass | Atk 100→105, Spe 95→105 (BST 475→490) |  |
+| Sawsbuck-Winter | Normal/Grass → Ice/Grass | Atk 100→105, Spe 95→105 (BST 475→490) |  |
+| Emolga | Electric/Flying | SpA 75→85 (BST 428→438) |  |
+| Ferroseed, Ferrothorn | Grass/Steel |  | Iron Barbs / **Magnet Pull** |
+| Klang | Steel → Steel/Electric | HP 60→70 (BST 440→450) |  |
+| Klinklang | Steel → Steel/Electric | HP 60→70 (BST 520→530) |  |
+| Axew, Fraxure | Dragon |  | **Dragon's Maw** / Mold Breaker / Unnerve |
+| Haxorus | Dragon | HP 76→86 (BST 540→550) | **Dragon's Maw** / Mold Breaker / Unnerve |
+| Beartic | Ice → Ice/Water | HP 95→100 (BST 505→510) |  |
+| Accelgor | Bug → Bug/Dark |  | Hydration / Sticky Hold / **Sheer Force** |
+| Stunfisk-Galar | Ground/Steel |  | Mimicry / **Sand Veil** / **Sand Veil** |
+| Golett | Ground/Ghost | HP 59→79 (BST 303→323) |  |
+| Golurk | Ground/Ghost | HP 89→120 (BST 483→514) |  |
+| Chespin, Quilladin | Grass |  | Overgrow / Bulletproof / **Rough Skin** |
+| Chesnaught | Grass/Fighting |  | Overgrow / Bulletproof / **Rough Skin** |
+| Fennekin, Braixen | Fire |  | Blaze / Magician / **Magic Guard** |
+| Delphox | Fire/Psychic |  | Blaze / Magician / **Magic Guard** |
+| Bunnelby | Normal |  | **Adaptability** / Cheek Pouch / Huge Power |
+| Diggersby | Normal/Ground | Atk 56→60 (BST 423→427) | **Adaptability** / Cheek Pouch / Huge Power |
+| Talonflame | Fire/Flying | Atk 81→90 (BST 499→508) |  |
+| Litleo, Pyroar | Fire/Normal |  | Rivalry / Unnerve / **Competitive** |
+| Flabébé | Fairy |  | Flower Veil / **Aroma Veil** / **Misty Pelt** |
+| Floette, Florges | Fairy → Fairy/Grass |  | Flower Veil / **Aroma Veil** / **Misty Pelt** |
+| Skiddo | Grass → Grass/Normal |  |  |
+| Gogoat | Grass → Grass/Normal | Def 62→82, SpA 97→68, Spe 68→97 (BST 531→551) |  |
+| Pangoro | Fighting/Dark | Def 78→98 (BST 495→515) |  |
+| Spritzee, Aromatisse | Fairy |  | Healer / **Misty Surge** / Aroma Veil |
+| Clawitzer | Water | HP 71→81 (BST 500→510) |  |
+| Amaura, Aurorus | Rock/Ice |  | Refrigerate / **Ice Scales** |
+| Sylveon | Fairy |  | Cute Charm / Pixilate / **Fairy Aura** |
+| Goodra | Dragon → Dragon/Water |  | Sap Sipper / Hydration / **Poison Heal** |
+| Trevenant | Ghost/Grass | HP 85→100 (BST 474→489) |  |
+| Gourgeist, Gourgeist-Large, Gourgeist-Small, Gourgeist-Super | Ghost/Grass | SpD 75→95 (BST 494→514) |  |
+| Noibat | Flying/Dragon | SpA 45→55 (BST 245→255) | Frisk / Infiltrator / **Punk Rock** |
+| Noivern | Flying/Dragon | SpA 97→107 (BST 535→545) | Frisk / Infiltrator / **Punk Rock** |
+| Decidueye | Grass/Ghost | SpA 100→70, Spe 70→100 |  |
+| Decidueye-Hisui | Grass/Fighting | SpA 95→60, Spe 60→95 |  |
+| Vikavolt | Bug/Electric | Spe 43→143 (BST 500→600) |  |
+| Rockruff | Rock |  | **Own Tempo** / Vital Spirit / Steadfast |
+| Lycanroc | Rock → Rock/Ground |  | Sand Rush / **Strong Jaw** |
+| Lycanroc-Dusk | Rock → Rock/Fighting |  |  |
+| Lycanroc-Midnight | Rock → Rock/Dark |  | Vital Spirit / No Guard |
+| Steenee | Grass → Grass/Fighting |  | Leaf Guard / Oblivious / **Iron Kick** |
+| Tsareena | Grass → Grass/Fighting |  | Leaf Guard / Queenly Majesty / **Iron Kick** |
+| Oranguru | Normal/Psychic | SpA 90→100 (BST 490→500) | Inner Focus / Telepathy / **Psychic Pelt** |
+| Golisopod | Bug/Water | HP 75→85 (BST 530→540) | Emergency Exit / **Pressure** |
+| Palossand | Ghost/Ground |  | Water Compaction / Sand Veil / **Life Drainer** |
+| Pyukumuku | Water | HP 55→70 (BST 410→425) |  |
+| Blipbug | Bug |  | **Prism Armor** / Compound Eyes / Telepathy |
+| Dottler | Bug/Psychic |  | **Prism Armor** / Compound Eyes / Telepathy |
+| Orbeetle | Bug/Psychic |  | **Prism Armor** / **Magic Guard** / Telepathy |
+| Yamper | Electric → Normal/Electric |  | Ball Fetch / **Electric Pelt** / Rattled |
+| Boltund | Electric | Atk 90→100 (BST 490→500) | Strong Jaw / **Electric Pelt** / Competitive |
+| Clobbopus, Grapploct | Fighting → Water/Fighting |  |  |
+| Sirfetch'd | Fighting | HP 62→110, Atk 135→125, Def 95→105, SpA 68→48, SpD 82→72, Spe 65→45 (BST 507→505) | Steadfast / Scrappy / **Defiant** |
+| Falinks | Fighting → Fighting/Steel | HP 65→95 (BST 470→500) | Battle Armor / Defiant / **Formation** |
+| Pincurchin | Electric → Electric/Water | SpA 91→101 (BST 435→445) |  |
+| Stonjourner | Rock | SpD 20→70, Spe 70→20 | Power Spot / **Sturdy** / **Solid Rock** |
+| Wyrdeer | Normal/Psychic | Atk 105→80, SpA 105→110, SpD 75→95 | Intimidate / **Magic Guard** / Sap Sipper |
+| Armarouge | Fire/Psychic |  | Flash Fire / Weak Armor / **Mega Launcher** |
+| Ceruledge | Fire/Ghost |  | Flash Fire / Weak Armor / **Sharpness** |
+| Orthworm | Steel → Steel/Ground |  |  |
+| Flamigo | Flying/Fighting |  | Scrappy / **Iron Kick** / Costar |
+</script>
+
+<script>
+(function () {
+  var src = document.getElementById('doc').textContent;
+  var out = document.getElementById('out');
+  var SPRITES = '../porydex/site/sprites/front/';
+  var TYPES = ['normal','fire','water','grass','electric','ice','fighting','poison','ground','flying','psychic','bug','rock','ghost','dragon','dark','steel','fairy'];
+
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function inline(s) {
+    return esc(s)
+      .replace(/`([^`]+)`/g, '<code>$1</code>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/\[NEW\]/g, '<span class="new">NEW</span>')
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>')
+      .replace(/(\d+)→(\d+)/g, function (m, a, b) { return a + '→' + (+b < +a ? '<span class="down">' + b + '</span>' : '<strong>' + b + '</strong>'); });
+  }
+  function toID(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+  function slug(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  function cells(line) { return line.trim().replace(/^\||\|$/g, '').split('|').map(function (c) { return c.trim(); }); }
+
+  function monCell(c) {
+    return '<div class="mons">' + c.split(/\s*,\s*/).map(function (one) {
+      var name = one.replace(/\[NEW\]/g, '').trim();
+      return '<div class="mon"><img loading="lazy" alt="" src="' + SPRITES + toID(name) + '.png" onerror="this.style.visibility=\'hidden\'">' + inline(one) + '</div>';
+    }).join('') + '</div>';
+  }
+  function badge(t, added) {
+    var k = t.toLowerCase();
+    return TYPES.indexOf(k) < 0 ? esc(t) : '<span class="t t-' + k + (added ? ' added' : '') + '">' + esc(t) + '</span>';
+  }
+  function typeCell(c) {
+    var parts = c.split('→'), now = parts[parts.length - 1].trim().split('/'), was = parts.length > 1 ? parts[0].trim().split('/') : null;
+    var lc = (was || []).map(function (t) { return t.trim().toLowerCase(); });
+    var html = '<div class="types"><div class="now">' + now.map(function (t) { t = t.trim(); return badge(t, was && lc.indexOf(t.toLowerCase()) < 0); }).join('') + '</div>';
+    return html + '</div>';
+  }
+  // Ability names described in the "Changed abilities" / "New abilities" tables (filled by a pre-pass)
+  var ABILITIES = {};
+  function abilityCell(c) {
+    return c.split(/\s*\/\s*/).map(function (part) {
+      var bold = /^\*\*(.*)\*\*$/.exec(part), name = bold ? bold[1] : part, info = ABILITIES[name.toLowerCase()];
+      if (!info) return inline(part);
+      var a = '<a class="ab" href="#ab-' + ABILITIES[name.toLowerCase() + '#'] + '">' + esc(name) + '</a>';
+      return (bold ? '<strong>' + a + '</strong>' : a) + (info === 'new' ? '<span class="new">NEW</span>' : '');
+    }).join(' / ');
+  }
+  function cellHtml(head, c, first) {
+    if (/^pok[eé]mon$/i.test(first) && /^abilit(y|ies)$/i.test(head) && c) return abilityCell(c);
+    if (/^pok[eé]mon$/i.test(head) && c) return monCell(c);
+    if (/^type$/i.test(head) && c) return typeCell(c);
+    return inline(c);
+  }
+
+  try {
+    var lines = src.split(/\r?\n/), html = [], toc = [], i = 0, para = [];
+    (function () {
+      var kind = null;
+      lines.forEach(function (l) {
+        if (/^\s*\|/.test(l)) {
+          var c = cells(l);
+          if (/^ability$/i.test(c[0])) { kind = /^effect$/i.test(c[1] || '') ? 'new' : 'changed'; return; }
+          if (kind && !/^-+$/.test(c[0])) c[0].split(/\s*\/\s*/).forEach(function (n) { ABILITIES[n.toLowerCase()] = { kind: kind, anchor: slug(c[0].split(/\s*\/\s*/)[0]) }; });
+        } else kind = null;
+      });
+      Object.keys(ABILITIES).forEach(function (k) { var v = ABILITIES[k]; ABILITIES[k] = v.kind; ABILITIES[k + '#'] = v.anchor; });
+    })();
+    function flush() { if (para.length) { html.push('<p' + (html.length < 2 ? ' class="lead"' : '') + '>' + inline(para.join(' ')) + '</p>'); para = []; } }
+    while (i < lines.length) {
+      var l = lines[i];
+      var h = /^(#{1,3})\s+(.*)$/.exec(l);
+      if (h) {
+        flush();
+        var lvl = h[1].length, id = slug(h[2]);
+        html.push('<h' + lvl + ' id="' + id + '">' + inline(h[2]) + '</h' + lvl + '>');
+        if (lvl === 2) toc.push('<li><a href="#' + id + '">' + inline(h[2]) + '</a></li>');
+        i++; continue;
+      }
+      if (/^\s*\|/.test(l)) {
+        flush();
+        var rows = [];
+        while (i < lines.length && /^\s*\|/.test(lines[i])) { rows.push(cells(lines[i])); i++; }
+        var head = rows[0], body = rows.slice(2);
+        var cls = /^pok[eé]mon$/i.test(head[0]) && /stone/i.test(head[1] || '') ? ' megas' : '';
+        html.push('<div class="table-wrap' + cls + '"><table><thead><tr>' + head.map(function (c) { return '<th>' + inline(c) + '</th>'; }).join('') +
+          '</tr></thead><tbody>' + body.map(function (r) {
+            var isAb = /^ability$/i.test(head[0]);
+            return '<tr' + (isAb ? ' id="' + r[0].split(/\s*\/\s*/).map(function (n) { return 'ab-' + slug(n); })[0] + '"' : '') + '>' + r.map(function (c, k) { return '<td>' + cellHtml(head[k] || '', c, head[0]) + '</td>'; }).join('') + '</tr>';
+          }).join('') + '</tbody></table></div>');
+        continue;
+      }
+      if (/^\s*-\s+/.test(l)) {
+        flush();
+        var items = [];
+        while (i < lines.length && /^\s*-\s+/.test(lines[i])) { items.push('<li>' + inline(lines[i].replace(/^\s*-\s+/, '')) + '</li>'); i++; }
+        html.push('<ul>' + items.join('') + '</ul>');
+        continue;
+      }
+      if (/^>\s?/.test(l)) { flush(); html.push('<blockquote>' + inline(l.replace(/^>\s?/, '')) + '</blockquote>'); i++; continue; }
+      if (!l.trim()) { flush(); i++; continue; }
+      para.push(l.trim()); i++;
+    }
+    flush();
+    out.innerHTML = html.join('\n');
+    var first = out.querySelector('h2');
+    if (first && toc.length) {
+      var nav = document.createElement('nav'); nav.className = 'toc';
+      nav.innerHTML = '<b>Contents</b><ul>' + toc.join('') + '</ul>';
+      first.parentNode.insertBefore(nav, first);
+    }
+  } catch (e) {
+    out.innerHTML = '<pre id="raw"></pre>';
+    document.getElementById('raw').textContent = src;
+  }
+})();
+</script>
+</body>
+</html>

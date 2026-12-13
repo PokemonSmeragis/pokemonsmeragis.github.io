@@ -21,6 +21,10 @@
   <style>
     .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
     .cta-note{color:rgba(255,255,255,0.70);font-size:13px;line-height:1.4}
+    .btn.changes{padding:14px 22px;font-size:17px;border-color:rgba(253,224,71,0.55);
+      background:linear-gradient(135deg, rgba(251,191,36,0.30), rgba(120,90,255,0.25));
+      box-shadow:0 0 18px rgba(251,191,36,0.18)}
+    .btn.changes:hover{background:linear-gradient(135deg, rgba(251,191,36,0.42), rgba(120,90,255,0.32))}
 
     /* FIX: ensure the dark background covers the full page height */
     html, body{
@@ -61,6 +65,13 @@
       <div class="meta">
         <div class="pill">Docs development: <strong>Andryz90</strong></div>
         <div class="pill">Last update: <span id="lastUpdate">—</span></div>
+      </div>
+
+      <div class="cta">
+        <a class="btn changes" href="./Documentation_Sites/Changes_Doc/index.html" target="_blank" rel="noopener noreferrer">
+          Pokémon Changes
+        </a>
+        <span class="cta-note">Changes from vanilla and additions.</span>
       </div>
 
     </section>

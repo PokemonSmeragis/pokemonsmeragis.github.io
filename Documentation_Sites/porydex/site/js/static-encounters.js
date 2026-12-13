@@ -466,19 +466,6 @@ Object.assign(window.BattleStaticEncounters, {
             "area": "Slateport - Sewer"
         }
     ],
-    "hippopotas": [
-        {
-            "name": "Mauville City (Egg)",
-            "level": 1,
-            "rate": "Egg",
-            "mode": "static",
-            "zoneid": "mauvillecity_gamecorner-egg-693",
-            "kind": "Egg",
-            "location": "Mauville City",
-            "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
-        }
-    ],
     "hooh": [
         {
             "name": "Navel Rock (Event)",
@@ -734,6 +721,19 @@ Object.assign(window.BattleStaticEncounters, {
             "location": "Route 101",
             "area": "Route 101",
             "note": "Choose 1"
+        }
+    ],
+    "nidoranm": [
+        {
+            "name": "Mauville City (Egg)",
+            "level": 1,
+            "rate": "Egg",
+            "mode": "static",
+            "zoneid": "mauvillecity_gamecorner-egg-693",
+            "kind": "Egg",
+            "location": "Mauville City",
+            "area": "Mauville City - Game Corner",
+            "note": "Random: 1 of 8"
         }
     ],
     "omanyte": [

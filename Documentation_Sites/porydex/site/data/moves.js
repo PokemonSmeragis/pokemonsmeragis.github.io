@@ -5570,8 +5570,8 @@ exports.BattleMovedex = {
             "sound": 1
         },
         "name": "Grass Whistle",
-        "shortDesc": "Lulls the foe to sleep with a melody. Never misses.",
-        "desc": "Lulls the foe to sleep with a melody. Never misses.",
+        "shortDesc": "Lulls the foe into sleep with a pleasant melody.",
+        "desc": "Lulls the foe into sleep with a pleasant melody.",
         "basePower": 0,
         "type": "Grass",
         "accuracy": 55,

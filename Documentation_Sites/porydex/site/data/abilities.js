@@ -1240,8 +1240,8 @@ exports.BattleAbilities = {
         "name": "Leaf Guard",
         "rating": 0.5,
         "num": 102,
-        "desc": "No status in sun. Ups Grass.",
-        "shortDesc": "No status in sun. Ups Grass."
+        "desc": "No status in sun. No crits.",
+        "shortDesc": "No status in sun. No crits."
     },
     "levitate": {
         "flags": {
@@ -2004,8 +2004,8 @@ exports.BattleAbilities = {
         "name": "Rivalry",
         "rating": 0,
         "num": 79,
-        "desc": "Ups power vs. other gender.",
-        "shortDesc": "Ups power vs. other gender."
+        "desc": "Ups power vs. same gender.",
+        "shortDesc": "Ups power vs. same gender."
     },
     "rkssystem": {
         "flags": {
@@ -2809,8 +2809,8 @@ exports.BattleAbilities = {
         "name": "Truant",
         "rating": -1,
         "num": 54,
-        "desc": "May loaf every other turn.",
-        "shortDesc": "May loaf every other turn."
+        "desc": "Only status moves on loaf turns.",
+        "shortDesc": "Only status moves on loaf turns."
     },
     "turboblaze": {
         "flags": {},
@@ -3199,5 +3199,13 @@ exports.BattleAbilities = {
         "num": 311,
         "desc": "Acts like under sun.",
         "shortDesc": "Acts like under sun."
+    },
+    "ignisterra": {
+        "flags": {},
+        "name": "Ignis Terra",
+        "rating": 1,
+        "num": 311,
+        "desc": "Ups Fire moves in sun, Grounds in sand.",
+        "shortDesc": "Ups Fire moves in sun, Grounds in sand."
     }
 }

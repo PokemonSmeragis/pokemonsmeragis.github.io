@@ -282,14 +282,14 @@ function checkDownload(source, target, wonderRoomActive) {
     }
 }
 exports.checkDownload = checkDownload;
-function checkIntrepidSword(source, gen) {
-    if (source.hasAbility('Intrepid Sword') && gen.num < 9) {
+function checkIntrepidSword(source, _gen) {
+    if (source.hasAbility('Intrepid Sword')) {
         source.boosts.atk = Math.min(6, source.boosts.atk + 1);
     }
 }
 exports.checkIntrepidSword = checkIntrepidSword;
-function checkDauntlessShield(source, gen) {
-    if (source.hasAbility('Dauntless Shield') && gen.num < 9) {
+function checkDauntlessShield(source, _gen) {
+    if (source.hasAbility('Dauntless Shield')) {
         source.boosts.def = Math.min(6, source.boosts.def + 1);
     }
 }

@@ -690,7 +690,7 @@ var MEGA_STONE_DATA = {
    "hp": 80,
    "at": 82,
    "df": 110,
-   "sp": 80,
+   "sp": 95,
    "sa": 153,
    "sd": 110
   },
@@ -985,7 +985,7 @@ var MEGA_STONE_DATA = {
  "Typhlosionite": {
   "base": "Typhlosion",
   "mega": "Typhlosion-Mega",
-  "ability": "Drought",
+  "ability": "Ignis Terra",
   "types": [
    "Fire",
    "Ground"

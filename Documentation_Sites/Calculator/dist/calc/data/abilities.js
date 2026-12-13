@@ -380,6 +380,7 @@ var SV = SS.concat([
     'Formation',
     'Ignite',
     'Distorsion Data',
+    'Ignis Terra',
 ]);
 exports.ABILITIES = [[], RBY, GSC, ADV, DPP, BW, XY, SM, SS, SV];
 var Abilities = (function () {

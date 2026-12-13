@@ -1393,12 +1393,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 30
                 },
                 {
-                    "species": "sunkern",
+                    "species": "cherubi",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
                 {
-                    "species": "cherubi",
+                    "species": "bonsly",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
@@ -11803,7 +11803,7 @@ exports.BattleLocationdex = {
             "baseRate": 10,
             "encs": [
                 {
-                    "species": "seel",
+                    "species": "bergmite",
                     "minLvl": 30,
                     "maxLvl": 50
                 },
@@ -11813,7 +11813,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 50
                 },
                 {
-                    "species": "vanilluxe",
+                    "species": "sandshrewalola",
                     "minLvl": 30,
                     "maxLvl": 50
                 },
@@ -11828,7 +11828,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 50
                 },
                 {
-                    "species": "spheal",
+                    "species": "bergmite",
                     "minLvl": 30,
                     "maxLvl": 50
                 },
@@ -11838,7 +11838,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 50
                 },
                 {
-                    "species": "avalugg",
+                    "species": "cetoddle",
                     "minLvl": 30,
                     "maxLvl": 50
                 },
@@ -12056,7 +12056,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 24
                 },
                 {
-                    "species": "vulpixalola",
+                    "species": "snom",
                     "minLvl": 15,
                     "maxLvl": 24
                 },
@@ -12183,7 +12183,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 30
                 },
                 {
-                    "species": "sunkern",
+                    "species": "seedot",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
@@ -12234,12 +12234,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 30
                 },
                 {
-                    "species": "sunkern",
+                    "species": "budew",
                     "minLvl": 20,
                     "maxLvl": 30
                 },
                 {
-                    "species": "combee",
+                    "species": "nymble",
                     "minLvl": 20,
                     "maxLvl": 30
                 },

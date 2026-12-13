@@ -1017,7 +1017,7 @@
 			if (ctx.aiSide.isAuroraVeil || !isWeather(ctx, ['HAIL', 'SNOW'])) adj(-10, 'needs hail/snow');
 			break;
 		case 'OHKO':
-			if (m.id === 'sheercold' && isType(pl, 'Ice')) { adj(-20, 'Ice type immune'); return score; }
+			// B_SHEER_COLD_IMMUNITY = GEN_6 (commit ce82a298a6): i tipi Ghiaccio non sono immuni a Sheer Cold.
 			break;
 		case 'FOCUS_ENERGY':
 			break;
@@ -1335,7 +1335,7 @@
 		if (!m.accuracy) return 100;
 		if (hasAbility(ctx.ai, 'noguard') || hasAbility(ctx.player, 'noguard')) return 100;
 		if (m.flags.wind && ctx.aiSide.isTailwind) return 100;
-		if (m.flags.sound && m.id !== 'sing') return 100;
+		if (m.flags.sound && m.id !== 'sing' && m.id !== 'grasswhistle') return 100;
 		if ((m.id === 'lovelykiss' || m.id === 'sweetkiss') && hasAbility(ctx.ai, 'cutecharm')) return 100;
 		var acc = m.accuracy;
 		if (hasAbility(ctx.ai, 'compoundeyes')) acc = Math.floor(acc * 1.3);
@@ -2137,6 +2137,34 @@
 		}
 		score += this.moveEffectScore(m);
 		score += this.calculatedRiskScore(m);
+		score += this.customPursuitAbilityScore(m);
+		return score;
+	};
+
+	// AI_CalcCustomPursuitAbilityScore (custom della hack, commit ce82a298a6): logiche portate da
+	// AI_PredictSwitch che non dipendono dal prevedere il cambio del giocatore.
+	// HasOtherMoveFastKO: un'altra mossa dell'AI manda KO il bersaglio prima che agisca.
+	function hasOtherMoveFastKO(ctx, m) {
+		return ctx.ai.moves.some(function (x) {
+			return x && x !== m && canIndexMoveFaintTarget(ctx, x) && aiIsFaster(ctx, x);
+		});
+	}
+	Scorer.prototype.customPursuitAbilityScore = function (m) {
+		var ctx = this.ctx, ai = ctx.ai, self = this, score = 0;
+		function adj(v, why) { score += v; self.log(m, v, why); }
+		if (m.effect === 'PURSUIT') {
+			var pred = predictedMove(ctx.player);
+			// Pursuit manda KO sia che il bersaglio resti sia che cambi, purche l'AI sopravviva per usarla.
+			// Se piu lenta, non la preferisce a un KO che arriva prima (priorita), anche con mosse avversarie ignote.
+			if (aiHitsToKO(ctx, m) === 1 && (aiIsFaster(ctx, m) || (!canTargetFaintAi(ctx) && !hasOtherMoveFastKO(ctx, m))))
+				adj(GOOD_EFFECT, 'Pursuit KOs whether the target stays or switches');
+			// Pursuit colpisce un U-turn / Volt Switch / Flip Turn piu veloce prima che esca
+			else if (pred && pred.effect === 'HIT_ESCAPE' && ctx.playerPartyLeft && !aiIsFaster(ctx, m))
+				adj(DECENT_EFFECT, 'Pursuit catches the predicted pivot');
+		}
+		// Stakeout / Analytic: attaccare vale piu delle mosse di stato
+		if ((hasAbility(ai, 'stakeout') || hasAbility(ai, 'analytic')) && m.category === 'S')
+			adj(-WEAK_EFFECT, 'Stakeout/Analytic prefers attacking');
 		return score;
 	};
 

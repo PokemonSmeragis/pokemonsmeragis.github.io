@@ -7321,13 +7321,13 @@ var SETDEX_SV = {
       "level": "24",
       "ivs": {
         "hp": 31,
-        "at": 0,
+        "at": 31,
         "df": 31,
         "sa": 31,
         "sd": 31,
         "sp": 31
       },
-      "ivsSpecified": true,
+      "ivsSpecified": false,
       "item": "Leftovers",
       "ability": "Ice Body",
       "nature": "Bold",
@@ -7475,7 +7475,7 @@ var SETDEX_SV = {
       "moves": [
         "Ice Shard",
         "Bulldoze",
-        "Avalanche",
+        "Snow Slide",
         "Hoarfrost"
       ],
       "aiOmniscient": true
@@ -12005,7 +12005,7 @@ var SETDEX_SV = {
         "sd": 30,
         "sp": 30
       },
-      "ivsSpecified": true,
+      "ivsSpecified": false,
       "item": "Choice Specs",
       "ability": "Super Luck",
       "nature": "Timid",
@@ -12756,7 +12756,7 @@ var SETDEX_SV = {
         "Swords Dance",
         "Sucker Punch",
         "Iron Head",
-        "Night Slash"
+        "Pursuit"
       ]
     },
     "Young Couple KIRA & DAN": {
@@ -13580,7 +13580,7 @@ var SETDEX_SV = {
       "level": "32",
       "ivs": {
         "hp": 31,
-        "at": 1,
+        "at": 0,
         "df": 30,
         "sa": 30,
         "sd": 30,
@@ -14239,7 +14239,7 @@ var SETDEX_SV = {
         "sd": 31,
         "sp": 31
       },
-      "ivsSpecified": true,
+      "ivsSpecified": false,
       "item": null,
       "ability": "Motor Drive",
       "nature": "Serious",
@@ -15409,7 +15409,7 @@ var SETDEX_SV = {
       "moves": [
         "Obstruct",
         "Facade",
-        "Crunch",
+        "Pursuit",
         "Brick Break"
       ]
     },
@@ -15432,7 +15432,7 @@ var SETDEX_SV = {
       "moves": [
         "Obstruct",
         "Facade",
-        "Knock Off",
+        "Pursuit",
         "Sucker Punch"
       ],
       "aiOmniscient": true
@@ -16481,7 +16481,7 @@ var SETDEX_SV = {
       "moves": [
         "Cut",
         "Cross Poison",
-        "U-turn",
+        "Pursuit",
         "Night Slash"
       ]
     },
@@ -19328,7 +19328,7 @@ var SETDEX_SV = {
       "level": "46",
       "ivs": {
         "hp": 31,
-        "at": 1,
+        "at": 0,
         "df": 31,
         "sa": 30,
         "sd": 30,
@@ -20260,7 +20260,7 @@ var SETDEX_SV = {
       "moves": [
         "Earthquake",
         "Knock Off",
-        "Darkest Lariat",
+        "Pursuit",
         "Brick Break"
       ]
     }
@@ -23917,7 +23917,7 @@ var SETDEX_SV = {
       "moves": [
         "Flare Blitz",
         "Extreme Speed",
-        "Return",
+        "Pursuit",
         "Crunch"
       ]
     },
@@ -25574,7 +25574,7 @@ var SETDEX_SV = {
       "ability": "Sniper",
       "nature": "Adamant",
       "moves": [
-        "Night Slash",
+        "Pursuit",
         "X-Scissor",
         "Knock Off",
         "Earthquake"
@@ -25598,7 +25598,7 @@ var SETDEX_SV = {
       "nature": "Adamant",
       "moves": [
         "Cross Poison",
-        "Night Slash",
+        "Pursuit",
         "Earthquake",
         "Swords Dance"
       ]
@@ -26300,7 +26300,7 @@ var SETDEX_SV = {
       "moves": [
         "Night Slash",
         "Sucker Punch",
-        "Facade",
+        "Pursuit",
         "Psycho Cut"
       ]
     },
@@ -33512,7 +33512,7 @@ var SETDEX_SV = {
         "sd": 31,
         "sp": 31
       },
-      "ivsSpecified": true,
+      "ivsSpecified": false,
       "item": "Abomasite",
       "ability": "Snow Warning",
       "nature": "Modest",

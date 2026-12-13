@@ -80,7 +80,7 @@ function calculateSMSSSV(gen, attacker, defender, move, field) {
             defender.ability = '';
         }
     }
-    var isCritical = !defender.hasAbility('Battle Armor', 'Shell Armor', 'Magma Armor') &&
+    var isCritical = !defender.hasAbility('Battle Armor', 'Shell Armor', 'Magma Armor', 'Leaf Guard') &&
         (move.isCrit || (attacker.hasAbility('Merciless') && defender.hasStatus('psn', 'tox'))) &&
         move.timesUsed === 1;
     var type = move.type;
@@ -808,6 +808,9 @@ function calculateBPModsSMSSSV(gen, attacker, defender, move, field, desc, baseP
         (move.secondaries || move.named('Jet Punch', 'Order Up')) && !move.isMax) ||
         (attacker.hasAbility('Sand Force') &&
             field.hasWeather('Sand') && move.hasType('Rock', 'Ground', 'Steel')) ||
+        (attacker.hasAbility('Ignis Terra') &&
+            ((field.hasWeather('Sun', 'Harsh Sunshine') && move.hasType('Fire')) ||
+                (field.hasWeather('Sand') && move.hasType('Ground')))) ||
         (attacker.hasAbility('Analytic') &&
             (turnOrder !== 'first' || field.defenderSide.isSwitching === 'out')) ||
         (attacker.hasAbility('Tough Claws') && move.flags.contact) ||
@@ -823,15 +826,9 @@ function calculateBPModsSMSSSV(gen, attacker, defender, move, field, desc, baseP
         bpMods.push(5325);
         desc.isPowerSpot = true;
     }
-    if (attacker.hasAbility('Rivalry') && ![attacker.gender, defender.gender].includes('N')) {
-        if (attacker.gender === defender.gender) {
-            bpMods.push(5120);
-            desc.rivalry = 'buffed';
-        }
-        else {
-            bpMods.push(3072);
-            desc.rivalry = 'nerfed';
-        }
+    if (attacker.hasAbility('Rivalry') && attacker.gender !== 'N' && attacker.gender === defender.gender) {
+        bpMods.push(5120);
+        desc.rivalry = 'buffed';
         desc.attackerAbility = attacker.ability;
     }
     if (!move.isMax && hasAteAbilityTypeChange) {

@@ -20110,6 +20110,9 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
+            "pursuit": [
+                "T"
+            ],
             "scaryface": [
                 "T"
             ],
@@ -48069,9 +48072,6 @@ exports.BattleLearnsets = {
     },
     "kabuto": {
         "learnset": {
-            "aquacutter": [
-                "L0"
-            ],
             "absorb": [
                 "L1"
             ],
@@ -48236,6 +48236,9 @@ exports.BattleLearnsets = {
             "slash": [
                 "L0"
             ],
+            "aquacutter": [
+                "L0"
+            ],
             "nightslash": [
                 "L1"
             ],
@@ -48277,9 +48280,6 @@ exports.BattleLearnsets = {
             ],
             "megadrain": [
                 "L36"
-            ],
-            "aquacutter": [
-                "L41"
             ],
             "protect": [
                 "L43",
@@ -53632,7 +53632,7 @@ exports.BattleLearnsets = {
                 "L60",
                 "T"
             ],
-            "rollout": [
+            "meteorbeam": [
                 "L61"
             ],
             "overheat": [
@@ -54085,7 +54085,7 @@ exports.BattleLearnsets = {
                 "L60",
                 "T"
             ],
-            "rollout": [
+            "meteorbeam": [
                 "L61"
             ],
             "overheat": [
@@ -56422,9 +56422,6 @@ exports.BattleLearnsets = {
             "crosspoison": [
                 "L44"
             ],
-            "stickyweb": [
-                "L47"
-            ],
             "toxicthread": [
                 "L51"
             ],
@@ -56617,7 +56614,7 @@ exports.BattleLearnsets = {
                 "L50",
                 "M"
             ],
-            "stickyweb": [
+            "megahorn": [
                 "L54"
             ],
             "toxicthread": [
@@ -60614,6 +60611,9 @@ exports.BattleLearnsets = {
     },
     "ambipom": {
         "learnset": {
+            "fakeout": [
+                "L0"
+            ],
             "scratch": [
                 "L1"
             ],
@@ -60663,6 +60663,10 @@ exports.BattleLearnsets = {
             ],
             "lastresort": [
                 "L43"
+            ],
+            "doubleedge": [
+                "L48",
+                "T"
             ],
             "brickbreak": [
                 "M"
@@ -60800,9 +60804,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "doubleedge": [
                 "T"
             ],
             "endure": [
@@ -62315,6 +62316,9 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
+            "pursuit": [
+                "T"
+            ],
             "raindance": [
                 "T"
             ],
@@ -62498,6 +62502,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
+                "T"
+            ],
+            "pursuit": [
                 "T"
             ],
             "raindance": [
@@ -64100,6 +64107,9 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
+            "pursuit": [
+                "T"
+            ],
             "raindance": [
                 "T"
             ],
@@ -64364,6 +64374,9 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
+            "pursuit": [
+                "T"
+            ],
             "raindance": [
                 "T"
             ],
@@ -64626,6 +64639,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
+                "T"
+            ],
+            "pursuit": [
                 "T"
             ],
             "raindance": [
@@ -66292,6 +66308,9 @@ exports.BattleLearnsets = {
             "withdraw": [
                 "L1"
             ],
+            "infestation": [
+                "L1"
+            ],
             "wrap": [
                 "L1"
             ],
@@ -66339,8 +66358,9 @@ exports.BattleLearnsets = {
             "gastroacid": [
                 "L45"
             ],
-            "stickyweb": [
-                "L50"
+            "helpinghand": [
+                "L50",
+                "T"
             ],
             "powertrick": [
                 "L55"
@@ -66392,9 +66412,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gyroball": [
-                "T"
-            ],
-            "helpinghand": [
                 "T"
             ],
             "irondefense": [
@@ -82832,12 +82849,9 @@ exports.BattleLearnsets = {
                 "L25",
                 "T"
             ],
-            "batonpass": [
+            "strugglebug": [
                 "L35",
                 "T"
-            ],
-            "stickyweb": [
-                "L38"
             ],
             "blizzard": [
                 "M"
@@ -82893,6 +82907,9 @@ exports.BattleLearnsets = {
             "acrobatics": [
                 "T"
             ],
+            "batonpass": [
+                "T"
+            ],
             "helpinghand": [
                 "T"
             ],
@@ -82915,9 +82932,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "strugglebug": [
                 "T"
             ],
             "sunnyday": [
@@ -100561,6 +100575,9 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "T"
             ],
+            "pursuit": [
+                "T"
+            ],
             "raindance": [
                 "T"
             ],
@@ -100792,6 +100809,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychocut": [
+                "T"
+            ],
+            "pursuit": [
                 "T"
             ],
             "raindance": [
@@ -110742,8 +110762,9 @@ exports.BattleLearnsets = {
             "nightslash": [
                 "L42"
             ],
-            "stickyweb": [
-                "L44"
+            "hypervoice": [
+                "L44",
+                "T"
             ],
             "bugbuzz": [
                 "L46",
@@ -110751,6 +110772,10 @@ exports.BattleLearnsets = {
             ],
             "perishsong": [
                 "L50"
+            ],
+            "boomburst": [
+                "L54",
+                "T"
             ],
             "brickbreak": [
                 "M"
@@ -110794,9 +110819,6 @@ exports.BattleLearnsets = {
             "batonpass": [
                 "T"
             ],
-            "boomburst": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -110807,9 +110829,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "helpinghand": [
-                "T"
-            ],
-            "hypervoice": [
                 "T"
             ],
             "knockoff": [
@@ -140082,9 +140101,6 @@ exports.BattleLearnsets = {
                 "L29",
                 "T"
             ],
-            "stickyweb": [
-                "L31"
-            ],
             "bugbuzz": [
                 "L36",
                 "M"
@@ -140201,9 +140217,6 @@ exports.BattleLearnsets = {
             "endure": [
                 "L29",
                 "T"
-            ],
-            "stickyweb": [
-                "L31"
             ],
             "bugbuzz": [
                 "L36",
@@ -152774,8 +152787,9 @@ exports.BattleLearnsets = {
     },
     "galvantula": {
         "learnset": {
-            "stickyweb": [
-                "L0"
+            "thunderbolt": [
+                "L0",
+                "M"
             ],
             "absorb": [
                 "L1"
@@ -152862,9 +152876,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunder": [
-                "M"
-            ],
-            "thunderbolt": [
                 "M"
             ],
             "voltswitch": [
@@ -183207,6 +183218,9 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
+            "pursuit": [
+                "T"
+            ],
             "raindance": [
                 "T"
             ],
@@ -183383,6 +183397,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
+                "T"
+            ],
+            "pursuit": [
                 "T"
             ],
             "raindance": [
@@ -183575,6 +183592,9 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
+            "pursuit": [
+                "T"
+            ],
             "raindance": [
                 "T"
             ],
@@ -183649,9 +183669,6 @@ exports.BattleLearnsets = {
             ],
             "spark": [
                 "L21"
-            ],
-            "stickyweb": [
-                "L25"
             ],
             "xscissor": [
                 "L30",
@@ -183771,11 +183788,12 @@ exports.BattleLearnsets = {
             "spark": [
                 "L23"
             ],
-            "stickyweb": [
-                "L29"
+            "shockwave": [
+                "L29",
+                "M"
             ],
             "xscissor": [
-                "L36",
+                "L38",
                 "T"
             ],
             "crunch": [
@@ -183815,9 +183833,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "rest": [
-                "M"
-            ],
-            "shockwave": [
                 "M"
             ],
             "thunder": [
@@ -183930,9 +183945,6 @@ exports.BattleLearnsets = {
             ],
             "spark": [
                 "L23"
-            ],
-            "stickyweb": [
-                "L29"
             ],
             "bugbuzz": [
                 "L36",
@@ -184119,9 +184131,6 @@ exports.BattleLearnsets = {
             ],
             "spark": [
                 "L23"
-            ],
-            "stickyweb": [
-                "L29"
             ],
             "bugbuzz": [
                 "L36",
@@ -187747,6 +187756,9 @@ exports.BattleLearnsets = {
             "bite": [
                 "L1"
             ],
+            "aquaring": [
+                "L1"
+            ],
             "watergun": [
                 "L1"
             ],
@@ -187763,8 +187775,9 @@ exports.BattleLearnsets = {
             "bubblebeam": [
                 "L12"
             ],
-            "aquaring": [
-                "L16"
+            "leechlife": [
+                "L16",
+                "M"
             ],
             "headbutt": [
                 "L20"
@@ -187776,20 +187789,17 @@ exports.BattleLearnsets = {
             "soak": [
                 "L32"
             ],
-            "entrainment": [
-                "L38"
+            "liquidation": [
+                "L38",
+                "M"
             ],
             "lunge": [
                 "L44",
                 "M"
             ],
-            "liquidation": [
+            "hydropump": [
                 "L50",
-                "M"
-            ],
-            "leechlife": [
-                "L56",
-                "M"
+                "T"
             ],
             "mirrorcoat": [
                 "L62"
@@ -187845,9 +187855,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hydropump": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -187864,6 +187871,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
+                "T"
+            ],
+            "stickyweb": [
                 "T"
             ],
             "waterpulse": [
@@ -187894,6 +187904,9 @@ exports.BattleLearnsets = {
             "bite": [
                 "L1"
             ],
+            "aquaring": [
+                "L1"
+            ],
             "watergun": [
                 "L1"
             ],
@@ -187910,8 +187923,9 @@ exports.BattleLearnsets = {
             "bubblebeam": [
                 "L12"
             ],
-            "aquaring": [
-                "L16"
+            "leechlife": [
+                "L16",
+                "M"
             ],
             "headbutt": [
                 "L20"
@@ -187923,20 +187937,17 @@ exports.BattleLearnsets = {
             "soak": [
                 "L32"
             ],
-            "entrainment": [
-                "L38"
+            "liquidation": [
+                "L38",
+                "M"
             ],
             "lunge": [
                 "L44",
                 "M"
             ],
-            "liquidation": [
+            "hydropump": [
                 "L50",
-                "M"
-            ],
-            "leechlife": [
-                "L56",
-                "M"
+                "T"
             ],
             "mirrorcoat": [
                 "L62"
@@ -187992,9 +188003,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hydropump": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -188011,6 +188019,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
+                "T"
+            ],
+            "stickyweb": [
                 "T"
             ],
             "waterpulse": [
