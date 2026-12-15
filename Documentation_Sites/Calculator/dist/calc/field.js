@@ -28,6 +28,8 @@ var Field = (function () {
         this.isGravity = !!field.isGravity;
         this.isInverse = !!field.isInverse;
         this.isTrickRoom = !!field.isTrickRoom;
+        this.isWaterSport = !!field.isWaterSport;
+        this.isMudSport = !!field.isMudSport;
         this.isAuraBreak = field.isAuraBreak || false;
         this.isFairyAura = field.isFairyAura || false;
         this.isDarkAura = field.isDarkAura || false;
@@ -67,6 +69,8 @@ var Field = (function () {
             isGravity: this.isGravity,
             isInverse: this.isInverse,
             isTrickRoom: this.isTrickRoom,
+            isWaterSport: this.isWaterSport,
+            isMudSport: this.isMudSport,
             attackerSide: this.attackerSide,
             defenderSide: this.defenderSide,
             isAuraBreak: this.isAuraBreak,

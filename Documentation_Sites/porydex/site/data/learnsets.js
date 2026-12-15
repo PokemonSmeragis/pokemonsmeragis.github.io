@@ -975,6 +975,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -991,6 +994,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "temperflare": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "breakingswipe": [
@@ -1029,9 +1035,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -1045,9 +1048,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -1148,6 +1148,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -1164,6 +1167,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "temperflare": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "breakingswipe": [
@@ -1202,9 +1208,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -1218,9 +1221,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -1356,6 +1356,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -1387,6 +1390,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "temperflare": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acrobatics": [
@@ -1434,9 +1440,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -1453,9 +1456,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -1594,6 +1594,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -1625,6 +1628,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "temperflare": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acrobatics": [
@@ -1672,9 +1678,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -1691,9 +1694,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -1832,6 +1832,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -1863,6 +1866,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "temperflare": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acrobatics": [
@@ -1910,9 +1916,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -1929,9 +1932,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -2070,6 +2070,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -2101,6 +2104,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "temperflare": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acrobatics": [
@@ -2148,9 +2154,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -2167,9 +2170,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -2282,6 +2282,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -2319,9 +2322,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -2440,6 +2440,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -2477,9 +2480,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -2627,6 +2627,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -2682,9 +2685,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -2841,6 +2841,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -2896,9 +2899,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -3055,6 +3055,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -3110,9 +3113,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -3316,6 +3316,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -3350,9 +3353,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -3490,6 +3490,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -3524,9 +3527,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -3700,6 +3700,12 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -3743,12 +3749,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "sleeptalk": [
@@ -3889,6 +3889,12 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -3932,12 +3938,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "sleeptalk": [
@@ -4031,6 +4031,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -4062,9 +4065,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -4158,6 +4158,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -4189,9 +4192,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -4279,6 +4279,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -4316,9 +4319,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -4406,6 +4406,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -4443,9 +4446,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -4559,6 +4559,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -4596,9 +4599,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -4734,6 +4734,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -4777,9 +4780,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -4896,6 +4896,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -4936,9 +4939,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "icywind": [
@@ -5068,6 +5068,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -5123,9 +5126,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "icywind": [
@@ -5255,6 +5255,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -5310,9 +5313,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "icywind": [
@@ -5402,6 +5402,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -5439,9 +5442,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -5541,6 +5541,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -5584,9 +5587,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -10697,6 +10697,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -10758,9 +10761,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -10909,6 +10909,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -10973,9 +10976,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -11111,6 +11111,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -11160,9 +11163,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -11330,6 +11330,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -11385,9 +11388,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -11822,6 +11822,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -11913,9 +11916,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -12393,6 +12393,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -12487,9 +12490,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -12881,6 +12881,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -12966,9 +12969,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nightshade": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -13173,6 +13173,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -13266,9 +13269,6 @@ exports.BattleLearnsets = {
             "nightshade": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -13357,7 +13357,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L24",
-                "T"
+                "M"
             ],
             "extrasensory": [
                 "L28"
@@ -13526,7 +13526,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L1",
-                "T"
+                "M"
             ],
             "imprison": [
                 "L1",
@@ -14330,6 +14330,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -14427,9 +14430,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -14627,6 +14627,9 @@ exports.BattleLearnsets = {
             "mistyexplosion": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -14730,9 +14733,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -14896,6 +14896,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -14933,9 +14936,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "venomdrench": [
@@ -15064,6 +15064,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -15104,9 +15107,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "venomdrench": [
@@ -15246,6 +15246,12 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -15294,13 +15300,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "venomdrench": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -15934,7 +15934,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L30",
-                "T"
+                "M"
             ],
             "gigadrain": [
                 "L38",
@@ -16093,7 +16093,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L37",
-                "T"
+                "M"
             ],
             "gigadrain": [
                 "L44",
@@ -16486,6 +16486,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -16538,9 +16541,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -17309,6 +17309,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -17373,9 +17376,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -17518,6 +17518,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -17582,9 +17585,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -17711,6 +17711,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -17772,9 +17775,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -17920,6 +17920,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -17987,9 +17990,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -18116,6 +18116,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -18183,12 +18189,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -18335,6 +18335,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -18408,12 +18414,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -18543,6 +18543,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -18607,9 +18610,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -18728,6 +18728,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -18798,9 +18801,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -18973,6 +18973,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -19043,9 +19046,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "powergem": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -19188,6 +19188,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -19213,6 +19216,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "acrobatics": [
@@ -19245,9 +19251,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -19276,9 +19279,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -19413,6 +19413,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -19443,6 +19446,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -19471,9 +19477,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -19510,9 +19513,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -19689,6 +19689,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -19759,9 +19762,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -19901,6 +19901,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "curse": [
                 "T"
             ],
@@ -19932,9 +19935,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -20074,6 +20074,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -20123,9 +20126,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -20243,6 +20243,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "firespin": [
                 "T"
             ],
@@ -20289,9 +20292,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -20434,6 +20434,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -20495,9 +20498,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -20725,6 +20725,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -20768,9 +20771,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "muddywater": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -20926,6 +20926,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -20996,9 +20999,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "muddywater": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -21161,6 +21161,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -21216,9 +21219,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "muddywater": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -22217,6 +22217,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -22245,9 +22248,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -22420,6 +22420,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -22448,9 +22451,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -22638,6 +22638,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -22684,9 +22687,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -22877,6 +22877,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -22923,9 +22926,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -23903,6 +23903,9 @@ exports.BattleLearnsets = {
             "highhorsepower": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -23925,9 +23928,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -24061,6 +24061,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -24092,9 +24095,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -24232,6 +24232,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -24266,9 +24269,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -24977,6 +24977,9 @@ exports.BattleLearnsets = {
             "solarbeam": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -25005,9 +25008,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -25136,6 +25136,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -25173,9 +25176,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -26136,6 +26136,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -26203,9 +26206,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -27918,6 +27918,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -27958,9 +27961,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -28218,6 +28218,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "assurance": [
                 "T"
             ],
@@ -28252,9 +28255,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "superpower": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -29001,6 +29001,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -29068,9 +29071,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -29220,6 +29220,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -29299,9 +29302,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -29442,6 +29442,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -29512,9 +29515,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -29665,6 +29665,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -29741,9 +29744,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -30210,6 +30210,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acidspray": [
                 "T"
             ],
@@ -30250,9 +30253,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -30395,6 +30395,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acidspray": [
                 "T"
             ],
@@ -30450,9 +30453,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -30580,6 +30580,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -30625,6 +30628,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -30667,9 +30673,6 @@ exports.BattleLearnsets = {
             "phantomforce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -30695,9 +30698,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -30828,6 +30828,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -30873,6 +30876,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -30915,9 +30921,6 @@ exports.BattleLearnsets = {
             "phantomforce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -30943,9 +30946,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -31076,6 +31076,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -31121,6 +31124,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -31163,9 +31169,6 @@ exports.BattleLearnsets = {
             "phantomforce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -31191,9 +31194,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -31956,6 +31956,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -32032,9 +32035,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nightshade": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -32177,6 +32177,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -32268,9 +32271,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nightshade": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -32438,6 +32438,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -32472,9 +32475,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -32627,6 +32627,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -32676,9 +32679,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -32831,6 +32831,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -32880,9 +32883,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -34187,6 +34187,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -34212,9 +34215,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -34392,6 +34392,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -34432,9 +34435,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "phantomforce": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -34564,7 +34564,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L36",
-                "T"
+                "M"
             ],
             "endeavor": [
                 "L42"
@@ -34814,7 +34814,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L36",
-                "T"
+                "M"
             ],
             "endeavor": [
                 "L42"
@@ -35178,6 +35178,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -35221,9 +35224,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "knockoff": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -35379,6 +35379,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -35431,9 +35434,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -35752,6 +35752,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -35810,9 +35813,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "muddywater": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -35984,6 +35984,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -36042,9 +36045,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "muddywater": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -36222,6 +36222,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acidspray": [
                 "T"
             ],
@@ -36256,9 +36259,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -36387,6 +36387,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acidspray": [
                 "T"
             ],
@@ -36424,9 +36427,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -36570,6 +36570,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acidspray": [
                 "T"
             ],
@@ -36610,9 +36613,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -36933,6 +36933,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -37015,9 +37018,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -37213,6 +37213,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -37304,9 +37307,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -37611,6 +37611,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -37675,9 +37678,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "hypervoice": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -37868,6 +37868,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -37932,9 +37935,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "hypervoice": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -38460,6 +38460,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -38524,9 +38527,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -38707,6 +38707,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -38771,9 +38774,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -40214,6 +40214,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psyshock": [
                 "M"
             ],
@@ -40299,9 +40302,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "psychicterrain": [
@@ -40963,7 +40963,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "swordsdance": [
                 "L44",
@@ -41023,6 +41023,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -41066,9 +41069,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -41143,7 +41143,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "swordsdance": [
                 "L44",
@@ -41209,6 +41209,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -41267,9 +41270,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -41347,7 +41347,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "swordsdance": [
                 "L44",
@@ -41413,6 +41413,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -41471,9 +41474,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -41540,7 +41540,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "swordsdance": [
                 "L44",
@@ -41600,6 +41600,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -41655,9 +41658,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -41974,6 +41974,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psyshock": [
                 "M"
             ],
@@ -42050,9 +42053,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -42182,6 +42182,9 @@ exports.BattleLearnsets = {
             "focuspunch": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -42228,9 +42231,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalsound": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -42366,6 +42366,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -42424,9 +42427,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalsound": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -42575,6 +42575,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -42642,9 +42645,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalsound": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -42762,6 +42762,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -42775,6 +42778,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acidspray": [
@@ -42801,9 +42807,6 @@ exports.BattleLearnsets = {
             "helpinghand": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -42811,9 +42814,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -42911,6 +42911,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -42933,6 +42936,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acidspray": [
@@ -42971,9 +42977,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -42984,9 +42987,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -43108,6 +43108,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -43142,6 +43145,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acidspray": [
@@ -43183,9 +43189,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -43205,9 +43208,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "zapcannon": [
@@ -43283,7 +43283,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L32",
-                "T"
+                "M"
             ],
             "strength": [
                 "L36"
@@ -43468,7 +43468,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L32",
-                "T"
+                "M"
             ],
             "strength": [
                 "L36"
@@ -44059,6 +44059,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -44108,9 +44111,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -46161,6 +46161,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "curse": [
                 "T"
             ],
@@ -46204,9 +46207,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -46810,6 +46810,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -46859,9 +46862,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -48360,6 +48360,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -48421,9 +48424,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -48952,6 +48952,9 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -49001,9 +49004,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "hypervoice": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -49206,6 +49206,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -49267,9 +49270,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -49478,6 +49478,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -49539,9 +49542,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -49694,6 +49694,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -49740,9 +49743,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -49863,6 +49863,9 @@ exports.BattleLearnsets = {
             "steelwing": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -49912,9 +49915,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -50026,6 +50026,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "voltswitch": [
                 "M"
             ],
@@ -50081,9 +50084,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -50199,6 +50199,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -50248,9 +50251,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -50372,6 +50372,12 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -50414,13 +50420,7 @@ exports.BattleLearnsets = {
             "takedown": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "doubleedge": [
@@ -50528,6 +50528,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -50580,9 +50583,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "sleeptalk": [
@@ -51042,6 +51042,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -51130,9 +51133,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -51320,6 +51320,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -51408,9 +51411,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -51596,6 +51596,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -51645,6 +51648,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -51722,9 +51728,6 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -51768,9 +51771,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -51932,6 +51932,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -51981,6 +51984,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -52058,9 +52064,6 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -52104,9 +52107,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -52268,6 +52268,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -52317,6 +52320,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -52394,9 +52400,6 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -52440,9 +52443,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -53359,6 +53359,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -53396,9 +53399,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -53509,6 +53509,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -53552,9 +53555,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -53678,6 +53678,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -53703,6 +53706,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "throatchop": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -53750,9 +53756,6 @@ exports.BattleLearnsets = {
             "mudbomb": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -53772,9 +53775,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -53932,6 +53932,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -53996,9 +53999,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -54131,6 +54131,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -54156,6 +54159,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "throatchop": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -54203,9 +54209,6 @@ exports.BattleLearnsets = {
             "mudbomb": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -54225,9 +54228,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -54340,6 +54340,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -54398,9 +54401,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "partingshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -54546,6 +54546,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -54610,9 +54613,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "partingshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -54794,6 +54794,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -54873,9 +54876,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "partingshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -55060,6 +55060,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -55139,9 +55142,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "partingshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -55292,6 +55292,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "shadowball": [
                 "M"
             ],
@@ -55316,6 +55319,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -55326,9 +55332,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "knockoff": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -55359,9 +55362,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -55490,6 +55490,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -55520,6 +55523,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -55542,9 +55548,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "knockoff": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -55575,9 +55578,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -56076,6 +56076,9 @@ exports.BattleLearnsets = {
             "leechlife": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -56089,6 +56092,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "toxic": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "acrobatics": [
@@ -56127,9 +56133,6 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -56143,9 +56146,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "icepunch": [
@@ -56276,6 +56276,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -56292,6 +56295,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "toxic": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "acrobatics": [
@@ -56333,9 +56339,6 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -56346,9 +56349,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "sleeptalk": [
@@ -56479,7 +56479,13 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "acidspray": [
@@ -56522,12 +56528,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -56678,7 +56678,13 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "acidspray": [
@@ -56721,12 +56727,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -57907,6 +57907,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -57962,9 +57965,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -58114,6 +58114,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -58169,9 +58172,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -58423,6 +58423,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -58463,9 +58466,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -58622,6 +58622,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -58677,9 +58680,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -58836,6 +58836,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -58891,9 +58894,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -59142,6 +59142,9 @@ exports.BattleLearnsets = {
             "mistyexplosion": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -59185,9 +59188,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -59349,6 +59349,9 @@ exports.BattleLearnsets = {
             "mistyexplosion": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -59395,9 +59398,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -59718,6 +59718,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -59776,9 +59779,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "powergem": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -59900,7 +59900,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L29",
-                "T"
+                "M"
             ],
             "gigadrain": [
                 "L32",
@@ -60084,7 +60084,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L34",
-                "T"
+                "M"
             ],
             "gigadrain": [
                 "L37",
@@ -60263,7 +60263,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L39",
-                "T"
+                "M"
             ],
             "gigadrain": [
                 "L43",
@@ -60478,6 +60478,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -60514,6 +60517,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -60544,9 +60550,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -60572,9 +60575,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -60698,6 +60698,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -60737,6 +60740,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -60770,9 +60776,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -60798,9 +60801,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -61152,7 +61152,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L49",
-                "T"
+                "M"
             ],
             "airslash": [
                 "L54",
@@ -61313,7 +61313,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L49",
-                "T"
+                "M"
             ],
             "crunch": [
                 "M"
@@ -61503,6 +61503,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -61546,9 +61549,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "hydropump": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -61700,6 +61700,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -61764,9 +61767,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "muddywater": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -62271,6 +62271,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -62335,9 +62338,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -62453,6 +62453,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -62523,9 +62526,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -62664,6 +62664,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -62734,9 +62737,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -62877,6 +62877,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -62956,9 +62959,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -64740,14 +64740,14 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L30",
-                "T"
+                "M"
             ],
             "screech": [
                 "L35"
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crabhammer": [
                 "L45"
@@ -64990,14 +64990,14 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L30",
-                "T"
+                "M"
             ],
             "screech": [
                 "L35"
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crabhammer": [
                 "L45"
@@ -65282,6 +65282,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -65358,9 +65361,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -65548,6 +65548,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -65599,6 +65602,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -65641,9 +65647,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -65672,9 +65675,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -66964,6 +66964,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -66998,6 +67001,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "tripleaxel": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "aerialace": [
@@ -67042,9 +67048,6 @@ exports.BattleLearnsets = {
             "nastyplot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -67076,9 +67079,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -67203,6 +67203,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -67237,6 +67240,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "tripleaxel": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "aerialace": [
@@ -67281,9 +67287,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -67315,9 +67318,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -67445,6 +67445,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "acidspray": [
                 "T"
             ],
@@ -67503,9 +67506,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -67640,7 +67640,13 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "acidspray": [
@@ -67703,13 +67709,7 @@ exports.BattleLearnsets = {
             "upperhand": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -67813,6 +67813,9 @@ exports.BattleLearnsets = {
             "gunkshot": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "roar": [
                 "M"
             ],
@@ -67856,9 +67859,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalclaw": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -68014,6 +68014,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "roar": [
                 "M"
             ],
@@ -68066,9 +68069,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalclaw": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -68669,6 +68669,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "curse": [
                 "T"
             ],
@@ -68715,9 +68718,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -68843,6 +68843,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -68916,9 +68919,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wideguard": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -69762,6 +69762,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "amnesia": [
                 "T"
             ],
@@ -69820,9 +69823,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -69969,6 +69969,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "amnesia": [
                 "T"
             ],
@@ -70036,9 +70039,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -70445,6 +70445,9 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -70509,9 +70512,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "iciclespear": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -71028,6 +71028,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -71077,9 +71080,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -71220,6 +71220,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -71269,9 +71272,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -71411,6 +71411,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "firespin": [
                 "T"
             ],
@@ -71466,9 +71469,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -71612,6 +71612,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "endeavor": [
                 "T"
             ],
@@ -71670,9 +71673,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -71816,6 +71816,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "endeavor": [
                 "T"
             ],
@@ -71874,9 +71877,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -72792,6 +72792,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -72838,9 +72841,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "helpinghand": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -73230,6 +73230,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "firespin": [
                 "T"
             ],
@@ -73270,9 +73273,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -73552,6 +73552,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -73589,9 +73592,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -73727,6 +73727,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -73767,9 +73770,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -73943,6 +73943,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -74040,9 +74043,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "powergem": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -74231,6 +74231,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -74328,9 +74331,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "powergem": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -74773,6 +74773,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -74831,9 +74834,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -74938,6 +74938,9 @@ exports.BattleLearnsets = {
             "solarbeam": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -75035,9 +75038,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -75153,6 +75153,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -75210,9 +75213,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -75266,7 +75266,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L1",
-                "T"
+                "M"
             ],
             "energyball": [
                 "L1",
@@ -75353,6 +75353,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -75408,9 +75411,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "magicalleaf": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -75471,7 +75471,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L1",
-                "T"
+                "M"
             ],
             "energyball": [
                 "L1",
@@ -75584,6 +75584,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -75660,9 +75663,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -75735,7 +75735,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L1",
-                "T"
+                "M"
             ],
             "energyball": [
                 "L1",
@@ -75848,6 +75848,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -75924,9 +75927,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -76062,6 +76062,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "batonpass": [
                 "T"
             ],
@@ -76096,9 +76099,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -76223,6 +76223,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -76239,6 +76242,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "batonpass": [
@@ -76268,9 +76274,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -76287,9 +76290,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -76451,6 +76451,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -76479,6 +76482,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acrobatics": [
@@ -76520,9 +76529,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -76541,13 +76547,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -76709,6 +76709,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -76737,6 +76740,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "acrobatics": [
@@ -76778,9 +76787,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -76799,13 +76805,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -77080,6 +77080,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -77111,9 +77114,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -77285,6 +77285,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -77334,9 +77337,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -77520,6 +77520,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -77569,9 +77572,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -78852,6 +78852,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -78943,9 +78946,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "workup": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -79131,6 +79131,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -79171,9 +79174,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "sleeptalk": [
@@ -79320,6 +79320,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -79357,9 +79360,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "sleeptalk": [
@@ -79606,6 +79606,9 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -79652,9 +79655,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -79819,6 +79819,9 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -79877,9 +79880,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -80171,6 +80171,9 @@ exports.BattleLearnsets = {
             "grassknot": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -80241,9 +80244,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -80412,6 +80412,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -80443,6 +80446,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "aerialace": [
@@ -80517,9 +80526,6 @@ exports.BattleLearnsets = {
             "petalblizzard": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -80560,12 +80566,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -80668,6 +80668,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -80696,9 +80699,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -80792,6 +80792,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -80826,9 +80829,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -80927,6 +80927,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -80967,9 +80970,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "whirlpool": [
@@ -81102,6 +81102,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -81142,9 +81145,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -81278,6 +81278,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -81339,9 +81342,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -81490,6 +81490,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -81551,9 +81554,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -81727,6 +81727,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -81803,9 +81806,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -81979,6 +81979,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -82055,9 +82058,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -82261,6 +82261,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psyshock": [
                 "M"
             ],
@@ -82310,6 +82313,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "tripleaxel": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "zenheadbutt": [
@@ -82375,9 +82384,6 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "psychicterrain": [
                 "T"
             ],
@@ -82412,12 +82418,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -82624,6 +82624,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psyshock": [
                 "M"
             ],
@@ -82673,6 +82676,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "tripleaxel": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "zenheadbutt": [
@@ -82738,9 +82747,6 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "psychicterrain": [
                 "T"
             ],
@@ -82775,12 +82781,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -83088,6 +83088,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -83140,9 +83143,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -83415,6 +83415,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -83491,9 +83494,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "pounce": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -83609,6 +83609,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -83634,6 +83637,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "zenheadbutt": [
@@ -83663,9 +83669,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -83682,9 +83685,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -83808,6 +83808,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -83842,6 +83845,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "zenheadbutt": [
@@ -83901,9 +83907,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -83926,9 +83929,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -84068,6 +84068,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -84102,6 +84105,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "zenheadbutt": [
@@ -84170,9 +84176,6 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -84207,9 +84210,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -84314,6 +84314,9 @@ exports.BattleLearnsets = {
             "solarbeam": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "protect": [
                 "T"
             ],
@@ -84327,9 +84330,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -84414,7 +84414,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L64",
-                "T"
+                "M"
             ],
             "bugbuzz": [
                 "M"
@@ -84455,6 +84455,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -84480,9 +84483,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -84599,6 +84599,12 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -84624,12 +84630,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -84856,6 +84856,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rocksmash": [
                 "M"
             ],
@@ -84890,9 +84893,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -85054,6 +85054,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rocksmash": [
                 "M"
             ],
@@ -85103,9 +85106,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -85260,6 +85260,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -85306,9 +85309,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -85472,6 +85472,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -85530,9 +85533,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -86476,6 +86476,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -86513,6 +86516,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "thunderwave": [
@@ -86581,9 +86590,6 @@ exports.BattleLearnsets = {
             "phantomforce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -86606,12 +86612,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -86751,6 +86751,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -86788,6 +86791,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "thunderwave": [
@@ -86856,9 +86865,6 @@ exports.BattleLearnsets = {
             "phantomforce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -86881,12 +86887,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -87023,6 +87023,9 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -87090,9 +87093,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -87256,6 +87256,9 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -87323,9 +87326,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -87817,6 +87817,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -87881,9 +87884,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -88093,6 +88093,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -88157,9 +88160,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -88331,6 +88331,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -88401,9 +88404,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -88562,6 +88562,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -88641,9 +88644,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -88799,6 +88799,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -88878,9 +88881,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -89804,6 +89804,9 @@ exports.BattleLearnsets = {
             "lunge": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -89832,6 +89835,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "thunderwave": [
@@ -89867,9 +89873,6 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "raindance": [
                 "T"
             ],
@@ -89883,9 +89886,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -90007,6 +90007,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -90035,6 +90038,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "thunderwave": [
@@ -90073,9 +90079,6 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -90092,9 +90095,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -90653,6 +90653,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -90693,9 +90696,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -90840,6 +90840,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -90895,9 +90898,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -91940,6 +91940,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -91995,9 +91998,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -92134,6 +92134,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -92195,9 +92198,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -92334,6 +92334,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -92395,9 +92398,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -92534,6 +92534,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -92580,9 +92583,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "doubleedge": [
@@ -92899,6 +92899,9 @@ exports.BattleLearnsets = {
             "lunge": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -92990,9 +92993,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nightshade": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -93130,6 +93130,9 @@ exports.BattleLearnsets = {
             "focuspunch": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -93191,9 +93194,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -93500,6 +93500,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -93543,9 +93546,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -93691,6 +93691,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -93722,6 +93725,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "throatchop": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "aerialace": [
@@ -93757,9 +93766,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -93781,13 +93787,7 @@ exports.BattleLearnsets = {
             "takedown": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -93902,6 +93902,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -93957,9 +93960,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -94119,6 +94119,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -94192,9 +94195,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -94528,6 +94528,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -94589,9 +94592,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -94742,6 +94742,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -94803,9 +94806,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -94904,7 +94904,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "taunt": [
                 "L43",
@@ -94967,6 +94967,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "poisonjab": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "rest": [
@@ -95036,9 +95039,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -95225,6 +95225,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -95289,9 +95292,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -95688,6 +95688,9 @@ exports.BattleLearnsets = {
             "skillswap": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -95758,9 +95761,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -96208,6 +96208,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "dragondance": [
                 "T"
             ],
@@ -96242,9 +96245,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -96387,6 +96387,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "avalanche": [
                 "T"
             ],
@@ -96442,9 +96445,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -97242,7 +97242,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L44",
-                "T"
+                "M"
             ],
             "brickbreak": [
                 "M"
@@ -97374,7 +97374,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L48",
-                "T"
+                "M"
             ],
             "brickbreak": [
                 "M"
@@ -97819,7 +97819,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L30",
-                "T"
+                "M"
             ],
             "hoarfrost": [
                 "L30",
@@ -97974,7 +97974,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L30",
-                "T"
+                "M"
             ],
             "hoarfrost": [
                 "L30",
@@ -98129,7 +98129,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L30",
-                "T"
+                "M"
             ],
             "hoarfrost": [
                 "L30",
@@ -98284,7 +98284,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L30",
-                "T"
+                "M"
             ],
             "hoarfrost": [
                 "L30",
@@ -98518,6 +98518,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -98597,9 +98600,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "magiccoat": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -98688,7 +98688,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "shadowsneak": [
                 "L19"
@@ -98862,7 +98862,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "shadowsneak": [
                 "L19"
@@ -99066,7 +99066,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "shadowsneak": [
                 "L19"
@@ -99278,7 +99278,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L24",
-                "T"
+                "M"
             ],
             "meanlook": [
                 "L28"
@@ -99455,7 +99455,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L24",
-                "T"
+                "M"
             ],
             "meanlook": [
                 "L28"
@@ -99509,6 +99509,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -99555,9 +99558,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "phantomforce": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -99653,7 +99653,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L24",
-                "T"
+                "M"
             ],
             "meanlook": [
                 "L28"
@@ -99716,6 +99716,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -99768,9 +99771,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "phantomforce": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -99945,6 +99945,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -100012,9 +100015,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -100524,6 +100524,12 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -100597,12 +100603,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "superpower": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -100760,6 +100760,12 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -100833,12 +100839,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "superpower": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -101391,7 +101391,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L47",
-                "T"
+                "M"
             ],
             "auroraveil": [
                 "L54"
@@ -103513,6 +103513,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -103565,9 +103568,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "heavyslam": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -103715,6 +103715,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -103776,9 +103779,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "knockoff": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -103938,6 +103938,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -103999,9 +104002,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "knockoff": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -104153,6 +104153,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -104196,9 +104199,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "powergem": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -104333,6 +104333,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -104376,9 +104379,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "iciclespear": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -104497,6 +104497,9 @@ exports.BattleLearnsets = {
             "meteorbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -104540,9 +104543,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalsound": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -106008,6 +106008,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "roar": [
                 "M"
             ],
@@ -106030,6 +106033,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -106071,9 +106077,6 @@ exports.BattleLearnsets = {
             "metalclaw": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -106105,9 +106108,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -106236,6 +106236,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "roar": [
                 "M"
             ],
@@ -106258,6 +106261,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -106299,9 +106305,6 @@ exports.BattleLearnsets = {
             "metalclaw": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -106333,9 +106336,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -106509,6 +106509,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -106573,9 +106576,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "whirlpool": [
@@ -106752,6 +106752,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -106816,9 +106819,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "whirlpool": [
@@ -106949,6 +106949,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -106974,6 +106977,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "thunderwave": [
@@ -107024,9 +107030,6 @@ exports.BattleLearnsets = {
             "metalsound": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -107052,9 +107055,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -107189,6 +107189,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -107268,9 +107271,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -107437,6 +107437,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -107522,9 +107525,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -107702,6 +107702,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -107787,9 +107790,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "psybeam": [
@@ -107954,6 +107954,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -108042,9 +108045,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -108732,6 +108732,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -108745,6 +108748,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -108789,9 +108798,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -108810,13 +108816,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "doubleedge": [
@@ -108958,6 +108958,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -108974,6 +108977,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -109021,9 +109030,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -109051,13 +109057,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "doubleedge": [
@@ -109225,6 +109225,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -109256,6 +109259,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "throatchop": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -109309,9 +109318,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -109342,13 +109348,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "vacuumwave": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -110034,6 +110034,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -110065,9 +110068,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -110154,6 +110154,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -110185,9 +110188,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -110281,6 +110281,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -110318,9 +110321,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -110747,7 +110747,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L30",
-                "T"
+                "M"
             ],
             "screech": [
                 "L34"
@@ -110801,6 +110801,9 @@ exports.BattleLearnsets = {
             "lunge": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -110835,9 +110838,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "pounce": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -111442,6 +111442,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -111479,9 +111482,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "fling": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -111643,6 +111643,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -111704,9 +111707,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -112780,6 +112780,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -112823,9 +112826,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "dreameater": [
@@ -113008,7 +113008,13 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "acrobatics": [
@@ -113066,12 +113072,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -113193,6 +113193,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "voltswitch": [
                 "M"
             ],
@@ -113251,9 +113254,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -113358,6 +113358,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -113404,9 +113407,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -113534,6 +113534,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -113589,9 +113592,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "muddywater": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -114418,6 +114418,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -114485,9 +114488,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -114607,6 +114607,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -114680,9 +114683,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -114793,6 +114793,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -114851,9 +114854,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -115031,6 +115031,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -115053,6 +115056,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "tripleaxel": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "thunderwave": [
@@ -115100,9 +115106,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -115122,9 +115125,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -115284,6 +115284,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -115306,6 +115309,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "tripleaxel": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "thunderwave": [
@@ -115353,9 +115359,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -115375,9 +115378,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -115507,6 +115507,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "confide": [
                 "T"
             ],
@@ -115550,9 +115553,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "superfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -115695,6 +115695,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "confide": [
                 "T"
             ],
@@ -115744,9 +115747,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "superfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -116655,6 +116655,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -116683,9 +116686,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -116814,6 +116814,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "foulplay": [
                 "T"
             ],
@@ -116857,9 +116860,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -117724,6 +117724,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -117761,9 +117764,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -117946,6 +117946,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -118001,9 +118004,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -118201,6 +118201,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -118256,9 +118259,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -118684,7 +118684,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L42",
-                "T"
+                "M"
             ],
             "acupressure": [
                 "L45"
@@ -118861,7 +118861,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L44",
-                "T"
+                "M"
             ],
             "acupressure": [
                 "L49"
@@ -119107,6 +119107,9 @@ exports.BattleLearnsets = {
             "gunkshot": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -119132,6 +119135,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "acidspray": [
@@ -119173,9 +119179,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -119207,9 +119210,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -119329,6 +119329,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -119360,6 +119363,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "acidspray": [
@@ -119404,9 +119410,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -119438,9 +119441,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -119682,7 +119682,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L42",
-                "T"
+                "M"
             ],
             "bounce": [
                 "L45"
@@ -119816,7 +119816,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L48",
-                "T"
+                "M"
             ],
             "bounce": [
                 "L53"
@@ -120609,6 +120609,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -120652,9 +120655,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -120762,6 +120762,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -120805,9 +120808,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -120915,6 +120915,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -120958,9 +120961,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -121068,6 +121068,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -121111,9 +121114,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -121221,6 +121221,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -121264,9 +121267,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -121374,6 +121374,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -121417,9 +121420,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -121547,6 +121547,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -121572,6 +121575,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -121622,9 +121628,6 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -121647,9 +121650,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -121798,6 +121798,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -121820,6 +121823,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -121867,9 +121873,6 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "raindance": [
                 "T"
             ],
@@ -121889,9 +121892,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -122052,6 +122052,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psyshock": [
                 "M"
             ],
@@ -122077,6 +122080,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -122118,9 +122124,6 @@ exports.BattleLearnsets = {
             "knockoff": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -122143,9 +122146,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -123187,6 +123187,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -123239,9 +123242,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -123344,6 +123344,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -123384,9 +123387,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "heatcrash": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -123550,6 +123550,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -123605,9 +123608,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -123747,6 +123747,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -123802,9 +123805,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -124080,6 +124080,9 @@ exports.BattleLearnsets = {
             "surf": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -124111,9 +124114,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scald": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -124241,6 +124241,9 @@ exports.BattleLearnsets = {
             "surf": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -124287,9 +124290,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -124387,6 +124387,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -124432,6 +124435,12 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -124465,9 +124474,6 @@ exports.BattleLearnsets = {
             "lashout": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -124487,12 +124493,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -125018,6 +125018,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -125154,12 +125160,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -125402,6 +125402,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -125538,12 +125544,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -125786,6 +125786,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -125922,12 +125928,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -126170,6 +126170,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -126306,12 +126312,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -126554,6 +126554,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -126690,12 +126696,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -126938,6 +126938,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -127074,12 +127080,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -127322,6 +127322,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -127458,12 +127464,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -127706,6 +127706,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -127842,12 +127848,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -128090,6 +128090,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -128226,12 +128232,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -128474,6 +128474,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -128610,12 +128616,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -128858,6 +128858,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -128994,12 +129000,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -129242,6 +129242,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -129378,12 +129384,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -129626,6 +129626,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -129762,12 +129768,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -130010,6 +130010,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -130146,12 +130152,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -130394,6 +130394,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -130530,12 +130536,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -130778,6 +130778,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -130914,12 +130920,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -131162,6 +131162,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -131298,12 +131304,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -131546,6 +131546,12 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -131684,12 +131690,6 @@ exports.BattleLearnsets = {
             "wildcharge": [
                 "T"
             ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
-                "T"
-            ],
             "bodyslam": [
                 "T"
             ],
@@ -131819,6 +131819,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -131853,6 +131856,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "thunderwave": [
@@ -131903,9 +131912,6 @@ exports.BattleLearnsets = {
             "powerswap": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -131930,13 +131936,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "firepunch": [
@@ -132534,6 +132534,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -132571,9 +132574,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -132695,6 +132695,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -132720,6 +132723,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -132767,9 +132773,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -132786,9 +132789,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -132932,6 +132932,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -132957,6 +132960,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -133013,9 +133019,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -133038,9 +133041,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -133169,6 +133169,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "airslash": [
                 "T"
             ],
@@ -133203,9 +133206,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -133328,6 +133328,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "airslash": [
                 "T"
             ],
@@ -133365,9 +133368,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -133516,6 +133516,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "airslash": [
                 "T"
             ],
@@ -133565,9 +133568,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -133724,6 +133724,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "airslash": [
                 "T"
             ],
@@ -133776,9 +133779,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -134071,6 +134071,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -134132,9 +134135,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lastresort": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -134728,6 +134728,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -134777,9 +134780,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -134903,6 +134903,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -134961,9 +134964,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -135253,6 +135253,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -135320,9 +135323,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -135474,6 +135474,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -135534,9 +135537,6 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "willowisp": [
-                "T"
-            ],
             "workup": [
                 "T"
             ],
@@ -135588,7 +135588,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L25",
-                "T"
+                "M"
             ],
             "amnesia": [
                 "L28"
@@ -135646,6 +135646,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "overheat": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "rest": [
@@ -135721,9 +135724,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -136053,6 +136053,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -136120,9 +136123,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -136598,6 +136598,9 @@ exports.BattleLearnsets = {
             "steelwing": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -136617,9 +136620,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -136716,6 +136716,9 @@ exports.BattleLearnsets = {
             "steelwing": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -136735,9 +136738,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -136837,6 +136837,9 @@ exports.BattleLearnsets = {
             "steelwing": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -136865,9 +136868,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -137661,6 +137661,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -137725,9 +137728,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "venomdrench": [
@@ -137865,6 +137865,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -137935,9 +137938,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "venomdrench": [
@@ -138041,6 +138041,9 @@ exports.BattleLearnsets = {
             "scorchingsands": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -138084,9 +138087,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -138202,6 +138202,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -138257,9 +138260,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -138390,6 +138390,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -138451,9 +138454,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mistyterrain": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -138635,6 +138635,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -138696,9 +138699,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mistyterrain": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -138846,6 +138846,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -138880,9 +138883,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -139006,6 +139006,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -139040,9 +139043,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -139175,6 +139175,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -139215,9 +139218,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -139608,6 +139608,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -139648,9 +139651,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "powerwhip": [
@@ -139799,6 +139799,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -139839,9 +139842,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -139983,6 +139983,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -140020,9 +140023,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -140346,7 +140346,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L39",
-                "T"
+                "M"
             ],
             "entrainment": [
                 "L43"
@@ -140861,6 +140861,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "assurance": [
                 "T"
             ],
@@ -140910,9 +140913,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -141159,6 +141159,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "encore": [
                 "T"
             ],
@@ -141190,9 +141193,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -142722,6 +142722,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -142792,9 +142795,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -142947,6 +142947,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -143029,9 +143032,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -143173,6 +143173,9 @@ exports.BattleLearnsets = {
             "grassknot": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -143192,6 +143195,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -143218,9 +143227,6 @@ exports.BattleLearnsets = {
             "heatwave": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -143228,12 +143234,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -143363,6 +143363,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -143391,6 +143394,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -143444,9 +143453,6 @@ exports.BattleLearnsets = {
             "powerswap": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -143460,12 +143466,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -143598,6 +143598,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -143626,6 +143629,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
                 "M"
             ],
             "zenheadbutt": [
@@ -143679,9 +143688,6 @@ exports.BattleLearnsets = {
             "powerswap": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -143695,12 +143701,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -143820,6 +143820,12 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -143857,12 +143863,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -144009,6 +144009,12 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -144067,12 +144073,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -144222,6 +144222,12 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -144280,12 +144286,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -144530,7 +144530,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L36",
-                "T"
+                "M"
             ],
             "rockpolish": [
                 "L40"
@@ -144659,7 +144659,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L38",
-                "T"
+                "M"
             ],
             "rockpolish": [
                 "L44"
@@ -144855,6 +144855,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -144949,9 +144952,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -145094,6 +145094,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -145194,9 +145197,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -145490,7 +145490,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "craftyshield": [
                 "L20"
@@ -145645,7 +145645,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "craftyshield": [
                 "L20"
@@ -145823,7 +145823,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L20",
-                "T"
+                "M"
             ],
             "craftyshield": [
                 "L20"
@@ -145988,7 +145988,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L20",
-                "T"
+                "M"
             ],
             "craftyshield": [
                 "L20"
@@ -146559,7 +146559,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L21",
-                "T"
+                "M"
             ],
             "rockslide": [
                 "L24",
@@ -146742,7 +146742,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L21",
-                "T"
+                "M"
             ],
             "rockslide": [
                 "L24",
@@ -147513,6 +147513,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "confuseray": [
                 "T"
             ],
@@ -147564,9 +147567,6 @@ exports.BattleLearnsets = {
             "trick": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "endure": [
                 "T"
             ],
@@ -147604,7 +147604,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L1",
-                "T"
+                "M"
             ],
             "honeclaws": [
                 "L1"
@@ -147882,6 +147882,12 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "confuseray": [
                 "T"
             ],
@@ -147936,12 +147942,6 @@ exports.BattleLearnsets = {
             "trick": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
             "endure": [
                 "T"
             ],
@@ -147979,7 +147979,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L1",
-                "T"
+                "M"
             ],
             "honeclaws": [
                 "L1"
@@ -148088,6 +148088,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -148152,9 +148155,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -148283,6 +148283,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -148320,9 +148323,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -148456,6 +148456,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -148499,9 +148502,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -148941,6 +148941,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -149011,9 +149014,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -149466,6 +149466,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -149536,9 +149539,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nightshade": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "psychicterrain": [
@@ -151552,6 +151552,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -151589,9 +151592,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "speedswap": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -151651,7 +151651,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L32",
-                "T"
+                "M"
             ],
             "slash": [
                 "L32"
@@ -151786,7 +151786,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L32",
-                "T"
+                "M"
             ],
             "slash": [
                 "L32"
@@ -152263,6 +152263,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -152294,9 +152297,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -152437,6 +152437,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -152474,9 +152477,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -152741,6 +152741,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -152766,9 +152769,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -152881,6 +152881,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "charge": [
                 "T"
             ],
@@ -152912,9 +152915,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -153745,6 +153745,9 @@ exports.BattleLearnsets = {
             "thunder": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "voltswitch": [
                 "M"
             ],
@@ -153782,9 +153785,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -153886,6 +153886,9 @@ exports.BattleLearnsets = {
             "lunge": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -153911,6 +153914,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "voltswitch": [
@@ -153976,9 +153982,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -154001,9 +154004,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -154446,7 +154446,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L20",
-                "T"
+                "M"
             ],
             "flameburst": [
                 "L24"
@@ -154600,7 +154600,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L20",
-                "T"
+                "M"
             ],
             "firespin": [
                 "L24",
@@ -154768,7 +154768,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L1",
-                "T"
+                "M"
             ],
             "memento": [
                 "L1"
@@ -155013,6 +155013,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -155050,9 +155053,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -155187,6 +155187,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -155227,9 +155230,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -155382,6 +155382,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -155425,9 +155428,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -155538,6 +155538,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rocksmash": [
                 "M"
             ],
@@ -155557,6 +155560,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "aerialace": [
@@ -155595,9 +155601,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -155614,9 +155617,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -155764,6 +155764,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "roar": [
                 "M"
             ],
@@ -155792,6 +155795,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "aerialace": [
@@ -155842,9 +155848,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -155867,9 +155870,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -156223,7 +156223,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L36",
-                "T"
+                "M"
             ],
             "recover": [
                 "L40"
@@ -156688,7 +156688,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L30",
-                "T"
+                "M"
             ],
             "drainpunch": [
                 "L35",
@@ -156741,6 +156741,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -156790,9 +156793,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -156859,7 +156859,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L30",
-                "T"
+                "M"
             ],
             "drainpunch": [
                 "L35",
@@ -156913,6 +156913,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "poisonjab": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "reflect": [
@@ -156973,9 +156976,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -157118,6 +157118,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -157176,9 +157179,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -157333,6 +157333,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -157388,9 +157391,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -157559,6 +157559,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -157641,9 +157644,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -157783,6 +157783,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -157808,6 +157811,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thief": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "thunderwave": [
@@ -157837,9 +157843,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -157859,9 +157862,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -157962,6 +157962,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -157990,6 +157993,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "throatchop": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "thunderwave": [
@@ -158022,9 +158028,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -158047,9 +158050,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -158176,6 +158176,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -158231,9 +158234,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -158500,6 +158500,9 @@ exports.BattleLearnsets = {
             "steelwing": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -158537,9 +158540,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -158652,6 +158652,9 @@ exports.BattleLearnsets = {
             "steelwing": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -158701,9 +158704,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -158835,6 +158835,9 @@ exports.BattleLearnsets = {
             "snarl": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -158905,9 +158908,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -159041,6 +159041,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -159078,9 +159081,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -159212,6 +159212,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -159264,9 +159267,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -159381,6 +159381,9 @@ exports.BattleLearnsets = {
             "overheat": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -159405,6 +159408,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -159426,9 +159432,6 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -159448,9 +159451,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "superpower": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -159511,7 +159511,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L32",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L36",
@@ -160078,6 +160078,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -160148,9 +160151,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -160255,6 +160255,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -160279,13 +160285,7 @@ exports.BattleLearnsets = {
             "sunnyday": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -160434,6 +160434,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -160464,13 +160470,7 @@ exports.BattleLearnsets = {
             "sunnyday": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -160594,6 +160594,9 @@ exports.BattleLearnsets = {
             "voltswitch": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -160652,9 +160655,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -160791,6 +160791,9 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -160831,9 +160834,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -160972,6 +160972,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -161021,9 +161024,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -161157,6 +161157,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -161209,9 +161212,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -161345,6 +161345,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -161397,9 +161400,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -161548,6 +161548,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -161609,9 +161612,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -161760,6 +161760,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -161821,9 +161824,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -161973,6 +161973,9 @@ exports.BattleLearnsets = {
             "tailwind": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -162037,9 +162040,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -162411,6 +162411,9 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "bulkup": [
                 "T"
             ],
@@ -162451,9 +162454,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -162590,6 +162590,9 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "bulkup": [
                 "T"
             ],
@@ -162630,9 +162633,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -163395,6 +163395,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -163441,9 +163444,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -163581,6 +163581,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -163627,9 +163630,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -163685,7 +163685,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L43",
-                "T"
+                "M"
             ],
             "relicsong": [
                 "L50"
@@ -163751,6 +163751,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "playrough": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "psyshock": [
@@ -163823,9 +163826,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -163911,7 +163911,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L43",
-                "T"
+                "M"
             ],
             "relicsong": [
                 "L50"
@@ -163977,6 +163977,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "playrough": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "psyshock": [
@@ -164049,9 +164052,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -164142,7 +164142,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L42",
-                "T"
+                "M"
             ],
             "triattack": [
                 "L44",
@@ -164247,6 +164247,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -164278,9 +164281,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -164335,7 +164335,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L42",
-                "T"
+                "M"
             ],
             "triattack": [
                 "L44",
@@ -164440,6 +164440,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -164471,9 +164474,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -164528,7 +164528,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L42",
-                "T"
+                "M"
             ],
             "triattack": [
                 "L44",
@@ -164633,6 +164633,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -164664,9 +164667,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -164721,7 +164721,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L42",
-                "T"
+                "M"
             ],
             "triattack": [
                 "L44",
@@ -164826,6 +164826,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -164857,9 +164860,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -164914,7 +164914,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L42",
-                "T"
+                "M"
             ],
             "triattack": [
                 "L44",
@@ -165019,6 +165019,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -165050,9 +165053,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -165151,6 +165151,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -165215,9 +165218,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalclaw": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -165344,6 +165344,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -165423,9 +165426,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalclaw": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -165596,6 +165596,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -165687,9 +165690,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalclaw": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -165878,6 +165878,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -165969,9 +165972,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalclaw": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -166073,7 +166073,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L38",
-                "T"
+                "M"
             ],
             "psychic": [
                 "L41",
@@ -166105,6 +166105,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "overheat": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "rest": [
@@ -166141,9 +166144,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -166227,7 +166227,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L45",
-                "T"
+                "M"
             ],
             "psychic": [
                 "L49",
@@ -166262,6 +166262,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "overheat": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "rest": [
@@ -166310,9 +166313,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -166416,7 +166416,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L51",
-                "T"
+                "M"
             ],
             "psychic": [
                 "L57",
@@ -166464,6 +166464,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "overheat": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "psychicnoise": [
@@ -166545,9 +166548,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nightshade": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -166657,7 +166657,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L51",
-                "T"
+                "M"
             ],
             "psychic": [
                 "L57",
@@ -166705,6 +166705,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "overheat": [
+                "M"
+            ],
+            "poweruppunch": [
                 "M"
             ],
             "psychicnoise": [
@@ -166786,9 +166789,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nightshade": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -166917,6 +166917,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -166941,6 +166944,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -166959,9 +166965,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -166978,9 +166981,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -167082,6 +167082,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -167106,6 +167109,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -167127,9 +167133,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -167146,9 +167149,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -167282,6 +167282,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -167307,6 +167310,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "waterfall": [
@@ -167336,9 +167342,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -167358,9 +167361,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -167497,6 +167497,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -167522,6 +167525,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "waterfall": [
@@ -167551,9 +167557,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -167573,9 +167576,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -167689,6 +167689,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -167713,6 +167716,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -167725,9 +167731,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -167738,9 +167741,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -167866,6 +167866,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -167896,6 +167899,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -167920,9 +167926,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -167945,9 +167948,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -168057,6 +168057,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -168091,9 +168094,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -168198,6 +168198,12 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -168232,12 +168238,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "doubleedge": [
@@ -168356,6 +168356,12 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -168393,12 +168399,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "doubleedge": [
@@ -168553,6 +168553,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -168587,9 +168590,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -168705,6 +168705,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -168739,9 +168742,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -168876,6 +168876,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -168913,9 +168916,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -169811,6 +169811,9 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -169875,9 +169878,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -170054,6 +170054,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -170091,6 +170094,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "zenheadbutt": [
@@ -170144,9 +170150,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -170181,9 +170184,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -170298,6 +170298,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -170350,9 +170353,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -170611,6 +170611,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -170669,9 +170672,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -170812,6 +170812,9 @@ exports.BattleLearnsets = {
             "playrough": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -170864,9 +170867,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "nastyplot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -172504,6 +172504,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -172534,6 +172537,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "assurance": [
                 "T"
             ],
@@ -172559,9 +172565,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -172595,9 +172598,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -172732,6 +172732,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -172757,6 +172760,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "torment": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "assurance": [
@@ -172801,9 +172807,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -172841,9 +172844,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "whirlpool": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -173303,6 +173303,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -173331,9 +173334,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -173467,6 +173467,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -173501,9 +173504,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -173620,6 +173620,9 @@ exports.BattleLearnsets = {
             "surf": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -173651,9 +173654,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaleshot": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -173783,6 +173783,9 @@ exports.BattleLearnsets = {
             "surf": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -173835,9 +173838,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -174750,6 +174750,9 @@ exports.BattleLearnsets = {
             "poisonjab": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -174781,6 +174784,12 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "zenheadbutt": [
@@ -174822,9 +174831,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -174844,12 +174850,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -174977,6 +174977,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -175020,9 +175023,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -176157,7 +176157,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "hex": [
                 "L20",
@@ -176213,6 +176213,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -176265,9 +176268,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -176338,7 +176338,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "hex": [
                 "L20",
@@ -176412,6 +176412,9 @@ exports.BattleLearnsets = {
             "poltergeist": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychic": [
                 "M"
             ],
@@ -176443,6 +176446,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "trailblaze": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "drainpunch": [
@@ -176487,9 +176493,6 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "poweruppunch": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -176518,9 +176521,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -176630,6 +176630,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -176676,9 +176679,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -176788,6 +176788,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -176834,9 +176837,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -176946,6 +176946,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -176992,9 +176995,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -177104,6 +177104,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -177150,9 +177153,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -177281,6 +177281,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -177339,9 +177342,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -177470,6 +177470,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -177528,9 +177531,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -177659,6 +177659,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -177717,9 +177720,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -177848,6 +177848,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "allyswitch": [
                 "T"
             ],
@@ -177906,9 +177909,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -178500,6 +178500,12 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -178536,13 +178542,7 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "wildcharge": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -178691,6 +178691,12 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -178739,16 +178745,10 @@ exports.BattleLearnsets = {
             "uproar": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "waterpulse": [
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -179220,6 +179220,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -179254,9 +179257,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -180308,6 +180308,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -180375,9 +180378,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lashout": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -180514,6 +180514,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -180590,9 +180593,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "phantomforce": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -180781,6 +180781,9 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -180833,9 +180836,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -181202,7 +181202,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L1",
-                "T"
+                "M"
             ],
             "astonish": [
                 "L1"
@@ -181428,7 +181428,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L1",
-                "T"
+                "M"
             ],
             "leafstorm": [
                 "L1",
@@ -181723,6 +181723,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -181763,12 +181769,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -181870,6 +181870,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -181910,12 +181916,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -182077,6 +182077,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -182150,12 +182156,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -182729,6 +182729,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -182772,9 +182775,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -182868,6 +182868,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -182911,9 +182914,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -183028,6 +183028,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -183086,9 +183089,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -183194,6 +183194,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -183240,9 +183243,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -183360,6 +183360,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -183421,9 +183424,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -183553,6 +183553,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -183616,9 +183619,6 @@ exports.BattleLearnsets = {
             "thunderfang": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "wildcharge": [
                 "T"
             ],
@@ -183672,7 +183672,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L30",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L35",
@@ -183794,7 +183794,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L38",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L43",
@@ -183920,7 +183920,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L1",
-                "T"
+                "M"
             ],
             "bugbite": [
                 "L1",
@@ -184106,7 +184106,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L1",
-                "T"
+                "M"
             ],
             "bugbite": [
                 "L1",
@@ -184352,6 +184352,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -184389,9 +184392,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -184535,6 +184535,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -184584,9 +184587,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -184736,6 +184736,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -184785,9 +184788,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "raindance": [
@@ -184932,6 +184932,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -184951,9 +184954,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -185071,6 +185071,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -185090,9 +185093,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -185210,6 +185210,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -185229,9 +185232,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -185349,6 +185349,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -185368,9 +185371,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -185483,6 +185483,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -185517,9 +185520,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -185648,6 +185648,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -185691,9 +185694,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -185822,6 +185822,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -185865,9 +185868,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trick": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -186894,6 +186894,9 @@ exports.BattleLearnsets = {
             "surf": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -186922,9 +186925,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaleshot": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "whirlpool": [
@@ -187027,6 +187027,9 @@ exports.BattleLearnsets = {
             "surf": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -187055,9 +187058,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaleshot": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "whirlpool": [
@@ -187710,6 +187710,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "endeavor": [
                 "T"
             ],
@@ -187732,9 +187735,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -187849,6 +187849,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "endeavor": [
                 "T"
             ],
@@ -187877,9 +187880,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -187997,6 +187997,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "endeavor": [
                 "T"
             ],
@@ -188025,9 +188028,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "waterpulse": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -188072,7 +188072,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L30",
-                "T"
+                "M"
             ],
             "synthesis": [
                 "L35"
@@ -188200,7 +188200,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L30",
-                "T"
+                "M"
             ],
             "synthesis": [
                 "L37"
@@ -188355,7 +188355,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L30",
-                "T"
+                "M"
             ],
             "synthesis": [
                 "L37"
@@ -188833,6 +188833,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -188888,9 +188891,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -189049,6 +189049,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -189122,9 +189125,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -189286,6 +189286,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -189359,9 +189362,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -190089,6 +190089,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -190141,9 +190144,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -190268,6 +190268,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -190311,9 +190314,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -190646,6 +190646,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -190695,9 +190698,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "vacuumwave": [
@@ -190931,6 +190931,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "assurance": [
                 "T"
             ],
@@ -190980,9 +190983,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -191137,6 +191137,9 @@ exports.BattleLearnsets = {
             "waterfall": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "assurance": [
                 "T"
             ],
@@ -191186,9 +191189,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -191676,7 +191676,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "ironhead": [
                 "L45",
@@ -191710,6 +191710,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "roar": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "thunderwave": [
@@ -191746,9 +191749,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -191852,7 +191852,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -191916,6 +191916,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -191982,9 +191985,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -192091,7 +192091,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -192155,6 +192155,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -192221,9 +192224,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -192330,7 +192330,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -192394,6 +192394,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -192460,9 +192463,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -192569,7 +192569,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -192633,6 +192633,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -192699,9 +192702,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -192808,7 +192808,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -192872,6 +192872,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -192938,9 +192941,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -193047,7 +193047,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -193111,6 +193111,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -193177,9 +193180,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -193286,7 +193286,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -193350,6 +193350,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -193416,9 +193419,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -193525,7 +193525,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -193589,6 +193589,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -193655,9 +193658,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -193764,7 +193764,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -193828,6 +193828,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -193894,9 +193897,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -194003,7 +194003,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -194067,6 +194067,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -194133,9 +194136,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -194242,7 +194242,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -194306,6 +194306,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -194372,9 +194375,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -194481,7 +194481,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -194545,6 +194545,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -194611,9 +194614,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -194720,7 +194720,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -194784,6 +194784,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -194850,9 +194853,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -194959,7 +194959,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -195023,6 +195023,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -195089,9 +195092,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -195198,7 +195198,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -195262,6 +195262,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -195328,9 +195331,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -195437,7 +195437,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -195501,6 +195501,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -195567,9 +195570,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -195676,7 +195676,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -195740,6 +195740,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -195806,9 +195809,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -195915,7 +195915,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L40",
-                "T"
+                "M"
             ],
             "crunch": [
                 "L45",
@@ -195979,6 +195979,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "thunderbolt": [
+                "M"
+            ],
+            "uturn": [
                 "M"
             ],
             "zenheadbutt": [
@@ -196045,9 +196048,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "terrainpulse": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -196186,6 +196186,9 @@ exports.BattleLearnsets = {
             "stoneedge": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -196214,9 +196217,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sandstorm": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -196314,6 +196314,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -196375,9 +196378,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -196517,6 +196517,9 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -196578,9 +196581,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "workup": [
@@ -196697,6 +196697,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "voltswitch": [
                 "M"
             ],
@@ -196755,9 +196758,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -196874,6 +196874,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "voltswitch": [
                 "M"
             ],
@@ -196932,9 +196935,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -197062,6 +197062,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -197117,12 +197123,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -197247,6 +197247,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -197302,12 +197308,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -197432,6 +197432,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -197487,12 +197493,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -197617,6 +197617,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -197672,12 +197678,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -198363,6 +198363,9 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "breakingswipe": [
                 "T"
             ],
@@ -198394,9 +198397,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -198522,6 +198522,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -198574,9 +198577,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -198735,6 +198735,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -198814,9 +198817,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -198984,6 +198984,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -199063,9 +199066,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -199224,6 +199224,9 @@ exports.BattleLearnsets = {
             "torment": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "voltswitch": [
                 "M"
             ],
@@ -199264,9 +199267,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "workup": [
@@ -200233,6 +200233,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -200282,9 +200285,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -200494,7 +200494,7 @@ exports.BattleLearnsets = {
         "learnset": {
             "poweruppunch": [
                 "L1",
-                "T"
+                "M"
             ],
             "harden": [
                 "L1"
@@ -200812,6 +200812,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "assurance": [
                 "T"
             ],
@@ -200840,9 +200843,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -201222,7 +201222,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L47",
-                "T"
+                "M"
             ],
             "defog": [
                 "L50"
@@ -201635,6 +201635,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -201696,9 +201699,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -201845,6 +201845,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -201906,9 +201909,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -202055,6 +202055,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -202116,9 +202119,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -202265,6 +202265,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -202326,9 +202329,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -202947,6 +202947,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -203011,9 +203014,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "superpower": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "workup": [
@@ -203273,6 +203273,12 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -203331,12 +203337,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -203577,7 +203577,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L55",
-                "T"
+                "M"
             ],
             "fireblast": [
                 "L65",
@@ -204343,6 +204343,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -204389,9 +204392,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -204483,6 +204483,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -204532,9 +204535,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -204672,6 +204672,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -204742,9 +204745,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -204882,6 +204882,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -204952,9 +204955,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -205048,6 +205048,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -205094,9 +205097,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -205181,6 +205181,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -205233,9 +205236,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -205363,6 +205363,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -205429,13 +205435,7 @@ exports.BattleLearnsets = {
             "takedown": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -205566,6 +205566,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -205632,13 +205638,7 @@ exports.BattleLearnsets = {
             "takedown": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "weatherball": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -205690,7 +205690,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L24",
-                "T"
+                "M"
             ],
             "liquidation": [
                 "L28",
@@ -205793,7 +205793,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L30",
-                "T"
+                "M"
             ],
             "liquidation": [
                 "L36",
@@ -205909,7 +205909,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L30",
-                "T"
+                "M"
             ],
             "liquidation": [
                 "L38",
@@ -206099,7 +206099,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L30",
-                "T"
+                "M"
             ],
             "liquidation": [
                 "L38",
@@ -206589,6 +206589,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -206614,9 +206617,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -206695,6 +206695,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -206726,9 +206729,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -206843,6 +206843,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -206895,9 +206898,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -207018,6 +207018,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -207070,9 +207073,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -207312,6 +207312,9 @@ exports.BattleLearnsets = {
             "solarbeam": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -207379,9 +207382,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wonderroom": [
@@ -207485,6 +207485,9 @@ exports.BattleLearnsets = {
             "solarbeam": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -207552,9 +207555,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wonderroom": [
@@ -207763,6 +207763,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -207803,9 +207806,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -209076,6 +209076,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "curse": [
                 "T"
             ],
@@ -209101,9 +209104,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -209209,6 +209209,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -209255,9 +209258,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -209384,6 +209384,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -209433,9 +209436,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -209565,6 +209565,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -209614,9 +209617,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -209754,6 +209754,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -209803,9 +209806,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -209909,6 +209909,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -209958,9 +209961,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -211765,6 +211765,9 @@ exports.BattleLearnsets = {
             "flash": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -211775,9 +211778,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "metalsound": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -211895,6 +211895,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -211974,9 +211977,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "poisontail": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -212130,6 +212130,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -212209,9 +212212,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "poisontail": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -212365,6 +212365,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -212444,9 +212447,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "poisontail": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -212600,6 +212600,9 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "psychicnoise": [
                 "M"
             ],
@@ -212679,9 +212682,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "poisontail": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -212921,6 +212921,12 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -212964,12 +212970,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -213068,6 +213068,12 @@ exports.BattleLearnsets = {
             "venoshock": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -213111,12 +213117,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "willowisp": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -213198,6 +213198,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -213217,9 +213220,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -213347,6 +213347,9 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "rest": [
                 "M"
             ],
@@ -213384,9 +213387,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -213501,6 +213501,9 @@ exports.BattleLearnsets = {
             "skillswap": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "batonpass": [
                 "T"
             ],
@@ -213544,9 +213547,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -213625,6 +213625,9 @@ exports.BattleLearnsets = {
             "skillswap": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "batonpass": [
                 "T"
             ],
@@ -213668,9 +213671,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -213775,6 +213775,9 @@ exports.BattleLearnsets = {
             "skillswap": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "batonpass": [
                 "T"
             ],
@@ -213818,9 +213821,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -213925,6 +213925,9 @@ exports.BattleLearnsets = {
             "skillswap": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "batonpass": [
                 "T"
             ],
@@ -213968,9 +213971,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -214967,6 +214967,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -215013,9 +215016,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mistyterrain": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -215160,6 +215160,9 @@ exports.BattleLearnsets = {
             "lightscreen": [
                 "M"
             ],
+            "poweruppunch": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -215206,9 +215209,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mistyterrain": [
-                "T"
-            ],
-            "poweruppunch": [
                 "T"
             ],
             "protect": [
@@ -215936,6 +215936,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -215973,9 +215976,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -218806,7 +218806,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L36",
-                "T"
+                "M"
             ],
             "dragondance": [
                 "L42",
@@ -218872,6 +218872,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -218918,9 +218921,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -218976,7 +218976,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L36",
-                "T"
+                "M"
             ],
             "dragondance": [
                 "L42",
@@ -219057,6 +219057,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -219109,9 +219112,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "sunnyday": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -220178,6 +220178,9 @@ exports.BattleLearnsets = {
             "strength": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -220206,9 +220209,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -220353,6 +220353,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -220402,9 +220405,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -220555,6 +220555,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -220604,9 +220607,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -220751,6 +220751,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -220800,9 +220803,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "whirlpool": [
@@ -220950,6 +220950,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "waterfall": [
                 "M"
             ],
@@ -220999,9 +221002,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "whirlpool": [
@@ -221072,7 +221072,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L48",
-                "T"
+                "M"
             ],
             "swagger": [
                 "L54"
@@ -221293,7 +221293,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L48",
-                "T"
+                "M"
             ],
             "swagger": [
                 "L54"
@@ -221970,6 +221970,9 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "curse": [
                 "T"
             ],
@@ -222001,9 +222004,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -222644,6 +222644,9 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -222726,9 +222729,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -223110,7 +223110,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L21",
-                "T"
+                "M"
             ],
             "worryseed": [
                 "L25"
@@ -223242,7 +223242,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L24",
-                "T"
+                "M"
             ],
             "worryseed": [
                 "L28"
@@ -223396,7 +223396,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L24",
-                "T"
+                "M"
             ],
             "worryseed": [
                 "L29"
@@ -223649,6 +223649,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -223698,9 +223701,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -223764,7 +223764,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L42",
-                "T"
+                "M"
             ],
             "fireblast": [
                 "L47",
@@ -223917,7 +223917,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L47",
-                "T"
+                "M"
             ],
             "hex": [
                 "L47",
@@ -224423,6 +224423,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -224484,9 +224487,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpledge": [
@@ -225018,6 +225018,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "falseswipe": [
                 "T"
             ],
@@ -225046,9 +225049,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -225161,6 +225161,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -225213,12 +225219,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -225298,6 +225298,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "pounce": [
                 "T"
             ],
@@ -225314,12 +225320,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "sleeptalk": [
@@ -225423,6 +225423,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -225466,12 +225472,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -226116,6 +226116,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -226153,9 +226156,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -226271,6 +226271,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -226311,9 +226314,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -226429,6 +226429,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -226469,9 +226472,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -227213,6 +227213,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -227262,9 +227265,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -227353,6 +227353,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -227402,9 +227405,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -227493,6 +227493,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -227542,9 +227545,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -227633,6 +227633,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "aircutter": [
                 "T"
             ],
@@ -227682,9 +227685,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "doubleedge": [
@@ -228156,7 +228156,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "nightshade": [
                 "L20",
@@ -228255,7 +228255,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "nightshade": [
                 "L20",
@@ -228445,7 +228445,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L16",
-                "T"
+                "M"
             ],
             "nightshade": [
                 "L20",
@@ -228526,6 +228526,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "bulkup": [
                 "T"
             ],
@@ -228572,9 +228575,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -228916,6 +228916,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -228962,9 +228965,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -229067,6 +229067,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "thunderwave": [
                 "M"
             ],
@@ -229113,9 +229116,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "weatherball": [
@@ -229455,7 +229455,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L25",
-                "T"
+                "M"
             ],
             "poisonjab": [
                 "L29",
@@ -229607,7 +229607,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L25",
-                "T"
+                "M"
             ],
             "poisonjab": [
                 "L33",
@@ -229657,6 +229657,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "venoshock": [
+                "M"
+            ],
+            "xscissor": [
                 "M"
             ],
             "acrobatics": [
@@ -229723,9 +229726,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -230379,7 +230379,7 @@ exports.BattleLearnsets = {
             ],
             "xscissor": [
                 "L29",
-                "T"
+                "M"
             ],
             "swordsdance": [
                 "L33",
@@ -230709,6 +230709,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "endeavor": [
                 "T"
             ],
@@ -230755,9 +230758,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -230833,6 +230833,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "fling": [
                 "T"
             ],
@@ -230849,9 +230852,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -230992,6 +230992,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -231062,9 +231065,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "weatherball": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -231144,6 +231144,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -231190,9 +231193,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -231302,6 +231302,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -231375,9 +231378,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "trickroom": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -232169,6 +232169,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -232239,9 +232242,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -233110,7 +233110,7 @@ exports.BattleLearnsets = {
             ],
             "uturn": [
                 "L27",
-                "T"
+                "M"
             ],
             "shedtail": [
                 "L31"
@@ -233887,6 +233887,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "willowisp": [
+                "M"
+            ],
             "bodypress": [
                 "T"
             ],
@@ -233948,9 +233951,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "endure": [
@@ -234068,6 +234068,9 @@ exports.BattleLearnsets = {
             "tripleaxel": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -234117,9 +234120,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "upperhand": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -235672,6 +235672,12 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "willowisp": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -235732,13 +235738,7 @@ exports.BattleLearnsets = {
             "takedown": [
                 "T"
             ],
-            "uturn": [
-                "T"
-            ],
             "wildcharge": [
-                "T"
-            ],
-            "willowisp": [
                 "T"
             ],
             "bodyslam": [
@@ -236171,6 +236171,9 @@ exports.BattleLearnsets = {
             "thief": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -236202,9 +236205,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "snowscape": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "waterpulse": [
@@ -236529,6 +236529,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -236578,9 +236581,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "bodyslam": [
@@ -236706,6 +236706,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -236752,9 +236755,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -238144,7 +238144,7 @@ exports.BattleLearnsets = {
             ],
             "willowisp": [
                 "L15",
-                "T"
+                "M"
             ],
             "flamecharge": [
                 "L20",
@@ -238390,6 +238390,12 @@ exports.BattleLearnsets = {
             "taunt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
+            "xscissor": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -238460,12 +238466,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "thunderfang": [
-                "T"
-            ],
-            "uturn": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -238611,6 +238611,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -238696,9 +238699,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "vacuumwave": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "endure": [
@@ -238854,6 +238854,9 @@ exports.BattleLearnsets = {
             "temperflare": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -238936,9 +238939,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -239073,6 +239073,9 @@ exports.BattleLearnsets = {
             "thunderbolt": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "voltswitch": [
                 "M"
             ],
@@ -239125,9 +239128,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "wildcharge": [
@@ -239421,6 +239421,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "aerialace": [
                 "T"
             ],
@@ -239473,9 +239476,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "doubleedge": [
@@ -240303,6 +240303,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -240352,9 +240355,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -240488,6 +240488,9 @@ exports.BattleLearnsets = {
             "toxic": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "venoshock": [
                 "M"
             ],
@@ -240543,9 +240546,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "uproar": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -240671,6 +240671,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -240744,9 +240747,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -240863,6 +240863,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -240936,9 +240939,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -241055,6 +241055,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -241128,9 +241131,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -241247,6 +241247,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -241320,9 +241323,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -241439,6 +241439,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -241512,9 +241515,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -241631,6 +241631,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -241704,9 +241707,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -241823,6 +241823,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -241896,9 +241899,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -242015,6 +242015,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "uturn": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -242088,9 +242091,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "uturn": [
                 "T"
             ],
             "endure": [
@@ -242568,6 +242568,9 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -242602,9 +242605,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "wildcharge": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [
@@ -242718,6 +242718,9 @@ exports.BattleLearnsets = {
             "supercellslam": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "zenheadbutt": [
                 "M"
             ],
@@ -242755,9 +242758,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "takedown": [
-                "T"
-            ],
-            "xscissor": [
                 "T"
             ],
             "bodyslam": [

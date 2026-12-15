@@ -118,7 +118,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "barboach": [
@@ -131,7 +132,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "beldum": [
@@ -205,7 +207,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "chikorita": [
@@ -241,7 +244,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "crabrawler": [
@@ -325,7 +329,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "drilbur": [
@@ -338,7 +343,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "eevee": [
@@ -376,7 +382,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         },
         {
             "name": "Route 117 (Egg)",
@@ -400,7 +407,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         }
     ],
     "farfetchdgalar": [
@@ -413,7 +421,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         }
     ],
     "fletchling": [
@@ -426,7 +435,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "groudon": [
@@ -451,7 +461,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "gulpin": [
@@ -534,7 +545,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "kyogre": [
@@ -583,7 +595,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         }
     ],
     "lileep": [
@@ -645,7 +658,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         }
     ],
     "maractus": [
@@ -707,7 +721,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "mudkip": [
@@ -733,7 +748,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "omanyte": [
@@ -819,7 +835,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "ponyta": [
@@ -832,7 +849,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "pyukumuku": [
@@ -917,7 +935,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "sandygast": [
@@ -952,7 +971,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "shieldon": [
@@ -1001,7 +1021,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "smoochum": [
@@ -1027,7 +1048,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "sneaselhisui": [
@@ -1040,7 +1062,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         }
     ],
     "snubbull": [
@@ -1053,7 +1076,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         }
     ],
     "stunfisk": [
@@ -1066,7 +1090,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "sudowoodo": [
@@ -1091,7 +1116,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "swinub": [
@@ -1104,7 +1130,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "tauros": [
@@ -1169,7 +1196,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "tirtouga": [
@@ -1206,7 +1234,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 5"
         }
     ],
     "togepi": [
@@ -1293,7 +1322,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 4"
         }
     ],
     "tyrunt": [
@@ -1342,7 +1372,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 3"
         }
     ],
     "wooperpaldea": [
@@ -1355,7 +1386,8 @@ Object.assign(window.BattleStaticEncounters, {
             "kind": "Egg",
             "location": "Mauville City",
             "area": "Mauville City - Game Corner",
-            "note": "Random: 1 of 8"
+            "note": "Random: 1 of 8",
+            "group": "Badge 2"
         }
     ],
     "wynaut": [

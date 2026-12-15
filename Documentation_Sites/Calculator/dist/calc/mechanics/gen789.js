@@ -769,6 +769,14 @@ function calculateBPModsSMSSSV(gen, attacker, defender, move, field, desc, baseP
             desc.terrain = field.terrain;
         }
     }
+    if (field.isWaterSport && move.hasType('Fire')) {
+        bpMods.push(2048);
+        desc.isWaterSport = true;
+    }
+    if (field.isMudSport && move.hasType('Electric')) {
+        bpMods.push(2048);
+        desc.isMudSport = true;
+    }
     if ((attacker.hasAbility('Technician') && basePower <= 60) ||
         (attacker.hasAbility('Flare Boost') &&
             attacker.hasStatus('brn') && move.category === 'Special') ||

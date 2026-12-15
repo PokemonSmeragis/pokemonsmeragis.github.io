@@ -9,6 +9,8 @@ export declare class Field implements State.Field {
     isGravity: boolean;
     isInverse: boolean;
     isTrickRoom: boolean;
+    isWaterSport: boolean;
+    isMudSport: boolean;
     isAuraBreak?: boolean;
     isFairyAura?: boolean;
     isDarkAura?: boolean;

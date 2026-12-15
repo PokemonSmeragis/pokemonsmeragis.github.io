@@ -383,9 +383,11 @@
 		var hpCheck = Math.min(ctx.ai.hp + hpMod, ctx.ai.maxHP);
 		return movesOf(ctx.player).some(function (m) { return (dmgMod ? m.dmg.med * dmgMod : m.dmg.med) >= hpCheck; });
 	}
-	function canAIFaintTarget(ctx, numHits) {
+	// noSacrifice: ignora Explosion/Final Gambit (CanAIFaintTargetWithoutSacrifice, usato da ShouldPivot)
+	function canAIFaintTarget(ctx, numHits, noSacrifice) {
 		return ctx.ai.moves.some(function (m) {
 			if (!m || !m.power) return false;
+			if (noSacrifice && (m.effect === 'EXPLOSION' || m.effect === 'FINAL_GAMBIT')) return false;
 			var dmg = numHits ? m.dmg.med * numHits : m.dmg.med;
 			if (ctx.player.hp <= dmg) {
 				if (numHits > 1) return true;
@@ -1440,8 +1442,8 @@
 		}))) return 'CAN_TRY';
 		var breaker = atMaxHp(pl) &&(pl.hold === 'FOCUS_SASH' || hasAbility(pl, 'sturdy') || hasAbility(pl, 'multiscale') || hasAbility(pl, 'shadowshield'));
 		if (aiIsFaster(ctx, m)) {
-			if (!canAIFaintTarget(ctx, 0)) {
-				if (canAIFaintTarget(ctx, 2)) {
+			if (!canAIFaintTarget(ctx, 0, true)) {
+				if (canAIFaintTarget(ctx, 2, true)) {
 					if (canTargetFaintAi(ctx)) return 'SHOULD';
 					if (m.category !== 'S' && breaker) return 'SHOULD';
 				} else if (!hasStatBoost) {
@@ -1451,14 +1453,14 @@
 		} else {
 			if (canTargetFaintAi(ctx)) return m.effect === 'TELEPORT' ? 'DONT' : 'CAN_TRY';
 			if (canTargetFaintAiWithMod(ctx, 0, 2)) {
-				if (canAIFaintTarget(ctx, 0)) {
+				if (canAIFaintTarget(ctx, 0, true)) {
 					if (!willFaintFromSecondary(ctx, ai)) return 'CAN_TRY';
 				} else {
 					return 'SHOULD';
 				}
-			} else if (canAIFaintTarget(ctx, 0)) {
+			} else if (canAIFaintTarget(ctx, 0, true)) {
 				if (!willFaintFromSecondary(ctx, ai) && !hasStatBoost) return 'CAN_TRY';
-			} else if (canAIFaintTarget(ctx, 2)) {
+			} else if (canAIFaintTarget(ctx, 2, true)) {
 				if (m.category === 'S' && pl.hold === 'FOCUS_SASH' && atMaxHp(pl)) return 'DONT';
 				return 'CAN_TRY';
 			} else if (!hasStatBoost) {
@@ -2001,6 +2003,15 @@
 		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player;
 		var uses = ctx.protectUses;
 		var pred = predictedMove(pl);
+		// Custom (HasProtectStallGain): in singolo Protect senza nulla da guadagnare -15; Wish, mosse bloccate, Fly/Dig, Dynamax, Curse, Perish, Yawn non modellati
+		if (!ctx.doubles) {
+			var stallGain = pl.status === 'tox' || ctx.playerSide.isSeeded
+				|| (ai.hold === 'FLAME_ORB' && canBeBurned(ctx, ai))
+				|| (ai.hold === 'TOXIC_ORB' && canBePoisoned(ctx, ai, ai))
+				|| (hasAbility(ai, 'speedboost') && ai.stages.spe < 12)
+				|| hasAbility(ai, 'moody');
+			if (!stallGain) { adj(-15, 'Protect: nothing to gain by stalling'); return; }
+		}
 		if (uses === 0) {
 			if (pred && pred.category !== 'S') adj(DECENT_EFFECT, 'Protect: attack predicted');
 			else if (this.rand() % 256 < 100) adj(WEAK_EFFECT, 'Protect (random 39%)');

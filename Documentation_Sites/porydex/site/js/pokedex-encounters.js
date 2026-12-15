@@ -272,7 +272,8 @@ function ensurePorydexStaticLocations() {
             level: Number(e.level) || 0,
             location: e.location,
             area: e.area || '',
-            note: e.note || ''
+            note: e.note || '',
+            group: e.group || ''
         });
     }
 
@@ -304,6 +305,13 @@ function porydexStaticWhere(entry, title) {
     return area;
 }
 
+// Ungrouped entries first, then "Badge N" groups by number
+function porydexStaticGroupRank(group) {
+    if (!group) return -1;
+    var m = /(\d+)/.exec(group);
+    return m ? Number(m[1]) : 1000;
+}
+
 function buildStaticEncounterRows(locationKey) {
     var byPlace = ensurePorydexStaticLocations();
     var title = porydexLocationDisplayName(locationKey);
@@ -315,10 +323,10 @@ function buildStaticEncounterRows(locationKey) {
     for (var i = 0; i < entries.length; i++) {
         var e = entries[i];
         var where = porydexStaticWhere(e, title);
-        var dk = [e.kind, e.species, e.level, where, e.note].join('|');
+        var dk = [e.kind, e.species, e.level, where, e.note, e.group].join('|');
         if (seen[dk]) continue;
         seen[dk] = true;
-        (byKind[e.kind] || (byKind[e.kind] = [])).push({ kind: 'static', species: e.species, level: e.level, where: where, note: e.note });
+        (byKind[e.kind] || (byKind[e.kind] = [])).push({ kind: 'static', species: e.species, level: e.level, where: where, note: e.note, group: e.group });
     }
 
     var kinds = PORYDEX_STATIC_KIND_ORDER.slice();
@@ -329,12 +337,21 @@ function buildStaticEncounterRows(locationKey) {
         var list = byKind[kinds[ki]];
         if (!list) continue;
         list.sort(function (a, b) {
+            // Badge tiers (e.g. Game Corner eggs) get their own section, in badge order
+            if (a.group !== b.group) return porydexStaticGroupRank(a.group) - porydexStaticGroupRank(b.group) || (a.group < b.group ? -1 : 1);
             if (a.where !== b.where) return a.where < b.where ? -1 : 1;
             if (a.note !== b.note) return a.note < b.note ? -1 : 1;
             return a.species < b.species ? -1 : (a.species > b.species ? 1 : 0);
         });
-        rows.push({ kind: 'section', label: PORYDEX_STATIC_KIND_LABEL[kinds[ki]] || kinds[ki], isStatic: true });
-        rows = rows.concat(list);
+        var label = PORYDEX_STATIC_KIND_LABEL[kinds[ki]] || kinds[ki];
+        var lastGroup = null;
+        for (var li = 0; li < list.length; li++) {
+            if (list[li].group !== lastGroup) {
+                lastGroup = list[li].group;
+                rows.push({ kind: 'section', label: lastGroup ? label + ' - ' + lastGroup : label, isStatic: true });
+            }
+            rows.push(list[li]);
+        }
     }
     return rows;
 }

@@ -2320,8 +2320,28 @@ function getAutoAllySupport(slotId, gameType, weather) {
 	return support;
 }
 
+// Custom: Damp on the field weakens Fire like Water Sport (battle_util.c); the button follows Damp entering or leaving the field
+var lastDampOnField = false;
+var waterSportBeforeDamp = false;
+function isDampOnField() {
+	var ids = $("input:radio[name='format']:checked").val() === "Doubles" ? ["p1", "p2", "p3", "p4"] : ["p1", "p2"];
+	return ids.some(function (id) { return $("#" + id + " .ability").val() === "Damp"; });
+}
+function syncWaterSportWithDamp() {
+	var damp = isDampOnField();
+	if (damp === lastDampOnField) return;
+	if (damp) {
+		waterSportBeforeDamp = $("#watersport").prop("checked");
+		$("#watersport").prop("checked", true);
+	} else {
+		$("#watersport").prop("checked", waterSportBeforeDamp);
+	}
+	lastDampOnField = damp;
+}
+
 function createField() {
 	var gameType = $("input:radio[name='format']:checked").val();
+	syncWaterSportWithDamp();
 	var calcPair = getActiveCalcPairIds();
 	var isBeadsOfRuin = $("#beads").prop("checked");
 	var isTabletsOfRuin = $("#tablets").prop("checked");
@@ -2332,6 +2352,8 @@ function createField() {
 	var isGravity = $("#gravity").prop("checked");
 	var isInverse = $("#inverse").prop("checked");
 	var isTrickRoom = $("#trickroom").prop("checked");
+	var isWaterSport = $("#watersport").prop("checked");
+	var isMudSport = $("#mudsport").prop("checked");
 	var isSR = [$("#srL").prop("checked"), $("#srR").prop("checked")];
 	var weather;
 	var spikes;
@@ -2388,6 +2410,7 @@ function createField() {
 	return new calc.Field({
 		gameType: gameType, weather: weather, terrain: terrain,
 		isMagicRoom: isMagicRoom, isWonderRoom: isWonderRoom, isGravity: isGravity, isInverse: isInverse, isTrickRoom: isTrickRoom,
+		isWaterSport: isWaterSport, isMudSport: isMudSport,
 		isBeadsOfRuin: isBeadsOfRuin, isTabletsOfRuin: isTabletsOfRuin,
 		isSwordOfRuin: isSwordOfRuin, isVesselOfRuin: isVesselOfRuin,
 		attackerSide: createSide(0), defenderSide: createSide(1)
@@ -2545,6 +2568,10 @@ function clearField() {
 	$("#gscClear").prop("checked", true);
 	$("#gravity").prop("checked", false);
 	$("#trickroom").prop("checked", false);
+	$("#watersport").prop("checked", false);
+	$("#mudsport").prop("checked", false);
+	waterSportBeforeDamp = false;
+	lastDampOnField = false;
 	$("#srL").prop("checked", false);
 	$("#srR").prop("checked", false);
 	$("#spikesL0").prop("checked", true);

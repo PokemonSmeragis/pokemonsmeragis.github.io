@@ -853,6 +853,12 @@ function buildDescription(description, attacker, defender) {
     else if (description.terrain) {
         output += ' in ' + description.terrain + ' Terrain';
     }
+    if (description.isWaterSport) {
+        output += ' with Water Sport';
+    }
+    if (description.isMudSport) {
+        output += ' with Mud Sport';
+    }
     if (description.isReflect) {
         output += ' through Reflect';
     }
