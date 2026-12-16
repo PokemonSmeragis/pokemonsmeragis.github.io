@@ -842,7 +842,7 @@
         <section id="sendin" class="ai-section">
           <h2>12. Which Pokémon it sends in</h2>
           <p>
-            In single battles every trainer chooses its next Pokémon by simulating a <strong>1v1</strong> against the target.
+            Every trainer chooses its next Pokémon by simulating a <strong>1v1</strong> against the target, in single and double battles alike (for doubles, see <a href="#doubles-sendin">Send-ins in doubles</a>).
             It counts how many hits each side needs, who moves first, and the damage it would take from <strong>all</strong> the target's moves.
           </p>
           <h3>"Can it win the 1v1?"</h3>
@@ -866,7 +866,7 @@
                 <li>A <strong>Baton Pass</strong> user that survives long enough</li>
                 <li>Any Pokémon that wins the 1v1</li>
                 <li>The one dealing the <strong>most damage</strong> (if it isn't OHKO'd)</li>
-                <li>None of the above: the <strong>last available Pokémon in party order</strong></li>
+                <li>None of the above: the <strong>last available Pokémon in party order</strong> (in doubles, the <strong>first</strong>)</li>
               </ol>
               <p class="ai-muted">Steps 3 to 9 also require the candidate to win the 1v1.</p>
             </article>
@@ -880,7 +880,7 @@
                 <li>A <strong>Baton Pass</strong> user</li>
                 <li>Any Pokémon that wins the 1v1</li>
               </ol>
-              <p class="ai-muted">If no candidate qualifies, most switch rules (bad odds, status, Encore…) don't fire at all. The AI stays in and fights.</p>
+              <p class="ai-muted">If no candidate qualifies, most switch rules (bad odds, status, Encore…) don't fire at all. The AI stays in and fights. In doubles this doesn't apply: the first available Pokémon in party order is always the fallback, so those rules can still fire.</p>
             </article>
           </div>
           <p>A Pokémon with Truant is never sent in while it would be stuck loafing against the target.</p>
@@ -951,8 +951,17 @@
               </tbody>
             </table>
           </div>
+          <h3 id="doubles-sendin">Send-ins in doubles</h3>
+          <p>
+            Send-ins (after a KO or a voluntary switch) use the same <a href="#sendin">1v1 method and priority lists as singles</a>, against the Pokémon <strong>across from the slot being filled</strong>.
+            Your other Pokémon is ignored: neither the damage it could deal to the candidate nor the damage the candidate could deal to it counts.
+          </p>
           <ul>
-            <li>Send-ins (after a KO or a voluntary switch) use a simpler method, always against the Pokémon <strong>across from the slot being filled</strong> (the other one only if that one is fainted or absent): first a Baton Pass user, then the Pokémon whose typing best resists it and has a super-effective move on it, then the one dealing it the most damage. If nothing fits, the last Pokémon in the party.</li>
+            <li>The other opposing Pokémon is used only if the slot across is empty (no Pokémon there at all).</li>
+            <li>In a battle against two trainers, each one only picks from its own half of the party.</li>
+            <li>A Pokémon its partner has already chosen to send in this turn is skipped.</li>
+            <li>After its own U-turn / Volt Switch or an Eject Button / Eject Pack, it always uses the <strong>voluntary switch</strong> list (in singles it may use the after-a-KO list).</li>
+            <li>If no candidate qualifies, it sends in the <strong>first</strong> available Pokémon in party order.</li>
           </ul>
           <div class="ai-callout ai-callout--info" role="note">
             <p>In practice the AI plays each slot like a 1v1 against the Pokémon across from it. It can stay in against a threat on the other side, or send in a Pokémon that handles the one across from it but is weak to your other one.</p>

@@ -327,14 +327,7 @@
 
 == Route 111 ==
     TRAINER_HAYDEN
-
-== Gabby & Ty (a rotazione: Route 111, 118, 120) ==
-    TRAINER_GABBY_AND_TY_1 (1° incontro, Route 111)
-    TRAINER_GABBY_AND_TY_2 (2° incontro, Route 118)
-    TRAINER_GABBY_AND_TY_3 (3° incontro, Route 120)
-    TRAINER_GABBY_AND_TY_4 (4° incontro, Route 111)
-    TRAINER_GABBY_AND_TY_5 (5° incontro, Route 118)
-    TRAINER_GABBY_AND_TY_6 (dal 6° incontro in poi)
+    TRAINER_GABBY_AND_TY_1
 
 == Route 113 ==
     TRAINER_LUNG && TRAINER_LAWRENCE
@@ -353,6 +346,9 @@
     TRAINER_JAIDEN
     TRAINER_ALIX && TRAINER_HELENE [Back-to-Back]
 
+== Route 115 - Jasmine's Secret Base ==
+    TRAINER_JASMINE_SECRET_BASE
+
 == Route 116 ==
     TRAINER_JERRY_1 && TRAINER_JANICE
     TRAINER_SARAH && TRAINER_DAWSON
@@ -366,8 +362,8 @@
     TRAINER_ROBIN
 
 == Trick House - Puzzle 2 ==
-    TRAINER_TED
     TRAINER_PAUL
+    TRAINER_TED
     TRAINER_GEORGIA
 
 == Trick House - Puzzle 3 ==
@@ -399,12 +395,16 @@
     TRAINER_PERRY
     TRAINER_DEANDRE && TRAINER_ROSE_1
     TRAINER_DALTON_1
+    TRAINER_GABBY_AND_TY_2
 
 == Route 119 ==
     TRAINER_HIDEO
     TRAINER_ANDRY_ROUTE119 && TRAINER_SPLITFACE_ROUTE119
     TRAINER_GREG && TRAINER_KENT
     TRAINER_DOUG
+
+== Route 120 ==
+    TRAINER_GABBY_AND_TY_3
 
 == Route 120 - Falkner's Secret Base ==
     TRAINER_FALKNER_SECRET_BASE

@@ -729,6 +729,7 @@ window.PorydexObtainability = {
 "weedle": "wild:PetalburgWoods",
 "weepinbell": "evolution:bellsprout",
 "weezing": "evolution:koffing",
+"weezinggalar": "evolution:koffing",
 "whimsicott": "evolution:cottonee",
 "whirlipede": "evolution:venipede",
 "whiscash": "evolution:barboach",

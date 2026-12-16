@@ -8471,8 +8471,10 @@ exports.BattlePokedex = {
         "baseSpecies": "Weezing",
         "forme": "Galar",
         "prevo": "Koffing",
-        "evoType": "other",
-        "evoCondition": ""
+        "evoLevel": 35,
+        "evoType": "level",
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet"
     },
     "rhyhorn": {
         "num": 111,
@@ -12218,8 +12220,8 @@ exports.BattlePokedex = {
         "prevo": "Quilava",
         "evoLevel": 35,
         "evoType": "level",
-        "evoCondition": "while holding Hisuian Amulet",
-        "evoItem": "Hisuian Amulet"
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet"
     },
     "typhlosionmega": {
         "num": 157,
@@ -28767,8 +28769,8 @@ exports.BattlePokedex = {
         "prevo": "Dewott",
         "evoLevel": 36,
         "evoType": "level",
-        "evoCondition": "while holding Hisuian Amulet",
-        "evoItem": "Hisuian Amulet"
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet"
     },
     "patrat": {
         "num": 504,
@@ -30749,8 +30751,8 @@ exports.BattlePokedex = {
         "prevo": "Petilil",
         "evoLevel": 30,
         "evoType": "level",
-        "evoCondition": "while holding Hisuian Amulet",
-        "evoItem": "Hisuian Amulet"
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet"
     },
     "basculin": {
         "num": 550,
@@ -34987,8 +34989,8 @@ exports.BattlePokedex = {
         "prevo": "Rufflet",
         "evoLevel": 30,
         "evoType": "level",
-        "evoCondition": "while holding Hisuian Amulet",
-        "evoItem": "Hisuian Amulet"
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet"
     },
     "vullaby": {
         "num": 629,
@@ -38954,8 +38956,8 @@ exports.BattlePokedex = {
         "prevo": "Goomy",
         "evoLevel": 40,
         "evoType": "level",
-        "evoCondition": "while holding Hisuian Amulet",
-        "evoItem": "Hisuian Amulet",
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet",
         "evos": [
             "Goodra-Hisui"
         ]
@@ -39623,8 +39625,8 @@ exports.BattlePokedex = {
         "prevo": "Bergmite",
         "evoLevel": 37,
         "evoType": "level",
-        "evoCondition": "while holding Hisuian Amulet",
-        "evoItem": "Hisuian Amulet"
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet"
     },
     "noibat": {
         "num": 714,
@@ -40286,8 +40288,8 @@ exports.BattlePokedex = {
         "prevo": "Dartrix",
         "evoLevel": 34,
         "evoType": "level",
-        "evoCondition": "while holding Hisuian Amulet",
-        "evoItem": "Hisuian Amulet"
+        "evoCondition": "while holding Regional Amulet",
+        "evoItem": "Regional Amulet"
     },
     "litten": {
         "num": 725,

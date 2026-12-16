@@ -8709,11 +8709,11 @@ exports.BattleItems = {
         "shortDesc": "Repels weak wild Pokémon until turned off.",
         "isNonstandard": null
     },
-    "hisuianamulet": {
-        "name": "Hisuian Amulet",
+    "regionalamulet": {
+        "name": "Regional Amulet",
         "num": 2783,
-        "desc": "A Pokémon with a Hisuian form can evolve with it.",
-        "shortDesc": "A Pokémon with a Hisuian form can evolve with it.",
+        "desc": "A Pokémon with a regional form can evolve with it.",
+        "shortDesc": "A Pokémon with a regional form can evolve with it.",
         "isNonstandard": null
     },
     "pokevial": {
