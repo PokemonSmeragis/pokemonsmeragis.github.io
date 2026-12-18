@@ -88,11 +88,16 @@ function getRecovery(gen, attacker, defender, move, damage, notation) {
         recovery[0] = recovery[1] = Math.round(attacker.maxHP() / 6);
     }
     if (move.drain) {
-        var percentHealed = move.drain[0] / move.drain[1];
-        var max = Math.round(defender.maxHP() * percentHealed);
+        var percentHealed_1 = move.drain[0] / move.drain[1];
+        var max_1 = Math.round(defender.maxHP() * percentHealed_1);
+        var bigRoot_1 = gen.num >= 4 && attacker.hasItem('Big Root');
+        var drained = function (d) {
+            var hp = Math.min(Math.round(d * move.hits * percentHealed_1), max_1);
+            return bigRoot_1 ? Math.floor(hp * 1300 / 1000) : hp;
+        };
         for (var i = 0; i < minD.length; i++) {
-            recovery[0] += Math.min(Math.round(minD[i] * move.hits * percentHealed), max);
-            recovery[1] += Math.min(Math.round(maxD[i] * move.hits * percentHealed), max);
+            recovery[0] += drained(minD[i]);
+            recovery[1] += drained(maxD[i]);
         }
     }
     if (recovery[1] === 0)

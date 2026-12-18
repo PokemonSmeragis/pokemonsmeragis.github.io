@@ -247,6 +247,7 @@
                 <tr><td>Status moves into Focus Punch</td><td><span class="m">−20</span> half of the time to non-sleep status moves when your best known attack is Focus Punch.</td><td>Same, except when it predicts that you will use Focus Punch this turn.</td></tr>
                 <tr><td>Switching into an absorber (<a href="#switching">rule #3</a>)</td><td>Reacts to your last move. Not on the turn its Pokémon has just come in.</td><td>Reacts to the predicted move, so it can switch into Volt Absorb, Flash Fire, Levitate… <strong>before you ever use that move</strong>, even right after its Pokémon came in.</td></tr>
                 <tr><td>Free-turn switch (<a href="#switching">rule #4</a>)</td><td>When you are charging (Solar Beam…) or already in Fly/Dig.</td><td>Also when it predicts that you will start a charging move or Fly/Dig this turn.</td></tr>
+                <tr><td><span class="tag tag--custom">Smeragis</span> Wide Guard (doubles)</td><td>Ignored: it still uses its spread moves.</td><td>If it predicts Wide Guard from either of your Pokémon, its own spread attacks (Hyper Voice, Earthquake, Rock Slide…) count as dealing <strong>no damage</strong> that turn (<span class="m">−20</span>), so it switches to a single-target attack. Moves that ignore Protect are not affected.</td></tr>
               </tbody>
             </table>
           </div>
@@ -318,6 +319,7 @@
             <table>
               <thead><tr><th>Situation</th><th class="num">Score</th></tr></thead>
               <tbody>
+                <tr><td><span class="tag tag--custom">Smeragis</span> <strong>Truant</strong> on its loafing turn: any move that isn't a status move (only status moves work on that turn)</td><td class="num"><span class="m">−20</span></td></tr>
                 <tr><td>Target is immune to the move (type immunity)</td><td class="num"><span class="m">−20</span></td></tr>
                 <tr><td>Move is 1/4 effective or worse (fixed-damage moves like Seismic Toss, Super Fang, Counter, Endeavor are exempt)</td><td class="num"><span class="m">−10</span></td></tr>
                 <tr><td>Target's ability blocks or absorbs it (Levitate, Flash Fire, Volt Absorb, Water Absorb, Sap Sipper, Soundproof, Bulletproof, Good as Gold, Dazzling, etc.)</td><td class="num"><span class="m">−20</span></td></tr>
@@ -408,10 +410,12 @@
                   <tr><td>Counter / Mirror Coat</td><td><span class="m">−10</span> if the target can KO the AI before it moves. Otherwise <span class="m">−10</span> unless the target's best known attack has the right category, or the target's expected move (last one used / Boss prediction) is an attack</td></tr>
                   <tr><td>Roar / Whirlwind / Dragon Tail-type</td><td><span class="m">−10</span> if the target has nothing to switch to, or Suction Cups</td></tr>
                   <tr><td>Knock Off / Trick / Corrosive Gas</td><td><span class="m">−10</span> into Sticky Hold</td></tr>
-                  <tr><td>Helping Hand / Follow Me</td><td><span class="m">−10</span> in singles, with no partner, or if the partner is switching or using a status move</td></tr>
+                  <tr><td>Helping Hand</td><td><span class="m">−10</span> in singles, with no partner, if the partner is switching, or if the partner has already chosen a status move (or Helping Hand) this turn</td></tr>
+                  <tr><td>Follow Me / Rage Powder <span class="tag tag--custom">Smeragis</span></td><td><span class="m">−10</span> in singles or with no partner, if the target can't be redirected (Stalwart, Propeller Tail, asleep; for Rage Powder also Grass types, Overcoat, Safety Goggles), if the partner has already chosen Follow Me / Rage Powder, or if the partner has already chosen Protect / Detect / a shield (Wide Guard, Quick Guard and Crafty Shield don't count). Spotlight follows the Helping Hand rule</td></tr>
                   <tr><td>Explosion / Self-Destruct / Misty Explosion</td><td><span class="m">−10</span> into a Ghost type (no effect), into Damp, or if it is the AI's last Pokémon while the player still has others. Otherwise the HP-based roll in <a href="#explosion">Step 4</a> decides</td></tr>
                   <tr><td>Memento</td><td><span class="m">−10</span> if it is the AI's last Pokémon or the target's attacks are already at −6</td></tr>
                   <tr><td>Teleport</td><td><span class="m">−10</span></td></tr>
+                  <tr><td>Laser Focus</td><td><span class="m">−10</span> if already active; <span class="m">−8</span> into Battle Armor, Shell Armor, Magma Armor or Leaf Guard <span class="tag tag--custom">Smeragis</span> (no critical hits)</td></tr>
                   <tr><td>Chilly Reception</td><td><span class="m">−10</span> with no teammates, <span class="m">−8</span> if snow is already up</td></tr>
                   <tr><td>Future Sight / Doom Desire</td><td><span class="m">−12</span> if one is already pending, otherwise <span class="p">+3</span></td></tr>
                 </tbody>
@@ -699,7 +703,7 @@
               <thead><tr><th>Move</th><th>Score</th></tr></thead>
               <tbody>
                 <tr><td>High-crit attacks (Slash, Stone Edge, Night Slash…)</td><td><span class="p">+2</span> when the AI raises the move's crit chance (Scope Lens, Razor Claw, Super Luck, Leek on Farfetch'd/Sirfetch'd…) or has Sniper.
-                  Only if the attack passes the <a href="#damage-first">Damage first</a> rule, none of its moves already KOs, the crit isn't guaranteed anyway, and the target has no Battle Armor / Shell Armor</td></tr>
+                  Only if the attack passes the <a href="#damage-first">Damage first</a> rule, none of its moves already KOs, the crit isn't guaranteed anyway, and the target has no Battle Armor / Shell Armor / Magma Armor / Leaf Guard <span class="tag tag--custom">Smeragis</span></td></tr>
                 <tr><td>Memento</td><td><span class="p">+2</span> half of the time when the AI is under 50% HP</td></tr>
                 <tr><td>Revenge / Avalanche</td><td><span class="p">+2</span> when the target is faster (the move doubles in power)</td></tr>
                 <tr><td>Belly Drum</td><td><span class="p">+2</span> at 90% HP or more</td></tr>
@@ -824,6 +828,7 @@
                   <strong>Regenerator:</strong> at 2/3 HP or less and no status: 50% (20% if boosted).<br>
                   <strong>Wind Glider</strong> <span class="tag tag--custom">Smeragis</span> (singles): its side's Tailwind ends this turn or is already gone, no stat boosts, 50%+ HP and it can't KO the target: 50%. With a pivot move it uses that instead of switching.</td><td class="num">see rule</td></tr>
                 <tr><td>10</td><td><strong>Bad odds:</strong> it can't win the 1v1 (the target KOs it in fewer hits, or in the same number while faster) and has a good switch-in, and either:<br>
+                  <span class="ai-muted">If you are locked by a Choice item, only the locked move counts as your damage.</span><br>
                   • the target OHKOs it and outspeeds (or OHKOs it while it can't even deal 50% back), while it has 50%+ HP (25%+ with Regenerator), <strong>or</strong><br>
                   • the target's types hit it super effectively, it has no super-effective move, it has 50%+ HP, and it has no important status move (hazards, screens, Toxic, sleep, paralysis, burn, Hoarfrost <span class="tag tag--custom">Smeragis</span>, Leech Seed, Trick, Trick Room, Fake Out…).</td><td class="num">50%</td></tr>
                 <tr><td>11</td><td><strong>Encore:</strong> locked into a status move: 100%. Locked into an attack that isn't super effective: 50%. Stays if the locked move is super effective.</td><td class="num">see rule</td></tr>
@@ -883,6 +888,18 @@
               <p class="ai-muted">If no candidate qualifies, most switch rules (bad odds, status, Encore…) don't fire at all. The AI stays in and fights. In doubles this doesn't apply: the first available Pokémon in party order is always the fallback, so those rules can still fire.</p>
             </article>
           </div>
+          <h3>Ties: which candidate it picks</h3>
+          <div class="ai-callout ai-callout--warn" role="note">
+            <p>When several party members qualify for the same step, the AI does not pick at random. <strong>Party order decides</strong>, and which end wins depends on the step:</p>
+            <ul>
+              <li><strong>Trapper, faster / slower OHKO, faster / slower 2HKO, any Pokémon that wins the 1v1:</strong> the <strong>last</strong> one in party order.</li>
+              <li><strong>Best resistance</strong> (with or without a super-effective move): the lowest multiplier wins. With equal multipliers, the <strong>first</strong> one in party order.</li>
+              <li><strong>Bulkiest:</strong> the one that survives the most hits. If they survive the same number of hits, the <strong>first</strong> one in party order.</li>
+              <li><strong>Most damage:</strong> the one dealing the most damage. With equal damage, the <strong>first</strong> one in party order.</li>
+              <li><strong>Baton Pass:</strong> random.</li>
+            </ul>
+            <p>Example: after a KO, two Pokémon in the back both outspeed and OHKO your Pokémon. The one further down the party list comes in.</p>
+          </div>
           <p>A Pokémon with Truant is never sent in while it would be stuck loafing against the target.</p>
         </section>
 
@@ -893,7 +910,8 @@
           <ul>
             <li>Each AI Pokémon scores <strong>every move against every possible target</strong> (both opposing Pokémon and its own partner) and uses the highest move/target pair.</li>
             <li>A move aimed at its own partner is only considered if it scores <strong>100 or more</strong> (e.g. Heal Pulse, or an Electric move into a Volt Absorb partner).</li>
-            <li>The second AI Pokémon <strong>knows what its partner has chosen</strong> this turn and plans around it.</li>
+            <li>The two AI Pokémon choose in order. The second one <strong>knows the move and the target its partner has chosen</strong> this turn and plans around them. <span class="tag tag--custom">Smeragis</span> The first one knows nothing about its partner's choice (it no longer looks at the partner's move from the previous turn), and a partner that is about to switch out counts as having chosen nothing.</li>
+            <li><span class="tag tag--custom">Smeragis</span> "Partner already doing the same thing to the same target" checks use the target the partner chose <strong>this turn</strong>: no second Thunder Wave, Taunt, Encore, Leech Seed, Yawn… into the Pokémon the partner is already targeting with it. A status move is also skipped when the partner is already giving that target a status condition.</li>
             <li>A <span class="tag tag--boss">Boss</span> <a href="#prediction">predicts the move</a> of <strong>both</strong> your Pokémon, and each AI Pokémon uses the prediction of the target it is scoring.</li>
           </ul>
           <h3>Partner coordination</h3>
@@ -912,7 +930,10 @@
                 <tr><td><span class="tag tag--custom">Smeragis</span> Speed drop that lets its <strong>partner</strong> outspeed the target (see <a href="#effects">Stat drops on the target</a>)</td><td><span class="p">+2</span></td></tr>
                 <tr><td>Magnet Rise when the partner has Earthquake</td><td><span class="p">+2</span></td></tr>
                 <tr><td>Dragon Cheer on a partner that benefits</td><td><span class="p">+3</span></td></tr>
-                <tr><td>Follow Me / Rage Powder when the partner used an attack last turn</td><td><span class="p">+3</span></td></tr>
+                <tr><td><span class="tag tag--custom">Smeragis</span> Follow Me / Rage Powder, scored against each of your Pokémon: that Pokémon can KO the partner with an attack Follow Me can pull (single-target, not Snipe Shot / Sky Drop) <strong>before the partner moves</strong></td><td><span class="p">+3</span></td></tr>
+                <tr><td><span class="tag tag--custom">Smeragis</span> Same, but the KO comes <strong>after the partner moves</strong>. Not counted if the attack the partner has already chosen KOs that Pokémon first</td><td><span class="p">+2</span></td></tr>
+                <tr><td><span class="tag tag--custom">Smeragis</span> Helping Hand, scored against each of your Pokémon: the ×1.5 boost turns one of the partner's attacks into a KO on it (not a KO already, not a fixed-damage move, no Focus Sash / Sturdy save) and the partner <strong>moves first</strong></td><td><span class="p">+4</span></td></tr>
+                <tr><td><span class="tag tag--custom">Smeragis</span> Same, but the partner moves second</td><td><span class="p">+2</span> (<span class="p">+1</span> if the AI also has a Follow Me that would save the partner from a KO after it moves: Follow Me wins the tie)</td></tr>
                 <tr><td>Royal Guard <span class="tag tag--custom">Smeragis</span> while the partner is alive</td><td><span class="p">+2</span>, <span class="p">+3</span> more if either opposing Pokémon could KO either AI Pokémon</td></tr>
                 <tr><td>Hyper Voice with Pixilate or Throat Spray and both opposing Pokémon alive</td><td><span class="p">+3</span></td></tr>
               </tbody>
@@ -930,7 +951,9 @@
             <li>Quick Guard, Wide Guard and Crafty Shield are scored like Protect only when they would block something: Quick Guard against an expected priority move, Wide Guard against an expected spread move (or its partner's own spread move, unless it has Telepathy), Crafty Shield against an expected status move.
               The expected move is the target's last one for a <span class="tag tag--std">Standard</span> trainer and the <a href="#prediction">prediction</a> for a <span class="tag tag--boss">Boss</span>.</li>
             <li>Fake Out only works on the user's first turn on the field and is avoided into Covert Cloak, Inner Focus, Shield Dust or a Substitute.</li>
-            <li>Helping Hand is used when the partner is attacking. Never when the partner is switching or using a status move.</li>
+            <li><span class="tag tag--custom">Smeragis</span> Helping Hand gets nothing if any of your Pokémon can KO the partner before it moves (the boost would be wasted). If the partner has already chosen, only its chosen attack and target count; otherwise every attack of the partner is checked.</li>
+            <li><span class="tag tag--custom">Smeragis</span> When the partner has already chosen Helping Hand, the second AI Pokémon counts its own attacks as dealing ×1.5 damage, so it goes for the KO the boost makes possible.</li>
+            <li><span class="tag tag--custom">Smeragis</span> Follow Me / Rage Powder protect a partner in KO range <strong>whatever the partner is doing</strong> (attacking, setting up…), from turn 1. They are not used when the partner isn't in danger, and a KO on one of your Pokémon still beats them. Only one AI Pokémon redirects per turn.</li>
             <li>Pivot moves get no "should pivot" bonus in doubles. They are judged as attacks.</li>
           </ul>
           <h3>Switching in doubles</h3>

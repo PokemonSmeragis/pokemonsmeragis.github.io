@@ -109,7 +109,7 @@
 		var partyCount = sb1[L.partyCountOffset];
 		if (partyCount > 6) throw new Error('Invalid party size (' + partyCount + '): this save does not match the current build.');
 
-		var party = [], box = [], invalid = 0, total = 0;
+		var party = [], box = [], dead = [], invalid = 0, total = 0;
 		function keep(list, mon) {
 			if (!mon) return;
 			total++;
@@ -122,11 +122,13 @@
 			if (mon && !mon.invalid) mon.level = sb1[off + L.levelOffset];
 			keep(party, mon);
 		}
+		// The last PC box (the one before Box 1, scrolling left) is the dead box: it goes to the Trash
+		var deadStart = (L.totalBoxes - 1) * L.inBoxCount;
 		for (var j = 0; j < L.totalBoxes * L.inBoxCount; j++) {
-			keep(box, readBoxMon(storage, L.boxesOffset + j * L.boxMonSize));
+			keep(j >= deadStart ? dead : box, readBoxMon(storage, L.boxesOffset + j * L.boxMonSize));
 		}
 		if (total && invalid > total / 2) throw new Error('This does not look like a Pokémon Smeragis save.');
-		return {party: party, box: box};
+		return {party: party, box: box, dead: dead};
 	}
 
 	/* ---------- same rules as the Lua export ---------- */
@@ -220,15 +222,22 @@
 	/* ---------- loading into the calc ---------- */
 
 	var TEAM_KEY = 'saveImportTeam';
+	var DEAD_KEY = 'saveImportDead';
 
 	var TEAM_ZONES = '[data-box-role="team"], #team-poke-list';
-	var ZONE_FALLBACK = {team: '#team-poke-list', box1: '#box-poke-list'};
+	var TRASH_ZONES = '[data-box-role="trash"], #trash-box';
+	var ZONE_FALLBACK = {team: '#team-poke-list', box1: '#box-poke-list', trash: '#trash-box'};
 
-	// Each slot panel (doubles) has its own copy of a set: all the copies move together
+	// Each slot panel (doubles) has its own copy of a set: all the copies move together.
+	// The ally panels have no Trash: there a dead Pokémon is just taken off the list.
 	function moveSets(setIds, role) {
 		$('.trainer-pok.left-side').each(function () {
 			if (!setIds[this.dataset.id]) return;
 			var $zone = $(this).closest('fieldset').find('[data-box-role="' + role + '"]').first();
+			if (!$zone.length && role === 'trash' && $(this).closest('.ally-list-region').length) {
+				$(this).remove();
+				return;
+			}
 			if (!$zone.length) $zone = $(ZONE_FALLBACK[role]);
 			$zone.append(this);
 		});
@@ -238,20 +247,32 @@
 		moveSets(setIds, 'team');
 	}
 
-	// On page load the calc puts every imported set in the Box: put the saved Team back
-	function restoreTeam() {
-		if (!localStorage.customsets) return;
+	function idSet(key) {
 		var ids = [];
-		try { ids = JSON.parse(localStorage.getItem(TEAM_KEY) || '[]'); } catch (e) {}
+		try { ids = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) {}
 		var set = {};
 		ids.forEach(function (id) { set[id] = true; });
-		moveToTeam(set);
+		return set;
+	}
+
+	function idsIn(zones) {
+		var ids = {};
+		$(zones).find('.trainer-pok.left-side').each(function () { ids[this.dataset.id] = true; });
+		return Object.keys(ids);
+	}
+
+	// On page load the calc puts every imported set in the Box: put the saved Team and dead box back
+	function restoreTeam() {
+		if (!localStorage.customsets) return;
+		moveToTeam(idSet(TEAM_KEY));
+		moveSets(idSet(DEAD_KEY), 'trash');
 	}
 
 	function rememberTeam() {
-		var ids = {};
-		$(TEAM_ZONES).find('.trainer-pok.left-side').each(function () { ids[this.dataset.id] = true; });
-		try { localStorage.setItem(TEAM_KEY, JSON.stringify(Object.keys(ids))); } catch (e) {}
+		try {
+			localStorage.setItem(TEAM_KEY, JSON.stringify(idsIn(TEAM_ZONES)));
+			localStorage.setItem(DEAD_KEY, JSON.stringify(idsIn(TRASH_ZONES)));
+		} catch (e) {}
 	}
 
 	// Right click: Team -> Box, anywhere else -> Team
@@ -277,6 +298,7 @@
 		});
 		localStorage.removeItem('customsets');
 		localStorage.removeItem(TEAM_KEY);
+		localStorage.removeItem(DEAD_KEY);
 		$(allPokemon('#importedSetsOptions')).hide();
 		loadDefaultLists();
 		$('.dropzone').empty();
@@ -291,10 +313,11 @@
 		clearImportedSets();
 		var used = {};
 		var partyIds = {};
+		var deadIds = {};
 		var skipped = [];
 		var count = 0;
 
-		function add(mon, inParty) {
+		function add(mon, inParty, isDead) {
 			var species = DATA.species[mon.species - 1] || ('#' + mon.species);
 			// Duplicates of the same species get "Custom Set 2", "Custom Set 3"...
 			var base = importSpeciesName(mon.species);
@@ -308,14 +331,20 @@
 			addToDex(poke);
 			addBoxed(poke);
 			if (inParty) partyIds[poke.name + ' (' + poke.nameProp + ')'] = true;
+			if (isDead) deadIds[poke.name + ' (' + poke.nameProp + ')'] = true;
 			count++;
 		}
 		parsed.party.forEach(function (m) { add(m, true); });
 		parsed.box.forEach(function (m) { add(m, false); });
+		parsed.dead.forEach(function (m) { add(m, false, true); });
 
-		// Party members go straight to the Team area (remembered across reloads)
-		try { localStorage.setItem(TEAM_KEY, JSON.stringify(Object.keys(partyIds))); } catch (e) {}
+		// Party members go straight to the Team area, the dead box to the Trash (remembered across reloads)
+		try {
+			localStorage.setItem(TEAM_KEY, JSON.stringify(Object.keys(partyIds)));
+			localStorage.setItem(DEAD_KEY, JSON.stringify(Object.keys(deadIds)));
+		} catch (e) {}
 		moveToTeam(partyIds);
+		moveSets(deadIds, 'trash');
 
 		if (count) {
 			$(allPokemon('#importedSetsOptions')).css('display', 'inline');
@@ -329,7 +358,7 @@
 			});
 			if (!kept) selectFirstMon();
 		}
-		return {count: count, party: Object.keys(partyIds).length, skipped: skipped};
+		return {count: count, party: Object.keys(partyIds).length, dead: Object.keys(deadIds).length, skipped: skipped};
 	}
 
 	var live = null;
@@ -346,14 +375,15 @@
 		$('#save-import-resume').toggle(status === 'paused');
 		$('#save-import-stop').toggle(status !== 'off');
 		$('#save-import-btn').attr('title', status === 'live'
-			? 'Live: Team and Box update automatically every time the game saves (click to load another save)'
-			: 'Load the Team and Box from your Pokémon Smeragis save (you can also drop the .sav anywhere on the page)');
+			? 'Live: Team and Box update automatically every time the game saves (click to load another save). The last PC box, the one before Box 1, goes to the Trash'
+			: 'Load the Team and Box from your Pokémon Smeragis save (you can also drop the .sav anywhere on the page). The last PC box, the one before Box 1, goes to the Trash');
 	}
 
 	function onSaveData(bytes, fileName, isUpdate) {
 		var result = importSave(parseSave(bytes), isUpdate);
-		var msg = fileName + ': ' + result.count + ' Pokémon loaded (' + result.party + ' in Team)';
-		if (isUpdate) msg = fileName + ' updated: ' + result.count + ' Pokémon (' + result.party + ' in Team)';
+		var where = result.party + ' in Team' + (result.dead ? ', ' + result.dead + ' in Trash' : '');
+		var msg = fileName + ': ' + result.count + ' Pokémon loaded (' + where + ')';
+		if (isUpdate) msg = fileName + ' updated: ' + result.count + ' Pokémon (' + where + ')';
 		if (result.skipped.length) msg += ', not found in the calc: ' + result.skipped.join(', ');
 		setStatus(msg, false);
 	}

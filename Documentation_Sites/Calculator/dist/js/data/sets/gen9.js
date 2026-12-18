@@ -17541,7 +17541,7 @@ var SETDEX_SV = {
         "Moonblast",
         "Mystical Fire",
         "Calm Mind",
-        "Draining Kiss"
+        "Psychic"
       ]
     },
     "Partner Rival WALLY (Desert)": {
@@ -21858,7 +21858,7 @@ var SETDEX_SV = {
         "Double-Edge",
         "Superpower",
         "Will-O-Wisp",
-        "Covet"
+        "Trailblaze"
       ]
     },
     "Hiker ELI": {
@@ -21899,7 +21899,7 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": "Silk Scarf",
+      "item": "Shuca Berry",
       "ability": "Reckless",
       "nature": "Adamant",
       "moves": [
@@ -21994,7 +21994,7 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": false,
-      "item": "Sharp Beak",
+      "item": "Charti Berry",
       "ability": "Flame Body",
       "nature": "Adamant",
       "moves": [

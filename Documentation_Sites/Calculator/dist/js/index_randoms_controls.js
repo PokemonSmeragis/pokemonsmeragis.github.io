@@ -265,14 +265,18 @@ function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscie
 			playerResults.push(romAiCalculate(seen, ai, seen.moves[i], playerField));
 			aiResults.push(romAiCalculate(ai, seen, ai.moves[i], aiField));
 		}
-		var vsAllyResults = null;
+		var vsAllyResults = null, allyAttackResults = null;
 		if (ally) {
 			vsAllyResults = [];
+			allyAttackResults = [];
 			for (var j = 0; j < 4; j++) {
 				vsAllyResults.push(romAiCalculate(seen, ally, seen.moves[j], playerField));
+				// Mosse dell'alleato dell'AI su questo Pokemon (Helping Hand / Follow Me, commit c564433c49)
+				allyAttackResults.push(romAiCalculate(ally, seen, ally.moves[j], aiField));
 			}
 		}
-		return {player: seen, playerResults: playerResults, aiResults: aiResults, vsAllyResults: vsAllyResults};
+		return {player: seen, playerResults: playerResults, aiResults: aiResults, vsAllyResults: vsAllyResults,
+			allyAttackResults: allyAttackResults};
 	});
 	return {label: label, actualItem: player.item || "", variants: variants};
 }
@@ -289,9 +293,9 @@ function livePokemon(slotId) {
 	return pokemon && pokemon.name && pokemon.curHP() > 0 ? pokemon : null;
 }
 
-// Previsione per l'AI in aiSlot. partnerMove: nome della mossa che l'alleato ha gia scelto in
-// questo turno (GetAllyChosenMove), o null.
-function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerMove) {
+// Previsione per l'AI in aiSlot. partnerChoice: {move, target} che l'alleato ha gia scelto in
+// questo turno (GetAllyChosenMove / GetAllyChosenTarget), o null.
+function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerChoice) {
 	var omniscient = isAiSetOmniscient(aiSlot);
 	var allySlot = aiSlot === "p2" ? "p4" : "p2";
 	var ally = doubles ? livePokemon(allySlot) : null;
@@ -337,13 +341,14 @@ function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerMove) {
 		allyLabel: allySlot.toUpperCase() + " (ally)",
 		allyHp: ally ? ally.curHP() : 0,
 		allyResults: allyResults,
-		partnerMove: partnerMove
+		partnerMove: partnerChoice ? partnerChoice.move : null,
+		partnerTarget: partnerChoice ? partnerChoice.target : null
 	});
 }
 
-// GetAllyChosenMove: nella ROM sceglie prima il battler con id piu basso, quindi P2 (battler 1)
-// prima di P4 (battler 3). P4 vede la mossa scelta da P2 (qui: la piu probabile); per P2 la ROM
-// userebbe l'ultima mossa di P4 (gLastMoves), che il calc non conosce.
+// GetAllyChosenMove / GetAllyChosenTarget (Custom, commit c564433c49): solo la scelta gia fatta
+// dall'alleato in questo turno. Sceglie prima P2 (battler 1), poi P4 (battler 3): P4 vede mossa e
+// bersaglio scelti da P2 (qui: i piu probabili), P2 non vede nulla.
 function allyChosenMove(aiSlot, p1field, p2field) {
 	if (aiSlot !== "p4" || !livePokemon("p2")) {
 		return null;
@@ -355,7 +360,8 @@ function allyChosenMove(aiSlot, p1field, p2field) {
 			best = entry;
 		}
 	});
-	return best ? best.name : null;
+	// entry.target e gia il bersaglio su cui la mossa viene scelta piu spesso
+	return best ? {move: best.name, target: best.target} : null;
 }
 
 function updateAiPrediction(pair, p1, p2, p1field, p2field) {
@@ -370,8 +376,8 @@ function updateAiPrediction(pair, p1, p2, p1field, p2field) {
 
 	var prediction = null;
 	try {
-		var partnerMove = doubles ? allyChosenMove(aiSlot, p1field, p2field) : null;
-		prediction = computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerMove);
+		var partnerChoice = doubles ? allyChosenMove(aiSlot, p1field, p2field) : null;
+		prediction = computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerChoice);
 	} catch (e) {
 		console.error("AI prediction failed", e);
 	}

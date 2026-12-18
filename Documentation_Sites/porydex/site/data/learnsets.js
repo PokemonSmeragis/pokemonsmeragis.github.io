@@ -41894,7 +41894,7 @@ exports.BattleLearnsets = {
                 "L16"
             ],
             "sing": [
-                "L20"
+                "L18"
             ],
             "heartstamp": [
                 "L21"
@@ -41907,6 +41907,10 @@ exports.BattleLearnsets = {
                 "L28",
                 "T"
             ],
+            "icebeam": [
+                "L30",
+                "M"
+            ],
             "wakeupslap": [
                 "L33"
             ],
@@ -41918,8 +41922,12 @@ exports.BattleLearnsets = {
                 "L39",
                 "T"
             ],
+            "hoarfrost": [
+                "L40",
+                "M"
+            ],
             "lovelykiss": [
-                "L40"
+                "L44"
             ],
             "bodyslam": [
                 "L44",
@@ -41932,10 +41940,12 @@ exports.BattleLearnsets = {
                 "L49"
             ],
             "perishsong": [
-                "L52"
+                "L50"
+            ],
+            "sheercold": [
+                "L54"
             ],
             "blizzard": [
-                "L58",
                 "M"
             ],
             "brickbreak": [
@@ -41962,13 +41972,7 @@ exports.BattleLearnsets = {
             "grassknot": [
                 "M"
             ],
-            "hoarfrost": [
-                "M"
-            ],
             "hyperbeam": [
-                "M"
-            ],
-            "icebeam": [
                 "M"
             ],
             "lightscreen": [
@@ -58566,22 +58570,28 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "discharge": [
-                "L40"
+                "L38"
             ],
             "cottonguard": [
-                "L46"
+                "L42"
+            ],
+            "thunderbolt": [
+                "L44",
+                "M"
             ],
             "dazzlinggleam": [
                 "L51",
                 "M"
             ],
-            "lightscreen": [
-                "L57",
-                "M"
+            "thundercage": [
+                "L57"
             ],
             "thunder": [
                 "L62",
                 "M"
+            ],
+            "electroshot": [
+                "L68"
             ],
             "agility": [
                 "M"
@@ -58619,6 +58629,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "lightscreen": [
+                "M"
+            ],
             "meteorbeam": [
                 "M"
             ],
@@ -58638,9 +58651,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "supercellslam": [
-                "M"
-            ],
-            "thunderbolt": [
                 "M"
             ],
             "trailblaze": [
@@ -58780,22 +58790,28 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "discharge": [
-                "L40"
+                "L38"
             ],
             "cottonguard": [
-                "L46"
+                "L42"
+            ],
+            "thunderbolt": [
+                "L44",
+                "M"
             ],
             "dazzlinggleam": [
                 "L51",
                 "M"
             ],
-            "lightscreen": [
-                "L57",
-                "M"
+            "thundercage": [
+                "L57"
             ],
             "thunder": [
                 "L62",
                 "M"
+            ],
+            "electroshot": [
+                "L68"
             ],
             "agility": [
                 "M"
@@ -58833,6 +58849,9 @@ exports.BattleLearnsets = {
             "irontail": [
                 "M"
             ],
+            "lightscreen": [
+                "M"
+            ],
             "meteorbeam": [
                 "M"
             ],
@@ -58852,9 +58871,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "supercellslam": [
-                "M"
-            ],
-            "thunderbolt": [
                 "M"
             ],
             "trailblaze": [
@@ -186664,8 +186680,8 @@ exports.BattleLearnsets = {
                 "L32",
                 "T"
             ],
-            "roar": [
-                "L36",
+            "brickbreak": [
+                "L38",
                 "M"
             ],
             "crunch": [
@@ -186686,16 +186702,14 @@ exports.BattleLearnsets = {
             "axekick": [
                 "L62"
             ],
-            "brickbreak": [
+            "closecombat": [
+                "L65",
                 "M"
             ],
             "bulldoze": [
                 "M"
             ],
             "charm": [
-                "M"
-            ],
-            "closecombat": [
                 "M"
             ],
             "dig": [
@@ -186723,6 +186737,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "rest": [
+                "M"
+            ],
+            "roar": [
                 "M"
             ],
             "snarl": [

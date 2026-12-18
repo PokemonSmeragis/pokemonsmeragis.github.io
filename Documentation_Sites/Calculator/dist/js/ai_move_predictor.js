@@ -249,6 +249,7 @@
 				return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
 			}),
 			partnerMove: null,
+			partnerTarget: null,
 			foes: [null, null],
 			ai: ai,
 			player: player,
@@ -418,7 +419,7 @@
 	}
 
 	// Efficacia vista dall'AI (CalcTypeEffectivenessMultiplier): le mosse di stato valgono 1x tranne Thunder Wave.
-	function effectiveness(ctx, m) { return effectivenessOf(ctx, m, ctx.ai, ctx.player); }
+	function effectiveness(ctx, m) { return m.wideGuarded ? 0 : effectivenessOf(ctx, m, ctx.ai, ctx.player); }
 	function effectivenessOf(ctx, m, atk, def) {
 		if (!m) return 1;
 		if (m.category === 'S' && m.id !== 'thunderwave') return 1;
@@ -643,7 +644,8 @@
 			else if (hold === 'LEEK' && (/^farfetchd/.test(species) || species === 'sirfetchd')) stage += 2;
 			stage = Math.min(stage, CRIT_ODDS.length - 1);
 		}
-		if (['battlearmor', 'shellarmor', 'magmaarmor'].indexOf(pl.ability) >= 0) return CRIT_BLOCKED;
+		// Custom (commit 57284265b5): Leaf Guard blocca i brutti colpi come Battle/Shell/Magma Armor
+		if (['battlearmor', 'shellarmor', 'magmaarmor', 'leafguard'].indexOf(pl.ability) >= 0) return CRIT_BLOCKED;
 		return stage;
 	}
 	function shouldLowerSpAtk(ctx, m) {
@@ -705,16 +707,115 @@
 		if (isWeather(ctx, SUN)) return false;
 		return true;
 	}
-	function aiCanPoison(ctx, m) { return canBePoisoned(ctx, ctx.ai, ctx.player) && effectiveness(ctx, m) !== 0; }
-	function aiCanParalyze(ctx, m) { return canBeParalyzed(ctx, ctx.player) && effectiveness(ctx, m) !== 0; }
-	function aiCanBurn(ctx, m) { return canBeBurned(ctx, ctx.player) && effectiveness(ctx, m) !== 0; }
-	function aiCanSleep(ctx) { return canBeSlept(ctx, ctx.player); }
-	function aiCanFrostbite(ctx, m) { return canBeFrozen(ctx, ctx.player) && effectiveness(ctx, m) !== 0; }
-	function aiCanConfuse(ctx) {
+	// Custom (commit c564433c49): GetAllyChosenMove / GetAllyChosenTarget sono la mossa e il bersaglio che
+	// l'alleato ha gia scelto in QUESTO turno (gAiBattleData->chosenTarget): sceglie prima P2 (battler 1),
+	// quindi P4 vede la scelta di P2 e P2 non vede nulla. ctx.partnerTarget = indice in foes del bersaglio.
+	function partnerAimsHere(ctx) {
+		return !!ctx.partnerMove && !ctx.isPartnerTarget && ctx.partnerTarget !== null && ctx.partnerTarget === ctx.foeIndex;
+	}
+	// DoesPartnerHaveSameMoveEffect: stesso effetto sullo stesso bersaglio
+	function partnerSameEffect(ctx, m) { return partnerAimsHere(ctx) && ctx.partnerMove.effect === m.effect; }
+	// PartnerMoveIsSameAsAttacker: stessa mossa sullo stesso bersaglio
+	function partnerSameMove(ctx, m) { return partnerAimsHere(ctx) && ctx.partnerMove.id === m.id; }
+	// PartnerHasSameMoveEffectWithoutTarget: stesso effetto, bersaglio qualsiasi
+	function partnerSameEffectAnyTarget(ctx, m) { return !!ctx.partnerMove && ctx.partnerMove.effect === m.effect; }
+	// PartnerMoveEffectIsStatusSameTarget: l'alleato da gia uno stato a questo bersaglio (anche Yawn / Hoarfrost)
+	function partnerStatusesTarget(ctx) {
+		var pm = ctx.partnerMove;
+		return partnerAimsHere(ctx) && (['POISON', 'TOXIC', 'SLEEP', 'PARALYSIS', 'BURN', 'FREEZE_OR_FROSTBITE'].indexOf(pm.nvs) >= 0
+			|| pm.effect === 'YAWN' || pm.effect === 'HOARFROST');
+	}
+	function aiCanPoison(ctx, m) { return canBePoisoned(ctx, ctx.ai, ctx.player) && effectiveness(ctx, m) !== 0 && !partnerStatusesTarget(ctx); }
+	function aiCanParalyze(ctx, m) { return canBeParalyzed(ctx, ctx.player) && effectiveness(ctx, m) !== 0 && !partnerStatusesTarget(ctx); }
+	function aiCanBurn(ctx, m) { return canBeBurned(ctx, ctx.player) && effectiveness(ctx, m) !== 0 && !partnerStatusesTarget(ctx); }
+	function aiCanSleep(ctx) { return canBeSlept(ctx, ctx.player) && !partnerStatusesTarget(ctx); }
+	function aiCanFrostbite(ctx, m) { return canBeFrozen(ctx, ctx.player) && effectiveness(ctx, m) !== 0 && !partnerStatusesTarget(ctx); }
+	function aiCanConfuse(ctx, m) {
 		var pl = ctx.player;
 		if (hasAbility(pl, 'owntempo') && !moldBreaker(ctx.ai)) return false;
 		if (terrainAffects(ctx, pl, 'Misty')) return false;
+		if (m && partnerSameEffect(ctx, m)) return false;
 		return true;
+	}
+
+	// --- Follow Me / Helping Hand (Custom, commit c564433c49) ---
+	var PARTNER_NOT_THREATENED = 0, PARTNER_SLOW_KO = 1, PARTNER_FAST_KO = 2;
+	// IsFoeRedirectProof: Follow Me / Rage Powder non attirano gli attacchi di questo avversario
+	function isFoeRedirectProof(foe, m) {
+		if (hasAbility(foe, 'stalwart') || hasAbility(foe, 'propellertail')) return true;
+		if (m.flags.powder && (isType(foe, 'Grass') || hasAbility(foe, 'overcoat') || foe.hold === 'SAFETY_GOGGLES')) return true;
+		return isIncapacitated(foe);
+	}
+	function isSpreadMove(m) { return !!m && (m.target === 'BOTH' || m.target === 'FOES_AND_ALLY'); }
+	// IsMoveBoostedByHelpingHand: alza la potenza, quindi i danni fissi non guadagnano nulla
+	var HH_UNBOOSTED = ['LEVEL_DAMAGE', 'PSYWAVE', 'FIXED_DAMAGE_ARG', 'SUPER_FANG', 'GUARDIAN_OF_ALOLA', 'ENDEAVOR',
+		'FINAL_GAMBIT', 'OHKO', 'BIDE', 'COUNTER', 'MIRROR_COAT', 'METAL_BURST'];
+	function isMoveBoostedByHelpingHand(m) { return !!m && m.category !== 'S' && HH_UNBOOSTED.indexOf(m.effect) < 0; }
+	// GetWhichBattlerFasterArgs(a, b, ...) >= 0: a si muove prima o pareggia
+	function movesFirstOrTies(ctx, a, aPrio, b, bPrio) {
+		if (aPrio !== bPrio) return aPrio > bPrio;
+		if (a.hold === 'LAGGING_TAIL' && b.hold !== 'LAGGING_TAIL') return false;
+		if (a.hold !== 'LAGGING_TAIL' && b.hold === 'LAGGING_TAIL') return true;
+		if (hasAbility(a, 'stall') && !hasAbility(b, 'stall')) return false;
+		if (!hasAbility(a, 'stall') && hasAbility(b, 'stall')) return true;
+		return fasterBySpeed(ctx, a, b, true);
+	}
+	// L'attacco gia scelto dall'alleato manda KO l'avversario fi (bersaglio scelto o mossa ad area)
+	function partnerChosenMoveKOs(ctx, fi) {
+		var pm = ctx.partnerMove, f = ctx.foes[fi];
+		if (!pm || pm.category === 'S' || !f) return false;
+		if (ctx.partnerTarget !== fi && !isSpreadMove(pm)) return false;
+		return (f.allyAtk[pm.index] || NO_DMG).med >= f.ctx.player.hp;
+	}
+	// GetPartnerKOThreat: l'avversario fi manda KO l'alleato prima (FAST) o dopo (SLOW) che si muova.
+	// redirectableOnly: solo gli attacchi a bersaglio singolo che Follow Me puo attirare.
+	function partnerKOThreat(ctx, fi, redirectableOnly) {
+		var f = ctx.foes[fi], ally = ctx.ally;
+		if (!f || !ally || !ctx.allyAlive) return PARTNER_NOT_THREATENED;
+		var foe = f.ctx.player, pm = ctx.partnerMove;
+		var allyPrio = pm ? movePriority(ally, pm) : 0;
+		var threat = PARTNER_NOT_THREATENED;
+		var list = movesOf(foe);
+		for (var k = 0; k < list.length; k++) {
+			var x = list[k];
+			if (x.category === 'S') continue;
+			if (redirectableOnly && (x.target !== 'SELECTED' || x.effect === 'SNIPE_SHOT' || x.effect === 'SKY_DROP')) continue;
+			if ((f.vsAlly[x.index] || NO_DMG).med < ally.hp || canEndureHit(ctx, foe, ally, x)) continue;
+			if (movesFirstOrTies(ctx, foe, movePriority(foe, x), ally, allyPrio)) return PARTNER_FAST_KO;
+			threat = PARTNER_SLOW_KO;
+		}
+		// Un KO lento non conta se l'attacco gia scelto dall'alleato manda KO quell'avversario prima
+		if (threat === PARTNER_SLOW_KO && partnerChosenMoveKOs(ctx, fi)) return PARTNER_NOT_THREATENED;
+		return threat;
+	}
+	// CanFollowMeStopSlowKO: l'AI ha Follow Me / Rage Powder e salverebbe l'alleato da un KO lento
+	function canFollowMeStopSlowKO(ctx) {
+		return ctx.ai.moves.some(function (x) {
+			if (!x || x.effect !== 'FOLLOW_ME' || x.target !== 'USER') return false;
+			return [0, 1].some(function (k) {
+				return ctx.foes[k] && !isFoeRedirectProof(ctx.foes[k].ctx.player, x) && partnerKOThreat(ctx, k, true) === PARTNER_SLOW_KO;
+			});
+		});
+	}
+	// AI_GetHelpingHandScore: bonus se la spinta trasforma un colpo dell'alleato in un KO su questo avversario
+	function helpingHandScore(ctx) {
+		var ally = ctx.ally, pm = ctx.partnerMove, fi = ctx.foeIndex;
+		if (!ctx.doubles || !ally || !ctx.allyAlive || ctx.isPartnerTarget || fi === null || fi === undefined || !ctx.foes[fi]) return 0;
+		// spinta sprecata se un avversario manda KO l'alleato prima che si muova
+		if ([0, 1].some(function (k) { return partnerKOThreat(ctx, k, false) === PARTNER_FAST_KO; })) return 0;
+		var f = ctx.foes[fi], foe = f.ctx.player, fast = false, slow = false;
+		ally.moves.forEach(function (x) {
+			if (!isMoveBoostedByHelpingHand(x)) return;
+			// se l'alleato ha gia scelto contano solo la sua mossa e il suo bersaglio
+			if (pm && (x.index !== pm.index || (!isSpreadMove(x) && ctx.partnerTarget !== fi))) return;
+			var dmg = (f.allyAtk[x.index] || NO_DMG).med;
+			if (dmg >= foe.hp || Math.floor(dmg * 3 / 2) < foe.hp || canEndureHit(ctx, ally, foe, x)) return;
+			if (strikesFirst(ctx, ally, foe, x)) fast = true; else slow = true;
+		});
+		if (fast) return BEST_EFFECT;
+		if (!slow) return 0;
+		// a parita con un Follow Me che evita un KO lento all'alleato vince Follow Me
+		return canFollowMeStopSlowKO(ctx) ? WEAK_EFFECT : DECENT_EFFECT;
 	}
 	function aiCanInfatuate(ctx, m) {
 		var pl = ctx.player;
@@ -842,7 +943,7 @@
 		if ((m.type === 'Fire' && m.power) && eff < 2 && pl.status === 'frz') {
 			if (ai.moves.some(function (x) { return x && x.type !== 'Fire' && x.power; })) adj(-1, 'would thaw the target');
 		}
-		if (eff === 0) { adj(-20, 'no effect (type immunity)'); return score; }
+		if (eff === 0) { adj(-20, m.wideGuarded ? 'blocked by the predicted Wide Guard' : 'no effect (type immunity)'); return score; }
 		if (eff < 0.5 && ['FIXED_DAMAGE_ARG', 'LEVEL_DAMAGE', 'PSYWAVE', 'OHKO', 'BIDE', 'SUPER_FANG', 'ENDEAVOR', 'COUNTER', 'MIRROR_COAT', 'METAL_BURST', 'FINAL_GAMBIT'].indexOf(e) < 0) {
 			adj(-10, '0.25x effectiveness'); return score;
 		}
@@ -1023,8 +1124,18 @@
 			break;
 		case 'FOCUS_ENERGY':
 			break;
+		case 'LASER_FOCUS':
+			// Custom (commit 57284265b5): anche Leaf Guard blocca i brutti colpi. Laser Focus gia attivo non modellato.
+			if (['shellarmor', 'battlearmor', 'magmaarmor', 'leafguard'].indexOf(pl.ability) >= 0) adj(-8, 'target blocks critical hits');
+			break;
 		case 'CONFUSE': case 'SWAGGER': case 'FLATTER':
-			if (!aiCanConfuse(ctx)) adj(-10, 'can\'t confuse');
+			if (e === 'CONFUSE' && m.target === 'FOES_AND_ALLY' && partnerSameEffectAnyTarget(ctx, m)) adj(-10, 'ally uses the same effect');
+			if (!aiCanConfuse(ctx, m)) adj(-10, 'can\'t confuse');
+			break;
+		case 'NON_VOLATILE_STATUS':
+			// rh-hideout#7452 + Custom (c564433c49): l'alleato usa gia lo stesso effetto (sullo stesso bersaglio)
+			if (m.target === 'FOES_AND_ALLY' && partnerSameEffectAnyTarget(ctx, m)) adj(-10, 'ally uses the same effect');
+			if (partnerSameEffect(ctx, m)) adj(-10, 'ally uses the same effect on this target');
 			break;
 		case 'SUBSTITUTE':
 			if (hasAbility(pl, 'infiltrator')) adj(-8, 'Infiltrator');
@@ -1033,12 +1144,14 @@
 			break;
 		case 'LEECH_SEED':
 			if (ctx.playerSide.isSeeded || isType(pl, 'Grass')) adj(-10, 'already seeded / Grass type');
+			else if (partnerSameEffect(ctx, m)) adj(-10, 'ally already seeds this target');
 			else if (hasAbility(pl, 'liquidooze')) adj(-3, 'Liquid Ooze');
 			break;
 		case 'DISABLE': case 'ENCORE': case 'SPITE': case 'MIMIC':
 			// Se l'AI e piu veloce serve l'ultima mossa del giocatore (sconosciuta al calc); se e piu
 			// lenta basta la mossa prevista, che solo un Boss conosce.
-			if ((e === 'DISABLE' || e === 'ENCORE') && pl.hold === 'MENTAL_HERB') adj(-10, 'Mental Herb');
+			if ((e === 'DISABLE' && partnerSameEffectAnyTarget(ctx, m)) || (e === 'ENCORE' && partnerSameEffect(ctx, m))) adj(-10, 'ally already uses it');
+			else if ((e === 'DISABLE' || e === 'ENCORE') && pl.hold === 'MENTAL_HERB') adj(-10, 'Mental Herb');
 			else if (aiIsFaster(ctx, m)) adj(-10, 'no previous player move');
 			else if (!predictedMove(pl)) adj(-10, 'no predicted player move');
 			break;
@@ -1057,7 +1170,7 @@
 			if (ai.status !== 'slp' && !hasAbility(ai, 'comatose')) adj(-10, 'not asleep');
 			break;
 		case 'CURSE':
-			if (isType(ai, 'Ghost')) { if (ai.hpPct <= 50) adj(-6, 'low HP'); }
+			if (isType(ai, 'Ghost')) { if (partnerSameEffect(ctx, m)) adj(-10, 'ally already curses this target'); else if (ai.hpPct <= 50) adj(-6, 'low HP'); }
 			else if (!statCanRise(ai, 'atk') || !phys) adj(-10, 'Atk maxed');
 			else if (!statCanRise(ai, 'def')) adj(-8, 'Def maxed');
 			break;
@@ -1103,8 +1216,20 @@
 		case 'FIRST_TURN_ONLY':
 			if (!ctx.firstTurn) adj(-10, 'not the first turn');
 			break;
-		case 'FOLLOW_ME': case 'HELPING_HAND':
+		case 'FOLLOW_ME':
+			// Custom (c564433c49): Follow Me / Rage Powder sono inutili solo se non c'e niente da attirare
+			if (m.target === 'USER') {
+				var fmPm = ctx.partnerMove, fmMethod = fmPm && fmPm.rom ? fmPm.rom.pm : null;
+				if (!ctx.doubles || !ctx.allyAlive) adj(-10, ctx.doubles ? 'no ally on field' : 'useless in singles');
+				else if (isFoeRedirectProof(pl, m)) adj(-10, 'target can\'t be redirected');
+				else if (fmPm && fmPm.effect === 'FOLLOW_ME') adj(-10, 'ally already redirects');
+				else if (fmPm && fmPm.effect === 'PROTECT' && ['WIDE_GUARD', 'QUICK_GUARD', 'CRAFTY_SHIELD'].indexOf(fmMethod) < 0) adj(-10, 'ally is protecting itself');
+				break;
+			}
+			/* falls through */
+		case 'HELPING_HAND':
 			if (!ctx.doubles || !ctx.allyAlive) adj(-10, ctx.doubles ? 'no ally on field' : 'useless in singles');
+			else if (ctx.partnerMove && (ctx.partnerMove.effect === e || ctx.partnerMove.category === 'S')) adj(-10, 'ally uses a status move');
 			break;
 		case 'TRICK': case 'KNOCK_OFF': case 'CORROSIVE_GAS':
 			if (hasAbility(pl, 'stickyhold')) adj(-10, 'Sticky Hold');
@@ -1150,9 +1275,47 @@
 			});
 			break;
 		case 'HEALING_WISH': case 'FINAL_GAMBIT':
-			if (!ctx.aiPartyLeft) adj(-10, 'last Pokemon');
+			if (!ctx.aiPartyLeft || partnerSameEffect(ctx, m)) adj(-10, ctx.aiPartyLeft ? 'ally uses the same effect' : 'last Pokemon');
 			break;
 		case 'TAUNT':
+			if (partnerSameEffect(ctx, m)) adj(-10, 'ally already taunts this target');
+			break;
+		// Custom (c564433c49): l'alleato ha gia scelto lo stesso effetto / la stessa mossa su questo bersaglio
+		case 'MEAN_LOOK':
+			if (isType(pl, 'Ghost') || pl.hold === 'SHED_SHELL' || partnerSameEffect(ctx, m)) adj(-10, 'target can escape / ally already traps it');
+			break;
+		case 'NIGHTMARE':
+			if (pl.status !== 'slp' && !hasAbility(pl, 'comatose')) adj(-8, 'target not asleep');
+			else if (partnerSameEffect(ctx, m)) adj(-10, 'ally uses the same effect');
+			break;
+		case 'TORMENT':
+			if (partnerSameEffect(ctx, m)) adj(-10, 'ally already torments this target');
+			else if (pl.hold === 'MENTAL_HERB') adj(-6, 'Mental Herb');
+			break;
+		case 'HIT_SWITCH_TARGET':
+			if (partnerSameEffect(ctx, m)) adj(-10, 'ally already forces this target out');
+			break;
+		case 'LOCK_ON':
+			if (hasAbility(ai, 'noguard') || hasAbility(pl, 'noguard') || partnerSameEffect(ctx, m)) adj(-10, 'No Guard / ally uses the same effect');
+			break;
+		case 'MIRACLE_EYE':
+			if (pl.stages.eva <= 4 || !isType(pl, 'Dark') || partnerSameEffect(ctx, m)) adj(-9, 'useless');
+			break;
+		case 'EMBARGO': case 'HEAL_BLOCK': case 'THIRD_TYPE': case 'TELEKINESIS':
+			if (partnerSameMove(ctx, m)) adj(-10, 'ally uses the same move on this target');
+			break;
+		case 'POWDER':
+			if (!hasMoveWithType(pl, 'Fire') || partnerSameMove(ctx, m)) adj(-10, 'no Fire move / ally uses it');
+			break;
+		case 'ELECTRIFY':
+			if (!aiIsFaster(ctx, m) || partnerSameMove(ctx, m)) adj(-10, 'AI slower / ally uses it');
+			break;
+		case 'QUASH':
+			if (!ctx.doubles || !aiIsFaster(ctx, m) || partnerSameMove(ctx, m)) adj(-10, 'useless');
+			break;
+		case 'AFTER_YOU': case 'INSTRUCT':
+			// verso un avversario: in doppio sempre -10 (servono sull'alleato)
+			adj(-10, 'not on a foe');
 			break;
 		case 'WISH':
 			break;
@@ -1199,7 +1362,7 @@
 			if (ctx.playerSide.isStickyWeb) adj(-10, 'Sticky Web already up');
 			break;
 		case 'FORESIGHT':
-			if (pl.stages.eva <= 4 || !isType(pl, 'Ghost')) adj(-9, 'useless');
+			if (pl.stages.eva <= 4 || !isType(pl, 'Ghost') || partnerSameEffect(ctx, m)) adj(-9, 'useless');
 			break;
 		case 'PERISH_SONG':
 			if (!ctx.aiPartyLeft && !hasAbility(ai, 'soundproof') && ctx.playerPartyLeft) adj(-10, 'AI\'s last Pokemon');
@@ -1218,7 +1381,7 @@
 			adj(-10, 'does nothing');
 			break;
 		case 'SOAK':
-			if (pl.types.length === 1 && pl.types[0] === 'Water') adj(-10, 'already pure Water');
+			if ((pl.types.length === 1 && pl.types[0] === 'Water') || partnerSameMove(ctx, m)) adj(-10, 'already pure Water / ally uses it');
 			break;
 		case 'PAIN_SPLIT':
 			break;
@@ -1633,6 +1796,19 @@
 					|| hasAbility(ai, 'shedskin') || hasAbility(ai, 'earlybird') || (isWeather(ctx, RAIN) && hasAbility(ai, 'hydration'))) adj(GOOD_EFFECT, 'Rest synergy');
 			}
 			break;
+		case 'FOLLOW_ME':
+			// Custom (c564433c49): protegge un alleato che questo avversario puo mandare KO, qualunque cosa faccia l'alleato
+			if (ctx.doubles && m.target === 'USER' && !ctx.isPartnerTarget && !isFoeRedirectProof(pl, m)) {
+				var fmThreat = partnerKOThreat(ctx, ctx.foeIndex, true);
+				if (fmThreat === PARTNER_FAST_KO) adj(GOOD_EFFECT, 'Follow Me: this foe KOs the ally before it moves');
+				else if (fmThreat === PARTNER_SLOW_KO) adj(DECENT_EFFECT, 'Follow Me: this foe KOs the ally after it moves');
+			}
+			break;
+		case 'HELPING_HAND':
+			// Custom (c564433c49): AI_GetHelpingHandScore
+			var hhScore = helpingHandScore(ctx);
+			if (hhScore) adj(hhScore, hhScore === BEST_EFFECT ? 'Helping Hand: boosted ally hit KOs first' : 'Helping Hand: boosted ally hit KOs (slower)');
+			break;
 		case 'FOCUS_ENERGY': case 'LASER_FOCUS':
 			if (hasAbility(ai, 'superluck') || hasAbility(ai, 'sniper') || ai.hold === 'SCOPE_LENS' || ai.moves.some(function (x) { return x && x.crit; })) adj(GOOD_EFFECT, 'crit synergy');
 			break;
@@ -1994,7 +2170,7 @@
 	Scorer.prototype.confusionScore = function (m, adj, tryFaint) {
 		var ctx = this.ctx, pl = ctx.player, ai = ctx.ai;
 		if (tryFaint || pl.hold === 'CURE_CONFUSION' || pl.hold === 'CURE_STATUS') return;
-		if (!aiCanConfuse(ctx)) return;
+		if (!aiCanConfuse(ctx, m)) return;
 		var flinchMove = ai.moves.some(function (x) { return x && x.effect !== 'FIRST_TURN_ONLY' && x.ae.some(function (e) { return e[0] === 'FLINCH'; }); });
 		if (pl.status === 'par' || (hasAbility(ai, 'serenegrace') && flinchMove)) adj(GOOD_EFFECT, 'confuses (synergy)');
 		else adj(DECENT_EFFECT, 'confuses');
@@ -2590,8 +2766,9 @@
 				if (allyAb === 'wonderguard' && !isType(ally, 'Water')) { adj(WEAK_EFFECT, 'Soak on Wonder Guard ally'); return score; }
 				break;
 			case 'INSTRUCT':
-				// se l'AI e piu lenta la ROM usa l'ultima mossa dell'alleato (gLastMoves), sconosciuta al calc
-				var instructed = strikesFirst(ctx, ai, ally, m) ? pm : null;
+				// Custom (c564433c49, prima era invertito): se l'AI e piu veloce la ROM usa l'ultima mossa
+				// dell'alleato (gLastMoves, sconosciuta al calc), se e piu lenta quella che ha gia scelto.
+				var instructed = strikesFirst(ctx, ai, ally, m) ? null : pm;
 				if (instructed && instructed.category !== 'S' && (instructed.target === 'BOTH' || instructed.target === 'FOES_AND_ALLY')) {
 					adj(WEAK_EFFECT, 'Instruct ally spread move');
 					return score;
@@ -2716,7 +2893,9 @@
 	 *   omniscient, playerMovesKnown, firstTurn, aiPartyLeft, playerPartyLeft, protectUses,
 	 *   doubles, allyAlive, field, aiField, typeChart
 	 *   ally, allyLabel, allyHp, allyResults (mosse dell'AI sull'alleato), partnerMove (nome della
-	 *   mossa gia scelta dall'alleato in questo turno, GetAllyChosenMove)
+	 *   mossa gia scelta dall'alleato in questo turno, GetAllyChosenMove), partnerTarget (etichetta del
+	 *   bersaglio scelto dall'alleato, GetAllyChosenTarget). Ogni variante puo avere allyAttackResults:
+	 *   le mosse dell'alleato dell'AI su quel Pokemon del giocatore (Helping Hand / Follow Me).
 	 *
 	 * Doppio (ChooseMoveOrAction_Doubles): ogni mossa viene valutata contro ciascun bersaglio,
 	 * compreso l'alleato, con AI_DoubleBattle tra Check Viability e HP Aware. Per ogni bersaglio si
@@ -2773,9 +2952,12 @@
 				variants: [{player: opts.ally, playerResults: null, aiResults: opts.allyResults}]
 			}]);
 		}
-		var partnerMove = null;
+		var partnerMove = null, partnerTarget = null;
 		if (allyBattler && opts.partnerMove) {
 			partnerMove = allyBattler.moves.filter(function (x) { return x && x.name === opts.partnerMove; })[0] || null;
+			for (var pt = 0; pt < foeCount; pt++) {
+				if (targets[pt].label === opts.partnerTarget) partnerTarget = pt;
+			}
 		}
 		var contexts = targets.map(function (t) {
 			return t.variants.map(function (v) { return buildContext(opts, v, t); });
@@ -2788,6 +2970,10 @@
 				vsAlly: (targets[f].variants[0].vsAllyResults || []).map(function (res) {
 					if (contexts[f][0].player.damageHidden) return NO_DMG;
 					return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
+				}),
+				// danni dell'alleato dell'AI su questo avversario (l'alleato e noto all'AI)
+				allyAtk: (targets[f].variants[0].allyAttackResults || []).map(function (res) {
+					return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
 				})
 			};
 		}
@@ -2796,13 +2982,40 @@
 				if (c.isPartnerTarget && allySpeed) c.player.speed = allySpeed;
 				c.ally = c.isPartnerTarget ? c.player : allyBattler;
 				c.partnerMove = partnerMove;
+				c.partnerTarget = partnerTarget;
 				c.foes = foes;
 				c.foeIndex = t < foeCount ? t : null; // indice in foes del bersaglio (CanTargetFaintAi verso l'alleato)
+				c.ai.moves.forEach(function (m) {
+					if (!m) return;
+					// Custom (c564433c49, ApplyPartnerHelpingHand): l'alleato ha gia scelto Helping Hand,
+					// quindi gli attacchi dell'AI sugli avversari fanno x1.5
+					if (partnerMove && partnerMove.effect === 'HELPING_HAND' && !c.isPartnerTarget && isMoveBoostedByHelpingHand(m)) {
+						m.dmg = {min: Math.floor(m.dmg.min * 3 / 2), med: Math.floor(m.dmg.med * 3 / 2), max: Math.floor(m.dmg.max * 3 / 2)};
+					}
+					m.dmgBase = m.dmg;
+				});
 			});
 		});
 		var aiMoves = contexts[0][0].ai.moves;
 		if (!aiMoves.some(function (m) { return !!m; })) return null;
 		var playerSims = opts.omniscient ? buildPlayerSims(opts, targets, foeCount) : null;
+		// Custom (c564433c49, ApplyPredictedWideGuard): un Boss che prevede Wide Guard da un avversario
+		// considera nulle (danno 0, nessun effetto) le proprie mosse ad area che non ignorano Protect.
+		function applyPredictedWideGuard() {
+			var wideGuard = opts.doubles && !!playerSims && contexts.slice(0, foeCount).some(function (list) {
+				var pr = predictedMove(list[0].player);
+				return !!pr && pr.effect === 'PROTECT' && !!pr.rom && pr.rom.pm === 'WIDE_GUARD';
+			});
+			contexts.forEach(function (list) {
+				list.forEach(function (c) {
+					c.ai.moves.forEach(function (m) {
+						if (!m) return;
+						m.wideGuarded = wideGuard && !c.isPartnerTarget && m.category !== 'S' && isSpreadMove(m) && !m.flags.ignProtect;
+						m.dmg = m.wideGuarded ? NO_DMG : m.dmgBase;
+					});
+				});
+			});
+		}
 		var predCounts = targets.map(function () { return {}; });
 
 		var counts = targets.map(function () { return [0, 0, 0, 0]; });
@@ -2821,6 +3034,7 @@
 					var predName = contexts[ps][0].player.moves[predIdx] ? contexts[ps][0].player.moves[predIdx].name : '';
 					if (predName) predCounts[ps][predName] = (predCounts[ps][predName] || 0) + 1;
 				}
+				applyPredictedWideGuard();
 			}
 			var picks = [];
 			for (var t = 0; t < targets.length; t++) {

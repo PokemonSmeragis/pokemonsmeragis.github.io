@@ -2152,7 +2152,7 @@ function createPokemon(pokeInfo) {
 		return new calc.Pokemon(gen, name, {
 			level: ~~pokeInfo.find(".level").val(),
 			ability: ability,
-			abilityOn: pokeInfo.find(".abilityToggle").is(":checked"),
+			abilityOn: pokeInfo.find(".abilityToggle").is(":checked") || isPlusMinusActive(pokeInfo, ability),
 			item: item,
 			gender: pokeInfo.find(".gender").is(":visible") ? getGender(pokeInfo.find(".gender").val()) : "N",
 			nature: pokeInfo.find(".nature").val(),
@@ -2296,6 +2296,24 @@ function getAllySlotId(slotId) {
 		case "p4": return document.getElementById("p2") ? "p2" : null;
 		default: return null;
 	}
+}
+
+// Plus / Minus (CalcAttackStat, B_PLUS_MINUS_INTERACTION = Gen 5+): x1.5 Sp. Atk on special moves
+// when the ally on the field is alive and has Plus or Minus. In doubles it turns on by itself, without the toggle.
+function isPlusMinusActive(pokeInfo, ability) {
+	if ((ability !== "Plus" && ability !== "Minus") || !pokeInfo || typeof pokeInfo.attr !== "function") {
+		return false;
+	}
+	if ($("input:radio[name='format']:checked").val() !== "Doubles") {
+		return false;
+	}
+	var allySlotId = getAllySlotId(pokeInfo.attr("id"));
+	if (!allySlotId) {
+		return false;
+	}
+	var $ally = $("#" + allySlotId);
+	var allyAbility = String($ally.find(".ability").val() || "").trim();
+	return (allyAbility === "Plus" || allyAbility === "Minus") && ~~$ally.find(".current-hp").val() > 0;
 }
 
 function getAutoAllySupport(slotId, gameType, weather) {
