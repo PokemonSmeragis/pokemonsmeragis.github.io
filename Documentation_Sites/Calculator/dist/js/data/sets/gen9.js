@@ -1382,7 +1382,7 @@ var SETDEX_SV = {
       "ability": "Poison Touch",
       "nature": "Modest",
       "moves": [
-        "Water Gun",
+        "Water Pulse",
         "Acid",
         "Acid Armor"
       ],
@@ -1404,12 +1404,13 @@ var SETDEX_SV = {
       },
       "ivsSpecified": false,
       "item": "Oran Berry",
-      "ability": "Rough Skin",
-      "nature": "Jolly",
+      "ability": "Speed Boost",
+      "nature": "Adamant",
       "moves": [
         "Aqua Jet",
-        "Assurance",
-        "Leer"
+        "Bite",
+        "Leer",
+        "Protect"
       ],
       "aiOmniscient": true
     },
@@ -1806,6 +1807,54 @@ var SETDEX_SV = {
         "Rock Throw"
       ],
       "aiOmniscient": true
+    }
+  },
+  "Qwilfish-Hisui": {
+    "Team Aqua GRUNT (Petalburg Woods)": {
+      "index": 15,
+      "slot": 3,
+      "level": "14",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Poison Point",
+      "nature": null,
+      "moves": [
+        "Pursuit",
+        "Barb Barrage",
+        "Destiny Bond"
+      ],
+      "aiOmniscient": true
+    },
+    "Swimmer M TONY": {
+      "index": 152,
+      "slot": 3,
+      "level": "53",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Eviolite",
+      "ability": "Intimidate",
+      "nature": "Adamant",
+      "moves": [
+        "Crunch",
+        "Gunk Shot",
+        "Liquidation",
+        "Spikes"
+      ]
     }
   },
   "Vivillon-Pokeball": {
@@ -15025,29 +15074,6 @@ var SETDEX_SV = {
         "Spikes"
       ],
       "aiOmniscient": true
-    },
-    "Fisherman KAI": {
-      "index": 237,
-      "slot": 3,
-      "level": "1",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Cell Battery",
-      "ability": "Lightning Rod",
-      "nature": "Quiet",
-      "moves": [
-        "Sucker Punch",
-        "Surf",
-        "Recover",
-        "Thunder"
-      ]
     }
   },
   "Rotom-Mow": {
@@ -18268,29 +18294,6 @@ var SETDEX_SV = {
       "moves": [
         "Heat Wave",
         "Power Whip",
-        "Coil",
-        "Leech Life"
-      ]
-    },
-    "Team Magma GRUNT (Route114)": {
-      "index": 99,
-      "slot": 3,
-      "level": "38",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Charcoal",
-      "ability": "Flash Fire",
-      "nature": "Adamant",
-      "moves": [
-        "Fire Lash",
-        "Knock Off",
         "Coil",
         "Leech Life"
       ]
@@ -22244,10 +22247,58 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Donphan": {
+  "Victreebel": {
     "Team Magma GRUNT (Route114)": {
       "index": 99,
       "slot": 0,
+      "level": "38",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Focus Sash",
+      "ability": "Chlorophyll",
+      "nature": "Modest",
+      "moves": [
+        "Sunny Day",
+        "Weather Ball",
+        "Poison Drain",
+        "Giga Drain"
+      ]
+    },
+    "Bug Catcher DAYTON": {
+      "index": 197,
+      "slot": 2,
+      "level": "63",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Big Root",
+      "ability": "Life Drainer",
+      "nature": "Modest",
+      "moves": [
+        "Poison Drain",
+        "Giga Drain",
+        "Sleep Powder",
+        "Protect"
+      ]
+    }
+  },
+  "Donphan": {
+    "Team Magma GRUNT (Route114)": {
+      "index": 99,
+      "slot": 1,
       "level": "38",
       "ivs": {
         "hp": 31,
@@ -22262,7 +22313,7 @@ var SETDEX_SV = {
       "ability": "Rock Head",
       "nature": "Adamant",
       "moves": [
-        "Stealth Rock",
+        "Double-Edge",
         "Earthquake",
         "Ice Spinner",
         "Head Smash"
@@ -22336,54 +22387,6 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Victreebel": {
-    "Team Magma GRUNT (Route114)": {
-      "index": 99,
-      "slot": 1,
-      "level": "38",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Heat Rock",
-      "ability": "Chlorophyll",
-      "nature": "Modest",
-      "moves": [
-        "Sunny Day",
-        "Weather Ball",
-        "Poison Drain",
-        "Giga Drain"
-      ]
-    },
-    "Bug Catcher DAYTON": {
-      "index": 197,
-      "slot": 2,
-      "level": "63",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Big Root",
-      "ability": "Life Drainer",
-      "nature": "Modest",
-      "moves": [
-        "Poison Drain",
-        "Giga Drain",
-        "Sleep Powder",
-        "Protect"
-      ]
-    }
-  },
   "Volcarona": {
     "Team Magma GRUNT (Route114)": {
       "index": 99,
@@ -22398,7 +22401,7 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": true,
-      "item": "Heavy-Duty Boots",
+      "item": "Charti Berry",
       "ability": "Flame Body",
       "nature": "Timid",
       "moves": [
@@ -22456,6 +22459,78 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
+  "Maractus": {
+    "Team Magma GRUNT (Route114)": {
+      "index": 99,
+      "slot": 3,
+      "level": "38",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Life Orb",
+      "ability": "Chlorophyll",
+      "nature": "Modest",
+      "moves": [
+        "Weather Ball",
+        "Synthesis",
+        "Energy Ball",
+        "Earth Power"
+      ]
+    },
+    "Team Magma GRUNT (Desert2)": {
+      "index": 118,
+      "slot": 0,
+      "level": "46",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Absorb Bulb",
+      "ability": "Storm Drain",
+      "nature": "Modest",
+      "moves": [
+        "Giga Drain",
+        "Earth Power",
+        "Spiky Shield",
+        "Knock Off"
+      ]
+    },
+    "Magma Leader MAXIE (Desert)": {
+      "index": 125,
+      "slot": 1,
+      "level": "48",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Absorb Bulb",
+      "ability": "Sand Force",
+      "nature": "Modest",
+      "moves": [
+        "Shore Up",
+        "Earth Power",
+        "Giga Drain",
+        "Weather Ball"
+      ],
+      "aiOmniscient": true
+    }
+  },
   "Claydol": {
     "Team Magma GRUNT (Route114)": {
       "index": 99,
@@ -22475,7 +22550,7 @@ var SETDEX_SV = {
       "nature": "Bold",
       "moves": [
         "Earth Power",
-        "Psychic",
+        "Psychic Noise",
         "Explosion",
         "Body Press"
       ]
@@ -25148,55 +25223,6 @@ var SETDEX_SV = {
         "Sludge Bomb",
         "Focus Blast"
       ]
-    }
-  },
-  "Maractus": {
-    "Team Magma GRUNT (Desert2)": {
-      "index": 118,
-      "slot": 0,
-      "level": "46",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Absorb Bulb",
-      "ability": "Storm Drain",
-      "nature": "Modest",
-      "moves": [
-        "Giga Drain",
-        "Earth Power",
-        "Spiky Shield",
-        "Knock Off"
-      ]
-    },
-    "Magma Leader MAXIE (Desert)": {
-      "index": 125,
-      "slot": 1,
-      "level": "48",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Absorb Bulb",
-      "ability": "Sand Force",
-      "nature": "Modest",
-      "moves": [
-        "Shore Up",
-        "Earth Power",
-        "Giga Drain",
-        "Weather Ball"
-      ],
-      "aiOmniscient": true
     }
   },
   "Diggersby": {
@@ -30770,31 +30796,6 @@ var SETDEX_SV = {
         "Razor Shell",
         "Sucker Punch",
         "Sacred Sword"
-      ]
-    }
-  },
-  "Qwilfish-Hisui": {
-    "Swimmer M TONY": {
-      "index": 152,
-      "slot": 3,
-      "level": "53",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Eviolite",
-      "ability": "Intimidate",
-      "nature": "Adamant",
-      "moves": [
-        "Crunch",
-        "Gunk Shot",
-        "Liquidation",
-        "Spikes"
       ]
     }
   },

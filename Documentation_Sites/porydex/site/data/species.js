@@ -9056,9 +9056,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Lightning Rod",
-            "1": "Water Veil",
-            "H": "Swift Swim"
+            "0": "Swift Swim",
+            "1": "Adaptability",
+            "H": "Lightning Rod"
         },
         "color": "Red",
         "name": "Goldeen",
@@ -9098,9 +9098,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Lightning Rod",
-            "1": "Water Veil",
-            "H": "Swift Swim"
+            "0": "Swift Swim",
+            "1": "Adaptability",
+            "H": "Lightning Rod"
         },
         "color": "Red",
         "name": "Seaking",

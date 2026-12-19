@@ -1256,9 +1256,14 @@
 			if (ai.hp === 1 || secondaryDamage(ctx, ai)) adj(-10, 'would faint anyway');
 			break;
 		case 'PROTECT':
-			if (['quickguard', 'wideguard', 'craftyshield'].indexOf(m.id) >= 0) { if (!ctx.doubles) adj(-10, 'useless in singles'); break; }
+			if (['quickguard', 'wideguard', 'craftyshield'].indexOf(m.id) >= 0 && !ctx.doubles) { adj(-10, 'useless in singles'); break; }
 			if (m.id === 'matblock' && !ctx.firstTurn) { adj(-10, 'not the first turn'); break; }
+			// Custom: Royal Guard always fails right after a successful protect-like move
+			if (m.id === 'royalguard' && ctx.protectUses !== 0) { adj(-20, 'Royal Guard can\'t be chained'); break; }
 			if (isIncapacitated(pl)) { adj(-10, 'target can\'t act'); break; }
+			// Custom (b190a7cf21): B_WIDE_GUARD = GEN_5, so Wide Guard shares Protect's fail chance;
+			// Quick Guard and Crafty Shield keep infinite usage
+			if (['quickguard', 'craftyshield'].indexOf(m.id) >= 0) break;
 			if (secondaryDamage(ctx, ai) >= ai.hp && !['moxie', 'beastboost', 'chillingneigh', 'grimneigh', 'asoneglastrier', 'asonespectrier'].some(function (a) { return hasAbility(pl, a); })) {
 				adj(-10, 'would faint after Protect');
 			} else if (ctx.protectUses === 1 && this.rand() % 100 < 50) {

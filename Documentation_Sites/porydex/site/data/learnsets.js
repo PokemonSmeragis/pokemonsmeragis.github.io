@@ -26011,9 +26011,6 @@ exports.BattleLearnsets = {
                 "L1",
                 "T"
             ],
-            "chillyreception": [
-                "L1"
-            ],
             "curse": [
                 "L1",
                 "T"
@@ -27200,9 +27197,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "avalanche": [
-                "T"
-            ],
-            "chillyreception": [
                 "T"
             ],
             "drainpunch": [
@@ -28842,9 +28836,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "avalanche": [
-                "T"
-            ],
-            "chillyreception": [
                 "T"
             ],
             "curse": [
@@ -189893,7 +189884,7 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stomp": [
-                "L28"
+                "L24"
             ],
             "teeterdance": [
                 "L34"
