@@ -213,16 +213,6 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "chikorita": [
         {
-            "name": "Littleroot Town (Gift)",
-            "level": 5,
-            "rate": "Gift",
-            "mode": "static",
-            "zoneid": "littleroottown_professorbirchslab-gift-418",
-            "kind": "Gift",
-            "location": "Littleroot Town",
-            "area": "Littleroot Town - Professor Birchs Lab"
-        },
-        {
             "name": "Route 110 (Egg)",
             "level": 5,
             "rate": "Egg",
@@ -285,16 +275,6 @@ Object.assign(window.BattleStaticEncounters, {
         }
     ],
     "cyndaquil": [
-        {
-            "name": "Littleroot Town (Gift)",
-            "level": 5,
-            "rate": "Gift",
-            "mode": "static",
-            "zoneid": "littleroottown_professorbirchslab-gift-336",
-            "kind": "Gift",
-            "location": "Littleroot Town",
-            "area": "Littleroot Town - Professor Birchs Lab"
-        },
         {
             "name": "Route 110 (Egg)",
             "level": 5,
@@ -1265,16 +1245,6 @@ Object.assign(window.BattleStaticEncounters, {
         }
     ],
     "totodile": [
-        {
-            "name": "Littleroot Town (Gift)",
-            "level": 5,
-            "rate": "Gift",
-            "mode": "static",
-            "zoneid": "littleroottown_professorbirchslab-gift-377",
-            "kind": "Gift",
-            "location": "Littleroot Town",
-            "area": "Littleroot Town - Professor Birchs Lab"
-        },
         {
             "name": "Route 110 (Egg)",
             "level": 5,

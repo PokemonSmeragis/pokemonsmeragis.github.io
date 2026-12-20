@@ -262,23 +262,96 @@ function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscie
 		checkStatBoost(seen, ai);
 		var playerResults = [], aiResults = [];
 		for (var i = 0; i < 4; i++) {
-			playerResults.push(romAiCalculate(seen, ai, seen.moves[i], playerField));
-			aiResults.push(romAiCalculate(ai, seen, ai.moves[i], aiField));
+			playerResults.push(romAiCalculate(seen, ai, aiSlotMove(seen, i), playerField));
+			aiResults.push(romAiCalculate(ai, seen, aiSlotMove(ai, i), aiField));
 		}
+		var copycatResults = {};
+		aiCopycatCandidates(ai).forEach(function (name) {
+			copycatResults[name] = romAiCalculate(ai, seen, new calc.Move(gen, name, {ability: ai.ability, item: ai.item, species: ai.name}), aiField);
+		});
 		var vsAllyResults = null, allyAttackResults = null;
 		if (ally) {
 			vsAllyResults = [];
 			allyAttackResults = [];
 			for (var j = 0; j < 4; j++) {
-				vsAllyResults.push(romAiCalculate(seen, ally, seen.moves[j], playerField));
+				vsAllyResults.push(romAiCalculate(seen, ally, aiSlotMove(seen, j), playerField));
 				// Mosse dell'alleato dell'AI su questo Pokemon (Helping Hand / Follow Me, commit c564433c49)
-				allyAttackResults.push(romAiCalculate(ally, seen, ally.moves[j], aiField));
+				allyAttackResults.push(romAiCalculate(ally, seen, aiSlotMove(ally, j), aiField));
 			}
 		}
 		return {player: seen, playerResults: playerResults, aiResults: aiResults, vsAllyResults: vsAllyResults,
-			allyAttackResults: allyAttackResults};
+			allyAttackResults: allyAttackResults, copycatResults: copycatResults};
 	});
 	return {label: label, actualItem: player.item || "", variants: variants};
+}
+
+// Copycat (+1 nella hack) copia l'ultima mossa usata in battaglia (gLastUsedMove): opzione "Last move used".
+function aiCopycatMove(pokemon) {
+	var name = $("#aiLastMove").val();
+	var rom = name ? (window.AI_MOVE_DATA || {})[name.toLowerCase().replace(/[^a-z0-9]/g, "")] : null;
+	if (!name || (rom && rom.f && rom.f.indexOf("noCopycat") >= 0)) {
+		return null;
+	}
+	return new calc.Move(gen, name, {ability: pokemon.ability, item: pokemon.item, species: pokemon.name});
+}
+
+// Mossa dello slot i come la valuta l'AI: Copycat diventa la mossa che copierebbe.
+function aiSlotMove(pokemon, i) {
+	var move = pokemon.moves[i];
+	if (move && move.name === "Copycat") {
+		return aiCopycatMove(pokemon) || move;
+	}
+	return move;
+}
+
+// Mosse che Copycat potrebbe copiare: l'ultima usata e quelle dei Pokemon in campo che possono muoversi prima.
+function aiCopycatCandidates(pokemon) {
+	var names = [];
+	if (!pokemon.moves.some(function (move) { return move && move.name === "Copycat"; })) {
+		return names;
+	}
+	var last = $("#aiLastMove").val();
+	if (last) {
+		names.push(last);
+	}
+	["p1", "p2", "p3", "p4"].forEach(function (slotId) {
+		var mon = livePokemon(slotId);
+		(mon ? mon.moves : []).forEach(function (move) {
+			if (move && move.name && move.name !== "(No Move)" && move.name !== "Copycat" && names.indexOf(move.name) < 0) {
+				names.push(move.name);
+			}
+		});
+	});
+	return names;
+}
+
+// Menu "Last move used": visibile solo se un Pokemon in campo ha Copycat; propone le mosse dei Pokemon in campo.
+function syncAiLastMoveOption() {
+	var $select = $("#aiLastMove");
+	var current = $select.val() || "";
+	var names = [], hasCopycat = false;
+	["p1", "p2", "p3", "p4"].forEach(function (slotId) {
+		var pokemon = livePokemon(slotId);
+		(pokemon ? pokemon.moves : []).forEach(function (move) {
+			if (!move || !move.name || move.name === "(No Move)") {
+				return;
+			}
+			if (move.name === "Copycat") {
+				hasCopycat = true;
+			} else if (names.indexOf(move.name) < 0) {
+				names.push(move.name);
+			}
+		});
+	});
+	if (current && names.indexOf(current) < 0) {
+		names.push(current);
+	}
+	$select.empty().append($("<option>").val("").text("None"));
+	names.forEach(function (name) {
+		$select.append($("<option>").val(name).text(name));
+	});
+	$select.val(current);
+	$select.closest("label").toggle(hasCopycat);
 }
 
 function clearAiPrediction() {
@@ -319,7 +392,7 @@ function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerChoice) {
 		var allyField = p2field.clone();
 		allyField.defenderSide = allyField.attackerSide;
 		for (var m = 0; m < 4; m++) {
-			allyResults.push(romAiCalculate(aiMon, ally, aiMon.moves[m], allyField));
+			allyResults.push(romAiCalculate(aiMon, ally, aiSlotMove(aiMon, m), allyField));
 		}
 	}
 	return window.AiMovePredictor.predict({
@@ -334,6 +407,7 @@ function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerChoice) {
 		aiPartyLeft: $("#aiHasParty").prop("checked"),
 		playerPartyLeft: $("#aiPlayerHasParty").prop("checked"),
 		protectUses: $("#aiProtectUsed").prop("checked") ? 1 : 0,
+		lastMove: $("#aiLastMove").val() || "",
 		doubles: doubles,
 		allyAlive: !!ally,
 		// Con la velocita finale (boost, meteo...), usata per la media di velocita del lato.
@@ -373,6 +447,7 @@ function updateAiPrediction(pair, p1, p2, p1field, p2field) {
 	syncAiDefaults(aiSlot);
 	// Con Omniscient l'AI conosce gia tutto: l'opzione sulle mosse viste non serve.
 	$("#aiPlayerKnown").closest("label").toggle(!isAiSetOmniscient(aiSlot));
+	syncAiLastMoveOption();
 
 	var prediction = null;
 	try {
@@ -427,6 +502,11 @@ function aiPredictionTooltip(entry, doubles, playerPrediction) {
 			return move.name + " " + formatAiPercent(move.chance);
 		}).join(", "));
 	});
+	if (entry.calledNames && entry.calledNames.length) {
+		lines.push("Copycat copies " + entry.calledNames.map(function (called) {
+			return called.name + " " + formatAiPercent(called.chance);
+		}).join(", "));
+	}
 	entry.byTarget.forEach(function (target) {
 		var score = target.scoreMin === target.scoreMax ? String(target.scoreMin) : target.scoreMin + "-" + target.scoreMax;
 		lines.push((doubles ? "vs " + target.label + ": " : "Score: ") + score);

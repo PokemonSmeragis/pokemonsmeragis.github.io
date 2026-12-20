@@ -183,6 +183,9 @@ function getMoveEffectiveness(gen, move, type, isGhostRevealed, isGravity, isRin
     else if ((isRingTarget || isGravity) && type === 'Flying' && move.hasType('Ground')) {
         return 1;
     }
+    else if (move.named('Deterio') && type === 'Steel') {
+        return 2;
+    }
     else if (isCorrosion && type === 'Steel' && move.hasType('Poison')) {
         return 1;
     }

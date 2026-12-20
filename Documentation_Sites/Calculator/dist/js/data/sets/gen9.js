@@ -846,7 +846,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Wishiwashi": {
+  "Wishiwashi-Solo": {
     "Fisherman DARIAN": {
       "index": 12,
       "slot": 2,
@@ -1340,7 +1340,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Wormadam-Sandy": {
+  "Wormadam-Sandy-Cloak": {
     "Bug Catcher LYLE": {
       "index": 14,
       "slot": 3,
@@ -1364,10 +1364,58 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Skrelp": {
+  "Qwilfish-Hisui": {
     "Team Aqua GRUNT (Petalburg Woods)": {
       "index": 15,
       "slot": 0,
+      "level": "14",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Poison Point",
+      "nature": null,
+      "moves": [
+        "Fell Stinger",
+        "Barb Barrage",
+        "Spikes"
+      ],
+      "aiOmniscient": true
+    },
+    "Swimmer M TONY": {
+      "index": 152,
+      "slot": 3,
+      "level": "53",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Eviolite",
+      "ability": "Intimidate",
+      "nature": "Adamant",
+      "moves": [
+        "Crunch",
+        "Gunk Shot",
+        "Liquidation",
+        "Spikes"
+      ]
+    }
+  },
+  "Skrelp": {
+    "Team Aqua GRUNT (Petalburg Woods)": {
+      "index": 15,
+      "slot": 1,
       "level": "13",
       "ivs": {
         "hp": 31,
@@ -1392,7 +1440,7 @@ var SETDEX_SV = {
   "Carvanha": {
     "Team Aqua GRUNT (Petalburg Woods)": {
       "index": 15,
-      "slot": 1,
+      "slot": 2,
       "level": "14",
       "ivs": {
         "hp": 31,
@@ -1786,7 +1834,7 @@ var SETDEX_SV = {
   "Chewtle": {
     "Team Aqua GRUNT (Petalburg Woods)": {
       "index": 15,
-      "slot": 2,
+      "slot": 3,
       "level": "15",
       "ivs": {
         "hp": 31,
@@ -1807,54 +1855,6 @@ var SETDEX_SV = {
         "Rock Throw"
       ],
       "aiOmniscient": true
-    }
-  },
-  "Qwilfish-Hisui": {
-    "Team Aqua GRUNT (Petalburg Woods)": {
-      "index": 15,
-      "slot": 3,
-      "level": "14",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Poison Point",
-      "nature": null,
-      "moves": [
-        "Pursuit",
-        "Barb Barrage",
-        "Destiny Bond"
-      ],
-      "aiOmniscient": true
-    },
-    "Swimmer M TONY": {
-      "index": 152,
-      "slot": 3,
-      "level": "53",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Eviolite",
-      "ability": "Intimidate",
-      "nature": "Adamant",
-      "moves": [
-        "Crunch",
-        "Gunk Shot",
-        "Liquidation",
-        "Spikes"
-      ]
     }
   },
   "Vivillon-Pokeball": {
@@ -1905,7 +1905,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Poltchageist": {
+  "Poltchageist-Counterfeit": {
     "Bug Catcher JAMES": {
       "index": 16,
       "slot": 2,
@@ -4193,7 +4193,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Shellos": {
+  "Shellos-West-Sea": {
     "Youngster JOHNSON": {
       "index": 29,
       "slot": 0,
@@ -5775,6 +5775,150 @@ var SETDEX_SV = {
         "Brutal Swing",
         "Peck",
         "Fury Cutter"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Route 110 Mudkip)": {
+      "index": 56,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Route 110 Treecko)": {
+      "index": 57,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Route 110 Torchic)": {
+      "index": 58,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 110 Mudkip)": {
+      "index": 59,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 110 Treecko)": {
+      "index": 60,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 110 Torchic)": {
+      "index": 61,
+      "slot": 0,
+      "level": "29",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Dual Wingbeat",
+        "Night Slash",
+        "Facade",
+        "Brick Break"
       ],
       "aiOmniscient": true
     }
@@ -10482,7 +10626,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Farfetch’d": {
+  "Farfetchd": {
     "Leader BRAWLY": {
       "index": 52,
       "slot": 2,
@@ -12159,152 +12303,6 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Farfetch’d-Galar": {
-    "Rival MAY (Route 110 Mudkip)": {
-      "index": 56,
-      "slot": 0,
-      "level": "29",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Dual Wingbeat",
-        "Night Slash",
-        "Facade",
-        "Brick Break"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Route 110 Treecko)": {
-      "index": 57,
-      "slot": 0,
-      "level": "29",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Dual Wingbeat",
-        "Night Slash",
-        "Facade",
-        "Brick Break"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Route 110 Torchic)": {
-      "index": 58,
-      "slot": 0,
-      "level": "29",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Dual Wingbeat",
-        "Night Slash",
-        "Facade",
-        "Brick Break"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Route 110 Mudkip)": {
-      "index": 59,
-      "slot": 0,
-      "level": "29",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Dual Wingbeat",
-        "Night Slash",
-        "Facade",
-        "Brick Break"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Route 110 Treecko)": {
-      "index": 60,
-      "slot": 0,
-      "level": "29",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Dual Wingbeat",
-        "Night Slash",
-        "Facade",
-        "Brick Break"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Route 110 Torchic)": {
-      "index": 61,
-      "slot": 0,
-      "level": "29",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Dual Wingbeat",
-        "Night Slash",
-        "Facade",
-        "Brick Break"
-      ],
-      "aiOmniscient": true
-    }
-  },
   "Arcanine-Hisui": {
     "Rival MAY (Route 110 Mudkip)": {
       "index": 56,
@@ -13185,7 +13183,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
-  "Indeedee": {
+  "Indeedee-M": {
     "Psychic M EDWARD": {
       "index": 62,
       "slot": 0,
@@ -14065,7 +14063,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Toxtricity": {
+  "Toxtricity-Amped": {
     "Battle Girl VIVIAN": {
       "index": 64,
       "slot": 1,
@@ -14399,7 +14397,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Morpeko": {
+  "Morpeko-Full-Belly": {
     "Youngster BEN": {
       "index": 66,
       "slot": 2,
@@ -15563,7 +15561,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Squawkabilly": {
+  "Squawkabilly-Green": {
     "Triathlete M DYLAN": {
       "index": 71,
       "slot": 3,
@@ -16084,7 +16082,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Florges": {
+  "Florges-Red": {
     "Triathlete F MELINA": {
       "index": 73,
       "slot": 1,
@@ -24330,7 +24328,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Darmanitan": {
+  "Darmanitan-Standard-Mode": {
     "Battle Girl DANIELLE": {
       "index": 110,
       "slot": 3,
@@ -24378,7 +24376,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Castform": {
+  "Castform-Normal": {
     "Leader FLANNERY": {
       "index": 111,
       "slot": 0,
@@ -24450,7 +24448,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Cherrim": {
+  "Cherrim-Overcast": {
     "Leader FLANNERY": {
       "index": 111,
       "slot": 5,
@@ -24607,7 +24605,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Gastrodon": {
+  "Gastrodon-West-Sea": {
     "Team Magma GRUNT (Desert Multi2)": {
       "index": 113,
       "slot": 2,
@@ -26084,6 +26082,29 @@ var SETDEX_SV = {
         "Earthquake",
         "Close Combat"
       ]
+    },
+    "Ruin Maniac BRYAN": {
+      "index": 132,
+      "slot": 0,
+      "level": "50",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Sand Rush",
+      "nature": "Adamant",
+      "moves": [
+        "Protect",
+        "Accelerock",
+        "Stone Edge",
+        "Drill Run"
+      ]
     }
   },
   "Marowak": {
@@ -26613,31 +26634,6 @@ var SETDEX_SV = {
         "Spikes",
         "Hydro Pump",
         "Ice Beam"
-      ]
-    }
-  },
-  "Lycanroc": {
-    "Ruin Maniac BRYAN": {
-      "index": 132,
-      "slot": 0,
-      "level": "50",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Sand Rush",
-      "nature": "Adamant",
-      "moves": [
-        "Protect",
-        "Accelerock",
-        "Stone Edge",
-        "Drill Run"
       ]
     }
   },
@@ -27910,7 +27906,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Dudunsparce": {
+  "Dudunsparce-Two-Segment": {
     "Cooltrainer M RANDALL": {
       "index": 139,
       "slot": 0,
@@ -28742,7 +28738,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Furfrou": {
+  "Furfrou-Natural": {
     "Cooltrainer F ALEXIA": {
       "index": 143,
       "slot": 3,
@@ -28885,7 +28881,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Meowstic": {
+  "Meowstic-Male": {
     "Cooltrainer M BERKE": {
       "index": 144,
       "slot": 3,
@@ -29089,7 +29085,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Meloetta": {
+  "Meloetta-Aria": {
     "Cooltrainer M PARKER": {
       "index": 145,
       "slot": 3,
@@ -31781,7 +31777,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Eiscue": {
+  "Eiscue-Ice": {
     "Tuber F GWEN": {
       "index": 162,
       "slot": 3,
@@ -32307,7 +32303,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Basculegion": {
+  "Basculegion-Male": {
     "Team Aqua GRUNT (Abandoned Ship 3)": {
       "index": 167,
       "slot": 1,
@@ -32564,7 +32560,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Basculegion-F": {
+  "Basculegion-Female": {
     "Team Aqua GRUNT (Abandoned Ship 4)": {
       "index": 168,
       "slot": 1,
@@ -32707,7 +32703,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Sirfetch'd": {
+  "Sirfetchd": {
     "Youngster DEMETRIUS": {
       "index": 172,
       "slot": 1,
@@ -32730,6 +32726,288 @@ var SETDEX_SV = {
         "Leaf Blade",
         "Brave Bird"
       ]
+    },
+    "Partner Rival MAY (Area Zero Treecko)": {
+      "index": 185,
+      "slot": 1,
+      "level": "60",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Meteor Assault",
+        "Royal Guard",
+        "First Impression",
+        "Solar Blade"
+      ]
+    },
+    "Partner Rival MAY (Area Zero Torchic)": {
+      "index": 186,
+      "slot": 0,
+      "level": "60",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Meteor Assault",
+        "Royal Guard",
+        "First Impression",
+        "Solar Blade"
+      ]
+    },
+    "Partner Rival MAY (Area Zero Mudkip)": {
+      "index": 187,
+      "slot": 0,
+      "level": "60",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Meteor Assault",
+        "Royal Guard",
+        "First Impression",
+        "Solar Blade"
+      ]
+    },
+    "Partner Rival BRENDAN (Area Zero Treecko)": {
+      "index": 188,
+      "slot": 0,
+      "level": "60",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Meteor Assault",
+        "Royal Guard",
+        "First Impression",
+        "Solar Blade"
+      ]
+    },
+    "Partner Rival BRENDAN (Area Zero Torchic)": {
+      "index": 189,
+      "slot": 0,
+      "level": "60",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Meteor Assault",
+        "Royal Guard",
+        "First Impression",
+        "Solar Blade"
+      ]
+    },
+    "Partner Rival BRENDAN (Area Zero Mudkip)": {
+      "index": 190,
+      "slot": 0,
+      "level": "60",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Adamant",
+      "moves": [
+        "Meteor Assault",
+        "Royal Guard",
+        "Dual Wingbeat",
+        "Solar Blade"
+      ]
+    },
+    "Rival MAY (Route 119 Treecko)": {
+      "index": 205,
+      "slot": 0,
+      "level": "65",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Impish",
+      "moves": [
+        "Body Press",
+        "Royal Guard",
+        "Poison Jab",
+        "Meteor Assault"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Route 119 Torchic)": {
+      "index": 207,
+      "slot": 0,
+      "level": "65",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Impish",
+      "moves": [
+        "Body Press",
+        "Royal Guard",
+        "Poison Jab",
+        "Meteor Assault"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival MAY (Route 119 Mudkip)": {
+      "index": 208,
+      "slot": 0,
+      "level": "65",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Impish",
+      "moves": [
+        "Body Press",
+        "Royal Guard",
+        "Poison Jab",
+        "Meteor Assault"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 119 Treecko)": {
+      "index": 209,
+      "slot": 0,
+      "level": "65",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Impish",
+      "moves": [
+        "Body Press",
+        "Royal Guard",
+        "Poison Jab",
+        "Meteor Assault"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 119 Torchic)": {
+      "index": 210,
+      "slot": 0,
+      "level": "65",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Impish",
+      "moves": [
+        "Body Press",
+        "Royal Guard",
+        "Poison Jab",
+        "Meteor Assault"
+      ],
+      "aiOmniscient": true
+    },
+    "Rival BRENDAN (Route 119 Mudkip)": {
+      "index": 211,
+      "slot": 0,
+      "level": "65",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Impish",
+      "moves": [
+        "Body Press",
+        "Royal Guard",
+        "Poison Jab",
+        "Meteor Assault"
+      ],
+      "aiOmniscient": true
     }
   },
   "Sneasler": {
@@ -33028,7 +33306,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Great Tusk": {
+  "Great-Tusk": {
     "Area Zero GREAT TUSK": {
       "index": 178,
       "slot": 0,
@@ -33107,7 +33385,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Brute Bonnet": {
+  "Brute-Bonnet": {
     "Area Zero BRUTE BONNET & SLITHER WING": {
       "index": 179,
       "slot": 0,
@@ -33166,7 +33444,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Slither Wing": {
+  "Slither-Wing": {
     "Area Zero BRUTE BONNET & SLITHER WING": {
       "index": 179,
       "slot": 1,
@@ -33273,7 +33551,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Mimikyu": {
+  "Mimikyu-Disguised": {
     "Partner Pkmn Trainer 1 ANDRY": {
       "index": 180,
       "slot": 1,
@@ -33322,7 +33600,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
-  "Iron Bundle": {
+  "Iron-Bundle": {
     "Area Zero IRON BUNDLE & IRON VALIANT": {
       "index": 181,
       "slot": 0,
@@ -33400,7 +33678,7 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
-  "Iron Valiant": {
+  "Iron-Valiant": {
     "Area Zero IRON BUNDLE & IRON VALIANT": {
       "index": 181,
       "slot": 1,
@@ -33551,7 +33829,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Flutter Mane": {
+  "Flutter-Mane": {
     "Area Zero GREAT TUSK & FLUTTER MANE": {
       "index": 183,
       "slot": 1,
@@ -33640,7 +33918,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Roaring Moon": {
+  "Roaring-Moon": {
     "Area Zero PARADOX PAST": {
       "index": 184,
       "slot": 3,
@@ -33670,146 +33948,6 @@ var SETDEX_SV = {
         "Partner Rival BRENDAN (Area Zero Treecko)",
         "Partner Rival BRENDAN (Area Zero Torchic)",
         "Partner Rival BRENDAN (Area Zero Mudkip)"
-      ]
-    }
-  },
-  "Sirfetchd": {
-    "Partner Rival MAY (Area Zero Treecko)": {
-      "index": 185,
-      "slot": 1,
-      "level": "60",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Meteor Assault",
-        "Royal Guard",
-        "First Impression",
-        "Solar Blade"
-      ]
-    },
-    "Partner Rival MAY (Area Zero Torchic)": {
-      "index": 186,
-      "slot": 0,
-      "level": "60",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Meteor Assault",
-        "Royal Guard",
-        "First Impression",
-        "Solar Blade"
-      ]
-    },
-    "Partner Rival MAY (Area Zero Mudkip)": {
-      "index": 187,
-      "slot": 0,
-      "level": "60",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Meteor Assault",
-        "Royal Guard",
-        "First Impression",
-        "Solar Blade"
-      ]
-    },
-    "Partner Rival BRENDAN (Area Zero Treecko)": {
-      "index": 188,
-      "slot": 0,
-      "level": "60",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Meteor Assault",
-        "Royal Guard",
-        "First Impression",
-        "Solar Blade"
-      ]
-    },
-    "Partner Rival BRENDAN (Area Zero Torchic)": {
-      "index": 189,
-      "slot": 0,
-      "level": "60",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Meteor Assault",
-        "Royal Guard",
-        "First Impression",
-        "Solar Blade"
-      ]
-    },
-    "Partner Rival BRENDAN (Area Zero Mudkip)": {
-      "index": 190,
-      "slot": 0,
-      "level": "60",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Adamant",
-      "moves": [
-        "Meteor Assault",
-        "Royal Guard",
-        "Dual Wingbeat",
-        "Solar Blade"
       ]
     }
   },
@@ -33955,7 +34093,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Iron Treads": {
+  "Iron-Treads": {
     "Area Zero PARADOX FUTURE": {
       "index": 191,
       "slot": 0,
@@ -34011,7 +34149,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Iron Jugulis": {
+  "Iron-Jugulis": {
     "Area Zero PARADOX FUTURE": {
       "index": 191,
       "slot": 4,
@@ -34039,7 +34177,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Iron Thorns": {
+  "Iron-Thorns": {
     "Area Zero PARADOX FUTURE": {
       "index": 191,
       "slot": 5,
@@ -34428,7 +34566,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Tatsugiri": {
+  "Tatsugiri-Curly": {
     "Team Aqua GRUNT (Weather Inst 5)": {
       "index": 201,
       "slot": 0,
@@ -34649,152 +34787,6 @@ var SETDEX_SV = {
         "Weather Ball",
         "Sludge Wave",
         "Dragon Pulse"
-      ],
-      "aiOmniscient": true
-    }
-  },
-  "Sirfetch’d": {
-    "Rival MAY (Route 119 Treecko)": {
-      "index": 205,
-      "slot": 0,
-      "level": "65",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Impish",
-      "moves": [
-        "Body Press",
-        "Royal Guard",
-        "Poison Jab",
-        "Meteor Assault"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Route 119 Torchic)": {
-      "index": 207,
-      "slot": 0,
-      "level": "65",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Impish",
-      "moves": [
-        "Body Press",
-        "Royal Guard",
-        "Poison Jab",
-        "Meteor Assault"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival MAY (Route 119 Mudkip)": {
-      "index": 208,
-      "slot": 0,
-      "level": "65",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Impish",
-      "moves": [
-        "Body Press",
-        "Royal Guard",
-        "Poison Jab",
-        "Meteor Assault"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Route 119 Treecko)": {
-      "index": 209,
-      "slot": 0,
-      "level": "65",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Impish",
-      "moves": [
-        "Body Press",
-        "Royal Guard",
-        "Poison Jab",
-        "Meteor Assault"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Route 119 Torchic)": {
-      "index": 210,
-      "slot": 0,
-      "level": "65",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Impish",
-      "moves": [
-        "Body Press",
-        "Royal Guard",
-        "Poison Jab",
-        "Meteor Assault"
-      ],
-      "aiOmniscient": true
-    },
-    "Rival BRENDAN (Route 119 Mudkip)": {
-      "index": 211,
-      "slot": 0,
-      "level": "65",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Leek",
-      "ability": "Scrappy",
-      "nature": "Impish",
-      "moves": [
-        "Body Press",
-        "Royal Guard",
-        "Poison Jab",
-        "Meteor Assault"
       ],
       "aiOmniscient": true
     }
@@ -35194,7 +35186,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Gastrodon-East": {
+  "Gastrodon-East-Sea": {
     "Fisherman ANDREW": {
       "index": 222,
       "slot": 0,
@@ -37235,7 +37227,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Alcremie": {
+  "Alcremie-Strawberry-Vanilla-Cream": {
     "Picnicker MARTHA": {
       "index": 262,
       "slot": 4,
@@ -37610,7 +37602,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Oricorio": {
+  "Oricorio-Baile": {
     "Bird Keeper JOSUE": {
       "index": 268,
       "slot": 3,
@@ -38729,7 +38721,7 @@ var SETDEX_SV = {
       ]
     }
   },
-  "Tornadus": {
+  "Tornadus-Incarnate": {
     "Leader Johto FALKNER (Secret Base)": {
       "index": 288,
       "slot": 3,

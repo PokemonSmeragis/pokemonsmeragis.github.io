@@ -1297,7 +1297,7 @@ exports.BattlePokedex = {
             "Raticate-Alola-Totem"
         ],
         "prevo": "Rattata",
-        "evoLevel": 20,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -1389,7 +1389,7 @@ exports.BattlePokedex = {
         "baseSpecies": "Raticate",
         "forme": "Alola",
         "prevo": "Rattata-Alola",
-        "evoLevel": 20,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": "at night"
     },

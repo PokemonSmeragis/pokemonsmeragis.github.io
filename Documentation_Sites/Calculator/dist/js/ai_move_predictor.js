@@ -33,6 +33,9 @@
  * Upper Hand, Protect/Quick Guard/Wide Guard/Crafty Shield, Counter/Mirror Coat, Disable/Encore,
  * Taunt, Magic Coat, Snatch, Imprison, Powder, Electrify, Me First, Fly/Dig..., Feint, Focus Punch.
  * Per gli allenatori normali la ROM usa l'ultima mossa del giocatore, che il calc non conosce (null).
+ *
+ * Copycat (+1 nella hack): copia l'ultima mossa usata in battaglia (gLastUsedMove), scelta nelle opzioni
+ * ("Last move used"); lo slot viene valutato come quella mossa, alla priorita di Copycat.
  */
 (function () {
 	'use strict';
@@ -159,51 +162,56 @@
 			moves: [],
 			knownMoves: knownMoves !== false
 		};
-		var data = window.AI_MOVE_DATA || {};
 		for (var i = 0; i < 4; i++) {
-			var move = pokemon.moves ? pokemon.moves[i] : null;
-			var res = results ? results[i] : null;
-			var calcMove = (res && res.move) || move;
-			var name = calcMove ? calcMove.name : '';
-			if (!name || name === '(No Move)') {
-				b.moves.push(null);
-				continue;
-			}
-			var rom = data[id(name)] || (/^Hidden Power/.test(name) ? data.hiddenpower : null) || null;
-			// La categoria arriva dalla ROM: nella UI del calc le mosse di stato risultano "Physical"
-			// (il menu della categoria ha solo Fisico/Speciale). Per le mosse d'attacco vale quella del
-			// calc, che segue i cambi dinamici (es. Photon Geyser, Shell Side Arm).
-			var calcCategory = calcMove.category === 'Physical' ? 'P' : calcMove.category === 'Special' ? 'X' : 'S';
-			var category = rom ? (rom.c === 'S' ? 'S' : (calcCategory === 'S' ? rom.c : calcCategory)) : calcCategory;
-			var power = rom ? rom.bp : (calcMove.bp || 0);
-			if (category !== 'S' && !power) power = calcMove.bp || 1;
-			var dmg = res ? flatDamage(res.damage, calcMove.hits || 1) : {min: 0, med: 0, max: 0};
-			if (category === 'S') dmg = {min: 0, med: 0, max: 0};
-			// Counter & co. hanno potenza 1 nella ROM: AI_CalcDamage li stima (minimo 1 danno), quindi
-			// non prendono "no damage". L'immunita di tipo resta gestita da AI_CheckBadMove.
-			else if (rom && ['COUNTER', 'MIRROR_COAT', 'METAL_BURST'].indexOf(rom.e) >= 0 && !dmg.med) dmg = {min: 1, med: 1, max: 1};
-			b.moves.push({
-				index: i,
-				name: name,
-				id: id(name),
-				rom: rom,
-				effect: rom ? rom.e : (category === 'S' ? 'UNKNOWN' : 'HIT'),
-				category: category,
-				type: calcMove.type,
-				power: category === 'S' ? 0 : power,
-				accuracy: rom ? rom.acc : 100,
-				priority: rom ? rom.pri : (calcMove.priority || 0),
-				target: rom ? rom.t : 'SELECTED',
-				nvs: rom && rom.nvs ? rom.nvs : '',
-				ae: rom && rom.ae ? rom.ae : [],
-				flags: toSet(rom && rom.f ? rom.f.join(' ') : ''),
-				crit: rom ? (rom.crit || 0) : 0,
-				hits: calcMove.hits || 1,
-				dmg: dmg,
-				known: !!rom
-			});
+			b.moves.push(buildMove(i, pokemon.moves ? pokemon.moves[i] : null, results ? results[i] : null));
 		}
 		return b;
+	}
+
+	// Mossa dello slot i (move = quella del set, res = risultato del calc, eventualmente su un'altra mossa).
+	function buildMove(i, move, res) {
+		var data = window.AI_MOVE_DATA || {};
+		var calcMove = (res && res.move) || move;
+		var name = calcMove ? calcMove.name : '';
+		if (!name || name === '(No Move)') return null;
+		var rom = data[id(name)] || (/^Hidden Power/.test(name) ? data.hiddenpower : null) || null;
+		// Copycat (+1 nella hack): la UI passa i risultati della mossa copiata; lo slot resta "Copycat"
+		// ma viene valutato come la mossa copiata, alla priorita di Copycat (AI_ResolveCalledMove).
+		var caller = move && move.name === 'Copycat' && name !== 'Copycat' ? data.copycat : null;
+		// La categoria arriva dalla ROM: nella UI del calc le mosse di stato risultano "Physical"
+		// (il menu della categoria ha solo Fisico/Speciale). Per le mosse d'attacco vale quella del
+		// calc, che segue i cambi dinamici (es. Photon Geyser, Shell Side Arm).
+		var calcCategory = calcMove.category === 'Physical' ? 'P' : calcMove.category === 'Special' ? 'X' : 'S';
+		var category = rom ? (rom.c === 'S' ? 'S' : (calcCategory === 'S' ? rom.c : calcCategory)) : calcCategory;
+		var power = rom ? rom.bp : (calcMove.bp || 0);
+		if (category !== 'S' && !power) power = calcMove.bp || 1;
+		var dmg = res ? flatDamage(res.damage, calcMove.hits || 1) : {min: 0, med: 0, max: 0};
+		if (category === 'S') dmg = {min: 0, med: 0, max: 0};
+		// Counter & co. hanno potenza 1 nella ROM: AI_CalcDamage li stima (minimo 1 danno), quindi
+		// non prendono "no damage". L'immunita di tipo resta gestita da AI_CheckBadMove.
+		else if (rom && ['COUNTER', 'MIRROR_COAT', 'METAL_BURST'].indexOf(rom.e) >= 0 && !dmg.med) dmg = {min: 1, med: 1, max: 1};
+		return {
+			index: i,
+			name: caller ? move.name : name,
+			calledName: caller ? name : '',
+			caller: caller ? {priority: caller.pri, category: 'S', type: 'Normal', flags: {}} : null,
+			id: id(name),
+			rom: rom,
+			effect: rom ? rom.e : (category === 'S' ? 'UNKNOWN' : 'HIT'),
+			category: category,
+			type: calcMove.type,
+			power: category === 'S' ? 0 : power,
+			accuracy: rom ? rom.acc : 100,
+			priority: rom ? rom.pri : (calcMove.priority || 0),
+			target: rom ? rom.t : 'SELECTED',
+			nvs: rom && rom.nvs ? rom.nvs : '',
+			ae: rom && rom.ae ? rom.ae : [],
+			flags: toSet(rom && rom.f ? rom.f.join(' ') : ''),
+			crit: rom ? (rom.crit || 0) : 0,
+			hits: calcMove.hits || 1,
+			dmg: dmg,
+			known: !!rom
+		};
 	}
 
 	// variant: {player, playerResults, aiResults} = il giocatore cosi come lo vede l'AI
@@ -212,6 +220,7 @@
 		var aiPokemon = (variant.aiResults && variant.aiResults[0] && variant.aiResults[0].attacker) || opts.ai;
 		var playerPokemon = (variant.playerResults && variant.playerResults[0] && variant.playerResults[0].attacker) || variant.player;
 		var ai = buildBattler(aiPokemon, variant.aiResults, 'ai', true);
+		var copycat = buildCopycatOptions(ai, aiPokemon, variant.copycatResults, opts.lastMove);
 		// Partner in-game (BATTLE_TYPE_INGAME_PARTNER): il partner del giocatore (P3) ha l'AI
 		// (BattlerHasAi), quindi l'AI avversaria ne conosce mosse, abilita e strumento.
 		// Per l'altro Pokemon del giocatore GetMovesArray restituisce comunque le mosse vere
@@ -253,6 +262,7 @@
 			foes: [null, null],
 			ai: ai,
 			player: player,
+			copycat: copycat,
 			weather: weatherId(field),
 			terrain: field.terrain ? String(field.terrain) : '',
 			gravity: !!field.isGravity,
@@ -266,6 +276,57 @@
 			playerPartyLeft: opts.playerPartyLeft ? 1 : 0,
 			typeChart: opts.typeChart || null
 		};
+	}
+
+	// Copycat (+1 nella hack): lo slot con tutte le mosse che potrebbe copiare (copycatResults: nome -> risultato
+	// del calc dell'AI con quella mossa), la mossa senza nulla da copiare e la base ("Last move used").
+	function buildCopycatOptions(ai, aiPokemon, copycatResults, lastMove) {
+		var idx = -1;
+		for (var i = 0; i < 4; i++) {
+			if (aiPokemon.moves && aiPokemon.moves[i] && aiPokemon.moves[i].name === 'Copycat') idx = i;
+		}
+		if (idx < 0) return null;
+		var alts = {};
+		Object.keys(copycatResults || {}).forEach(function (name) {
+			alts[name] = buildMove(idx, aiPokemon.moves[idx], copycatResults[name]);
+		});
+		return {index: idx, base: lastMove || '', baseMove: ai.moves[idx], none: buildMove(idx, aiPokemon.moves[idx], null), alts: alts,
+			caller: ai.moves[idx] && ai.moves[idx].caller ? ai.moves[idx].caller : {priority: ((window.AI_MOVE_DATA || {}).copycat || {}).pri || 1, category: 'S', type: 'Normal', flags: {}}};
+	}
+
+	// GetWhichBattlerFasterArgs(a, b, ...) > 0: a si muove strettamente prima di b
+	function movesStrictlyFirst(ctx, a, aPrio, b, bPrio) {
+		if (aPrio !== bPrio) return aPrio > bPrio;
+		if (a.hold === 'LAGGING_TAIL' && b.hold !== 'LAGGING_TAIL') return false;
+		if (a.hold !== 'LAGGING_TAIL' && b.hold === 'LAGGING_TAIL') return true;
+		if (hasAbility(a, 'stall') && !hasAbility(b, 'stall')) return false;
+		if (!hasAbility(a, 'stall') && hasAbility(b, 'stall')) return true;
+		return fasterBySpeed(ctx, a, b, false);
+	}
+
+	// GetCopycatCalledMove: Copycat copia la mossa dell'ultimo che si muove prima di lui (mossa prevista degli
+	// avversari, solo per i Boss; mossa gia scelta dall'alleato), altrimenti l'ultima mossa usata in battaglia.
+	function resolveCopycat(ctx) {
+		var cc = ctx.copycat;
+		if (!cc) return '';
+		var ccPrio = movePriority(ctx.ai, {priority: cc.caller.priority, category: 'S', type: 'Normal', flags: {}});
+		var cands = [];
+		ctx.foes.forEach(function (f) {
+			if (f && predictedMove(f.ctx.player)) cands.push({b: f.ctx.player, m: predictedMove(f.ctx.player)});
+		});
+		if (!ctx.foes[0] && predictedMove(ctx.player) && !ctx.isPartnerTarget) cands.push({b: ctx.player, m: predictedMove(ctx.player)});
+		if (ctx.partnerMove && ctx.ally) cands.push({b: ctx.ally, m: ctx.partnerMove});
+		var last = null;
+		cands.forEach(function (c) {
+			c.p = movePriority(c.b, c.m);
+			if (!movesStrictlyFirst(ctx, c.b, c.p, ctx.ai, ccPrio)) return;
+			if (!last || !movesFirstOrTies(ctx, c.b, c.p, last.b, last.p)) last = c;
+		});
+		var name = last ? last.m.name : cc.base;
+		var rom = name ? (window.AI_MOVE_DATA || {})[id(name)] : null;
+		var move = !name || (rom && rom.f && rom.f.indexOf('noCopycat') >= 0) ? null : (cc.alts[name] || (name === cc.base ? cc.baseMove : null));
+		ctx.ai.moves[cc.index] = move || cc.none;
+		return move ? name : '';
 	}
 
 	// ---------------------------------------------------------------------------------------
@@ -311,6 +372,7 @@
 
 	function movePriority(b, m) {
 		if (!m) return 0;
+		if (m.caller) m = m.caller; // AI_GetMovePriority: la mossa copiata agisce alla priorita di Copycat
 		var p = m.priority;
 		if (hasAbility(b, 'prankster') && m.category === 'S') p += 1;
 		if (hasAbility(b, 'galewings') && m.type === 'Flying' && atMaxHp(b)) p += 1;
@@ -435,7 +497,8 @@
 					if (e === 0 && def.hold === 'RING_TARGET') e = 1;
 					if (dt === 'Ghost' && (m.type === 'Normal' || m.type === 'Fighting') && (hasAbility(atk, 'scrappy') || hasAbility(atk, 'mindseye'))) e = 1;
 					if (m.id === 'freezedry' && dt === 'Water') e = 2;
-					if (m.type === 'Poison' && dt === 'Steel' && hasAbility(atk, 'corrosion')) e = 1;
+					if (m.id === 'deterio' && dt === 'Steel') e = 2; // Custom della hack: Deterio superefficace su Acciaio
+					if (m.type === 'Poison' && dt === 'Steel' && e === 0 && hasAbility(atk, 'corrosion')) e = 1;
 					// Custom della hack: Spirit Body rende immuni alle mosse da contatto (tranne Spettro/Buio o Scrappy)
 					if (m.flags.contact && hasAbility(def, 'spiritbody') && m.type !== 'Ghost' && m.type !== 'Dark' && !hasAbility(atk, 'scrappy')) e = 0;
 					mult *= e;
@@ -1157,6 +1220,9 @@
 			break;
 		case 'SEMI_INVULNERABLE':
 			if (predictedMove(pl) && !aiIsFaster(ctx, m) && predictedMove(pl).effect === 'SEMI_INVULNERABLE') adj(-10, 'target is predicted to go semi-invulnerable first');
+			break;
+		case 'COPYCAT': // Custom: con una mossa da copiare lo slot e gia valutato come quella mossa
+			adj(-10, 'nothing to copy');
 			break;
 		case 'ME_FIRST':
 			if (!predictedMove(pl)) adj(-10, 'no predicted player move');
@@ -2999,6 +3065,16 @@
 					}
 					m.dmgBase = m.dmg;
 				});
+				if (c.copycat) {
+					Object.keys(c.copycat.alts).forEach(function (name) {
+						var m = c.copycat.alts[name];
+						if (!m) return;
+						if (partnerMove && partnerMove.effect === 'HELPING_HAND' && !c.isPartnerTarget && isMoveBoostedByHelpingHand(m)) {
+							m.dmg = {min: Math.floor(m.dmg.min * 3 / 2), med: Math.floor(m.dmg.med * 3 / 2), max: Math.floor(m.dmg.max * 3 / 2)};
+						}
+						m.dmgBase = m.dmg;
+					});
+				}
 			});
 		});
 		var aiMoves = contexts[0][0].ai.moves;
@@ -3024,6 +3100,7 @@
 		var predCounts = targets.map(function () { return {}; });
 
 		var counts = targets.map(function () { return [0, 0, 0, 0]; });
+		var copyCounts = {};
 		var minScore = targets.map(function () { return [Infinity, Infinity, Infinity, Infinity]; });
 		var maxScore = targets.map(function () { return [-Infinity, -Infinity, -Infinity, -Infinity]; });
 		var traces = targets.map(function () { return [[], [], [], []]; });
@@ -3039,8 +3116,15 @@
 					var predName = contexts[ps][0].player.moves[predIdx] ? contexts[ps][0].player.moves[predIdx].name : '';
 					if (predName) predCounts[ps][predName] = (predCounts[ps][predName] || 0) + 1;
 				}
-				applyPredictedWideGuard();
 			}
+			// Come la ROM: la mossa copiata da Copycat si decide dopo le previsioni e prima di Wide Guard.
+			contexts.forEach(function (list, t) {
+				list.forEach(function (c, v) {
+					var copied = resolveCopycat(c);
+					if (t === 0 && v === 0 && c.copycat) copyCounts[copied || 'nothing'] = (copyCounts[copied || 'nothing'] || 0) + 1;
+				});
+			});
+			if (playerSims) applyPredictedWideGuard();
 			var picks = [];
 			for (var t = 0; t < targets.length; t++) {
 				var list = contexts[t];
@@ -3080,6 +3164,9 @@
 			var main = byTarget.reduce(function (a, b) { return b.chance > a.chance ? b : a; }, byTarget[0]);
 			return {
 				name: m.name,
+				calledNames: contexts[0][0].copycat && contexts[0][0].copycat.index === idx ? Object.keys(copyCounts).map(function (name) {
+					return {name: name, chance: copyCounts[name] / SAMPLES};
+				}).sort(function (a, b) { return b.chance - a.chance; }) : null,
 				chance: byTarget.reduce(function (sum, x) { return sum + x.chance; }, 0),
 				target: main.label,
 				byTarget: byTarget,
