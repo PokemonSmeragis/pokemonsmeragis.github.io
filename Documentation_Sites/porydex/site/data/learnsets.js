@@ -110,9 +110,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -129,9 +126,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -267,9 +261,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -286,9 +277,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -457,9 +445,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -482,9 +467,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -653,9 +635,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -678,9 +657,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -849,9 +825,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -874,9 +847,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -1039,9 +1009,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -1212,9 +1179,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -1443,13 +1407,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -1681,13 +1639,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -1919,13 +1871,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -2157,13 +2103,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -2324,9 +2264,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -2480,9 +2417,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -2685,9 +2619,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -2901,9 +2832,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -3113,9 +3041,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -3346,13 +3271,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -3520,13 +3439,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -3748,9 +3661,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "sleeptalk": [
                 "T"
             ],
@@ -3937,9 +3847,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "sleeptalk": [
                 "T"
             ],
@@ -4052,16 +3959,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -4179,16 +4080,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -4213,7 +4108,7 @@ exports.BattleLearnsets = {
     },
     "pidgeot": {
         "learnset": {
-            "wingattack": [
+            "airslash": [
                 "L0"
             ],
             "hurricane": [
@@ -4241,19 +4136,18 @@ exports.BattleLearnsets = {
             "featherdance": [
                 "L27"
             ],
-            "airslash": [
+            "wingattack": [
+                "L32"
+            ],
+            "hypervoice": [
                 "L38"
             ],
-            "roost": [
+            "steelwing": [
                 "L44",
                 "M"
             ],
-            "tailwind": [
-                "L50",
-                "M"
-            ],
             "aeroblast": [
-                "L68"
+                "L60"
             ],
             "facade": [
                 "M"
@@ -4270,7 +4164,10 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "steelwing": [
+            "roost": [
+                "M"
+            ],
+            "tailwind": [
                 "M"
             ],
             "thief": [
@@ -4306,16 +4203,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -4340,7 +4231,7 @@ exports.BattleLearnsets = {
     },
     "pidgeotmega": {
         "learnset": {
-            "wingattack": [
+            "airslash": [
                 "L0"
             ],
             "hurricane": [
@@ -4368,19 +4259,18 @@ exports.BattleLearnsets = {
             "featherdance": [
                 "L27"
             ],
-            "airslash": [
+            "wingattack": [
+                "L32"
+            ],
+            "hypervoice": [
                 "L38"
             ],
-            "roost": [
+            "steelwing": [
                 "L44",
                 "M"
             ],
-            "tailwind": [
-                "L50",
-                "M"
-            ],
             "aeroblast": [
-                "L68"
+                "L60"
             ],
             "facade": [
                 "M"
@@ -4397,7 +4287,10 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "steelwing": [
+            "roost": [
+                "M"
+            ],
+            "tailwind": [
                 "M"
             ],
             "thief": [
@@ -4433,16 +4326,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -4494,8 +4381,9 @@ exports.BattleLearnsets = {
             "takedown": [
                 "L16"
             ],
-            "assurance": [
-                "L19"
+            "rocksmash": [
+                "L18",
+                "M"
             ],
             "crunch": [
                 "L22"
@@ -4533,9 +4421,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "rest": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "shadowball": [
@@ -4589,13 +4474,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -4626,8 +4505,11 @@ exports.BattleLearnsets = {
     },
     "raticate": {
         "learnset": {
-            "scaryface": [
+            "takedown": [
                 "L0"
+            ],
+            "scaryface": [
+                "L1"
             ],
             "swordsdance": [
                 "L1",
@@ -4657,11 +4539,9 @@ exports.BattleLearnsets = {
             "hyperfang": [
                 "L16"
             ],
-            "takedown": [
-                "L16"
-            ],
-            "assurance": [
-                "L19"
+            "rocksmash": [
+                "L18",
+                "M"
             ],
             "crunch": [
                 "L24"
@@ -4705,9 +4585,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "roar": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "shadowball": [
@@ -4767,16 +4644,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -4926,16 +4797,10 @@ exports.BattleLearnsets = {
             "quash": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -5110,9 +4975,6 @@ exports.BattleLearnsets = {
             "quash": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -5120,9 +4982,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -5297,9 +5156,6 @@ exports.BattleLearnsets = {
             "quash": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -5307,9 +5163,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -5429,16 +5282,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -5574,16 +5421,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -5741,9 +5582,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -5757,9 +5595,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -5957,9 +5792,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -5979,9 +5811,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -6092,9 +5921,6 @@ exports.BattleLearnsets = {
             "charge": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -6108,9 +5934,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -6221,9 +6044,6 @@ exports.BattleLearnsets = {
             "charge": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -6237,9 +6057,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -6414,9 +6231,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -6436,9 +6250,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -6616,9 +6427,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -6638,9 +6446,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -6818,9 +6623,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -6840,9 +6642,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -7020,9 +6819,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -7042,9 +6838,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -7222,9 +7015,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -7244,9 +7034,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -7424,9 +7211,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -7446,9 +7230,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -7626,9 +7407,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -7648,9 +7426,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -7828,9 +7603,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -7850,9 +7622,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -8030,9 +7799,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -8052,9 +7818,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -8232,9 +7995,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -8254,9 +8014,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -8434,9 +8191,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -8456,9 +8210,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -8636,9 +8387,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -8658,9 +8406,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -8838,9 +8583,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -8860,9 +8602,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -9040,9 +8779,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -9062,9 +8798,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -9242,9 +8975,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -9264,9 +8994,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -9444,9 +9171,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -9466,9 +9190,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -9646,9 +9367,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -9668,9 +9386,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -9861,9 +9576,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -9886,9 +9598,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -10082,9 +9791,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -10107,9 +9813,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -10303,9 +10006,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -10328,9 +10028,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -10494,9 +10191,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "shockwave": [
                 "M"
             ],
@@ -10524,9 +10218,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -10552,12 +10243,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -10733,9 +10418,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -10752,9 +10434,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -10948,9 +10627,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -10967,9 +10643,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -11151,9 +10824,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -11375,9 +11045,6 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "spikes": [
                 "T"
             ],
@@ -11527,16 +11194,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -11681,9 +11342,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -11691,9 +11349,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -11921,16 +11576,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -11943,9 +11592,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -12104,9 +11750,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -12114,9 +11757,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -12248,9 +11888,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -12261,9 +11898,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -12495,16 +12129,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -12520,9 +12148,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -12697,22 +12322,13 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -12965,9 +12581,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -12977,13 +12590,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -13263,9 +12870,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -13275,13 +12879,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -13460,9 +13058,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -13663,9 +13258,6 @@ exports.BattleLearnsets = {
             "storedpower": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -13812,9 +13404,6 @@ exports.BattleLearnsets = {
             "iciclespear": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
@@ -13822,12 +13411,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "storedpower": [
@@ -14004,19 +13587,10 @@ exports.BattleLearnsets = {
             "iciclespear": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "storedpower": [
@@ -14157,19 +13731,10 @@ exports.BattleLearnsets = {
             "hypervoice": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -14423,9 +13988,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
@@ -14435,19 +13997,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -14726,9 +14279,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
@@ -14738,19 +14288,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -14926,13 +14467,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -15097,13 +14632,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -15132,10 +14661,6 @@ exports.BattleLearnsets = {
                 "L0",
                 "T"
             ],
-            "tailwind": [
-                "L1",
-                "M"
-            ],
             "toxic": [
                 "L1"
             ],
@@ -15161,7 +14686,7 @@ exports.BattleLearnsets = {
             "poisonfang": [
                 "L15"
             ],
-            "quickguard": [
+            "aerialace": [
                 "L20"
             ],
             "swift": [
@@ -15172,25 +14697,29 @@ exports.BattleLearnsets = {
                 "L27"
             ],
             "bite": [
-                "L34"
+                "L30"
             ],
             "haze": [
-                "L41"
+                "L34"
             ],
             "venoshock": [
-                "L48",
+                "L38",
                 "M"
             ],
-            "confuseray": [
-                "L55"
-            ],
-            "airslash": [
-                "L62",
-                "T"
+            "poisonjab": [
+                "L40"
             ],
             "leechlife": [
-                "L69",
+                "L44",
                 "M"
+            ],
+            "airslash": [
+                "L48",
+                "T"
+            ],
+            "bravebird": [
+                "L55",
+                "T"
             ],
             "agility": [
                 "M"
@@ -15237,6 +14766,9 @@ exports.BattleLearnsets = {
             "steelwing": [
                 "M"
             ],
+            "tailwind": [
+                "M"
+            ],
             "taunt": [
                 "M"
             ],
@@ -15264,9 +14796,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "bravebird": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -15288,13 +14817,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -15331,24 +14854,24 @@ exports.BattleLearnsets = {
             "sweetscent": [
                 "L8"
             ],
+            "stunspore": [
+                "L10"
+            ],
             "megadrain": [
                 "L12"
             ],
             "poisonpowder": [
                 "L14"
             ],
-            "stunspore": [
-                "L16"
+            "poisondrain": [
+                "L16",
+                "M"
             ],
             "sleeppowder": [
                 "L18"
             ],
             "gigadrain": [
                 "L20",
-                "M"
-            ],
-            "poisondrain": [
-                "L22",
                 "M"
             ],
             "toxic": [
@@ -15406,9 +14929,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -15422,9 +14942,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -15533,9 +15050,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -15554,9 +15068,6 @@ exports.BattleLearnsets = {
             "seedbomb": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "endure": [
                 "T"
             ],
@@ -15573,7 +15084,7 @@ exports.BattleLearnsets = {
     },
     "vileplume": {
         "learnset": {
-            "poisondrain": [
+            "sludgebomb": [
                 "L0",
                 "M"
             ],
@@ -15652,9 +15163,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "sludgebomb": [
-                "M"
-            ],
             "sludgewave": [
                 "M"
             ],
@@ -15685,9 +15193,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -15704,9 +15209,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -15735,9 +15237,8 @@ exports.BattleLearnsets = {
                 "L0",
                 "T"
             ],
-            "dazzlinggleam": [
-                "L0",
-                "M"
+            "moonblast": [
+                "L0"
             ],
             "acid": [
                 "L1"
@@ -15777,8 +15278,9 @@ exports.BattleLearnsets = {
             "moonlight": [
                 "L1"
             ],
-            "moonblast": [
-                "L1"
+            "dazzlinggleam": [
+                "L1",
+                "M"
             ],
             "bulletseed": [
                 "M"
@@ -15852,9 +15354,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -15874,9 +15373,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -16030,9 +15526,6 @@ exports.BattleLearnsets = {
             "seedbomb": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "synthesis": [
                 "T"
             ],
@@ -16058,6 +15551,9 @@ exports.BattleLearnsets = {
     },
     "parasect": {
         "learnset": {
+            "ragepowder": [
+                "L0"
+            ],
             "crosspoison": [
                 "L1"
             ],
@@ -16085,25 +15581,27 @@ exports.BattleLearnsets = {
             "furycutter": [
                 "L17"
             ],
-            "spore": [
-                "L22"
+            "poisondrain": [
+                "L22",
+                "M"
             ],
-            "slash": [
-                "L29"
+            "toxic": [
+                "L26",
+                "M"
             ],
             "xscissor": [
-                "L37",
+                "L29",
                 "M"
             ],
-            "gigadrain": [
-                "L44",
-                "M"
+            "leafblade": [
+                "L37"
             ],
             "aromatherapy": [
-                "L51"
+                "L40"
             ],
-            "ragepowder": [
-                "L59"
+            "protect": [
+                "L50",
+                "T"
             ],
             "brickbreak": [
                 "M"
@@ -16121,6 +15619,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "flash": [
+                "M"
+            ],
+            "gigadrain": [
                 "M"
             ],
             "grassknot": [
@@ -16156,9 +15657,6 @@ exports.BattleLearnsets = {
             "throatchop": [
                 "M"
             ],
-            "toxic": [
-                "M"
-            ],
             "venoshock": [
                 "M"
             ],
@@ -16192,16 +15690,10 @@ exports.BattleLearnsets = {
             "naturepower": [
                 "T"
             ],
-            "protect": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "synthesis": [
@@ -16349,9 +15841,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -16534,9 +16023,6 @@ exports.BattleLearnsets = {
             "strugglebug": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -16660,9 +16146,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -16676,9 +16159,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -16829,9 +16309,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -16842,9 +16319,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -16978,9 +16452,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -16997,9 +16468,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -17155,9 +16623,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -17171,9 +16636,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -17357,9 +16819,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -17370,9 +16829,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -17425,9 +16881,16 @@ exports.BattleLearnsets = {
             "bite": [
                 "L16"
             ],
+            "metalclaw": [
+                "L18",
+                "T"
+            ],
             "taunt": [
                 "L20",
                 "M"
+            ],
+            "slash": [
+                "L22"
             ],
             "assurance": [
                 "L24"
@@ -17438,12 +16901,12 @@ exports.BattleLearnsets = {
             "screech": [
                 "L36"
             ],
-            "slash": [
-                "L42"
+            "uturn": [
+                "L42",
+                "M"
             ],
-            "nastyplot": [
-                "L48",
-                "T"
+            "swordsdance": [
+                "L48"
             ],
             "playrough": [
                 "L54",
@@ -17518,9 +16981,6 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
-            "uturn": [
-                "M"
-            ],
             "thunderwave": [
                 "M"
             ],
@@ -17557,16 +17017,13 @@ exports.BattleLearnsets = {
             "lashout": [
                 "T"
             ],
-            "metalclaw": [
+            "nastyplot": [
                 "T"
             ],
             "painsplit": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "seedbomb": [
@@ -17579,9 +17036,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -17759,9 +17213,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -17769,9 +17220,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -17968,9 +17416,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -17984,9 +17429,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -18170,9 +17612,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -18183,9 +17622,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -18395,9 +17831,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -18408,9 +17841,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -18591,9 +18021,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -18604,9 +18031,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -18666,10 +18090,11 @@ exports.BattleLearnsets = {
                 "L18",
                 "M"
             ],
-            "screech": [
-                "L21"
+            "psybeam": [
+                "L21",
+                "T"
             ],
-            "aquatail": [
+            "brine": [
                 "L24"
             ],
             "soak": [
@@ -18806,12 +18231,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psybeam": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -18888,18 +18307,19 @@ exports.BattleLearnsets = {
                 "L18",
                 "M"
             ],
-            "screech": [
-                "L21"
+            "psybeam": [
+                "L21",
+                "T"
             ],
-            "aquatail": [
+            "brine": [
                 "L24"
             ],
             "soak": [
                 "L27"
             ],
-            "psychup": [
+            "calmmind": [
                 "L30",
-                "T"
+                "M"
             ],
             "amnesia": [
                 "L36",
@@ -18916,6 +18336,10 @@ exports.BattleLearnsets = {
             "wonderroom": [
                 "L45"
             ],
+            "psychup": [
+                "L48",
+                "T"
+            ],
             "psychoboost": [
                 "L55"
             ],
@@ -18926,9 +18350,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "brickbreak": [
-                "M"
-            ],
-            "calmmind": [
                 "M"
             ],
             "chillingwater": [
@@ -19049,12 +18470,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psybeam": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "shadowclaw": [
@@ -19254,9 +18669,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -19270,9 +18682,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -19482,9 +18891,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -19504,9 +18910,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -19731,9 +19134,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -19753,9 +19153,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -19926,9 +19323,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -20119,9 +19513,6 @@ exports.BattleLearnsets = {
             "scaryface": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "thunderfang": [
                 "T"
             ],
@@ -20219,16 +19610,10 @@ exports.BattleLearnsets = {
             "fireblast": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "overheat": [
                 "M"
             ],
             "rest": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "rocktomb": [
@@ -20270,9 +19655,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -20283,9 +19665,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -20401,16 +19780,10 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "overheat": [
                 "M"
             ],
             "rest": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "rocktomb": [
@@ -20476,9 +19849,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -20489,9 +19859,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -20618,9 +19985,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -20774,9 +20138,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -21004,9 +20365,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -21224,9 +20582,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -21369,12 +20724,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -21382,9 +20731,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "speedswap": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -21581,12 +20927,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -21594,9 +20934,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "speedswap": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -21808,12 +21145,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -21824,9 +21155,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -22038,12 +21366,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -22054,9 +21376,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -22253,9 +21572,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -22263,9 +21579,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -22456,9 +21769,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -22469,9 +21779,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -22692,9 +21999,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -22708,9 +22012,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -22931,9 +22232,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -22947,9 +22245,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -23007,6 +22302,9 @@ exports.BattleLearnsets = {
             "growth": [
                 "L7"
             ],
+            "stunspore": [
+                "L10"
+            ],
             "wrap": [
                 "L11"
             ],
@@ -23014,16 +22312,13 @@ exports.BattleLearnsets = {
                 "L13"
             ],
             "poisonpowder": [
+                "L13"
+            ],
+            "acid": [
                 "L15"
             ],
             "megadrain": [
                 "L17"
-            ],
-            "stunspore": [
-                "L20"
-            ],
-            "acid": [
-                "L23"
             ],
             "knockoff": [
                 "L27",
@@ -23108,9 +22403,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -23124,9 +22416,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -23148,6 +22437,10 @@ exports.BattleLearnsets = {
     },
     "weepinbell": {
         "learnset": {
+            "poisondrain": [
+                "L0",
+                "M"
+            ],
             "vinewhip": [
                 "L1"
             ],
@@ -23182,29 +22475,30 @@ exports.BattleLearnsets = {
                 "L27",
                 "T"
             ],
-            "poisondrain": [
+            "gigadrain": [
                 "L30",
                 "M"
             ],
-            "gigadrain": [
-                "L36",
+            "gastroacid": [
+                "L32"
+            ],
+            "sludgebomb": [
+                "L34",
                 "M"
             ],
-            "gastroacid": [
-                "L39"
-            ],
-            "razorleaf": [
-                "L44"
-            ],
             "poisonjab": [
-                "L47",
+                "L34",
                 "M"
             ],
             "slam": [
-                "L54"
+                "L38"
             ],
             "powerwhip": [
-                "L58"
+                "L40"
+            ],
+            "sludgewave": [
+                "L40",
+                "M"
             ],
             "bugbite": [
                 "M"
@@ -23236,12 +22530,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "sludgebomb": [
-                "M"
-            ],
-            "sludgewave": [
-                "M"
-            ],
             "solarbeam": [
                 "M"
             ],
@@ -23269,9 +22557,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -23285,9 +22570,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -23315,14 +22597,6 @@ exports.BattleLearnsets = {
     },
     "victreebel": {
         "learnset": {
-            "poisondrain": [
-                "L0",
-                "M"
-            ],
-            "gigadrain": [
-                "L1",
-                "M"
-            ],
             "leaftornado": [
                 "L1"
             ],
@@ -23369,10 +22643,6 @@ exports.BattleLearnsets = {
                 "L1",
                 "T"
             ],
-            "poisonjab": [
-                "L1",
-                "M"
-            ],
             "slam": [
                 "L1"
             ],
@@ -23380,8 +22650,12 @@ exports.BattleLearnsets = {
                 "L35",
                 "T"
             ],
-            "leafblade": [
-                "L44"
+            "solarblade": [
+                "L60"
+            ],
+            "solarbeam": [
+                "L60",
+                "M"
             ],
             "bugbite": [
                 "M"
@@ -23398,6 +22672,9 @@ exports.BattleLearnsets = {
             "flash": [
                 "M"
             ],
+            "gigadrain": [
+                "M"
+            ],
             "grassknot": [
                 "M"
             ],
@@ -23410,6 +22687,12 @@ exports.BattleLearnsets = {
             "lunge": [
                 "M"
             ],
+            "poisondrain": [
+                "M"
+            ],
+            "poisonjab": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
@@ -23420,9 +22703,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "sludgewave": [
-                "M"
-            ],
-            "solarbeam": [
                 "M"
             ],
             "thief": [
@@ -23452,9 +22732,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "magicalleaf": [
                 "T"
             ],
@@ -23468,9 +22745,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -23517,8 +22791,16 @@ exports.BattleLearnsets = {
                 "L16",
                 "T"
             ],
+            "poisondrain": [
+                "L18",
+                "M"
+            ],
             "screech": [
                 "L20"
+            ],
+            "gigadrain": [
+                "L22",
+                "M"
             ],
             "bubblebeam": [
                 "L24"
@@ -23564,9 +22846,6 @@ exports.BattleLearnsets = {
             "flipturn": [
                 "M"
             ],
-            "gigadrain": [
-                "M"
-            ],
             "gunkshot": [
                 "M"
             ],
@@ -23624,9 +22903,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "toxicspikes": [
                 "T"
             ],
@@ -23655,6 +22931,9 @@ exports.BattleLearnsets = {
     },
     "tentacruel": {
         "learnset": {
+            "brine": [
+                "L0"
+            ],
             "wrap": [
                 "L1"
             ],
@@ -23680,6 +22959,10 @@ exports.BattleLearnsets = {
             "screech": [
                 "L20"
             ],
+            "gigadrain": [
+                "L22",
+                "M"
+            ],
             "bubblebeam": [
                 "L24"
             ],
@@ -23690,13 +22973,17 @@ exports.BattleLearnsets = {
             "acidarmor": [
                 "L34"
             ],
-            "poisonjab": [
+            "sludgebomb": [
                 "L40",
                 "M"
             ],
             "surf": [
                 "L46",
                 "M"
+            ],
+            "muddywater": [
+                "L46",
+                "T"
             ],
             "sludgewave": [
                 "L52",
@@ -23724,9 +23011,6 @@ exports.BattleLearnsets = {
             "flipturn": [
                 "M"
             ],
-            "gigadrain": [
-                "M"
-            ],
             "gunkshot": [
                 "M"
             ],
@@ -23739,13 +23023,13 @@ exports.BattleLearnsets = {
             "liquidation": [
                 "M"
             ],
+            "poisonjab": [
+                "M"
+            ],
             "reflect": [
                 "M"
             ],
             "rest": [
-                "M"
-            ],
-            "sludgebomb": [
                 "M"
             ],
             "thief": [
@@ -23778,9 +23062,6 @@ exports.BattleLearnsets = {
             "knockoff": [
                 "T"
             ],
-            "muddywater": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
@@ -23788,9 +23069,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -23933,16 +23211,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -24100,16 +23372,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -24274,16 +23540,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -24414,9 +23674,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "rocktomb": [
                 "M"
             ],
@@ -24454,12 +23711,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -24590,9 +23841,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "rocktomb": [
                 "M"
             ],
@@ -24620,9 +23868,6 @@ exports.BattleLearnsets = {
             "curse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "fling": [
                 "T"
             ],
@@ -24641,16 +23886,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -24794,9 +24033,6 @@ exports.BattleLearnsets = {
             "roar": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "rocktomb": [
                 "M"
             ],
@@ -24827,9 +24063,6 @@ exports.BattleLearnsets = {
             "curse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroshot": [
                 "T"
             ],
@@ -24854,16 +24087,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -25004,9 +24231,6 @@ exports.BattleLearnsets = {
             "solarblade": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "wildcharge": [
                 "T"
             ],
@@ -25035,6 +24259,9 @@ exports.BattleLearnsets = {
             "smartstrike": [
                 "L0",
                 "T"
+            ],
+            "takedown": [
+                "L0"
             ],
             "furyattack": [
                 "L0"
@@ -25075,32 +24302,32 @@ exports.BattleLearnsets = {
             "stomp": [
                 "L30"
             ],
-            "firespin": [
-                "L35",
-                "T"
+            "drillrun": [
+                "L32",
+                "M"
             ],
-            "takedown": [
+            "doubleedge": [
+                "L35"
+            ],
+            "inferno": [
                 "L43"
             ],
             "bounce": [
                 "L45",
                 "T"
             ],
-            "inferno": [
-                "L49"
+            "flareblitz": [
+                "L48",
+                "T"
             ],
             "fireblast": [
                 "L56",
                 "M"
             ],
-            "flareblitz": [
-                "L63",
-                "T"
+            "extremespeed": [
+                "L60"
             ],
             "charm": [
-                "M"
-            ],
-            "drillrun": [
                 "M"
             ],
             "facade": [
@@ -25148,7 +24375,7 @@ exports.BattleLearnsets = {
             "batonpass": [
                 "T"
             ],
-            "extremespeed": [
+            "firespin": [
                 "T"
             ],
             "gigaimpact": [
@@ -25170,9 +24397,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -25488,9 +24712,6 @@ exports.BattleLearnsets = {
             "magicroom": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "mysticalfire": [
                 "T"
             ],
@@ -25498,9 +24719,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "round": [
@@ -25697,19 +24915,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -25946,22 +25152,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -26211,22 +25405,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -26478,22 +25660,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -26684,19 +25854,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -26947,16 +26105,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -26965,13 +26114,7 @@ exports.BattleLearnsets = {
             "smackdown": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -27244,25 +26387,13 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stompingtantrum": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -27410,9 +26541,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gravity": [
                 "T"
             ],
@@ -27426,15 +26554,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -27561,9 +26680,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gravity": [
                 "T"
             ],
@@ -27577,15 +26693,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -27727,9 +26834,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -27749,15 +26853,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -27948,9 +27043,6 @@ exports.BattleLearnsets = {
             "solarblade": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "superpower": [
                 "T"
             ],
@@ -28085,9 +27177,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -28245,9 +27334,6 @@ exports.BattleLearnsets = {
             "solarblade": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "superpower": [
                 "T"
             ],
@@ -28371,12 +27457,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -28531,16 +27611,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -28686,13 +27760,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smartstrike": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "uproar": [
@@ -28874,16 +27942,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -29067,16 +28129,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -29298,19 +28351,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -29511,19 +28555,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -29740,19 +28775,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -29814,18 +28840,22 @@ exports.BattleLearnsets = {
                 "L16",
                 "T"
             ],
+            "waterpulse": [
+                "L18",
+                "T"
+            ],
             "supersonic": [
                 "L20"
             ],
             "aurorabeam": [
-                "L24"
+                "L22"
             ],
             "protect": [
-                "L28",
+                "L24",
                 "T"
             ],
             "razorshell": [
-                "L32"
+                "L28"
             ],
             "irondefense": [
                 "L36",
@@ -29834,9 +28864,6 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "L40",
                 "M"
-            ],
-            "shellsmash": [
-                "L44"
             ],
             "hydropump": [
                 "L48",
@@ -29884,13 +28911,7 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -29900,9 +28921,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "toxicspikes": [
-                "T"
-            ],
-            "waterpulse": [
                 "T"
             ],
             "endure": [
@@ -29931,17 +28949,10 @@ exports.BattleLearnsets = {
             "iciclecrash": [
                 "L1"
             ],
-            "shellsmash": [
-                "L1"
-            ],
             "iceshard": [
                 "L1"
             ],
             "toxicspikes": [
-                "L1",
-                "T"
-            ],
-            "irondefense": [
                 "L1",
                 "T"
             ],
@@ -29983,8 +28994,14 @@ exports.BattleLearnsets = {
             "tackle": [
                 "L1"
             ],
+            "snowslide": [
+                "L1"
+            ],
             "razorshell": [
-                "L5"
+                "L1"
+            ],
+            "wavecrash": [
+                "L40"
             ],
             "blizzard": [
                 "M"
@@ -30046,10 +29063,10 @@ exports.BattleLearnsets = {
             "icespinner": [
                 "T"
             ],
-            "mudshot": [
+            "irondefense": [
                 "T"
             ],
-            "raindance": [
+            "mudshot": [
                 "T"
             ],
             "rockblast": [
@@ -30058,10 +29075,10 @@ exports.BattleLearnsets = {
             "scaryface": [
                 "T"
             ],
-            "smartstrike": [
+            "shellsmash": [
                 "T"
             ],
-            "snowscape": [
+            "smartstrike": [
                 "T"
             ],
             "takedown": [
@@ -30228,16 +29245,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -30422,9 +29433,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -30432,9 +29440,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -30667,9 +29672,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -30677,9 +29679,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -30915,9 +29914,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -30925,9 +29921,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -31163,9 +30156,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -31173,9 +30163,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -31264,8 +30251,12 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "screech": [
-                "L24",
+                "L22",
                 "T"
+            ],
+            "bulldoze": [
+                "L24",
+                "M"
             ],
             "sandtomb": [
                 "L28",
@@ -31275,10 +30266,11 @@ exports.BattleLearnsets = {
                 "L32",
                 "T"
             ],
-            "slam": [
-                "L36"
+            "earthquake": [
+                "L36",
+                "M"
             ],
-            "dig": [
+            "stoneedge": [
                 "L44",
                 "M"
             ],
@@ -31286,20 +30278,13 @@ exports.BattleLearnsets = {
                 "L48",
                 "M"
             ],
-            "stoneedge": [
-                "L52",
-                "M"
-            ],
             "doubleedge": [
-                "L56"
+                "L52"
             ],
-            "bulldoze": [
+            "dig": [
                 "M"
             ],
             "drillrun": [
-                "M"
-            ],
-            "earthquake": [
                 "M"
             ],
             "earthpower": [
@@ -31371,9 +30356,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -31384,9 +30366,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -31461,11 +30440,11 @@ exports.BattleLearnsets = {
             "curse": [
                 "L16"
             ],
-            "rockslide": [
+            "gyroball": [
                 "L20",
                 "T"
             ],
-            "gyroball": [
+            "rockslide": [
                 "L20",
                 "T"
             ],
@@ -31477,30 +30456,33 @@ exports.BattleLearnsets = {
                 "L28",
                 "T"
             ],
-            "stealthrock": [
-                "L32",
-                "T"
+            "earthquake": [
+                "L30",
+                "M"
             ],
             "slam": [
-                "L36"
-            ],
-            "dig": [
-                "L44",
-                "M"
+                "L32"
             ],
             "irontail": [
-                "L48",
+                "L34",
                 "M"
             ],
+            "dig": [
+                "L38",
+                "M"
+            ],
+            "magnetrise": [
+                "L40"
+            ],
             "stoneedge": [
-                "L52",
+                "L42",
                 "M"
             ],
             "doubleedge": [
-                "L56"
+                "L44"
             ],
-            "magnetrise": [
-                "L60"
+            "headsmash": [
+                "L50"
             ],
             "bulldoze": [
                 "M"
@@ -31509,9 +30491,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "drillrun": [
-                "M"
-            ],
-            "earthquake": [
                 "M"
             ],
             "earthpower": [
@@ -31598,9 +30577,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -31610,13 +30586,13 @@ exports.BattleLearnsets = {
             "spikes": [
                 "T"
             ],
+            "stealthrock": [
+                "T"
+            ],
             "steelroller": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -31691,11 +30667,11 @@ exports.BattleLearnsets = {
             "curse": [
                 "L16"
             ],
-            "rockslide": [
+            "gyroball": [
                 "L20",
                 "T"
             ],
-            "gyroball": [
+            "rockslide": [
                 "L20",
                 "T"
             ],
@@ -31707,30 +30683,33 @@ exports.BattleLearnsets = {
                 "L28",
                 "T"
             ],
-            "stealthrock": [
-                "L32",
-                "T"
+            "earthquake": [
+                "L30",
+                "M"
             ],
             "slam": [
-                "L36"
-            ],
-            "dig": [
-                "L44",
-                "M"
+                "L32"
             ],
             "irontail": [
-                "L48",
+                "L34",
                 "M"
             ],
+            "dig": [
+                "L38",
+                "M"
+            ],
+            "magnetrise": [
+                "L40"
+            ],
             "stoneedge": [
-                "L52",
+                "L42",
                 "M"
             ],
             "doubleedge": [
-                "L56"
+                "L44"
             ],
-            "magnetrise": [
-                "L60"
+            "headsmash": [
+                "L50"
             ],
             "bulldoze": [
                 "M"
@@ -31739,9 +30718,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "drillrun": [
-                "M"
-            ],
-            "earthquake": [
                 "M"
             ],
             "earthpower": [
@@ -31828,9 +30804,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -31840,13 +30813,13 @@ exports.BattleLearnsets = {
             "spikes": [
                 "T"
             ],
+            "stealthrock": [
+                "T"
+            ],
             "steelroller": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -32031,16 +31004,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -32267,19 +31231,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -32354,7 +31309,7 @@ exports.BattleLearnsets = {
                 "L16",
                 "T"
             ],
-            "bubblebeam": [
+            "aquajet": [
                 "L20"
             ],
             "stomp": [
@@ -32447,13 +31402,10 @@ exports.BattleLearnsets = {
             "fling": [
                 "T"
             ],
-            "hail": [
+            "gyroball": [
                 "T"
             ],
             "irondefense": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -32537,17 +31489,17 @@ exports.BattleLearnsets = {
             "stomp": [
                 "L24"
             ],
-            "flail": [
-                "L31"
+            "razorshell": [
+                "L31",
+                "T"
             ],
             "ironhead": [
                 "L33"
             ],
-            "razorshell": [
-                "L36",
-                "T"
-            ],
             "slam": [
+                "L36"
+            ],
+            "crabhammer": [
                 "L42"
             ],
             "swordsdance": [
@@ -32558,11 +31510,8 @@ exports.BattleLearnsets = {
                 "L51",
                 "T"
             ],
-            "crabhammer": [
-                "L54"
-            ],
             "meteormash": [
-                "L58"
+                "L52"
             ],
             "guillotine": [
                 "L60"
@@ -32645,16 +31594,10 @@ exports.BattleLearnsets = {
             "gyroball": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
             "irondefense": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -32741,17 +31684,17 @@ exports.BattleLearnsets = {
             "stomp": [
                 "L24"
             ],
-            "flail": [
-                "L31"
+            "razorshell": [
+                "L31",
+                "T"
             ],
             "ironhead": [
                 "L33"
             ],
-            "razorshell": [
-                "L36",
-                "T"
-            ],
             "slam": [
+                "L36"
+            ],
+            "crabhammer": [
                 "L42"
             ],
             "swordsdance": [
@@ -32762,11 +31705,8 @@ exports.BattleLearnsets = {
                 "L51",
                 "T"
             ],
-            "crabhammer": [
-                "L54"
-            ],
             "meteormash": [
-                "L58"
+                "L52"
             ],
             "guillotine": [
                 "L60"
@@ -32849,16 +31789,10 @@ exports.BattleLearnsets = {
             "gyroball": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
             "irondefense": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -33001,9 +31935,6 @@ exports.BattleLearnsets = {
             "thunderwave": [
                 "M"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -33014,9 +31945,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -33161,9 +32089,6 @@ exports.BattleLearnsets = {
             "curse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -33180,9 +32105,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -33311,25 +32233,16 @@ exports.BattleLearnsets = {
             "thunderwave": [
                 "M"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -33467,9 +32380,6 @@ exports.BattleLearnsets = {
             "curse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -33479,16 +32389,10 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -33608,9 +32512,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -33630,9 +32531,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -33788,9 +32686,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "gravity": [
                 "T"
             ],
@@ -33812,16 +32707,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -34007,9 +32896,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "gravity": [
                 "T"
             ],
@@ -34037,16 +32923,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -34214,16 +33094,10 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "screech": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -34289,6 +33163,9 @@ exports.BattleLearnsets = {
                 "L1",
                 "T"
             ],
+            "bonemerang": [
+                "L1"
+            ],
             "boneclub": [
                 "L1"
             ],
@@ -34309,19 +33186,23 @@ exports.BattleLearnsets = {
             "rage": [
                 "L23"
             ],
+            "bonerush": [
+                "L24"
+            ],
             "stompingtantrum": [
-                "L24",
+                "L31",
                 "T"
             ],
-            "bonerush": [
-                "L31"
-            ],
-            "shadowclaw": [
+            "shadowsneak": [
                 "L32"
             ],
             "focusenergy": [
-                "L36",
+                "L34",
                 "T"
+            ],
+            "earthquake": [
+                "L38",
+                "M"
             ],
             "poltergeist": [
                 "L40"
@@ -34329,14 +33210,12 @@ exports.BattleLearnsets = {
             "endeavor": [
                 "L42"
             ],
-            "bonemerang": [
-                "L48"
-            ],
-            "thrash": [
-                "L54"
-            ],
             "doubleedge": [
-                "L60"
+                "L46"
+            ],
+            "headsmash": [
+                "L50",
+                "T"
             ],
             "blizzard": [
                 "M"
@@ -34348,9 +33227,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "dig": [
-                "M"
-            ],
-            "earthquake": [
                 "M"
             ],
             "earthpower": [
@@ -34413,9 +33289,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "headsmash": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -34434,16 +33307,10 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "screech": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -34519,6 +33386,9 @@ exports.BattleLearnsets = {
             "mudslap": [
                 "L1"
             ],
+            "bonemerang": [
+                "L1"
+            ],
             "growl": [
                 "L1"
             ],
@@ -34554,20 +33424,18 @@ exports.BattleLearnsets = {
                 "L31"
             ],
             "willowisp": [
-                "L36",
+                "L34",
+                "M"
+            ],
+            "earthquake": [
+                "L38",
                 "M"
             ],
             "endeavor": [
                 "L42"
             ],
-            "bonemerang": [
-                "L48"
-            ],
-            "thrash": [
-                "L54"
-            ],
             "flareblitz": [
-                "L60",
+                "L50",
                 "T"
             ],
             "blizzard": [
@@ -34583,9 +33451,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "dig": [
-                "M"
-            ],
-            "earthquake": [
                 "M"
             ],
             "earthpower": [
@@ -34678,13 +33543,7 @@ exports.BattleLearnsets = {
             "ragingfury": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "screech": [
@@ -34694,9 +33553,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -34769,6 +33625,9 @@ exports.BattleLearnsets = {
             "mudslap": [
                 "L1"
             ],
+            "bonemerang": [
+                "L1"
+            ],
             "growl": [
                 "L1"
             ],
@@ -34804,20 +33663,18 @@ exports.BattleLearnsets = {
                 "L31"
             ],
             "willowisp": [
-                "L36",
+                "L34",
+                "M"
+            ],
+            "earthquake": [
+                "L38",
                 "M"
             ],
             "endeavor": [
                 "L42"
             ],
-            "bonemerang": [
-                "L48"
-            ],
-            "thrash": [
-                "L54"
-            ],
             "flareblitz": [
-                "L60",
+                "L50",
                 "T"
             ],
             "blizzard": [
@@ -34833,9 +33690,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "dig": [
-                "M"
-            ],
-            "earthquake": [
                 "M"
             ],
             "earthpower": [
@@ -34928,13 +33782,7 @@ exports.BattleLearnsets = {
             "ragingfury": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "screech": [
@@ -34944,9 +33792,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -35039,12 +33884,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -35220,16 +34059,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -35430,16 +34263,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -35608,16 +34435,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -35809,25 +34627,16 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "steelroller": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -36041,16 +34850,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "selfdestruct": [
@@ -36060,9 +34863,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -36234,16 +35034,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -36402,16 +35196,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -36576,9 +35364,6 @@ exports.BattleLearnsets = {
             "gyroball": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
@@ -36588,16 +35373,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -36647,30 +35426,41 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stomp": [
-                "L25"
+                "L22"
+            ],
+            "rockslide": [
+                "L25",
+                "T"
             ],
             "rockblast": [
                 "L30",
                 "T"
             ],
             "drillrun": [
-                "L35",
+                "L32",
                 "M"
             ],
             "takedown": [
-                "L40",
+                "L34",
                 "T"
             ],
             "earthquake": [
-                "L45",
+                "L38",
                 "M"
             ],
+            "doubleedge": [
+                "L42",
+                "T"
+            ],
             "stoneedge": [
-                "L50",
+                "L44",
                 "M"
             ],
             "megahorn": [
-                "L55"
+                "L46"
+            ],
+            "headsmash": [
+                "L48"
             ],
             "horndrill": [
                 "L60"
@@ -36765,13 +35555,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smartstrike": [
@@ -36783,9 +35567,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "thunderfang": [
                 "T"
             ],
@@ -36795,9 +35576,6 @@ exports.BattleLearnsets = {
             "bodyslam": [
                 "T"
             ],
-            "doubleedge": [
-                "T"
-            ],
             "endure": [
                 "T"
             ],
@@ -36805,9 +35583,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudslap": [
-                "T"
-            ],
-            "rockslide": [
                 "T"
             ],
             "sleeptalk": [
@@ -36863,18 +35638,21 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "earthquake": [
-                "L47",
-                "M"
-            ],
-            "stoneedge": [
-                "L54",
+                "L44",
                 "M"
             ],
             "megahorn": [
-                "L61"
+                "L48"
+            ],
+            "stoneedge": [
+                "L50",
+                "M"
+            ],
+            "headsmash": [
+                "L55"
             ],
             "horndrill": [
-                "L68"
+                "L60"
             ],
             "blizzard": [
                 "M"
@@ -37014,13 +35792,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "shadowclaw": [
@@ -37033,9 +35805,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -37303,13 +36072,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "shadowclaw": [
@@ -37322,9 +36085,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -37399,9 +36159,6 @@ exports.BattleLearnsets = {
                 "L20",
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "facade": [
                 "M"
             ],
@@ -37450,16 +36207,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -37656,9 +36404,6 @@ exports.BattleLearnsets = {
             "drainpunch": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -37674,15 +36419,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
@@ -37690,9 +36426,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "waterpulse": [
@@ -37913,9 +36646,6 @@ exports.BattleLearnsets = {
             "drainpunch": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -37931,15 +36661,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
@@ -37947,9 +36668,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -38108,9 +36826,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -38124,9 +36839,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -38285,9 +36997,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -38310,9 +37019,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -38508,9 +37214,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -38523,9 +37226,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -38535,13 +37235,7 @@ exports.BattleLearnsets = {
             "safeguard": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -38755,9 +37449,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -38770,9 +37461,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -38782,13 +37470,7 @@ exports.BattleLearnsets = {
             "safeguard": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -38850,21 +37532,25 @@ exports.BattleLearnsets = {
                 "L10"
             ],
             "focusenergy": [
-                "L15"
+                "L12"
+            ],
+            "waterpulse": [
+                "L16",
+                "T"
+            ],
+            "icywind": [
+                "L19",
+                "T"
             ],
             "dragonbreath": [
-                "L20"
+                "L22"
             ],
             "bubblebeam": [
-                "L25"
+                "L24"
             ],
             "agility": [
                 "L30",
                 "M"
-            ],
-            "waterpulse": [
-                "L35",
-                "T"
             ],
             "dragonpulse": [
                 "L40",
@@ -38920,9 +37606,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -38933,9 +37616,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "endure": [
-                "T"
-            ],
-            "icywind": [
                 "T"
             ],
             "sleeptalk": [
@@ -38951,6 +37631,9 @@ exports.BattleLearnsets = {
     },
     "seadra": {
         "learnset": {
+            "bubblebeam": [
+                "L0"
+            ],
             "leer": [
                 "L1"
             ],
@@ -38968,9 +37651,6 @@ exports.BattleLearnsets = {
             ],
             "dragonbreath": [
                 "L20"
-            ],
-            "bubblebeam": [
-                "L25"
             ],
             "agility": [
                 "L30",
@@ -39040,16 +37720,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "weatherball": [
@@ -39077,6 +37751,10 @@ exports.BattleLearnsets = {
     },
     "kingdra": {
         "learnset": {
+            "dragonpulse": [
+                "L0",
+                "T"
+            ],
             "leer": [
                 "L1"
             ],
@@ -39109,27 +37787,22 @@ exports.BattleLearnsets = {
                 "L30",
                 "M"
             ],
-            "waterpulse": [
-                "L37",
-                "T"
-            ],
-            "dragonpulse": [
-                "L44",
-                "T"
-            ],
             "snipeshot": [
-                "L47"
+                "L37"
             ],
             "hydropump": [
-                "L51",
+                "L47",
                 "T"
             ],
             "dragondance": [
-                "L58",
+                "L51",
                 "T"
             ],
+            "octazooka": [
+                "L54"
+            ],
             "wavecrash": [
-                "L72"
+                "L60"
             ],
             "blizzard": [
                 "M"
@@ -39191,9 +37864,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -39203,10 +37873,10 @@ exports.BattleLearnsets = {
             "scaryface": [
                 "T"
             ],
-            "snowscape": [
+            "takedown": [
                 "T"
             ],
-            "takedown": [
+            "waterpulse": [
                 "T"
             ],
             "weatherball": [
@@ -39321,9 +37991,6 @@ exports.BattleLearnsets = {
             "bounce": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -39334,9 +38001,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -39424,18 +38088,22 @@ exports.BattleLearnsets = {
                 "L30"
             ],
             "waterfall": [
-                "L37",
+                "L34",
                 "M"
             ],
-            "soak": [
-                "L44"
-            ],
             "megahorn": [
-                "L51",
+                "L42",
                 "T"
             ],
-            "horndrill": [
-                "L58"
+            "soak": [
+                "L48"
+            ],
+            "wavecrash": [
+                "L51"
+            ],
+            "flipturn": [
+                "L58",
+                "M"
             ],
             "blizzard": [
                 "M"
@@ -39447,9 +38115,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "facade": [
-                "M"
-            ],
-            "flipturn": [
                 "M"
             ],
             "hyperbeam": [
@@ -39476,9 +38141,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -39489,9 +38151,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -39651,13 +38310,7 @@ exports.BattleLearnsets = {
             "thunderwave": [
                 "M"
             ],
-            "hail": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -39828,16 +38481,10 @@ exports.BattleLearnsets = {
             "gyroball": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
             "psychocut": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -40036,25 +38683,13 @@ exports.BattleLearnsets = {
             "magicroom": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -40283,9 +38918,6 @@ exports.BattleLearnsets = {
             "magicroom": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "mysticalfire": [
                 "T"
             ],
@@ -40295,19 +38927,10 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -40540,9 +39163,6 @@ exports.BattleLearnsets = {
             "guardswap": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -40555,9 +39175,6 @@ exports.BattleLearnsets = {
             "magicroom": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
@@ -40565,12 +39182,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "powerswap": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -40583,9 +39194,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -40825,9 +39433,6 @@ exports.BattleLearnsets = {
             "guardswap": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -40840,9 +39445,6 @@ exports.BattleLearnsets = {
             "magicroom": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
@@ -40850,12 +39452,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "powerswap": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -40868,9 +39464,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -40969,9 +39562,6 @@ exports.BattleLearnsets = {
             "bugbuzz": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "closecombat": [
                 "M"
             ],
@@ -41041,9 +39631,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -41054,9 +39641,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -41149,9 +39733,6 @@ exports.BattleLearnsets = {
             "bugbuzz": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "closecombat": [
                 "M"
             ],
@@ -41239,13 +39820,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -41255,9 +39830,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -41353,9 +39925,6 @@ exports.BattleLearnsets = {
             "bugbuzz": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "closecombat": [
                 "M"
             ],
@@ -41443,13 +40012,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -41459,9 +40022,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -41546,9 +40106,6 @@ exports.BattleLearnsets = {
             "bugbuzz": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "closecombat": [
                 "M"
             ],
@@ -41571,9 +40128,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "rest": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "rocktomb": [
@@ -41621,16 +40175,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -41643,9 +40191,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -41786,9 +40331,6 @@ exports.BattleLearnsets = {
             "fling": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -41802,9 +40344,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -42029,9 +40568,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -42053,13 +40589,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "psychocut": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -42210,9 +40740,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -42229,9 +40756,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -42403,9 +40927,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -42425,9 +40946,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -42621,9 +41139,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -42643,9 +41158,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "stompingtantrum": [
@@ -42803,9 +41315,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -42973,9 +41482,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -43190,9 +41696,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -43381,9 +41884,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -43394,9 +41894,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -43566,9 +42063,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -43579,9 +42073,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -43744,22 +42235,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smartstrike": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -43909,22 +42391,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smartstrike": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -44084,22 +42557,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smartstrike": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -44254,13 +42718,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smartstrike": [
@@ -44504,12 +42962,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -44517,9 +42969,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -44732,12 +43181,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -44745,9 +43188,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -44952,16 +43392,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -45166,16 +43600,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -45318,13 +43746,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -45454,13 +43876,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -45590,13 +44006,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -45778,16 +44188,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -45966,9 +44370,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -45990,13 +44391,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -46186,16 +44581,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thrash": [
@@ -46353,9 +44742,6 @@ exports.BattleLearnsets = {
             "roar": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "shadowball": [
                 "M"
             ],
@@ -46410,16 +44796,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -46570,9 +44947,6 @@ exports.BattleLearnsets = {
             "roar": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "shadowball": [
                 "M"
             ],
@@ -46636,9 +45010,6 @@ exports.BattleLearnsets = {
             "punishment": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -46646,9 +45017,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "switcheroo": [
@@ -46841,9 +45209,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -46851,9 +45216,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -47028,16 +45390,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "waterpulse": [
@@ -47187,9 +45540,6 @@ exports.BattleLearnsets = {
             "roar": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "shadowball": [
                 "M"
             ],
@@ -47211,19 +45561,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -47369,12 +45710,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -47523,12 +45858,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -47697,12 +46026,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -47830,22 +46153,13 @@ exports.BattleLearnsets = {
             "gyroball": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
             "muddywater": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -48006,9 +46320,6 @@ exports.BattleLearnsets = {
             "gyroball": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -48018,13 +46329,7 @@ exports.BattleLearnsets = {
             "pinmissile": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -48173,25 +46478,16 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
             "irondefense": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -48370,9 +46666,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -48388,9 +46681,6 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "razorshell": [
                 "T"
             ],
@@ -48398,9 +46688,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -48614,22 +46901,13 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -48816,22 +47094,13 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -49004,19 +47273,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -49270,12 +47530,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -49286,9 +47540,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -49542,12 +47793,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -49558,9 +47803,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -49725,18 +47967,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -49891,19 +48121,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -50045,9 +48266,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -50067,15 +48285,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -50230,19 +48439,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -50403,15 +48603,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -50562,19 +48753,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -50716,13 +48898,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -50876,13 +49052,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -51133,25 +49303,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "scaryface": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -51411,25 +49569,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "scaryface": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -51729,16 +49875,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -51751,9 +49888,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -52065,16 +50199,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -52087,9 +50212,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -52401,16 +50523,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -52423,9 +50536,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -52626,9 +50736,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -52648,9 +50755,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -52790,9 +50894,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -52818,9 +50919,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -52994,9 +51092,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -53025,9 +51120,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -53204,9 +51296,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -53235,9 +51324,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -53385,9 +51471,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "reversal": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -53541,9 +51624,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "reversal": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -53763,9 +51843,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -53900,9 +51977,6 @@ exports.BattleLearnsets = {
             "ironhead": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "playrough": [
                 "M"
             ],
@@ -53913,9 +51987,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "roar": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "shadowball": [
@@ -53985,9 +52056,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -54216,9 +52284,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -54399,9 +52464,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "shadowclaw": [
@@ -54614,9 +52676,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "shadowclaw": [
@@ -54877,9 +52936,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaleshot": [
@@ -55145,9 +53201,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -55332,9 +53385,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -55342,9 +53392,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -55393,6 +53440,18 @@ exports.BattleLearnsets = {
             "cometpunch": [
                 "L0"
             ],
+            "icepunch": [
+                "L1",
+                "T"
+            ],
+            "firepunch": [
+                "L1",
+                "T"
+            ],
+            "thunderpunch": [
+                "L1",
+                "T"
+            ],
             "scratch": [
                 "L1"
             ],
@@ -55413,27 +53472,19 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "followme": [
-                "L21"
+                "L18"
             ],
             "slam": [
-                "L28"
+                "L20"
             ],
             "dizzypunch": [
-                "L34"
+                "L24"
             ],
             "suckerpunch": [
-                "L36"
-            ],
-            "amnesia": [
-                "L42",
-                "T"
-            ],
-            "batonpass": [
-                "L46",
-                "T"
+                "L35"
             ],
             "doubleedge": [
-                "L50",
+                "L42",
                 "T"
             ],
             "hypervoice": [
@@ -55524,6 +53575,12 @@ exports.BattleLearnsets = {
             "zenheadbutt": [
                 "M"
             ],
+            "amnesia": [
+                "T"
+            ],
+            "batonpass": [
+                "T"
+            ],
             "chargebeam": [
                 "T"
             ],
@@ -55548,9 +53605,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -55558,9 +53612,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -55584,12 +53635,6 @@ exports.BattleLearnsets = {
             "endure": [
                 "T"
             ],
-            "firepunch": [
-                "T"
-            ],
-            "icepunch": [
-                "T"
-            ],
             "sleeptalk": [
                 "T"
             ],
@@ -55597,9 +53642,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "swift": [
-                "T"
-            ],
-            "thunderpunch": [
                 "T"
             ]
         }
@@ -55747,16 +53789,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -55952,9 +53988,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -55962,9 +53995,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -56137,9 +54167,6 @@ exports.BattleLearnsets = {
             "shadowpunch": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "uproar": [
                 "T"
             ],
@@ -56214,11 +54241,9 @@ exports.BattleLearnsets = {
             "cometpunch": [
                 "L24"
             ],
-            "strugglebug": [
-                "L24"
-            ],
-            "batonpass": [
-                "L29"
+            "combopunch": [
+                "L24",
+                "T"
             ],
             "leechlife": [
                 "L31",
@@ -56227,22 +54252,15 @@ exports.BattleLearnsets = {
             "agility": [
                 "L33"
             ],
-            "bugbuzz": [
+            "xscissor": [
                 "L38"
             ],
-            "combopunch": [
-                "L40",
-                "T"
-            ],
-            "airslash": [
-                "L42"
+            "closecombat": [
+                "L44",
+                "M"
             ],
             "doubleedge": [
                 "L47"
-            ],
-            "closecombat": [
-                "L50",
-                "M"
             ],
             "brickbreak": [
                 "M"
@@ -56338,9 +54356,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -56519,9 +54534,6 @@ exports.BattleLearnsets = {
             "strugglebug": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "toxicspikes": [
                 "T"
             ],
@@ -56575,14 +54587,17 @@ exports.BattleLearnsets = {
             "shadowsneak": [
                 "L19"
             ],
+            "poisonfang": [
+                "L24"
+            ],
             "leechlife": [
-                "L25",
+                "L26",
                 "M"
             ],
             "suckerpunch": [
                 "L28"
             ],
-            "poisonfang": [
+            "crosspoison": [
                 "L31"
             ],
             "deterio": [
@@ -56594,12 +54609,8 @@ exports.BattleLearnsets = {
             "silktrap": [
                 "L38"
             ],
-            "crosspoison": [
-                "L41"
-            ],
-            "psychic": [
-                "L44",
-                "M"
+            "zenheadbutt": [
+                "L44"
             ],
             "poisonjab": [
                 "L47",
@@ -56610,7 +54621,7 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "megahorn": [
-                "L54"
+                "L50"
             ],
             "toxicthread": [
                 "L59"
@@ -56618,6 +54629,9 @@ exports.BattleLearnsets = {
             "firstimpression": [
                 "L61",
                 "T"
+            ],
+            "stickyweb": [
+                "L64"
             ],
             "agility": [
                 "M"
@@ -56647,6 +54661,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "lunge": [
+                "M"
+            ],
+            "psychic": [
                 "M"
             ],
             "rest": [
@@ -56716,9 +54733,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -56854,9 +54868,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "lifedew": [
                 "T"
             ],
@@ -56867,9 +54878,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psybeam": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
@@ -57038,9 +55046,6 @@ exports.BattleLearnsets = {
             "curse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -57054,9 +55059,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psybeam": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
@@ -57146,9 +55148,6 @@ exports.BattleLearnsets = {
             "wish": [
                 "L52"
             ],
-            "calmmind": [
-                "M"
-            ],
             "dazzlinggleam": [
                 "M"
             ],
@@ -57230,16 +55229,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -57346,9 +55339,6 @@ exports.BattleLearnsets = {
                 "L52"
             ],
             "brickbreak": [
-                "M"
-            ],
-            "calmmind": [
                 "M"
             ],
             "dazzlinggleam": [
@@ -57465,9 +55455,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -57478,9 +55465,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -57597,9 +55581,6 @@ exports.BattleLearnsets = {
                 "L1"
             ],
             "brickbreak": [
-                "M"
-            ],
-            "calmmind": [
                 "M"
             ],
             "dazzlinggleam": [
@@ -57728,9 +55709,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -57741,9 +55719,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -57805,10 +55780,10 @@ exports.BattleLearnsets = {
             "confuseray": [
                 "L15"
             ],
-            "nightshade": [
-                "L20"
-            ],
             "psybeam": [
+                "L18"
+            ],
+            "aircutter": [
                 "L24"
             ],
             "psychoshift": [
@@ -57947,13 +55922,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -57981,8 +55950,12 @@ exports.BattleLearnsets = {
     },
     "xatu": {
         "learnset": {
-            "airslash": [
+            "freezingglare": [
                 "L0",
+                "T"
+            ],
+            "airslash": [
+                "L1",
                 "T"
             ],
             "tailwind": [
@@ -58025,23 +55998,33 @@ exports.BattleLearnsets = {
                 "L34",
                 "T"
             ],
-            "psychic": [
-                "L41",
+            "psyshock": [
+                "L38",
                 "M"
             ],
             "wish": [
-                "L48"
+                "L40"
             ],
             "futuresight": [
-                "L55",
+                "L42",
                 "T"
             ],
+            "psychic": [
+                "L44",
+                "M"
+            ],
             "nastyplot": [
-                "L62",
+                "L48",
                 "T"
             ],
             "hurricane": [
-                "L70"
+                "L52"
+            ],
+            "psystrike": [
+                "L54"
+            ],
+            "thunder": [
+                "L64"
             ],
             "calmmind": [
                 "M"
@@ -58074,9 +56057,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "psychicnoise": [
-                "M"
-            ],
-            "psyshock": [
                 "M"
             ],
             "reflect": [
@@ -58136,9 +56116,6 @@ exports.BattleLearnsets = {
             "foulplay": [
                 "T"
             ],
-            "freezingglare": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -58154,13 +56131,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -58287,9 +56258,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -58305,13 +56273,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "risingvoltage": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -58339,6 +56301,10 @@ exports.BattleLearnsets = {
             "tackle": [
                 "L1"
             ],
+            "electroball": [
+                "L1",
+                "T"
+            ],
             "growl": [
                 "L1"
             ],
@@ -58358,10 +56324,6 @@ exports.BattleLearnsets = {
             ],
             "takedown": [
                 "L20",
-                "T"
-            ],
-            "electroball": [
-                "L25",
                 "T"
             ],
             "shockwave": [
@@ -58448,9 +56410,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -58464,12 +56423,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -58662,9 +56615,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -58686,13 +56636,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -58882,9 +56826,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -58906,13 +56847,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -59015,9 +56950,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -59188,9 +57120,6 @@ exports.BattleLearnsets = {
             "knockoff": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "muddywater": [
                 "T"
             ],
@@ -59198,12 +57127,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -59246,6 +57169,9 @@ exports.BattleLearnsets = {
     },
     "azumarill": {
         "learnset": {
+            "aquajet": [
+                "L0"
+            ],
             "tackle": [
                 "L1"
             ],
@@ -59398,9 +57324,6 @@ exports.BattleLearnsets = {
             "knockoff": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "muddywater": [
                 "T"
             ],
@@ -59408,12 +57331,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -59574,9 +57491,6 @@ exports.BattleLearnsets = {
             "rockwrecker": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -59593,9 +57507,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "synthesis": [
@@ -59800,9 +57711,6 @@ exports.BattleLearnsets = {
             "rockwrecker": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -59819,9 +57727,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "synthesis": [
@@ -59986,9 +57891,6 @@ exports.BattleLearnsets = {
             "fling": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -60004,16 +57906,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -60169,9 +58065,6 @@ exports.BattleLearnsets = {
             "fling": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -60187,16 +58080,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -60359,9 +58246,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -60377,13 +58261,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -60560,9 +58438,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -60573,9 +58448,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -60786,9 +58658,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -60799,9 +58668,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -60915,9 +58781,6 @@ exports.BattleLearnsets = {
             "energyball": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -60928,12 +58791,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -61072,9 +58929,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -61084,13 +58938,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -61230,9 +59078,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -61400,9 +59245,6 @@ exports.BattleLearnsets = {
             "strugglebug": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -61559,15 +59401,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -61779,15 +59612,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "spikes": [
                 "T"
             ],
@@ -61947,12 +59771,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "spikes": [
@@ -62135,12 +59953,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "spikes": [
@@ -62329,16 +60141,10 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -62517,16 +60323,10 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -62722,22 +60522,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -62947,19 +60738,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -63271,19 +61053,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -63500,19 +61273,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -63662,16 +61426,10 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -63684,9 +61442,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -63880,16 +61635,10 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -63905,9 +61654,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -64117,12 +61863,6 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -64145,9 +61885,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -64384,12 +62121,6 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -64412,9 +62143,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -64651,12 +62379,6 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -64679,9 +62401,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -64889,12 +62608,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -64914,9 +62627,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -65139,12 +62849,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -65164,9 +62868,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -65376,9 +63077,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -65386,9 +63084,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -65660,9 +63355,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -65670,9 +63362,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -65733,6 +63422,9 @@ exports.BattleLearnsets = {
             "poisonsting": [
                 "L1"
             ],
+            "minimize": [
+                "L1"
+            ],
             "harden": [
                 "L4"
             ],
@@ -65742,45 +63434,60 @@ exports.BattleLearnsets = {
             "fellstinger": [
                 "L12"
             ],
-            "minimize": [
+            "aquajet": [
                 "L16"
+            ],
+            "poisontail": [
+                "L18",
+                "T"
             ],
             "spikes": [
                 "L20",
                 "T"
             ],
+            "pinmissile": [
+                "L22"
+            ],
             "brine": [
                 "L24"
             ],
-            "poisonjab": [
+            "liquidation": [
                 "L28",
                 "M"
             ],
-            "pinmissile": [
-                "L32"
+            "barbbarrage": [
+                "L34"
             ],
             "toxicspikes": [
                 "L36",
                 "T"
             ],
+            "poisonjab": [
+                "L40",
+                "M"
+            ],
             "stockpile": [
-                "L40"
+                "L42"
             ],
             "spitup": [
-                "L40"
+                "L42"
             ],
             "toxic": [
                 "L44",
                 "M"
             ],
-            "aquatail": [
+            "wavecrash": [
                 "L48"
             ],
-            "acupressure": [
-                "L52"
+            "gunkshot": [
+                "L52",
+                "M"
             ],
             "destinybond": [
-                "L56"
+                "L54"
+            ],
+            "explosion": [
+                "L58"
             ],
             "agility": [
                 "M"
@@ -65803,13 +63510,7 @@ exports.BattleLearnsets = {
             "flipturn": [
                 "M"
             ],
-            "gunkshot": [
-                "M"
-            ],
             "icebeam": [
-                "M"
-            ],
-            "liquidation": [
                 "M"
             ],
             "rest": [
@@ -65872,13 +63573,7 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "poisontail": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -66067,9 +63762,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -66263,9 +63955,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -66439,9 +64128,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -66452,9 +64138,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -66537,9 +64220,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "bulletseed": [
-                "M"
-            ],
-            "calmmind": [
                 "M"
             ],
             "coaching": [
@@ -66629,9 +64309,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -66654,9 +64331,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -66750,9 +64424,6 @@ exports.BattleLearnsets = {
             "bulletseed": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "coaching": [
                 "M"
             ],
@@ -66840,9 +64511,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -66865,9 +64533,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -67058,9 +64723,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -67070,13 +64732,7 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -67297,9 +64953,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -67309,13 +64962,7 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -67422,9 +65069,6 @@ exports.BattleLearnsets = {
             "gunkshot": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "rest": [
                 "M"
             ],
@@ -67491,9 +65135,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -67501,9 +65142,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -67614,9 +65252,6 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "rest": [
                 "M"
             ],
@@ -67692,9 +65327,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -67702,9 +65334,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -67871,9 +65500,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -67881,9 +65507,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -68081,9 +65704,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -68094,9 +65714,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -68243,9 +65860,6 @@ exports.BattleLearnsets = {
             "roar": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "rocktomb": [
                 "M"
             ],
@@ -68312,9 +65926,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -68325,9 +65936,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -68523,9 +66131,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -68536,9 +66141,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -68712,16 +66314,10 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "smackdown": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -68904,9 +66500,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -68917,9 +66510,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -69054,13 +66644,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -69070,9 +66654,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -69228,13 +66809,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -69244,9 +66819,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -69420,16 +66992,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -69439,9 +67005,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -69475,6 +67038,9 @@ exports.BattleLearnsets = {
             "harden": [
                 "L1"
             ],
+            "recover": [
+                "L1"
+            ],
             "bubble": [
                 "L4"
             ],
@@ -69487,9 +67053,8 @@ exports.BattleLearnsets = {
             "refresh": [
                 "L13"
             ],
-            "endure": [
-                "L15",
-                "T"
+            "waterpulse": [
+                "L18"
             ],
             "ancientpower": [
                 "L20"
@@ -69501,39 +67066,33 @@ exports.BattleLearnsets = {
                 "L23"
             ],
             "bubblebeam": [
-                "L25"
+                "L24"
             ],
             "brine": [
-                "L27",
+                "L26",
+                "T"
+            ],
+            "icywind": [
+                "L28",
                 "T"
             ],
             "irondefense": [
-                "L29",
+                "L30",
                 "T"
             ],
-            "flail": [
-                "L30"
-            ],
-            "rockblast": [
-                "L31",
+            "powergem": [
+                "L34",
                 "T"
             ],
             "lifedew": [
-                "L35"
-            ],
-            "powergem": [
-                "L40",
-                "T"
+                "L36"
             ],
             "earthpower": [
-                "L45",
+                "L40",
                 "M"
             ],
-            "recover": [
-                "L50"
-            ],
             "mirrorcoat": [
-                "L55"
+                "L45"
             ],
             "blizzard": [
                 "M"
@@ -69595,9 +67154,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -69607,16 +67163,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
+            "rockblast": [
                 "T"
             ],
             "round": [
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -69634,9 +67187,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "weatherball": [
                 "T"
             ],
@@ -69649,7 +67199,7 @@ exports.BattleLearnsets = {
             "bodyslam": [
                 "T"
             ],
-            "icywind": [
+            "endure": [
                 "T"
             ],
             "rockslide": [
@@ -69674,6 +67224,9 @@ exports.BattleLearnsets = {
             "harden": [
                 "L1"
             ],
+            "nightshade": [
+                "L1"
+            ],
             "astonish": [
                 "L5"
             ],
@@ -69690,18 +67243,18 @@ exports.BattleLearnsets = {
                 "L25",
                 "T"
             ],
-            "curse": [
+            "strengthsap": [
                 "L30"
             ],
-            "strengthsap": [
-                "L35"
+            "curse": [
+                "L32"
             ],
             "powergem": [
-                "L40",
+                "L34",
                 "T"
             ],
-            "nightshade": [
-                "L45"
+            "shadowsneak": [
+                "L36"
             ],
             "grudge": [
                 "L50"
@@ -69781,9 +67334,6 @@ exports.BattleLearnsets = {
             "brine": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -69796,9 +67346,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -69806,9 +67353,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -69824,9 +67368,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "whirlpool": [
@@ -69857,6 +67398,10 @@ exports.BattleLearnsets = {
     },
     "cursola": {
         "learnset": {
+            "shadowball": [
+                "L0",
+                "M"
+            ],
             "perishsong": [
                 "L1"
             ],
@@ -69885,24 +67430,28 @@ exports.BattleLearnsets = {
             "curse": [
                 "L30"
             ],
+            "gigadrain": [
+                "L34",
+                "M"
+            ],
             "strengthsap": [
                 "L35"
             ],
-            "powergem": [
-                "L40",
-                "T"
+            "souldrain": [
+                "L40"
             ],
-            "nightshade": [
+            "willowisp": [
+                "L45",
+                "M"
+            ],
+            "thunderwave": [
                 "L45"
             ],
-            "grudge": [
-                "L50"
+            "hoarfrost": [
+                "L45"
             ],
             "mirrorcoat": [
-                "L55"
-            ],
-            "souldrain": [
-                "L59"
+                "L50"
             ],
             "blizzard": [
                 "M"
@@ -69926,9 +67475,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "facade": [
-                "M"
-            ],
-            "gigadrain": [
                 "M"
             ],
             "hyperbeam": [
@@ -69964,9 +67510,6 @@ exports.BattleLearnsets = {
             "rocktomb": [
                 "M"
             ],
-            "shadowball": [
-                "M"
-            ],
             "stoneedge": [
                 "M"
             ],
@@ -69974,9 +67517,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "throatchop": [
-                "M"
-            ],
-            "willowisp": [
                 "M"
             ],
             "amnesia": [
@@ -69991,9 +67531,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -70006,10 +67543,10 @@ exports.BattleLearnsets = {
             "pinmissile": [
                 "T"
             ],
-            "protect": [
+            "powergem": [
                 "T"
             ],
-            "raindance": [
+            "protect": [
                 "T"
             ],
             "revenge": [
@@ -70022,9 +67559,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -70040,9 +67574,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "whirlpool": [
@@ -70175,9 +67706,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -70191,9 +67719,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "whirlpool": [
@@ -70258,10 +67783,11 @@ exports.BattleLearnsets = {
             "bubblebeam": [
                 "L20"
             ],
-            "lockon": [
-                "L24"
-            ],
             "bulletseed": [
+                "L24",
+                "M"
+            ],
+            "aurasphere": [
                 "L30",
                 "M"
             ],
@@ -70269,27 +67795,24 @@ exports.BattleLearnsets = {
                 "L32"
             ],
             "icebeam": [
-                "L36",
+                "L34",
                 "M"
             ],
             "hydropump": [
-                "L42",
+                "L36",
                 "T"
+            ],
+            "snipeshot": [
+                "L42"
+            ],
+            "darkpulse": [
+                "L44",
+                "M"
             ],
             "soak": [
                 "L48"
             ],
-            "hyperbeam": [
-                "L54",
-                "M"
-            ],
-            "aurasphere": [
-                "M"
-            ],
             "blizzard": [
-                "M"
-            ],
-            "darkpulse": [
                 "M"
             ],
             "dive": [
@@ -70305,6 +67828,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "flashcannon": [
+                "M"
+            ],
+            "hyperbeam": [
                 "M"
             ],
             "liquidation": [
@@ -70361,9 +67887,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -70377,9 +67900,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "whirlpool": [
@@ -70524,16 +68044,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -70664,16 +68178,10 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -70849,9 +68357,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "haze": [
                 "T"
             ],
@@ -70865,9 +68370,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "rockblast": [
@@ -71071,9 +68573,6 @@ exports.BattleLearnsets = {
             "reversal": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -71081,9 +68580,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -71263,9 +68759,6 @@ exports.BattleLearnsets = {
             "reversal": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -71273,9 +68766,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -71326,10 +68816,10 @@ exports.BattleLearnsets = {
                 "L16"
             ],
             "incinerate": [
-                "L20"
+                "L18"
             ],
             "pursuit": [
-                "L22"
+                "L20"
             ],
             "beatup": [
                 "L25"
@@ -71454,9 +68944,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -71464,9 +68951,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -71500,6 +68984,10 @@ exports.BattleLearnsets = {
     },
     "houndoom": {
         "learnset": {
+            "darkpulse": [
+                "L0",
+                "M"
+            ],
             "leer": [
                 "L1"
             ],
@@ -71538,6 +69026,10 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "torment": [
+                "L32",
+                "M"
+            ],
+            "flamethrower": [
                 "L35",
                 "M"
             ],
@@ -71548,27 +69040,23 @@ exports.BattleLearnsets = {
                 "L45",
                 "T"
             ],
-            "flamethrower": [
+            "fireblast": [
                 "L50",
                 "M"
             ],
-            "crunch": [
-                "L56",
-                "M"
-            ],
             "inferno": [
+                "L56"
+            ],
+            "fierywrath": [
                 "L62"
             ],
             "burningjealousy": [
                 "M"
             ],
-            "darkpulse": [
+            "crunch": [
                 "M"
             ],
             "facade": [
-                "M"
-            ],
-            "fireblast": [
                 "M"
             ],
             "hyperbeam": [
@@ -71661,9 +69149,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -71671,9 +69156,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -71704,6 +69186,10 @@ exports.BattleLearnsets = {
     },
     "houndoommega": {
         "learnset": {
+            "darkpulse": [
+                "L0",
+                "M"
+            ],
             "leer": [
                 "L1"
             ],
@@ -71742,6 +69228,10 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "torment": [
+                "L32",
+                "M"
+            ],
+            "flamethrower": [
                 "L35",
                 "M"
             ],
@@ -71752,27 +69242,23 @@ exports.BattleLearnsets = {
                 "L45",
                 "T"
             ],
-            "flamethrower": [
+            "fireblast": [
                 "L50",
                 "M"
             ],
-            "crunch": [
-                "L56",
-                "M"
-            ],
             "inferno": [
+                "L56"
+            ],
+            "fierywrath": [
                 "L62"
             ],
             "burningjealousy": [
                 "M"
             ],
-            "darkpulse": [
+            "crunch": [
                 "M"
             ],
             "facade": [
-                "M"
-            ],
-            "fireblast": [
                 "M"
             ],
             "hyperbeam": [
@@ -71865,9 +69351,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -71875,9 +69358,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -71927,12 +69407,16 @@ exports.BattleLearnsets = {
                 "L15",
                 "M"
             ],
+            "accelerock": [
+                "L17"
+            ],
             "endure": [
                 "L19",
                 "T"
             ],
-            "slam": [
-                "L24"
+            "bodyslam": [
+                "L24",
+                "T"
             ],
             "takedown": [
                 "L28",
@@ -72024,12 +69508,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -72043,12 +69521,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
-            "bodyslam": [
                 "T"
             ],
             "mudslap": [
@@ -72067,8 +69539,9 @@ exports.BattleLearnsets = {
     },
     "donphan": {
         "learnset": {
-            "furyattack": [
-                "L0"
+            "rockslide": [
+                "L0",
+                "T"
             ],
             "hornattack": [
                 "L1"
@@ -72111,13 +69584,16 @@ exports.BattleLearnsets = {
                 "L30",
                 "T"
             ],
-            "scaryface": [
-                "L37",
-                "T"
-            ],
             "earthquake": [
+                "L37",
+                "M"
+            ],
+            "stoneedge": [
                 "L43",
                 "M"
+            ],
+            "headsmash": [
+                "L48"
             ],
             "gigaimpact": [
                 "L50",
@@ -72168,7 +69644,7 @@ exports.BattleLearnsets = {
             "rocktomb": [
                 "M"
             ],
-            "stoneedge": [
+            "strength": [
                 "M"
             ],
             "thief": [
@@ -72225,13 +69701,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
+                "T"
+            ],
+            "scaryface": [
                 "T"
             ],
             "seedbomb": [
@@ -72252,9 +69725,6 @@ exports.BattleLearnsets = {
             "submission": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -72268,9 +69738,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudslap": [
-                "T"
-            ],
-            "rockslide": [
                 "T"
             ],
             "sleeptalk": [
@@ -72433,9 +69900,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -72443,9 +69907,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -72557,9 +70018,6 @@ exports.BattleLearnsets = {
             "hyperbeam": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "lightscreen": [
                 "M"
             ],
@@ -72644,9 +70102,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -72654,9 +70109,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -72853,9 +70305,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -72865,9 +70314,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
@@ -72875,9 +70321,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "whirlpool": [
@@ -73056,9 +70499,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -73071,19 +70511,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -73261,19 +70692,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -73436,16 +70858,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scald": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -73604,13 +71017,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -73620,9 +71027,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -73782,13 +71186,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -73798,9 +71196,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -74055,13 +71450,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -74074,9 +71463,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -74343,13 +71729,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -74362,9 +71742,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -74603,19 +71980,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -74831,15 +72199,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -74978,9 +72337,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -75008,22 +72364,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "psychocut": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "seedbomb": [
@@ -75033,9 +72380,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -75205,9 +72549,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -75224,9 +72565,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -75402,9 +72740,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -75424,9 +72759,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -75651,9 +72983,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -75682,9 +73011,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -75915,9 +73241,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -75946,9 +73269,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -76097,9 +73417,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -76285,9 +73602,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -76540,9 +73854,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -76800,9 +74111,6 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -76958,9 +74266,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "uproar": [
@@ -77124,9 +74429,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "sandtomb": [
@@ -77347,9 +74649,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "sandtomb": [
@@ -77584,9 +74883,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -77765,13 +75061,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -77941,13 +75231,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -78095,9 +75379,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -78105,9 +75386,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "tailslap": [
@@ -78191,7 +75469,7 @@ exports.BattleLearnsets = {
             "mudsport": [
                 "L17"
             ],
-            "furyswipes": [
+            "lowkick": [
                 "L18"
             ],
             "fakeout": [
@@ -78211,7 +75489,7 @@ exports.BattleLearnsets = {
                 "L33",
                 "T"
             ],
-            "lowkick": [
+            "drillrun": [
                 "L36"
             ],
             "flail": [
@@ -78301,9 +75579,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -78317,9 +75592,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "tailslap": [
@@ -78478,9 +75750,6 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -78491,9 +75760,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -78682,9 +75948,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -78701,9 +75964,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -78916,9 +76176,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -78941,9 +76198,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -79068,6 +76322,10 @@ exports.BattleLearnsets = {
             "aircutter": [
                 "L20"
             ],
+            "gigadrain": [
+                "L22",
+                "M"
+            ],
             "silverwind": [
                 "L25"
             ],
@@ -79082,18 +76340,11 @@ exports.BattleLearnsets = {
                 "L27",
                 "T"
             ],
-            "whirlwind": [
+            "airslash": [
                 "L30"
             ],
-            "gigadrain": [
-                "L32",
-                "M"
-            ],
             "bugbuzz": [
-                "L35"
-            ],
-            "rage": [
-                "L37"
+                "L32"
             ],
             "protect": [
                 "L37",
@@ -79178,9 +76429,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "signalbeam": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "sleeptalk": [
@@ -79366,9 +76614,6 @@ exports.BattleLearnsets = {
             "signalbeam": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "sleeptalk": [
                 "T"
             ],
@@ -79466,9 +76711,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "magicalleaf": [
                 "T"
             ],
@@ -79478,13 +76720,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -79558,29 +76794,29 @@ exports.BattleLearnsets = {
             "megadrain": [
                 "L12"
             ],
+            "bubblebeam": [
+                "L16"
+            ],
             "furyswipes": [
                 "L18"
             ],
-            "bubblebeam": [
+            "leechseed": [
                 "L24"
             ],
-            "leechseed": [
-                "L30"
-            ],
             "gigadrain": [
-                "L36",
+                "L30",
                 "M"
             ],
             "zenheadbutt": [
-                "L50",
+                "L32",
                 "M"
+            ],
+            "hydropump": [
+                "L34",
+                "T"
             ],
             "energyball": [
                 "L57",
-                "T"
-            ],
-            "hydropump": [
-                "L64",
                 "T"
             ],
             "blizzard": [
@@ -79649,9 +76885,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -79667,13 +76900,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -79728,6 +76955,10 @@ exports.BattleLearnsets = {
     },
     "ludicolo": {
         "learnset": {
+            "hydropump": [
+                "L0",
+                "T"
+            ],
             "growl": [
                 "L1"
             ],
@@ -79743,10 +76974,6 @@ exports.BattleLearnsets = {
             ],
             "watergun": [
                 "L1"
-            ],
-            "hydropump": [
-                "L1",
-                "T"
             ],
             "absorb": [
                 "L1"
@@ -79868,9 +77095,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -79892,13 +77116,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -80046,9 +77264,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -80061,16 +77276,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -80229,9 +77438,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "knockoff": [
                 "T"
             ],
@@ -80256,9 +77462,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -80269,9 +77472,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -80497,9 +77697,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -80536,9 +77733,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -80552,9 +77746,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -80696,16 +77887,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -80727,6 +77912,10 @@ exports.BattleLearnsets = {
     },
     "swellow": {
         "learnset": {
+            "facade": [
+                "L0",
+                "M"
+            ],
             "bravebird": [
                 "L1"
             ],
@@ -80762,18 +77951,12 @@ exports.BattleLearnsets = {
             "quickguard": [
                 "L27"
             ],
-            "agility": [
-                "L33"
-            ],
-            "endeavor": [
-                "L45",
+            "protect": [
+                "L33",
                 "T"
             ],
-            "reversal": [
-                "L57"
-            ],
-            "facade": [
-                "M"
+            "boomburst": [
+                "L45"
             ],
             "fly": [
                 "M"
@@ -80814,6 +77997,9 @@ exports.BattleLearnsets = {
             "echoedvoice": [
                 "T"
             ],
+            "endeavor": [
+                "T"
+            ],
             "gigaimpact": [
                 "T"
             ],
@@ -80823,19 +78009,10 @@ exports.BattleLearnsets = {
             "laserfocus": [
                 "T"
             ],
-            "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -80968,12 +78145,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -81142,13 +78313,7 @@ exports.BattleLearnsets = {
             "muddywater": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -81324,25 +78489,13 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -81536,25 +78689,13 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -81782,9 +78923,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -81794,16 +78932,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -82034,9 +79163,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -82046,16 +79172,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -82382,19 +79499,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -82407,9 +79515,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -82745,19 +79850,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
             "painsplit": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -82770,9 +79866,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -82935,13 +80028,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -82972,6 +80059,9 @@ exports.BattleLearnsets = {
     },
     "masquerain": {
         "learnset": {
+            "silverwind": [
+                "L0"
+            ],
             "whirlwind": [
                 "L1"
             ],
@@ -82998,42 +80088,35 @@ exports.BattleLearnsets = {
                 "L22",
                 "T"
             ],
-            "waterpulse": [
+            "scald": [
                 "L24",
                 "T"
             ],
             "stunspore": [
                 "L26"
             ],
-            "bubblebeam": [
-                "L29"
+            "bugbuzz": [
+                "L29",
+                "M"
             ],
-            "scald": [
+            "gigadrain": [
                 "L30",
-                "T"
+                "M"
             ],
             "airslash": [
                 "L32",
                 "T"
             ],
-            "gigadrain": [
-                "L38",
-                "M"
-            ],
-            "bugbuzz": [
-                "L44",
-                "M"
-            ],
-            "quiverdance": [
-                "L52"
+            "hurricane": [
+                "L52",
+                "T"
             ],
             "hydropump": [
                 "L54",
                 "T"
             ],
-            "hurricane": [
-                "L56",
-                "T"
+            "quiverdance": [
+                "L60"
             ],
             "agility": [
                 "M"
@@ -83137,19 +80220,16 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "strugglebug": [
                 "T"
             ],
-            "sunnyday": [
+            "takedown": [
                 "T"
             ],
-            "takedown": [
+            "waterpulse": [
                 "T"
             ],
             "weatherball": [
@@ -83270,9 +80350,6 @@ exports.BattleLearnsets = {
             "falseswipe": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -83283,12 +80360,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -83479,9 +80550,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -83506,13 +80574,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -83679,16 +80741,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -83917,9 +80973,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -83930,9 +80983,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -84186,9 +81236,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -84205,9 +81252,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -84330,13 +81374,7 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -84480,13 +81518,7 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -84627,13 +81659,7 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -84739,16 +81765,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -84905,9 +81925,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -84915,9 +81932,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -85118,9 +82132,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -85128,9 +82139,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -85321,16 +82329,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smackdown": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -85545,9 +82547,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -85555,9 +82554,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -85742,9 +82738,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -85755,9 +82748,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -85941,9 +82931,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -85954,9 +82941,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -86136,16 +83120,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -86331,9 +83309,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -86341,9 +83316,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -86603,16 +83575,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -86878,16 +83844,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -87096,9 +84056,6 @@ exports.BattleLearnsets = {
             "icefang": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "payback": [
                 "T"
             ],
@@ -87108,19 +84065,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -87329,9 +84277,6 @@ exports.BattleLearnsets = {
             "icefang": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "payback": [
                 "T"
             ],
@@ -87341,19 +84286,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -87494,16 +84430,10 @@ exports.BattleLearnsets = {
             "bodypress": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "screech": [
@@ -87516,9 +84446,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -87644,9 +84571,6 @@ exports.BattleLearnsets = {
             "bodypress": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -87654,9 +84578,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -87675,9 +84596,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -87893,9 +84811,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -87903,9 +84818,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -87930,9 +84842,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -88169,9 +85078,6 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -88179,9 +85085,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -88206,9 +85109,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -88416,16 +85316,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -88656,19 +85547,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -88893,19 +85775,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -89053,9 +85926,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "risingvoltage": [
                 "T"
             ],
@@ -89190,9 +86060,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -89209,9 +86076,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "risingvoltage": [
@@ -89351,9 +86215,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -89370,9 +86231,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "risingvoltage": [
@@ -89527,9 +86385,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -89540,9 +86395,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "superfang": [
@@ -89685,9 +86537,6 @@ exports.BattleLearnsets = {
             "chargebeam": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -89698,9 +86547,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "superfang": [
@@ -89880,13 +86726,7 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -90089,13 +86929,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -90210,9 +87044,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -90220,9 +87051,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -90253,8 +87081,11 @@ exports.BattleLearnsets = {
     },
     "roselia": {
         "learnset": {
-            "poisonsting": [
+            "acid": [
                 "L0"
+            ],
+            "poisonsting": [
+                "L1"
             ],
             "absorb": [
                 "L1"
@@ -90286,7 +87117,7 @@ exports.BattleLearnsets = {
                 "L22"
             ],
             "sludge": [
-                "L25"
+                "L24"
             ],
             "gigadrain": [
                 "L30",
@@ -90294,6 +87125,10 @@ exports.BattleLearnsets = {
             ],
             "sweetscent": [
                 "L31"
+            ],
+            "poisondrain": [
+                "L32",
+                "M"
             ],
             "synthesis": [
                 "L35"
@@ -90368,9 +87203,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -90378,9 +87210,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -90415,7 +87244,7 @@ exports.BattleLearnsets = {
     "roserade": {
         "learnset": {
             "poisonsting": [
-                "L0"
+                "L1"
             ],
             "absorb": [
                 "L1"
@@ -90429,11 +87258,14 @@ exports.BattleLearnsets = {
             "worryseed": [
                 "L1"
             ],
-            "venomdrench": [
+            "ingrain": [
+                "L1"
+            ],
+            "weatherball": [
                 "L1",
                 "T"
             ],
-            "weatherball": [
+            "venomdrench": [
                 "L1",
                 "T"
             ],
@@ -90477,11 +87309,11 @@ exports.BattleLearnsets = {
             "aromatherapy": [
                 "L50"
             ],
-            "ingrain": [
-                "L55"
-            ],
             "petaldance": [
-                "L60"
+                "L52"
+            ],
+            "sludgewave": [
+                "L55"
             ],
             "bulletseed": [
                 "M"
@@ -90528,9 +87360,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -90543,9 +87372,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -90553,9 +87379,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -90708,13 +87531,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -90910,13 +87727,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -91066,9 +87877,6 @@ exports.BattleLearnsets = {
             "brine": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -91079,9 +87887,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "retaliate": [
@@ -91271,9 +88076,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -91284,9 +88086,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "retaliate": [
@@ -91476,9 +88275,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -91489,9 +88285,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "retaliate": [
@@ -91636,16 +88429,10 @@ exports.BattleLearnsets = {
             "bodypress": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -91806,13 +88593,7 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -91989,12 +88770,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -92002,9 +88777,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -92186,12 +88958,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -92202,9 +88968,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -92386,12 +89149,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -92402,9 +89159,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -92574,16 +89328,10 @@ exports.BattleLearnsets = {
             "helpinghand": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -92753,19 +89501,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -93005,25 +89741,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stompingtantrum": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -93206,9 +89930,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "recycle": [
                 "T"
             ],
@@ -93222,9 +89943,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -93352,16 +90070,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -93540,16 +90252,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -93776,9 +90482,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -93786,9 +90489,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -93951,9 +90651,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -93972,12 +90669,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -93988,9 +90679,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -94180,9 +90868,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -94207,12 +90892,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -94226,9 +90905,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -94382,12 +91058,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -94587,15 +91257,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -94801,15 +91462,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -95051,9 +91703,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -95061,9 +91710,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -95277,9 +91923,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -95290,9 +91933,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -95472,9 +92112,6 @@ exports.BattleLearnsets = {
             "gyroball": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -95487,12 +92124,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -95500,9 +92131,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -95728,12 +92356,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -95741,9 +92363,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -95759,9 +92378,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -95813,16 +92429,16 @@ exports.BattleLearnsets = {
                 "L12",
                 "T"
             ],
-            "amnesia": [
+            "mudshot": [
                 "L18",
                 "T"
             ],
             "aquatail": [
                 "L24"
             ],
-            "muddywater": [
+            "bulldoze": [
                 "L28",
-                "T"
+                "M"
             ],
             "earthquake": [
                 "L32",
@@ -95836,9 +92452,6 @@ exports.BattleLearnsets = {
                 "L48"
             ],
             "blizzard": [
-                "M"
-            ],
-            "bulldoze": [
                 "M"
             ],
             "chillingwater": [
@@ -95877,6 +92490,9 @@ exports.BattleLearnsets = {
             "zenheadbutt": [
                 "M"
             ],
+            "amnesia": [
+                "T"
+            ],
             "dragondance": [
                 "T"
             ],
@@ -95886,7 +92502,7 @@ exports.BattleLearnsets = {
             "hydropump": [
                 "T"
             ],
-            "mudshot": [
+            "muddywater": [
                 "T"
             ],
             "outrage": [
@@ -95895,19 +92511,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -95941,9 +92548,9 @@ exports.BattleLearnsets = {
     },
     "whiscash": {
         "learnset": {
-            "mudshot": [
+            "earthquake": [
                 "L0",
-                "T"
+                "M"
             ],
             "watergun": [
                 "L1"
@@ -95984,8 +92591,12 @@ exports.BattleLearnsets = {
                 "L30",
                 "T"
             ],
-            "earthquake": [
+            "icywind": [
                 "L34",
+                "T"
+            ],
+            "liquidation": [
+                "L36",
                 "M"
             ],
             "futuresight": [
@@ -96022,9 +92633,6 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
-            "liquidation": [
-                "M"
-            ],
             "rocksmash": [
                 "M"
             ],
@@ -96055,16 +92663,13 @@ exports.BattleLearnsets = {
             "hydropump": [
                 "T"
             ],
+            "mudshot": [
+                "T"
+            ],
             "outrage": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -96080,9 +92685,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -96101,9 +92703,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "endure": [
-                "T"
-            ],
-            "icywind": [
                 "T"
             ],
             "rockslide": [
@@ -96240,9 +92839,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -96436,9 +93032,6 @@ exports.BattleLearnsets = {
             "nastyplot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -96619,28 +93212,16 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "safeguard": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -96839,19 +93420,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -96861,9 +93433,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -96994,16 +93563,10 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -97146,9 +93709,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
@@ -97164,16 +93724,10 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -97296,16 +93850,10 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "screech": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -97458,9 +94006,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "screech": [
                 "T"
             ],
@@ -97471,9 +94016,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -97559,9 +94101,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaleshot": [
@@ -97741,9 +94280,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -97805,18 +94341,6 @@ exports.BattleLearnsets = {
             "headbutt": [
                 "L15"
             ],
-            "raindance": [
-                "L20",
-                "T"
-            ],
-            "sunnyday": [
-                "L20",
-                "T"
-            ],
-            "hail": [
-                "L20",
-                "T"
-            ],
             "weatherball": [
                 "L25"
             ],
@@ -97853,6 +94377,18 @@ exports.BattleLearnsets = {
             "thunder": [
                 "L45",
                 "M"
+            ],
+            "raindance": [
+                "L99"
+            ],
+            "sunnyday": [
+                "L99"
+            ],
+            "hail": [
+                "L99"
+            ],
+            "sandstorm": [
+                "L99"
             ],
             "facade": [
                 "M"
@@ -97909,9 +94445,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -97960,18 +94493,6 @@ exports.BattleLearnsets = {
             "headbutt": [
                 "L15"
             ],
-            "raindance": [
-                "L20",
-                "T"
-            ],
-            "sunnyday": [
-                "L20",
-                "T"
-            ],
-            "hail": [
-                "L20",
-                "T"
-            ],
             "weatherball": [
                 "L25"
             ],
@@ -98008,6 +94529,18 @@ exports.BattleLearnsets = {
             "thunder": [
                 "L45",
                 "M"
+            ],
+            "raindance": [
+                "L99"
+            ],
+            "sunnyday": [
+                "L99"
+            ],
+            "hail": [
+                "L99"
+            ],
+            "sandstorm": [
+                "L99"
             ],
             "facade": [
                 "M"
@@ -98064,9 +94597,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -98115,18 +94645,6 @@ exports.BattleLearnsets = {
             "headbutt": [
                 "L15"
             ],
-            "raindance": [
-                "L20",
-                "T"
-            ],
-            "sunnyday": [
-                "L20",
-                "T"
-            ],
-            "hail": [
-                "L20",
-                "T"
-            ],
             "weatherball": [
                 "L25"
             ],
@@ -98163,6 +94681,18 @@ exports.BattleLearnsets = {
             "thunder": [
                 "L45",
                 "M"
+            ],
+            "raindance": [
+                "L99"
+            ],
+            "sunnyday": [
+                "L99"
+            ],
+            "hail": [
+                "L99"
+            ],
+            "sandstorm": [
+                "L99"
             ],
             "facade": [
                 "M"
@@ -98219,9 +94749,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -98270,18 +94797,6 @@ exports.BattleLearnsets = {
             "headbutt": [
                 "L15"
             ],
-            "raindance": [
-                "L20",
-                "T"
-            ],
-            "sunnyday": [
-                "L20",
-                "T"
-            ],
-            "hail": [
-                "L20",
-                "T"
-            ],
             "weatherball": [
                 "L25"
             ],
@@ -98318,6 +94833,18 @@ exports.BattleLearnsets = {
             "thunder": [
                 "L45",
                 "M"
+            ],
+            "raindance": [
+                "L99"
+            ],
+            "sunnyday": [
+                "L99"
+            ],
+            "hail": [
+                "L99"
+            ],
+            "sandstorm": [
+                "L99"
             ],
             "facade": [
                 "M"
@@ -98374,9 +94901,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -98612,9 +95136,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "recycle": [
                 "T"
             ],
@@ -98628,9 +95149,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -98812,16 +95330,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -99010,9 +95522,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -99020,9 +95529,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -99214,9 +95720,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -99224,9 +95727,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -99378,16 +95878,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -99570,16 +96064,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -99783,16 +96271,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -99988,9 +96470,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -100003,9 +96482,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -100016,9 +96492,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -100155,13 +96628,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -100370,12 +96837,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -100570,9 +97031,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hex": [
                 "T"
             ],
@@ -100591,22 +97049,13 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -100806,9 +97255,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hex": [
                 "T"
             ],
@@ -100827,22 +97273,13 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -100967,12 +97404,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "iciclespear": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -101133,13 +97564,7 @@ exports.BattleLearnsets = {
             "iciclespear": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -101300,13 +97725,7 @@ exports.BattleLearnsets = {
             "iciclespear": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -101513,13 +97932,7 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -101647,9 +98060,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hyperfang": [
                 "T"
             ],
@@ -101657,9 +98067,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -101787,9 +98194,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hyperfang": [
                 "T"
             ],
@@ -101800,9 +98204,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -101962,9 +98363,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heavyslam": [
                 "T"
             ],
@@ -101981,9 +98379,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -102069,13 +98464,7 @@ exports.BattleLearnsets = {
             "doubleteam": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -102220,16 +98609,10 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "infestation": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -102373,16 +98756,10 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "infestation": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -102528,9 +98905,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -102543,9 +98917,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -102553,9 +98924,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -102685,13 +99053,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "whirlpool": [
@@ -102822,13 +99184,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -102969,13 +99325,7 @@ exports.BattleLearnsets = {
             "irondefense": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -103170,13 +99520,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -103374,13 +99718,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -103580,16 +99918,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -103794,12 +100123,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -103807,9 +100130,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -104017,12 +100337,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -104030,9 +100344,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -104214,9 +100525,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -104227,9 +100535,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -104391,12 +100696,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
@@ -104555,12 +100854,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -104571,9 +100864,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -104806,19 +101096,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -105063,19 +101344,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -105314,19 +101586,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -105562,19 +101825,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -105742,9 +101996,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -105893,9 +102144,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -106090,9 +102338,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -106109,9 +102354,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -106318,9 +102560,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -106337,9 +102576,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -106564,12 +102800,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -106577,9 +102807,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -106807,12 +103034,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -106820,9 +103041,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -107043,19 +103261,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -107286,12 +103495,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -107302,9 +103505,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -107540,12 +103740,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -107556,9 +103750,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -107802,12 +103993,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -107818,9 +104003,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -108060,12 +104242,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -108076,9 +104252,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -108221,9 +104394,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -108249,9 +104419,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -108379,9 +104546,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -108407,9 +104571,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -108572,9 +104733,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -108605,9 +104763,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -108624,9 +104779,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -108812,9 +104964,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -109050,9 +105199,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -109343,9 +105489,6 @@ exports.BattleLearnsets = {
             "stealthrock": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -109482,9 +105625,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "rocktomb": [
                 "M"
             ],
@@ -109516,12 +105656,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "waterpledge": [
@@ -109675,13 +105809,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -109909,16 +106037,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -110068,12 +106190,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "uproar": [
                 "T"
             ],
@@ -110186,12 +106302,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -110318,13 +106428,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -110470,16 +106574,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -110661,9 +106759,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -110674,9 +106769,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "waterpulse": [
@@ -110850,16 +106942,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "strugglebug": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -110981,9 +107067,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -111003,12 +107086,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -111139,9 +107216,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -111161,12 +107235,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -111309,9 +107377,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -111334,12 +107399,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -111494,13 +107553,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smackdown": [
@@ -111510,9 +107563,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -111719,13 +107769,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smackdown": [
@@ -111735,9 +107779,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -111902,13 +107943,7 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -111924,9 +107959,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -112103,16 +108135,10 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -112128,9 +108154,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -112202,7 +108225,7 @@ exports.BattleLearnsets = {
             "hiddenpower": [
                 "L20"
             ],
-            "stringshot": [
+            "silverwind": [
                 "L20"
             ],
             "confusion": [
@@ -112240,9 +108263,6 @@ exports.BattleLearnsets = {
             ],
             "bugbuzz": [
                 "L50"
-            ],
-            "dig": [
-                "M"
             ],
             "electroweb": [
                 "M"
@@ -112301,9 +108321,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -112314,9 +108331,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "signalbeam": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "synthesis": [
@@ -112373,7 +108387,7 @@ exports.BattleLearnsets = {
             "hiddenpower": [
                 "L20"
             ],
-            "stringshot": [
+            "silverwind": [
                 "L20"
             ],
             "confusion": [
@@ -112472,25 +108486,16 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "safeguard": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "signalbeam": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "telekinesis": [
@@ -112544,7 +108549,7 @@ exports.BattleLearnsets = {
             "hiddenpower": [
                 "L20"
             ],
-            "stringshot": [
+            "silverwind": [
                 "L20"
             ],
             "confusion": [
@@ -112583,9 +108588,6 @@ exports.BattleLearnsets = {
             ],
             "bugbuzz": [
                 "L50"
-            ],
-            "dig": [
-                "M"
             ],
             "electroweb": [
                 "M"
@@ -112647,9 +108649,6 @@ exports.BattleLearnsets = {
             "magnetrise": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -112660,9 +108659,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "telekinesis": [
@@ -112820,9 +108816,6 @@ exports.BattleLearnsets = {
             "infestation": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -112830,9 +108823,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "signalbeam": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "dreameater": [
@@ -113054,9 +109044,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -113070,9 +109057,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -113218,9 +109202,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -113245,13 +109226,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -113417,9 +109392,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -113604,9 +109576,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -113667,10 +109636,6 @@ exports.BattleLearnsets = {
                 "L20",
                 "T"
             ],
-            "sunnyday": [
-                "L22",
-                "T"
-            ],
             "leechseed": [
                 "L26"
             ],
@@ -113726,9 +109691,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -113763,9 +109725,8 @@ exports.BattleLearnsets = {
     },
     "cherrim": {
         "learnset": {
-            "sunnyday": [
-                "L0",
-                "T"
+            "firelash": [
+                "L0"
             ],
             "flowershield": [
                 "L1"
@@ -113793,9 +109754,6 @@ exports.BattleLearnsets = {
             "leechseed": [
                 "L28"
             ],
-            "firelash": [
-                "L30"
-            ],
             "takedown": [
                 "L34"
             ],
@@ -113803,14 +109761,14 @@ exports.BattleLearnsets = {
                 "L40"
             ],
             "petalblizzard": [
-                "L41"
+                "L42"
             ],
             "worryseed": [
                 "L48"
             ],
-            "solarbeam": [
+            "solarblade": [
                 "L55",
-                "M"
+                "T"
             ],
             "petaldance": [
                 "L62"
@@ -113848,6 +109806,9 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
+            "solarbeam": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -113860,9 +109821,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -113873,9 +109831,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "solarblade": [
                 "T"
             ],
             "weatherball": [
@@ -113900,9 +109855,8 @@ exports.BattleLearnsets = {
     },
     "cherrimsunshine": {
         "learnset": {
-            "sunnyday": [
-                "L0",
-                "T"
+            "firelash": [
+                "L0"
             ],
             "flowershield": [
                 "L1"
@@ -113930,9 +109884,6 @@ exports.BattleLearnsets = {
             "leechseed": [
                 "L28"
             ],
-            "firelash": [
-                "L30"
-            ],
             "takedown": [
                 "L34"
             ],
@@ -113940,14 +109891,14 @@ exports.BattleLearnsets = {
                 "L40"
             ],
             "petalblizzard": [
-                "L41"
+                "L42"
             ],
             "worryseed": [
                 "L48"
             ],
-            "solarbeam": [
+            "solarblade": [
                 "L55",
-                "M"
+                "T"
             ],
             "petaldance": [
                 "L62"
@@ -113985,6 +109936,9 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
+            "solarbeam": [
+                "M"
+            ],
             "attract": [
                 "T"
             ],
@@ -113997,9 +109951,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -114010,9 +109961,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "solarblade": [
                 "T"
             ],
             "weatherball": [
@@ -114052,6 +110000,10 @@ exports.BattleLearnsets = {
             ],
             "waterpulse": [
                 "L15",
+                "T"
+            ],
+            "mudshot": [
+                "L18",
                 "T"
             ],
             "ancientpower": [
@@ -114120,25 +110072,13 @@ exports.BattleLearnsets = {
             "hydropump": [
                 "T"
             ],
-            "mudshot": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -114169,6 +110109,9 @@ exports.BattleLearnsets = {
     },
     "gastrodon": {
         "learnset": {
+            "mudbomb": [
+                "L0"
+            ],
             "watergun": [
                 "L1"
             ],
@@ -114199,6 +110142,10 @@ exports.BattleLearnsets = {
             ],
             "earthpower": [
                 "L39",
+                "M"
+            ],
+            "sludgebomb": [
+                "L42",
                 "M"
             ],
             "memento": [
@@ -114246,9 +110193,6 @@ exports.BattleLearnsets = {
             "rocktomb": [
                 "M"
             ],
-            "sludgebomb": [
-                "M"
-            ],
             "sludgewave": [
                 "M"
             ],
@@ -114285,22 +110229,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -114476,16 +110411,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -114671,16 +110600,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -114866,16 +110789,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -115116,9 +111033,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -115126,9 +111040,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -115369,9 +111280,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -115379,9 +111287,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -115547,16 +111452,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -115738,9 +111637,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -115748,9 +111644,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -115931,16 +111824,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -116139,16 +112026,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -116309,16 +112190,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "stealthrock": [
@@ -116328,9 +112200,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -116525,16 +112394,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "stealthrock": [
@@ -116544,9 +112404,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -116683,16 +112540,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "roleplay": [
                 "T"
             ],
             "skyattack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -116851,16 +112702,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -116998,12 +112843,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -117014,9 +112853,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -117172,12 +113008,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -117188,9 +113018,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -117371,12 +113198,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -117393,9 +113214,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -117576,12 +113394,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -117598,9 +113410,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -117776,13 +113585,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -118016,16 +113819,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -118271,16 +114068,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -118430,16 +114221,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -118601,16 +114386,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -118769,9 +114548,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -118779,9 +114555,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -118982,9 +114755,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -119001,9 +114771,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -119189,9 +114956,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -119202,9 +114966,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -119420,9 +115181,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -119433,9 +115191,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -119633,9 +115388,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "synthesis": [
                 "T"
             ],
@@ -119668,14 +115420,14 @@ exports.BattleLearnsets = {
                 "L6"
             ],
             "gust": [
-                "L17"
+                "L10"
             ],
             "waterpulse": [
-                "L22",
+                "L16",
                 "T"
             ],
             "attract": [
-                "L26"
+                "L20"
             ],
             "safeguard": [
                 "L29"
@@ -119764,9 +115516,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -119792,6 +115541,10 @@ exports.BattleLearnsets = {
     },
     "lumineon": {
         "learnset": {
+            "uturn": [
+                "L0",
+                "M"
+            ],
             "pound": [
                 "L1"
             ],
@@ -119801,35 +115554,35 @@ exports.BattleLearnsets = {
             "watergun": [
                 "L1"
             ],
+            "charm": [
+                "L1",
+                "M"
+            ],
             "soak": [
                 "L1"
             ],
-            "waterpulse": [
-                "L22",
-                "T"
+            "brine": [
+                "L24"
             ],
             "attract": [
                 "L26"
             ],
-            "safeguard": [
-                "L29"
-            ],
-            "aquaring": [
-                "L35"
-            ],
-            "whirlpool": [
-                "L42",
-                "T"
-            ],
-            "uturn": [
-                "L48",
+            "dazzlinggleam": [
+                "L28",
                 "M"
             ],
+            "hydropump": [
+                "L35",
+                "T"
+            ],
+            "aquaring": [
+                "L42"
+            ],
             "bounce": [
-                "L53"
+                "L48"
             ],
             "tailwind": [
-                "L59",
+                "L62",
                 "M"
             ],
             "agility": [
@@ -119841,13 +115594,7 @@ exports.BattleLearnsets = {
             "blizzard": [
                 "M"
             ],
-            "charm": [
-                "M"
-            ],
             "chillingwater": [
-                "M"
-            ],
-            "dazzlinggleam": [
                 "M"
             ],
             "dive": [
@@ -119901,19 +115648,19 @@ exports.BattleLearnsets = {
             "helpinghand": [
                 "T"
             ],
-            "hydropump": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
             "psybeam": [
                 "T"
             ],
-            "raindance": [
+            "takedown": [
                 "T"
             ],
-            "takedown": [
+            "waterpulse": [
+                "T"
+            ],
+            "whirlpool": [
                 "T"
             ],
             "endure": [
@@ -120048,13 +115795,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -120257,16 +115998,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stompingtantrum": [
@@ -120472,16 +116207,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stompingtantrum": [
@@ -120625,9 +116354,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -120649,16 +116375,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -120778,9 +116498,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -120802,16 +116519,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -120931,9 +116642,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -120955,16 +116663,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -121084,9 +116786,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -121108,16 +116807,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -121237,9 +116930,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -121261,16 +116951,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -121390,9 +117074,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -121414,16 +117095,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -121638,19 +117313,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -121880,19 +117546,10 @@ exports.BattleLearnsets = {
             "painsplit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -122134,19 +117791,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -122350,12 +117998,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -122366,9 +118008,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -122563,12 +118202,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -122579,9 +118212,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -122786,25 +118416,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -123015,25 +118633,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -123236,16 +118842,10 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -123396,16 +118996,10 @@ exports.BattleLearnsets = {
             "heatcrash": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smackdown": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -123602,16 +119196,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -123799,16 +119387,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -123965,19 +119547,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -124054,9 +119627,6 @@ exports.BattleLearnsets = {
             "blizzard": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "chillingwater": [
                 "M"
             ],
@@ -124115,9 +119685,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
@@ -124288,9 +119855,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psybeam": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
@@ -124484,9 +120048,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -124494,9 +120055,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -124629,9 +120187,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -124642,9 +120197,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -124776,9 +120328,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "petalblizzard": [
                 "T"
             ],
@@ -124786,9 +120335,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -125070,9 +120616,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -125083,9 +120626,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -125112,9 +120652,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -125125,15 +120662,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -125149,9 +120677,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -125454,9 +120979,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -125467,9 +120989,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -125496,9 +121015,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -125509,15 +121025,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -125533,9 +121040,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -125838,9 +121342,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -125851,9 +121352,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -125880,9 +121378,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -125893,15 +121388,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -125917,9 +121403,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -126222,9 +121705,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -126235,9 +121715,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -126264,9 +121741,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -126277,15 +121751,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -126301,9 +121766,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -126606,9 +122068,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -126619,9 +122078,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -126648,9 +122104,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -126661,15 +122114,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -126685,9 +122129,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -126990,9 +122431,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -127003,9 +122441,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -127032,9 +122467,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -127045,15 +122477,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -127069,9 +122492,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -127374,9 +122794,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -127387,9 +122804,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -127416,9 +122830,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -127429,15 +122840,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -127453,9 +122855,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -127758,9 +123157,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -127771,9 +123167,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -127800,9 +123193,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -127813,15 +123203,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -127837,9 +123218,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -128142,9 +123520,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -128155,9 +123530,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -128184,9 +123556,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -128197,15 +123566,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -128221,9 +123581,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -128526,9 +123883,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -128539,9 +123893,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -128568,9 +123919,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -128581,15 +123929,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -128605,9 +123944,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -128910,9 +124246,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -128923,9 +124256,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -128952,9 +124282,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -128965,15 +124292,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -128989,9 +124307,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -129294,9 +124609,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -129307,9 +124619,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -129336,9 +124645,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -129349,15 +124655,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -129373,9 +124670,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -129678,9 +124972,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -129691,9 +124982,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -129720,9 +125008,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -129733,15 +125018,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -129757,9 +125033,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -130062,9 +125335,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -130075,9 +125345,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -130104,9 +125371,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -130117,15 +125381,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -130141,9 +125396,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -130446,9 +125698,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -130459,9 +125708,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -130488,9 +125734,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -130501,15 +125744,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -130525,9 +125759,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -130830,9 +126061,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -130843,9 +126071,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -130872,9 +126097,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -130885,15 +126107,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -130909,9 +126122,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -131214,9 +126424,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -131227,9 +126434,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -131256,9 +126460,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -131269,15 +126470,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -131293,9 +126485,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -131598,9 +126787,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -131611,9 +126797,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "heatwave": [
@@ -131640,9 +126823,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -131653,15 +126833,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -131677,9 +126848,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -131931,9 +127099,6 @@ exports.BattleLearnsets = {
             "speedswap": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -132070,9 +127235,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -132089,9 +127251,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -132215,9 +127374,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -132234,9 +127390,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -132389,9 +127542,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -132417,9 +127567,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -132575,9 +127722,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -132790,9 +127934,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -133044,9 +128185,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "wildcharge": [
                 "T"
             ],
@@ -133200,12 +128338,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -133357,12 +128489,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -133550,16 +128676,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -133701,16 +128821,10 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "liquidation": [
                 "M"
             ],
             "rest": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "snarl": [
@@ -133761,16 +128875,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -133933,16 +129041,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "sleeptalk": [
@@ -133964,11 +129066,14 @@ exports.BattleLearnsets = {
     },
     "watchog": {
         "learnset": {
-            "confuseray": [
+            "hypnosis": [
                 "L0"
             ],
             "psybeam": [
                 "L0"
+            ],
+            "confuseray": [
+                "L1"
             ],
             "rototiller": [
                 "L1"
@@ -133998,8 +129103,9 @@ exports.BattleLearnsets = {
             "crunch": [
                 "L16"
             ],
-            "hypnosis": [
-                "L18"
+            "zenheadbutt": [
+                "L18",
+                "M"
             ],
             "superfang": [
                 "L22",
@@ -134025,24 +129131,21 @@ exports.BattleLearnsets = {
             "hyperfang": [
                 "L36"
             ],
-            "nastyplot": [
-                "L39"
+            "swordsdance": [
+                "L39",
+                "T"
             ],
-            "zenheadbutt": [
-                "L41",
-                "M"
+            "doubleedge": [
+                "L42"
             ],
             "meanlook": [
                 "L44"
-            ],
-            "batonpass": [
-                "L46"
             ],
             "slam": [
                 "L50"
             ],
             "trickroom": [
-                "L60",
+                "L55",
                 "T"
             ],
             "dig": [
@@ -134147,9 +129250,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -134160,9 +129260,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -134187,9 +129284,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "swagger": [
-                "T"
-            ],
-            "swordsdance": [
                 "T"
             ],
             "thunderpunch": [
@@ -134219,8 +129313,12 @@ exports.BattleLearnsets = {
                 "L12",
                 "T"
             ],
+            "charm": [
+                "L16",
+                "M"
+            ],
             "babydolleyes": [
-                "L17"
+                "L18"
             ],
             "playrough": [
                 "L20",
@@ -134251,9 +129349,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "L48",
                 "T"
-            ],
-            "charm": [
-                "M"
             ],
             "dig": [
                 "M"
@@ -134306,13 +129401,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -134364,15 +129453,15 @@ exports.BattleLearnsets = {
                 "L19"
             ],
             "playrough": [
-                "L24",
-                "M"
-            ],
-            "crunch": [
-                "L30",
+                "L22",
                 "M"
             ],
             "takedown": [
-                "L36"
+                "L24"
+            ],
+            "crunch": [
+                "L36",
+                "M"
             ],
             "helpinghand": [
                 "L42",
@@ -134450,13 +129539,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -134506,6 +129589,9 @@ exports.BattleLearnsets = {
                 "L1",
                 "T"
             ],
+            "takedown": [
+                "L1"
+            ],
             "bite": [
                 "L1"
             ],
@@ -134527,7 +129613,7 @@ exports.BattleLearnsets = {
                 "L30",
                 "M"
             ],
-            "takedown": [
+            "doubleedge": [
                 "L38"
             ],
             "helpinghand": [
@@ -134609,16 +129695,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -134768,9 +129848,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -134781,9 +129858,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -134949,9 +130023,6 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -134965,9 +130036,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -135140,9 +130208,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "synthesis": [
@@ -135344,9 +130409,6 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "superpower": [
                 "T"
             ],
@@ -135536,9 +130598,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -135745,9 +130804,6 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "superpower": [
                 "T"
             ],
@@ -135904,9 +130960,6 @@ exports.BattleLearnsets = {
             "gastroacid": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -135923,9 +130976,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "roleplay": [
@@ -136114,9 +131164,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -136133,9 +131180,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "roleplay": [
@@ -136323,9 +131367,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -136496,12 +131537,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -136620,12 +131655,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "uproar": [
                 "T"
             ],
@@ -136674,24 +131703,21 @@ exports.BattleLearnsets = {
                 "L20",
                 "T"
             ],
-            "swagger": [
+            "hypervoice": [
                 "L24"
             ],
             "featherdance": [
                 "L26"
             ],
             "detect": [
-                "L34"
+                "L30"
+            ],
+            "airslash": [
+                "L32",
+                "T"
             ],
             "razorwind": [
                 "L36"
-            ],
-            "airslash": [
-                "L38",
-                "T"
-            ],
-            "hypervoice": [
-                "L40"
             ],
             "roost": [
                 "L44",
@@ -136736,12 +131762,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -136801,30 +131821,23 @@ exports.BattleLearnsets = {
             "detect": [
                 "L36"
             ],
-            "hypervoice": [
-                "L38"
+            "roost": [
+                "L38",
+                "M"
             ],
             "razorwind": [
                 "L38"
             ],
-            "airslash": [
-                "L42",
-                "T"
-            ],
-            "roost": [
-                "L50",
-                "M"
+            "skyattack": [
+                "L40"
             ],
             "facade": [
                 "L55",
                 "M"
             ],
             "tailwind": [
-                "L58",
+                "L60",
                 "M"
-            ],
-            "skyattack": [
-                "L66"
             ],
             "agility": [
                 "M"
@@ -136847,6 +131860,9 @@ exports.BattleLearnsets = {
             "uturn": [
                 "M"
             ],
+            "airslash": [
+                "T"
+            ],
             "attract": [
                 "T"
             ],
@@ -136866,12 +131882,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -136983,9 +131993,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -137001,13 +132008,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -137147,9 +132148,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -137168,13 +132166,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -137288,9 +132280,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -137395,9 +132384,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -137524,9 +132510,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -137575,9 +132558,6 @@ exports.BattleLearnsets = {
                 "L10"
             ],
             "aircutter": [
-                "L15"
-            ],
-            "heartstamp": [
                 "L15"
             ],
             "imprison": [
@@ -137713,9 +132693,6 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -137759,6 +132736,9 @@ exports.BattleLearnsets = {
     },
     "swoobat": {
         "learnset": {
+            "heartstamp": [
+                "L0"
+            ],
             "gust": [
                 "L1"
             ],
@@ -137778,39 +132758,44 @@ exports.BattleLearnsets = {
             "aircutter": [
                 "L15"
             ],
-            "heartstamp": [
-                "L15"
+            "psybeam": [
+                "L18"
             ],
             "imprison": [
                 "L20",
                 "T"
             ],
-            "assurance": [
-                "L25",
-                "T"
-            ],
-            "amnesia": [
-                "L30",
-                "T"
+            "darkpulse": [
+                "L24"
             ],
             "airslash": [
-                "L35",
+                "L28",
+                "T"
+            ],
+            "recover": [
+                "L30"
+            ],
+            "amnesia": [
+                "L32",
                 "T"
             ],
             "psychic": [
-                "L40",
+                "L34",
                 "M"
             ],
             "calmmind": [
-                "L45",
+                "L40",
                 "M"
             ],
+            "psychoboost": [
+                "L45"
+            ],
             "futuresight": [
-                "L50",
+                "L45",
                 "T"
             ],
             "simplebeam": [
-                "L55"
+                "L50"
             ],
             "charm": [
                 "M"
@@ -137887,6 +132872,9 @@ exports.BattleLearnsets = {
             "allyswitch": [
                 "T"
             ],
+            "assurance": [
+                "T"
+            ],
             "batonpass": [
                 "T"
             ],
@@ -137921,9 +132909,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychocut": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -138075,9 +133060,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -138088,9 +133070,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -138242,9 +133221,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -138261,9 +133237,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -138460,13 +133433,7 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "retaliate": [
@@ -138479,9 +133446,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -138705,13 +133669,7 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "retaliate": [
@@ -138724,9 +133682,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -138895,16 +133850,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -139055,16 +134004,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -139230,9 +134173,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -139243,9 +134183,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -139354,13 +134291,7 @@ exports.BattleLearnsets = {
             "bounce": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
@@ -139475,16 +134406,10 @@ exports.BattleLearnsets = {
             "bounce": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "powerwhip": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
@@ -139651,9 +134576,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "lowkick": [
                 "T"
             ],
@@ -139664,9 +134586,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
@@ -139854,9 +134773,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -139867,9 +134783,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -140035,9 +134948,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "revenge": [
                 "T"
             ],
@@ -140045,9 +134955,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -140160,9 +135067,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -140175,16 +135079,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -140280,9 +135178,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -140292,16 +135187,10 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -140450,9 +135339,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -140471,9 +135357,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -140481,9 +135364,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -140602,9 +135482,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -140730,9 +135607,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -140913,9 +135787,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "superpower": [
                 "T"
             ],
@@ -141028,19 +135899,10 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -141184,19 +136046,10 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -141303,9 +136156,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -141431,9 +136281,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "moonblast": [
                 "T"
             ],
@@ -141444,9 +136291,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -141613,9 +136457,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "hurricane": [
                 "T"
             ],
@@ -141631,13 +136472,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -141792,16 +136627,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "waterpulse": [
@@ -141947,16 +136776,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "waterpulse": [
@@ -142091,13 +136914,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "waterpulse": [
@@ -142195,9 +137012,6 @@ exports.BattleLearnsets = {
             "blizzard": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "chillingwater": [
                 "M"
             ],
@@ -142267,13 +137081,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spite": [
@@ -142374,9 +137182,6 @@ exports.BattleLearnsets = {
             "blizzard": [
                 "M"
             ],
-            "calmmind": [
-                "M"
-            ],
             "chillingwater": [
                 "M"
             ],
@@ -142446,13 +137251,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spite": [
@@ -142602,9 +137401,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "shadowclaw": [
@@ -142805,9 +137601,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -143044,9 +137837,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -143238,9 +138028,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -143467,9 +138254,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -143704,9 +138488,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -143867,9 +138648,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -144077,9 +138855,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -144292,9 +139067,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "bodyslam": [
                 "T"
             ],
@@ -144440,9 +139212,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -144453,9 +139222,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -144471,9 +139237,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -144591,9 +139354,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -144735,9 +139495,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -144964,13 +139721,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -145209,9 +139960,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -145219,9 +139967,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -145436,9 +140181,6 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -145587,9 +140329,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "payback": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -145768,9 +140507,6 @@ exports.BattleLearnsets = {
             "powerswap": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "revenge": [
                 "T"
             ],
@@ -145922,16 +140658,10 @@ exports.BattleLearnsets = {
             "payback": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "toxicspikes": [
@@ -146123,9 +140853,6 @@ exports.BattleLearnsets = {
             "powerswap": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "revenge": [
                 "T"
             ],
@@ -146136,9 +140863,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -146304,16 +141028,10 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -146488,9 +141206,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "razorshell": [
                 "T"
             ],
@@ -146498,9 +141213,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -146687,9 +141399,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "shadowclaw": [
@@ -146893,9 +141602,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -147022,9 +141728,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -147038,9 +141741,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -147200,9 +141900,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -147222,9 +141919,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -147384,9 +142078,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -147406,9 +142097,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "venomdrench": [
@@ -147553,9 +142241,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -147563,9 +142248,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -147758,9 +142440,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -147771,9 +142450,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -147928,16 +142604,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spite": [
@@ -148080,9 +142750,6 @@ exports.BattleLearnsets = {
             "roar": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "sludgebomb": [
                 "M"
             ],
@@ -148146,16 +142813,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -148314,13 +142975,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -148493,13 +143148,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -148666,12 +143315,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
                 "T"
             ],
@@ -148833,12 +143476,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "storedpower": [
@@ -149026,12 +143663,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
                 "T"
             ],
@@ -149188,16 +143819,7 @@ exports.BattleLearnsets = {
             "nightshade": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -149350,16 +143972,7 @@ exports.BattleLearnsets = {
             "nightshade": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -149548,16 +144161,7 @@ exports.BattleLearnsets = {
             "nightshade": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -149690,9 +144294,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "whirlpool": [
@@ -149833,9 +144434,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "weatherball": [
                 "T"
             ],
@@ -149934,9 +144532,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -149947,9 +144542,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -150044,9 +144636,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -150057,9 +144646,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -150173,9 +144759,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -150186,9 +144769,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -150307,9 +144887,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -150322,13 +144899,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -150368,6 +144939,9 @@ exports.BattleLearnsets = {
             "bulletseed": [
                 "L16",
                 "M"
+            ],
+            "flamecharge": [
+                "L18"
             ],
             "takedown": [
                 "L20",
@@ -150444,9 +145018,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -150459,13 +145030,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -150581,9 +145146,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -150596,13 +145158,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -150625,6 +145181,9 @@ exports.BattleLearnsets = {
     "deerlingwinter": {
         "learnset": {
             "tackle": [
+                "L1"
+            ],
+            "iceshard": [
                 "L1"
             ],
             "growl": [
@@ -150718,9 +145277,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -150733,13 +145289,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -150794,12 +145344,12 @@ exports.BattleLearnsets = {
                 "L24",
                 "M"
             ],
-            "energyball": [
+            "highhorsepower": [
                 "L28",
-                "T"
+                "M"
             ],
             "hornleech": [
-                "L36"
+                "L34"
             ],
             "charm": [
                 "L40",
@@ -150809,9 +145359,12 @@ exports.BattleLearnsets = {
                 "L44",
                 "T"
             ],
-            "solarbeam": [
-                "L52",
-                "M"
+            "swordsdance": [
+                "L50",
+                "T"
+            ],
+            "solarblade": [
+                "L58"
             ],
             "agility": [
                 "M"
@@ -150834,9 +145387,6 @@ exports.BattleLearnsets = {
             "grassknot": [
                 "M"
             ],
-            "highhorsepower": [
-                "M"
-            ],
             "hyperbeam": [
                 "M"
             ],
@@ -150853,6 +145403,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "shadowball": [
+                "M"
+            ],
+            "solarbeam": [
                 "M"
             ],
             "throatchop": [
@@ -150873,6 +145426,9 @@ exports.BattleLearnsets = {
             "endeavor": [
                 "T"
             ],
+            "energyball": [
+                "T"
+            ],
             "faketears": [
                 "T"
             ],
@@ -150880,9 +145436,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "helpinghand": [
@@ -150900,9 +145453,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -150910,9 +145460,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -150928,9 +145475,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "substitute": [
-                "T"
-            ],
-            "swordsdance": [
                 "T"
             ]
         }
@@ -150952,6 +145496,9 @@ exports.BattleLearnsets = {
             "megahorn": [
                 "L1"
             ],
+            "blazekick": [
+                "L1"
+            ],
             "doublekick": [
                 "L10"
             ],
@@ -150970,12 +145517,12 @@ exports.BattleLearnsets = {
                 "L24",
                 "M"
             ],
-            "energyball": [
+            "highhorsepower": [
                 "L28",
-                "T"
+                "M"
             ],
             "hornleech": [
-                "L36"
+                "L34"
             ],
             "charm": [
                 "L40",
@@ -150985,9 +145532,15 @@ exports.BattleLearnsets = {
                 "L44",
                 "T"
             ],
-            "solarbeam": [
-                "L52",
-                "M"
+            "flareblitz": [
+                "L47"
+            ],
+            "swordsdance": [
+                "L50",
+                "T"
+            ],
+            "solarblade": [
+                "L58"
             ],
             "agility": [
                 "M"
@@ -151010,9 +145563,6 @@ exports.BattleLearnsets = {
             "grassknot": [
                 "M"
             ],
-            "highhorsepower": [
-                "M"
-            ],
             "hyperbeam": [
                 "M"
             ],
@@ -151029,6 +145579,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "shadowball": [
+                "M"
+            ],
+            "solarbeam": [
                 "M"
             ],
             "throatchop": [
@@ -151049,6 +145602,9 @@ exports.BattleLearnsets = {
             "endeavor": [
                 "T"
             ],
+            "energyball": [
+                "T"
+            ],
             "faketears": [
                 "T"
             ],
@@ -151056,9 +145612,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "helpinghand": [
@@ -151076,9 +145629,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -151086,9 +145636,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -151104,9 +145651,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "substitute": [
-                "T"
-            ],
-            "swordsdance": [
                 "T"
             ]
         }
@@ -151128,6 +145672,9 @@ exports.BattleLearnsets = {
             "megahorn": [
                 "L1"
             ],
+            "lowkick": [
+                "L1"
+            ],
             "doublekick": [
                 "L10"
             ],
@@ -151146,12 +145693,12 @@ exports.BattleLearnsets = {
                 "L24",
                 "M"
             ],
-            "energyball": [
+            "highhorsepower": [
                 "L28",
-                "T"
+                "M"
             ],
             "hornleech": [
-                "L36"
+                "L34"
             ],
             "charm": [
                 "L40",
@@ -151161,9 +145708,15 @@ exports.BattleLearnsets = {
                 "L44",
                 "T"
             ],
-            "solarbeam": [
-                "L52",
-                "M"
+            "closecombat": [
+                "L47"
+            ],
+            "swordsdance": [
+                "L50",
+                "T"
+            ],
+            "solarblade": [
+                "L58"
             ],
             "agility": [
                 "M"
@@ -151186,9 +145739,6 @@ exports.BattleLearnsets = {
             "grassknot": [
                 "M"
             ],
-            "highhorsepower": [
-                "M"
-            ],
             "hyperbeam": [
                 "M"
             ],
@@ -151205,6 +145755,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "shadowball": [
+                "M"
+            ],
+            "solarbeam": [
                 "M"
             ],
             "throatchop": [
@@ -151225,6 +145778,9 @@ exports.BattleLearnsets = {
             "endeavor": [
                 "T"
             ],
+            "energyball": [
+                "T"
+            ],
             "faketears": [
                 "T"
             ],
@@ -151232,9 +145788,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "helpinghand": [
@@ -151252,9 +145805,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -151262,9 +145812,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -151280,9 +145827,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "substitute": [
-                "T"
-            ],
-            "swordsdance": [
                 "T"
             ]
         }
@@ -151304,6 +145848,9 @@ exports.BattleLearnsets = {
             "megahorn": [
                 "L1"
             ],
+            "snowslide": [
+                "L1"
+            ],
             "doublekick": [
                 "L10"
             ],
@@ -151322,12 +145869,12 @@ exports.BattleLearnsets = {
                 "L24",
                 "M"
             ],
-            "energyball": [
+            "highhorsepower": [
                 "L28",
-                "T"
+                "M"
             ],
             "hornleech": [
-                "L36"
+                "L34"
             ],
             "charm": [
                 "L40",
@@ -151337,9 +145884,15 @@ exports.BattleLearnsets = {
                 "L44",
                 "T"
             ],
-            "solarbeam": [
-                "L52",
-                "M"
+            "tripleaxel": [
+                "L47"
+            ],
+            "swordsdance": [
+                "L50",
+                "T"
+            ],
+            "solarblade": [
+                "L58"
             ],
             "agility": [
                 "M"
@@ -151362,9 +145915,6 @@ exports.BattleLearnsets = {
             "grassknot": [
                 "M"
             ],
-            "highhorsepower": [
-                "M"
-            ],
             "hyperbeam": [
                 "M"
             ],
@@ -151381,6 +145931,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "shadowball": [
+                "M"
+            ],
+            "solarbeam": [
                 "M"
             ],
             "throatchop": [
@@ -151401,6 +145954,9 @@ exports.BattleLearnsets = {
             "endeavor": [
                 "T"
             ],
+            "energyball": [
+                "T"
+            ],
             "faketears": [
                 "T"
             ],
@@ -151408,9 +145964,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "helpinghand": [
@@ -151428,9 +145981,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -151438,9 +145988,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -151456,9 +146003,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "substitute": [
-                "T"
-            ],
-            "swordsdance": [
                 "T"
             ]
         }
@@ -151589,9 +146133,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "risingvoltage": [
                 "T"
             ],
@@ -151711,9 +146252,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -151877,9 +146415,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "razorshell": [
                 "T"
             ],
@@ -151991,9 +146526,6 @@ exports.BattleLearnsets = {
             "foulplay": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -152003,13 +146535,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -152114,9 +146640,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "hex": [
                 "T"
             ],
@@ -152129,9 +146652,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -152139,9 +146659,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -152279,16 +146796,10 @@ exports.BattleLearnsets = {
             "energyball": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "imprison": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -152456,9 +146967,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "imprison": [
                 "T"
             ],
@@ -152466,9 +146974,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -152621,22 +147126,13 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scald": [
                 "T"
             ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -152764,9 +147260,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "skittersmack": [
@@ -152912,9 +147405,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
@@ -153053,9 +147543,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -153208,9 +147695,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -153224,9 +147708,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -153338,9 +147819,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "steelroller": [
@@ -153466,9 +147944,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "steelroller": [
                 "T"
             ],
@@ -153586,9 +148061,6 @@ exports.BattleLearnsets = {
             "assurance": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -153605,9 +148077,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "steelroller": [
@@ -153767,9 +148236,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -153777,9 +148243,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -153968,9 +148431,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -153992,16 +148452,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -154182,9 +148636,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -154382,12 +148833,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -154560,9 +149005,6 @@ exports.BattleLearnsets = {
             "spite": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -154713,9 +149155,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -154882,9 +149321,6 @@ exports.BattleLearnsets = {
             "spite": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -155041,9 +149477,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -155054,9 +149487,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -155218,9 +149648,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -155231,9 +149658,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -155416,9 +149840,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -155429,9 +149850,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -155611,13 +150029,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -155858,9 +150270,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -155868,9 +150277,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -156020,13 +150426,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -156132,9 +150532,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -156308,16 +150705,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "skittersmack": [
@@ -156465,9 +150856,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "foulplay": [
                 "T"
             ],
@@ -156477,13 +150865,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -156628,13 +151010,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -156803,12 +151179,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -156986,12 +151356,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -157191,9 +151555,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -157210,9 +151571,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -157403,19 +151761,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "smackdown": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -157656,19 +152005,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "smackdown": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -157853,12 +152193,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -158038,13 +152372,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "shadowclaw": [
@@ -158222,13 +152550,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "shadowclaw": [
@@ -158378,9 +152700,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -158391,9 +152710,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -158537,13 +152853,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -158698,16 +153008,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -158896,12 +153200,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -158909,9 +153207,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -159072,16 +153367,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -159255,19 +153544,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -159442,9 +153722,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -159452,9 +153729,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -159590,9 +153864,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "screech": [
@@ -159745,13 +154016,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -159898,16 +154163,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -160136,9 +154395,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -160149,9 +154405,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -160287,9 +154540,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -160468,13 +154718,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -160637,13 +154881,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -160653,9 +154891,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "upperhand": [
@@ -160823,9 +155058,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -161024,9 +155256,6 @@ exports.BattleLearnsets = {
             "solarblade": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "upperhand": [
                 "T"
             ],
@@ -161197,25 +155426,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -161385,25 +155602,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -161576,9 +155781,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -161603,9 +155805,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -161613,9 +155812,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -161788,9 +155984,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -161815,9 +156008,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -161825,9 +156015,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -162028,9 +156215,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -162038,9 +156222,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -162233,9 +156414,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -162254,9 +156432,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -162267,9 +156442,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -162442,12 +156614,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -162455,9 +156621,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -162621,12 +156784,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -162634,9 +156791,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -162828,19 +156982,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -163034,9 +157179,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -163044,12 +157186,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -163243,9 +157379,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -163253,12 +157386,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -163432,16 +157559,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "upperhand": [
@@ -163618,16 +157739,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "upperhand": [
@@ -163838,16 +157953,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -164064,16 +158173,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -165206,9 +159309,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -165230,9 +159330,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -165240,9 +159337,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -165405,9 +159499,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -165438,9 +159529,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -165448,9 +159536,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -165663,9 +159748,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -165702,9 +159784,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -165721,9 +159800,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -165945,9 +160021,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -165984,9 +160057,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -166003,9 +160073,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -166156,16 +160223,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -166325,16 +160383,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -166560,16 +160609,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -166801,16 +160841,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -166975,12 +161006,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "spikes": [
                 "T"
             ],
@@ -167141,12 +161166,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
@@ -167352,13 +161371,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -167567,13 +161580,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -167651,11 +161658,11 @@ exports.BattleLearnsets = {
             "doublekick": [
                 "L18"
             ],
-            "bulldoze": [
-                "L21",
+            "dig": [
+                "L19",
                 "M"
             ],
-            "dig": [
+            "bulldoze": [
                 "L24",
                 "M"
             ],
@@ -167744,9 +161751,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "spikes": [
                 "T"
             ],
@@ -167775,6 +161779,10 @@ exports.BattleLearnsets = {
     },
     "diggersby": {
         "learnset": {
+            "bulldoze": [
+                "L0",
+                "M"
+            ],
             "mudslap": [
                 "L1"
             ],
@@ -167810,31 +161818,27 @@ exports.BattleLearnsets = {
             "doublekick": [
                 "L18"
             ],
-            "bulldoze": [
-                "L23",
-                "M"
+            "bodyslam": [
+                "L24",
+                "T"
             ],
             "odorsleuth": [
                 "L27"
-            ],
-            "dig": [
-                "L28",
-                "M"
             ],
             "bounce": [
                 "L33",
                 "T"
             ],
-            "takedown": [
-                "L38"
+            "earthquake": [
+                "L38",
+                "M"
             ],
             "swordsdance": [
                 "L43",
                 "T"
             ],
-            "earthquake": [
-                "L48",
-                "M"
+            "doubleedge": [
+                "L48"
             ],
             "superfang": [
                 "L53"
@@ -167847,6 +161851,9 @@ exports.BattleLearnsets = {
                 "L58"
             ],
             "brickbreak": [
+                "M"
+            ],
+            "dig": [
                 "M"
             ],
             "earthpower": [
@@ -167939,9 +161946,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -167961,9 +161965,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "workup": [
-                "T"
-            ],
-            "bodyslam": [
                 "T"
             ],
             "endure": [
@@ -168092,12 +162093,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -168236,12 +162231,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -168396,12 +162385,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -168476,8 +162459,9 @@ exports.BattleLearnsets = {
     },
     "vivillon": {
         "learnset": {
-            "gust": [
-                "L0"
+            "aircutter": [
+                "L0",
+                "T"
             ],
             "poisonpowder": [
                 "L1"
@@ -168500,25 +162484,27 @@ exports.BattleLearnsets = {
                 "L17",
                 "T"
             ],
-            "supersonic": [
-                "L21"
+            "protect": [
+                "L21",
+                "T"
             ],
             "drainingkiss": [
                 "L25",
                 "M"
             ],
-            "safeguard": [
-                "L31"
+            "airslash": [
+                "L31",
+                "T"
             ],
             "bugbuzz": [
                 "L35",
                 "M"
             ],
             "quiverdance": [
-                "L45"
+                "L40"
             ],
             "hurricane": [
-                "L50",
+                "L44",
                 "T"
             ],
             "bugbite": [
@@ -168566,12 +162552,6 @@ exports.BattleLearnsets = {
             "acrobatics": [
                 "T"
             ],
-            "aircutter": [
-                "T"
-            ],
-            "airslash": [
-                "T"
-            ],
             "confuseray": [
                 "T"
             ],
@@ -168587,16 +162567,7 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -168737,12 +162708,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -168913,12 +162878,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "thunderfang": [
                 "T"
             ],
@@ -169049,28 +163008,16 @@ exports.BattleLearnsets = {
             "energyball": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "seedbomb": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -169191,28 +163138,16 @@ exports.BattleLearnsets = {
             "energyball": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "seedbomb": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -169348,31 +163283,19 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
             "leechseed": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "seedbomb": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -169501,9 +163424,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -169519,13 +163439,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -169553,11 +163467,14 @@ exports.BattleLearnsets = {
     },
     "gogoat": {
         "learnset": {
+            "milkdrink": [
+                "L0"
+            ],
             "aerialace": [
-                "L0",
+                "L1",
                 "T"
             ],
-            "earthquake": [
+            "highhorsepower": [
                 "L1",
                 "M"
             ],
@@ -169611,8 +163528,9 @@ exports.BattleLearnsets = {
             "leafblade": [
                 "L55"
             ],
-            "milkdrink": [
-                "L58"
+            "grassyglide": [
+                "L58",
+                "T"
             ],
             "brickbreak": [
                 "M"
@@ -169623,6 +163541,9 @@ exports.BattleLearnsets = {
             "dig": [
                 "M"
             ],
+            "earthquake": [
+                "M"
+            ],
             "facade": [
                 "M"
             ],
@@ -169630,9 +163551,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "grassknot": [
-                "M"
-            ],
-            "highhorsepower": [
                 "M"
             ],
             "hyperbeam": [
@@ -169677,12 +163595,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -169698,13 +163610,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -169890,9 +163796,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -169900,9 +163803,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -170013,13 +163913,17 @@ exports.BattleLearnsets = {
             "hammerarm": [
                 "L58"
             ],
+            "closecombat": [
+                "L64",
+                "M"
+            ],
+            "wickedblow": [
+                "L70"
+            ],
             "brickbreak": [
                 "M"
             ],
             "bulldoze": [
-                "M"
-            ],
-            "closecombat": [
                 "M"
             ],
             "coaching": [
@@ -170160,9 +164064,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "retaliate": [
                 "T"
             ],
@@ -170182,9 +164083,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -170347,16 +164245,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "roleplay": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "uproar": [
@@ -170495,12 +164387,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -170675,25 +164561,13 @@ exports.BattleLearnsets = {
             "gravity": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -170879,15 +164753,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -171005,9 +164870,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychocut": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -171139,9 +165001,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychocut": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -171293,9 +165152,6 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -171309,9 +165165,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -171448,9 +165301,6 @@ exports.BattleLearnsets = {
             "psychocut": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -171464,9 +165314,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -171587,22 +165434,13 @@ exports.BattleLearnsets = {
             "helpinghand": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -171748,22 +165586,13 @@ exports.BattleLearnsets = {
             "helpinghand": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nastyplot": [
                 "T"
             ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -171892,12 +165721,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -172035,12 +165858,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -172196,16 +166013,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -172389,9 +166200,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -172399,9 +166207,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -172577,9 +166382,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -172587,9 +166389,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -172817,9 +166616,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -172827,9 +166623,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scald": [
@@ -172891,11 +166684,11 @@ exports.BattleLearnsets = {
                 "L10"
             ],
             "waterpulse": [
-                "L18",
+                "L16",
                 "T"
             ],
             "sludge": [
-                "L20"
+                "L18"
             ],
             "poisondrain": [
                 "L23",
@@ -172997,16 +166790,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spite": [
@@ -173178,9 +166965,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -173188,9 +166972,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spite": [
@@ -173335,9 +167116,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -173504,9 +167282,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -173636,9 +167411,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -173648,16 +167420,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "risingvoltage": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -173808,9 +167574,6 @@ exports.BattleLearnsets = {
             "dragonpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -173829,22 +167592,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "risingvoltage": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -174035,9 +167789,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -174045,9 +167796,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -174242,9 +167990,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -174252,9 +167997,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -174405,9 +168147,6 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -174423,16 +168162,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "stealthrock": [
@@ -174598,9 +168331,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -174619,16 +168349,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
             "safeguard": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "stealthrock": [
@@ -174841,13 +168565,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -174996,9 +168714,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -175014,19 +168729,10 @@ exports.BattleLearnsets = {
             "helpinghand": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -175172,19 +168878,10 @@ exports.BattleLearnsets = {
             "irondefense": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -175194,9 +168891,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -175302,13 +168996,7 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -175424,13 +169112,7 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -175612,9 +169294,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -175622,9 +169301,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -175718,9 +169394,6 @@ exports.BattleLearnsets = {
             "icebeam": [
                 "M"
             ],
-            "irontail": [
-                "M"
-            ],
             "rest": [
                 "M"
             ],
@@ -175763,16 +169436,7 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -175798,8 +169462,7 @@ exports.BattleLearnsets = {
     "goodrahisui": {
         "learnset": {
             "irontail": [
-                "L0",
-                "M"
+                "L0"
             ],
             "shelter": [
                 "L1"
@@ -175903,9 +169566,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "rocktomb": [
                 "M"
             ],
@@ -175963,12 +169623,6 @@ exports.BattleLearnsets = {
             "outrage": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -175976,9 +169630,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -176100,16 +169751,7 @@ exports.BattleLearnsets = {
             "irondefense": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "skittersmack": [
@@ -176119,9 +169761,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -176259,9 +169898,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "imprison": [
                 "T"
             ],
@@ -176280,9 +169916,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -176293,9 +169926,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -176473,9 +170103,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "haze": [
                 "T"
             ],
@@ -176503,9 +170130,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -176516,9 +170140,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -176679,9 +170300,6 @@ exports.BattleLearnsets = {
             "skittersmack": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -176835,9 +170453,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -176995,9 +170610,6 @@ exports.BattleLearnsets = {
             "skittersmack": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -177151,9 +170763,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -177342,9 +170951,6 @@ exports.BattleLearnsets = {
             "skittersmack": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -177529,9 +171135,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -177720,9 +171323,6 @@ exports.BattleLearnsets = {
             "skittersmack": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -177909,9 +171509,6 @@ exports.BattleLearnsets = {
             "skittersmack": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -178035,12 +171632,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "iciclespear": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "bodyslam": [
@@ -178202,13 +171793,7 @@ exports.BattleLearnsets = {
             "iciclespear": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stompingtantrum": [
@@ -178338,9 +171923,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "rocktomb": [
                 "M"
             ],
@@ -178365,19 +171947,10 @@ exports.BattleLearnsets = {
             "iciclespear": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -178408,6 +171981,9 @@ exports.BattleLearnsets = {
             "absorb": [
                 "L1"
             ],
+            "round": [
+                "L1"
+            ],
             "gust": [
                 "L4"
             ],
@@ -178417,18 +171993,20 @@ exports.BattleLearnsets = {
             "doubleteam": [
                 "L12"
             ],
-            "wingattack": [
-                "L16"
+            "aircutter": [
+                "L16",
+                "T"
             ],
             "bite": [
                 "L20"
             ],
-            "aircutter": [
+            "roost": [
                 "L24",
-                "T"
+                "M"
             ],
-            "whirlwind": [
-                "L28"
+            "hypervoice": [
+                "L28",
+                "T"
             ],
             "superfang": [
                 "L32",
@@ -178441,9 +172019,9 @@ exports.BattleLearnsets = {
             "screech": [
                 "L40"
             ],
-            "roost": [
+            "dracometeor": [
                 "L44",
-                "M"
+                "T"
             ],
             "tailwind": [
                 "L49",
@@ -178519,16 +172097,10 @@ exports.BattleLearnsets = {
             "aerialace": [
                 "T"
             ],
-            "dracometeor": [
-                "T"
-            ],
             "dragonpulse": [
                 "T"
             ],
             "heatwave": [
-                "T"
-            ],
-            "hypervoice": [
                 "T"
             ],
             "outrage": [
@@ -178538,9 +172110,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -178587,6 +172156,14 @@ exports.BattleLearnsets = {
             "supersonic": [
                 "L1"
             ],
+            "roost": [
+                "L1",
+                "M"
+            ],
+            "hypervoice": [
+                "L1",
+                "T"
+            ],
             "doubleteam": [
                 "L12"
             ],
@@ -178614,9 +172191,9 @@ exports.BattleLearnsets = {
             "screech": [
                 "L40"
             ],
-            "roost": [
+            "dracometeor": [
                 "L44",
-                "M"
+                "T"
             ],
             "tailwind": [
                 "L51",
@@ -178627,7 +172204,7 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "boomburst": [
-                "L62"
+                "L58"
             ],
             "agility": [
                 "M"
@@ -178713,9 +172290,6 @@ exports.BattleLearnsets = {
             "breakingswipe": [
                 "T"
             ],
-            "dracometeor": [
-                "T"
-            ],
             "dragondance": [
                 "T"
             ],
@@ -178728,9 +172302,6 @@ exports.BattleLearnsets = {
             "heatwave": [
                 "T"
             ],
-            "hypervoice": [
-                "T"
-            ],
             "outrage": [
                 "T"
             ],
@@ -178741,9 +172312,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -178899,28 +172467,16 @@ exports.BattleLearnsets = {
             "thunderwave": [
                 "M"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -179073,28 +172629,16 @@ exports.BattleLearnsets = {
             "thunderwave": [
                 "M"
             ],
-            "hail": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -179254,16 +172798,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -179427,9 +172965,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -179437,9 +172972,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -179606,9 +173138,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -179616,9 +173145,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -179785,9 +173311,6 @@ exports.BattleLearnsets = {
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
@@ -179795,9 +173318,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -179973,25 +173493,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -180170,25 +173678,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -180390,22 +173886,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -180605,22 +174089,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -180815,28 +174287,16 @@ exports.BattleLearnsets = {
             "heavyslam": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "smackdown": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -180966,9 +174426,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -180993,16 +174450,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -181132,9 +174583,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -181159,16 +174607,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -181342,9 +174784,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -181381,9 +174820,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
@@ -181397,9 +174833,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -181574,9 +175007,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -181607,9 +175037,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -181623,9 +175050,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -181772,9 +175196,6 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -181917,9 +175338,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -182159,9 +175577,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -182291,13 +175706,7 @@ exports.BattleLearnsets = {
             "icespinner": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "uproar": [
@@ -182426,13 +175835,7 @@ exports.BattleLearnsets = {
             "icespinner": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "uproar": [
@@ -182613,16 +176016,7 @@ exports.BattleLearnsets = {
             "icespinner": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "storedpower": [
@@ -182775,9 +176169,6 @@ exports.BattleLearnsets = {
             "smackdown": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -182914,9 +176305,6 @@ exports.BattleLearnsets = {
             "smackdown": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -182981,19 +176369,21 @@ exports.BattleLearnsets = {
             "drillpeck": [
                 "L34"
             ],
-            "bulletseed": [
+            "hypervoice": [
                 "L40",
-                "M"
+                "T"
             ],
             "featherdance": [
                 "L44",
                 "T"
             ],
-            "hypervoice": [
-                "L50",
-                "T"
+            "boomburst": [
+                "L48"
             ],
             "brickbreak": [
+                "M"
+            ],
+            "bulletseed": [
                 "M"
             ],
             "dualwingbeat": [
@@ -183087,9 +176477,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -183231,22 +176618,13 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -183412,22 +176790,13 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -183605,22 +176974,13 @@ exports.BattleLearnsets = {
             "pursuit": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -183731,9 +177091,6 @@ exports.BattleLearnsets = {
             "chargebeam": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
@@ -183741,9 +177098,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "skittersmack": [
@@ -183863,9 +177217,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -183876,9 +177227,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "skittersmack": [
@@ -184040,9 +177388,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -184059,9 +177404,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "skittersmack": [
@@ -184226,9 +177568,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -184245,9 +177584,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "skittersmack": [
@@ -184401,13 +177737,7 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -184596,19 +177926,10 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -184797,19 +178118,10 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -184948,16 +178260,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -185087,16 +178390,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -185226,16 +178520,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -185365,16 +178650,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -185521,9 +178797,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -185692,9 +178965,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -185868,9 +179138,6 @@ exports.BattleLearnsets = {
             "storedpower": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -186003,9 +179270,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "stompingtantrum": [
@@ -186151,9 +179415,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
@@ -186241,6 +179502,10 @@ exports.BattleLearnsets = {
                 "L42",
                 "M"
             ],
+            "stoneedge": [
+                "L44",
+                "M"
+            ],
             "earthquake": [
                 "L46",
                 "M"
@@ -186249,12 +179514,8 @@ exports.BattleLearnsets = {
                 "L48",
                 "T"
             ],
-            "stoneedge": [
-                "L60",
-                "M"
-            ],
             "shoreup": [
-                "L68"
+                "L50"
             ],
             "agility": [
                 "M"
@@ -186337,13 +179598,7 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -186423,6 +179678,10 @@ exports.BattleLearnsets = {
                 "L24",
                 "M"
             ],
+            "crunch": [
+                "L28",
+                "M"
+            ],
             "suckerpunch": [
                 "L30"
             ],
@@ -186433,30 +179692,26 @@ exports.BattleLearnsets = {
                 "L36",
                 "T"
             ],
-            "crunch": [
-                "L42",
+            "darkestlariat": [
+                "L42"
+            ],
+            "stoneedge": [
+                "L44",
                 "M"
             ],
-            "darkestlariat": [
-                "L46"
-            ],
             "scaryface": [
-                "L48",
+                "L46",
                 "T"
             ],
             "punishment": [
                 "L50"
             ],
-            "stealthrock": [
-                "L54",
-                "T"
-            ],
-            "stoneedge": [
-                "L60",
-                "M"
-            ],
             "partingshot": [
-                "L68"
+                "L58"
+            ],
+            "stealthrock": [
+                "L62",
+                "T"
             ],
             "brickbreak": [
                 "M"
@@ -186560,16 +179815,10 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -186781,9 +180030,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -186842,38 +180088,35 @@ exports.BattleLearnsets = {
                 "L12",
                 "T"
             ],
-            "tearfullook": [
-                "L16"
-            ],
             "dive": [
-                "L20",
+                "L16",
                 "M"
             ],
             "soak": [
+                "L20"
+            ],
+            "aquatail": [
                 "L24"
             ],
             "takedown": [
-                "L25"
-            ],
-            "uproar": [
-                "L28",
-                "T"
-            ],
-            "aquatail": [
                 "L32"
             ],
             "aquaring": [
-                "L36"
+                "L34"
             ],
-            "endeavor": [
-                "L40"
+            "waterfall": [
+                "L38",
+                "M"
             ],
             "hydropump": [
-                "L44",
+                "L40",
                 "T"
             ],
             "doubleedge": [
-                "L48"
+                "L44"
+            ],
+            "wavecrash": [
+                "L50"
             ],
             "bulldoze": [
                 "M"
@@ -186905,13 +180148,7 @@ exports.BattleLearnsets = {
             "uturn": [
                 "M"
             ],
-            "waterfall": [
-                "M"
-            ],
             "attract": [
-                "T"
-            ],
-            "hail": [
                 "T"
             ],
             "muddywater": [
@@ -186923,9 +180160,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -186933,6 +180167,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaleshot": [
+                "T"
+            ],
+            "uproar": [
                 "T"
             ],
             "whirlpool": [
@@ -186975,38 +180212,35 @@ exports.BattleLearnsets = {
                 "L12",
                 "T"
             ],
-            "tearfullook": [
-                "L16"
-            ],
             "dive": [
-                "L20",
+                "L16",
                 "M"
             ],
             "soak": [
+                "L20"
+            ],
+            "aquatail": [
                 "L24"
             ],
             "takedown": [
-                "L25"
-            ],
-            "uproar": [
-                "L28",
-                "T"
-            ],
-            "aquatail": [
                 "L32"
             ],
             "aquaring": [
-                "L36"
+                "L34"
             ],
-            "endeavor": [
-                "L40"
+            "waterfall": [
+                "L38",
+                "M"
             ],
             "hydropump": [
-                "L44",
+                "L40",
                 "T"
             ],
             "doubleedge": [
-                "L48"
+                "L44"
+            ],
+            "wavecrash": [
+                "L50"
             ],
             "bulldoze": [
                 "M"
@@ -187038,13 +180272,7 @@ exports.BattleLearnsets = {
             "uturn": [
                 "M"
             ],
-            "waterfall": [
-                "M"
-            ],
             "attract": [
-                "T"
-            ],
-            "hail": [
                 "T"
             ],
             "muddywater": [
@@ -187056,9 +180284,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -187066,6 +180291,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaleshot": [
+                "T"
+            ],
+            "uproar": [
                 "T"
             ],
             "whirlpool": [
@@ -187187,9 +180415,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "waterpulse": [
@@ -187328,9 +180553,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -187445,9 +180667,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -187458,9 +180677,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -187592,9 +180808,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -187608,9 +180821,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -187736,9 +180946,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
@@ -187812,6 +181019,10 @@ exports.BattleLearnsets = {
             "mirrorcoat": [
                 "L62"
             ],
+            "stickyweb": [
+                "L68",
+                "T"
+            ],
             "blizzard": [
                 "M"
             ],
@@ -187875,16 +181086,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "stickyweb": [
                 "T"
             ],
             "waterpulse": [
@@ -187960,6 +181165,10 @@ exports.BattleLearnsets = {
             "mirrorcoat": [
                 "L62"
             ],
+            "stickyweb": [
+                "L68",
+                "T"
+            ],
             "blizzard": [
                 "M"
             ],
@@ -188023,16 +181232,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "stickyweb": [
                 "T"
             ],
             "waterpulse": [
@@ -188075,8 +181278,11 @@ exports.BattleLearnsets = {
             "sweetscent": [
                 "L20"
             ],
-            "slash": [
+            "leafblade": [
                 "L25"
+            ],
+            "slash": [
+                "L28"
             ],
             "xscissor": [
                 "L30",
@@ -188085,12 +181291,8 @@ exports.BattleLearnsets = {
             "synthesis": [
                 "L35"
             ],
-            "leafblade": [
-                "L40"
-            ],
-            "solarbeam": [
-                "L50",
-                "M"
+            "solarblade": [
+                "L42"
             ],
             "bugbite": [
                 "M"
@@ -188113,6 +181315,9 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
+            "solarbeam": [
+                "M"
+            ],
             "trailblaze": [
                 "M"
             ],
@@ -188126,9 +181331,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "leafstorm": [
@@ -188147,9 +181349,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -188174,9 +181373,9 @@ exports.BattleLearnsets = {
     },
     "lurantis": {
         "learnset": {
-            "petalblizzard": [
+            "leechlife": [
                 "L0",
-                "T"
+                "M"
             ],
             "growth": [
                 "L1"
@@ -188213,11 +181412,8 @@ exports.BattleLearnsets = {
             "synthesis": [
                 "L37"
             ],
-            "leafblade": [
-                "L44"
-            ],
             "solarblade": [
-                "L63",
+                "L44",
                 "T"
             ],
             "brickbreak": [
@@ -188242,9 +181438,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "hyperbeam": [
-                "M"
-            ],
-            "leechlife": [
                 "M"
             ],
             "poisonjab": [
@@ -188274,9 +181467,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "knockoff": [
                 "T"
             ],
@@ -188289,10 +181479,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "protect": [
+            "petalblizzard": [
                 "T"
             ],
-            "raindance": [
+            "protect": [
                 "T"
             ],
             "scaryface": [
@@ -188302,9 +181492,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -188329,9 +181516,9 @@ exports.BattleLearnsets = {
     },
     "lurantistotem": {
         "learnset": {
-            "petalblizzard": [
+            "leechlife": [
                 "L0",
-                "T"
+                "M"
             ],
             "growth": [
                 "L1"
@@ -188368,11 +181555,8 @@ exports.BattleLearnsets = {
             "synthesis": [
                 "L37"
             ],
-            "leafblade": [
-                "L44"
-            ],
             "solarblade": [
-                "L63",
+                "L44",
                 "T"
             ],
             "brickbreak": [
@@ -188397,9 +181581,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "hyperbeam": [
-                "M"
-            ],
-            "leechlife": [
                 "M"
             ],
             "poisonjab": [
@@ -188429,9 +181610,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "knockoff": [
                 "T"
             ],
@@ -188444,10 +181622,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "protect": [
+            "petalblizzard": [
                 "T"
             ],
-            "raindance": [
+            "protect": [
                 "T"
             ],
             "scaryface": [
@@ -188457,9 +181635,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -188487,6 +181662,9 @@ exports.BattleLearnsets = {
             "absorb": [
                 "L1"
             ],
+            "fairywind": [
+                "L1"
+            ],
             "astonish": [
                 "L1"
             ],
@@ -188505,6 +181683,10 @@ exports.BattleLearnsets = {
             "sleeppowder": [
                 "L16"
             ],
+            "dazzlinggleam": [
+                "L18",
+                "M"
+            ],
             "moonlight": [
                 "L20"
             ],
@@ -188513,10 +181695,6 @@ exports.BattleLearnsets = {
             ],
             "gigadrain": [
                 "L28",
-                "M"
-            ],
-            "dazzlinggleam": [
-                "L32",
                 "M"
             ],
             "spore": [
@@ -188582,9 +181760,6 @@ exports.BattleLearnsets = {
             "seedbomb": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "wonderroom": [
                 "T"
             ],
@@ -188604,6 +181779,9 @@ exports.BattleLearnsets = {
     },
     "shiinotic": {
         "learnset": {
+            "spore": [
+                "L0"
+            ],
             "absorb": [
                 "L1"
             ],
@@ -188628,28 +181806,28 @@ exports.BattleLearnsets = {
             "moonlight": [
                 "L20"
             ],
-            "strengthsap": [
-                "L27"
-            ],
             "gigadrain": [
-                "L32",
+                "L27",
                 "M"
             ],
-            "dazzlinggleam": [
-                "L38",
-                "M"
-            ],
-            "spore": [
-                "L44"
+            "strengthsap": [
+                "L32"
             ],
             "moonblast": [
-                "L50"
+                "L38"
+            ],
+            "dreameater": [
+                "L42"
+            ],
+            "weatherball": [
+                "L50",
+                "T"
             ],
             "spotlight": [
                 "L53"
             ],
-            "dreameater": [
-                "L56"
+            "dazzlinggleam": [
+                "M"
             ],
             "drainingkiss": [
                 "M"
@@ -188702,9 +181880,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -188712,12 +181887,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
-            "weatherball": [
                 "T"
             ],
             "wonderroom": [
@@ -188890,9 +182059,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -189124,9 +182290,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -189361,9 +182524,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -189821,9 +182981,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -189834,9 +182991,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -189879,7 +183033,7 @@ exports.BattleLearnsets = {
             "sweetscent": [
                 "L16"
             ],
-            "magicalleaf": [
+            "lowsweep": [
                 "L22",
                 "T"
             ],
@@ -189953,13 +183107,10 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
-            "lowsweep": [
+            "magicalleaf": [
                 "T"
             ],
             "petalblizzard": [
@@ -189969,9 +183120,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -190011,9 +183159,6 @@ exports.BattleLearnsets = {
             "rapidspin": [
                 "L1"
             ],
-            "powerwhip": [
-                "L1"
-            ],
             "playnice": [
                 "L1"
             ],
@@ -190027,8 +183172,9 @@ exports.BattleLearnsets = {
             "stomp": [
                 "L28"
             ],
-            "doublekick": [
-                "L30"
+            "lowkick": [
+                "L30",
+                "T"
             ],
             "jumpkick": [
                 "L34"
@@ -190039,11 +183185,10 @@ exports.BattleLearnsets = {
             "teeterdance": [
                 "L44"
             ],
-            "leafstorm": [
-                "L46",
-                "T"
-            ],
             "rollingkick": [
+                "L46"
+            ],
+            "powerwhip": [
                 "L52"
             ],
             "highjumpkick": [
@@ -190121,16 +183266,13 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
             "knockoff": [
                 "T"
             ],
-            "lowkick": [
+            "leafstorm": [
                 "T"
             ],
             "lowsweep": [
@@ -190146,9 +183288,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -190297,9 +183436,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "knockoff": [
                 "T"
             ],
@@ -190313,9 +183449,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -190491,16 +183624,7 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -190690,16 +183814,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "upperhand": [
@@ -190766,16 +183884,10 @@ exports.BattleLearnsets = {
             "attract": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -190960,9 +184072,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "muddywater": [
                 "T"
             ],
@@ -190970,9 +184079,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -191166,9 +184272,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "muddywater": [
                 "T"
             ],
@@ -191176,9 +184279,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -191338,12 +184438,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -191351,9 +184445,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -191508,12 +184599,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -191521,9 +184606,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -191617,13 +184699,7 @@ exports.BattleLearnsets = {
             "batonpass": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "screech": [
@@ -191729,9 +184805,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -191741,19 +184814,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -191947,9 +185011,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -191971,25 +185032,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -192186,9 +185238,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -192210,25 +185259,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -192425,9 +185465,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -192449,25 +185486,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -192664,9 +185692,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -192688,25 +185713,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -192903,9 +185919,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -192927,25 +185940,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -193142,9 +186146,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -193166,25 +186167,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -193381,9 +186373,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -193405,25 +186394,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -193620,9 +186600,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -193644,25 +186621,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -193859,9 +186827,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -193883,25 +186848,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -194098,9 +187054,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -194122,25 +187075,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -194337,9 +187281,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -194361,25 +187302,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -194576,9 +187508,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -194600,25 +187529,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -194815,9 +187735,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -194839,25 +187756,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -195054,9 +187962,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -195078,25 +187983,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -195293,9 +188189,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -195317,25 +188210,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -195532,9 +188416,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -195556,25 +188437,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -195771,9 +188643,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -195795,25 +188664,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -196010,9 +188870,6 @@ exports.BattleLearnsets = {
             "grasspledge": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "heatwave": [
                 "T"
             ],
@@ -196034,25 +188891,16 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "round": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "selfdestruct": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "terrainpulse": [
@@ -196224,9 +189072,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "endure": [
                 "T"
             ],
@@ -196364,9 +189209,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -196377,9 +189219,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -196585,9 +189424,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "uproar": [
                 "T"
             ],
@@ -196727,9 +189563,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "eerieimpulse": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "electroball": [
@@ -196904,9 +189737,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "eerieimpulse": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "electroball": [
@@ -197100,9 +189930,6 @@ exports.BattleLearnsets = {
             "hex": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -197115,13 +189942,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -197285,9 +190106,6 @@ exports.BattleLearnsets = {
             "hex": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -197300,13 +190118,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -197470,9 +190282,6 @@ exports.BattleLearnsets = {
             "hex": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -197485,13 +190294,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -197655,9 +190458,6 @@ exports.BattleLearnsets = {
             "hex": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -197670,13 +190470,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -197828,12 +190622,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -198042,9 +190830,6 @@ exports.BattleLearnsets = {
             "lashout": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -198055,9 +190840,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superpower": [
@@ -198240,9 +191022,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "round": [
                 "T"
             ],
@@ -198253,9 +191032,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "steelroller": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -198393,9 +191169,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -198566,16 +191339,10 @@ exports.BattleLearnsets = {
             "reversal": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -198794,13 +191561,7 @@ exports.BattleLearnsets = {
             "metalsound": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -198813,9 +191574,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -199043,13 +191801,7 @@ exports.BattleLearnsets = {
             "metalsound": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -199062,9 +191814,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -199250,9 +191999,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -199263,9 +192009,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -199440,9 +192183,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "psychocut": [
                 "T"
             ],
@@ -199456,9 +192196,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wonderroom": [
@@ -199626,9 +192363,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "guardswap": [
                 "T"
             ],
@@ -199660,9 +192394,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "workup": [
@@ -199821,13 +192552,7 @@ exports.BattleLearnsets = {
             "magicroom": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "round": [
@@ -200078,9 +192803,6 @@ exports.BattleLearnsets = {
             "scaryface": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -200274,9 +192996,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -200284,9 +193003,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -200470,9 +193186,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "trickroom": [
@@ -200974,9 +193687,6 @@ exports.BattleLearnsets = {
             "brutalswing": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -200992,16 +193702,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "risingvoltage": [
                 "T"
             ],
             "round": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "wildcharge": [
@@ -201691,9 +194395,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -201701,9 +194402,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -201901,9 +194599,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -201911,9 +194606,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -202111,9 +194803,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -202121,9 +194810,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -202321,9 +195007,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -202331,9 +195014,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -202546,22 +195226,13 @@ exports.BattleLearnsets = {
             "metalsound": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -202774,22 +195445,13 @@ exports.BattleLearnsets = {
             "metalsound": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "spikes": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -203495,9 +196157,6 @@ exports.BattleLearnsets = {
             "safeguard": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "steelroller": [
                 "T"
             ],
@@ -203669,9 +196328,6 @@ exports.BattleLearnsets = {
             "shadowclaw": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "trick": [
                 "T"
             ],
@@ -203839,9 +196495,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "drainpunch": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "electroball": [
@@ -204083,9 +196736,6 @@ exports.BattleLearnsets = {
             "darkestlariat": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -204235,9 +196885,6 @@ exports.BattleLearnsets = {
             "darkestlariat": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
@@ -204372,9 +197019,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -204394,9 +197038,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -204512,9 +197153,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -204537,9 +197175,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -204710,9 +197345,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -204747,9 +197379,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -204920,9 +197549,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -204957,9 +197583,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -205098,9 +197721,6 @@ exports.BattleLearnsets = {
             "reversal": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "superfang": [
                 "T"
             ],
@@ -205235,9 +197855,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "reversal": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -205432,9 +198049,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -205637,9 +198251,6 @@ exports.BattleLearnsets = {
             "smackdown": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "superfang": [
                 "T"
             ],
@@ -205746,9 +198357,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -205853,9 +198461,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -206018,9 +198623,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -206028,9 +198630,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -206208,9 +198807,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
@@ -206218,9 +198814,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smackdown": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -206287,13 +198880,20 @@ exports.BattleLearnsets = {
             "swallow": [
                 "L15"
             ],
-            "bodyslam": [
-                "L20",
-                "T"
+            "hyperfang": [
+                "L16"
+            ],
+            "dig": [
+                "L18",
+                "M"
             ],
             "rest": [
-                "L25",
+                "L20",
                 "M"
+            ],
+            "bodyslam": [
+                "L25",
+                "T"
             ],
             "counter": [
                 "L30"
@@ -206310,9 +198910,6 @@ exports.BattleLearnsets = {
                 "L45"
             ],
             "crunch": [
-                "M"
-            ],
-            "dig": [
                 "M"
             ],
             "facade": [
@@ -206382,6 +198979,14 @@ exports.BattleLearnsets = {
             "tackle": [
                 "L1"
             ],
+            "superfang": [
+                "L1",
+                "T"
+            ],
+            "dig": [
+                "L1",
+                "M"
+            ],
             "tailwhip": [
                 "L1"
             ],
@@ -206400,24 +199005,23 @@ exports.BattleLearnsets = {
             "swallow": [
                 "L15"
             ],
-            "bodyslam": [
-                "L20",
-                "T"
+            "hyperfang": [
+                "L20"
             ],
             "rest": [
-                "L27",
+                "L22",
                 "M"
+            ],
+            "bodyslam": [
+                "L28",
+                "T"
             ],
             "counter": [
                 "L34"
             ],
-            "bulletseed": [
+            "earthquake": [
                 "L41",
                 "M"
-            ],
-            "superfang": [
-                "L48",
-                "T"
             ],
             "belch": [
                 "L55"
@@ -206425,13 +199029,10 @@ exports.BattleLearnsets = {
             "bulldoze": [
                 "M"
             ],
+            "bulletseed": [
+                "M"
+            ],
             "crunch": [
-                "M"
-            ],
-            "dig": [
-                "M"
-            ],
-            "earthquake": [
                 "M"
             ],
             "facade": [
@@ -206494,16 +199095,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -206559,9 +199154,8 @@ exports.BattleLearnsets = {
                 "L20",
                 "M"
             ],
-            "scaryface": [
-                "L24",
-                "T"
+            "steelwing": [
+                "L24"
             ],
             "drillpeck": [
                 "L28"
@@ -206621,6 +199215,9 @@ exports.BattleLearnsets = {
             "reversal": [
                 "T"
             ],
+            "scaryface": [
+                "T"
+            ],
             "spite": [
                 "T"
             ],
@@ -206665,18 +199262,17 @@ exports.BattleLearnsets = {
                 "L22",
                 "M"
             ],
-            "scaryface": [
-                "L28",
-                "T"
+            "steelwing": [
+                "L24"
             ],
             "drillpeck": [
-                "L34"
+                "L30"
             ],
             "swagger": [
-                "L40"
+                "L32"
             ],
             "bravebird": [
-                "L46",
+                "L38",
                 "T"
             ],
             "agility": [
@@ -206730,10 +199326,10 @@ exports.BattleLearnsets = {
             "reversal": [
                 "T"
             ],
-            "spite": [
+            "scaryface": [
                 "T"
             ],
-            "sunnyday": [
+            "spite": [
                 "T"
             ],
             "takedown": [
@@ -206755,9 +199351,8 @@ exports.BattleLearnsets = {
     },
     "corviknight": {
         "learnset": {
-            "steelwing": [
-                "L0",
-                "M"
+            "roost": [
+                "L0"
             ],
             "leer": [
                 "L1"
@@ -206802,10 +199397,6 @@ exports.BattleLearnsets = {
             "swagger": [
                 "L42"
             ],
-            "bravebird": [
-                "L50",
-                "T"
-            ],
             "windrage": [
                 "L70"
             ],
@@ -206845,6 +199436,9 @@ exports.BattleLearnsets = {
             "steelbeam": [
                 "M"
             ],
+            "steelwing": [
+                "M"
+            ],
             "tailwind": [
                 "M"
             ],
@@ -206864,6 +199458,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "bodypress": [
+                "T"
+            ],
+            "bravebird": [
                 "T"
             ],
             "bulkup": [
@@ -206893,16 +199490,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -206930,9 +199521,8 @@ exports.BattleLearnsets = {
     },
     "corviknightgigantamax": {
         "learnset": {
-            "steelwing": [
-                "L0",
-                "M"
+            "roost": [
+                "L0"
             ],
             "leer": [
                 "L1"
@@ -206977,10 +199567,6 @@ exports.BattleLearnsets = {
             "swagger": [
                 "L42"
             ],
-            "bravebird": [
-                "L50",
-                "T"
-            ],
             "windrage": [
                 "L70"
             ],
@@ -207020,6 +199606,9 @@ exports.BattleLearnsets = {
             "steelbeam": [
                 "M"
             ],
+            "steelwing": [
+                "M"
+            ],
             "tailwind": [
                 "M"
             ],
@@ -207039,6 +199628,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "bodypress": [
+                "T"
+            ],
+            "bravebird": [
                 "T"
             ],
             "bulkup": [
@@ -207068,16 +199660,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -207199,9 +199785,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "round": [
@@ -207369,9 +199952,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "psychocut": [
@@ -207542,9 +200122,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "psychocut": [
@@ -207907,9 +200484,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -207917,9 +200491,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -208022,9 +200593,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -208035,9 +200603,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -208279,6 +200844,9 @@ exports.BattleLearnsets = {
                 "L14",
                 "T"
             ],
+            "aquajet": [
+                "L18"
+            ],
             "headbutt": [
                 "L21"
             ],
@@ -208333,9 +200901,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "mudshot": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -208396,7 +200961,7 @@ exports.BattleLearnsets = {
                 "L21"
             ],
             "waterfangs": [
-                "L25"
+                "L24"
             ],
             "rockslide": [
                 "L30",
@@ -208407,18 +200972,18 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "jawlock": [
-                "L39"
+                "L38"
             ],
             "liquidation": [
-                "L48",
+                "L42",
                 "M"
             ],
             "stoneedge": [
-                "L57",
+                "L44",
                 "M"
             ],
             "headsmash": [
-                "L66"
+                "L50"
             ],
             "stonesurge": [
                 "L70"
@@ -208507,13 +201072,7 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -208595,7 +201154,7 @@ exports.BattleLearnsets = {
                 "L21"
             ],
             "waterfangs": [
-                "L25"
+                "L24"
             ],
             "rockslide": [
                 "L30",
@@ -208606,18 +201165,18 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "jawlock": [
-                "L39"
+                "L38"
             ],
             "liquidation": [
-                "L48",
+                "L42",
                 "M"
             ],
             "stoneedge": [
-                "L57",
+                "L44",
                 "M"
             ],
             "headsmash": [
-                "L66"
+                "L50"
             ],
             "stonesurge": [
                 "L70"
@@ -208706,13 +201265,7 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -208962,9 +201515,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -209100,9 +201650,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -209250,9 +201797,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -209260,9 +201804,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -209428,9 +201969,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -209438,9 +201976,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -209609,9 +202144,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -209619,9 +202151,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -209658,6 +202187,24 @@ exports.BattleLearnsets = {
             "withdraw": [
                 "L1"
             ],
+            "absorb": [
+                "L1"
+            ],
+            "dragontail": [
+                "L4"
+            ],
+            "megadrain": [
+                "L16"
+            ],
+            "dragonrage": [
+                "L20"
+            ],
+            "gigadrain": [
+                "L22"
+            ],
+            "dragonpulse": [
+                "L30"
+            ],
             "attract": [
                 "T"
             ],
@@ -209674,7 +202221,7 @@ exports.BattleLearnsets = {
     },
     "flapple": {
         "learnset": {
-            "wingattack": [
+            "gravapple": [
                 "L0"
             ],
             "astonish": [
@@ -209703,31 +202250,23 @@ exports.BattleLearnsets = {
             "leechseed": [
                 "L12"
             ],
-            "protect": [
-                "L16",
-                "T"
-            ],
             "dragonbreath": [
                 "L20"
-            ],
-            "dragondance": [
-                "L24",
-                "T"
             ],
             "dragonpulse": [
                 "L28",
                 "T"
             ],
-            "gravapple": [
+            "wingattack": [
                 "L32"
             ],
             "irondefense": [
                 "L36",
                 "T"
             ],
-            "fly": [
+            "dragondance": [
                 "L40",
-                "M"
+                "T"
             ],
             "dragonrush": [
                 "L44"
@@ -209742,6 +202281,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "facade": [
+                "M"
+            ],
+            "fly": [
                 "M"
             ],
             "gigadrain": [
@@ -209786,9 +202328,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "heavyslam": [
                 "T"
             ],
@@ -209804,13 +202343,13 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
+            "protect": [
+                "T"
+            ],
             "scaryface": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -209829,7 +202368,7 @@ exports.BattleLearnsets = {
     },
     "flapplegigantamax": {
         "learnset": {
-            "wingattack": [
+            "gravapple": [
                 "L0"
             ],
             "astonish": [
@@ -209858,31 +202397,23 @@ exports.BattleLearnsets = {
             "leechseed": [
                 "L12"
             ],
-            "protect": [
-                "L16",
-                "T"
-            ],
             "dragonbreath": [
                 "L20"
-            ],
-            "dragondance": [
-                "L24",
-                "T"
             ],
             "dragonpulse": [
                 "L28",
                 "T"
             ],
-            "gravapple": [
+            "wingattack": [
                 "L32"
             ],
             "irondefense": [
                 "L36",
                 "T"
             ],
-            "fly": [
+            "dragondance": [
                 "L40",
-                "M"
+                "T"
             ],
             "dragonrush": [
                 "L44"
@@ -209897,6 +202428,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "facade": [
+                "M"
+            ],
+            "fly": [
                 "M"
             ],
             "gigadrain": [
@@ -209941,9 +202475,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "heavyslam": [
                 "T"
             ],
@@ -209959,13 +202490,13 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
+            "protect": [
+                "T"
+            ],
             "scaryface": [
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -209984,7 +202515,7 @@ exports.BattleLearnsets = {
     },
     "appletun": {
         "learnset": {
-            "headbutt": [
+            "appleacid": [
                 "L0"
             ],
             "astonish": [
@@ -210023,9 +202554,6 @@ exports.BattleLearnsets = {
             "recover": [
                 "L24"
             ],
-            "appleacid": [
-                "L28"
-            ],
             "bodyslam": [
                 "L32",
                 "T"
@@ -210034,7 +202562,7 @@ exports.BattleLearnsets = {
                 "L36",
                 "T"
             ],
-            "dragonpulse": [
+            "dracometeor": [
                 "L40",
                 "T"
             ],
@@ -210093,7 +202621,7 @@ exports.BattleLearnsets = {
             "bodypress": [
                 "T"
             ],
-            "dracometeor": [
+            "dragonpulse": [
                 "T"
             ],
             "dragontail": [
@@ -210103,9 +202631,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "gyroball": [
@@ -210129,16 +202654,10 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -210157,7 +202676,7 @@ exports.BattleLearnsets = {
     },
     "appletungigantamax": {
         "learnset": {
-            "headbutt": [
+            "appleacid": [
                 "L0"
             ],
             "astonish": [
@@ -210196,9 +202715,6 @@ exports.BattleLearnsets = {
             "recover": [
                 "L24"
             ],
-            "appleacid": [
-                "L28"
-            ],
             "bodyslam": [
                 "L32",
                 "T"
@@ -210207,7 +202723,7 @@ exports.BattleLearnsets = {
                 "L36",
                 "T"
             ],
-            "dragonpulse": [
+            "dracometeor": [
                 "L40",
                 "T"
             ],
@@ -210266,7 +202782,7 @@ exports.BattleLearnsets = {
             "bodypress": [
                 "T"
             ],
-            "dracometeor": [
+            "dragonpulse": [
                 "T"
             ],
             "dragontail": [
@@ -210276,9 +202792,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "gyroball": [
@@ -210302,16 +202815,10 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -210330,7 +202837,7 @@ exports.BattleLearnsets = {
     },
     "dipplin": {
         "learnset": {
-            "doublehit": [
+            "syrupbomb": [
                 "L0"
             ],
             "infestation": [
@@ -210366,9 +202873,6 @@ exports.BattleLearnsets = {
                 "L20",
                 "M"
             ],
-            "syrupbomb": [
-                "L28"
-            ],
             "dragonpulse": [
                 "L32",
                 "T"
@@ -210384,10 +202888,15 @@ exports.BattleLearnsets = {
                 "L44",
                 "T"
             ],
-            "bugbite": [
+            "dragoncheer": [
+                "L50",
                 "M"
             ],
-            "dragoncheer": [
+            "dracometeor": [
+                "L54",
+                "T"
+            ],
+            "bugbite": [
                 "M"
             ],
             "facade": [
@@ -210414,16 +202923,10 @@ exports.BattleLearnsets = {
             "solarbeam": [
                 "M"
             ],
-            "dracometeor": [
-                "T"
-            ],
             "gigaimpact": [
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "gyroball": [
@@ -210439,9 +202942,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -210577,9 +203077,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "gyroball": [
                 "T"
             ],
@@ -210604,13 +203101,7 @@ exports.BattleLearnsets = {
             "pounce": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -210705,9 +203196,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -210853,9 +203341,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -211004,9 +203489,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaleshot": [
@@ -211166,9 +203648,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -211318,9 +203797,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -211474,9 +203950,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -211586,9 +204059,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaleshot": [
@@ -211710,9 +204180,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaleshot": [
@@ -211954,9 +204421,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -211990,13 +204454,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -212189,9 +204647,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -212225,13 +204680,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -212424,9 +204873,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -212460,13 +204906,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -212659,9 +205099,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -212695,13 +205132,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -212756,17 +205187,17 @@ exports.BattleLearnsets = {
             "bite": [
                 "L10"
             ],
-            "flamewheel": [
+            "bugbite": [
                 "L15"
             ],
-            "bugbite": [
-                "L20"
+            "flamewheel": [
+                "L18"
             ],
             "coil": [
-                "L25"
+                "L22"
             ],
             "slam": [
-                "L30"
+                "L28"
             ],
             "firespin": [
                 "L35",
@@ -212830,9 +205261,6 @@ exports.BattleLearnsets = {
             "skittersmack": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "endure": [
                 "T"
             ],
@@ -212849,6 +205277,10 @@ exports.BattleLearnsets = {
     },
     "centiskorch": {
         "learnset": {
+            "skittersmack": [
+                "L0",
+                "T"
+            ],
             "inferno": [
                 "L1"
             ],
@@ -212876,27 +205308,27 @@ exports.BattleLearnsets = {
             "slam": [
                 "L32"
             ],
-            "firespin": [
-                "L39",
-                "T"
+            "firelash": [
+                "L36"
             ],
-            "crunch": [
+            "leechlife": [
+                "L42",
+                "M"
+            ],
+            "xscissor": [
                 "L46",
                 "M"
             ],
-            "firelash": [
-                "L53"
-            ],
-            "lunge": [
-                "L60"
-            ],
             "burnup": [
-                "L67"
+                "L50"
             ],
             "centiferno": [
                 "L70"
             ],
             "bugbuzz": [
+                "M"
+            ],
+            "crunch": [
                 "M"
             ],
             "facade": [
@@ -212909,9 +205341,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "hyperbeam": [
-                "M"
-            ],
-            "leechlife": [
                 "M"
             ],
             "overheat": [
@@ -212932,9 +205361,6 @@ exports.BattleLearnsets = {
             "willowisp": [
                 "M"
             ],
-            "xscissor": [
-                "M"
-            ],
             "attract": [
                 "T"
             ],
@@ -212942,6 +205368,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "firefang": [
+                "T"
+            ],
+            "firespin": [
                 "T"
             ],
             "flareblitz": [
@@ -212969,12 +205398,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scald": [
-                "T"
-            ],
-            "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -212996,6 +205419,10 @@ exports.BattleLearnsets = {
     },
     "centiskorchgigantamax": {
         "learnset": {
+            "skittersmack": [
+                "L0",
+                "T"
+            ],
             "inferno": [
                 "L1"
             ],
@@ -213023,27 +205450,27 @@ exports.BattleLearnsets = {
             "slam": [
                 "L32"
             ],
-            "firespin": [
-                "L39",
-                "T"
+            "firelash": [
+                "L36"
             ],
-            "crunch": [
+            "leechlife": [
+                "L42",
+                "M"
+            ],
+            "xscissor": [
                 "L46",
                 "M"
             ],
-            "firelash": [
-                "L53"
-            ],
-            "lunge": [
-                "L60"
-            ],
             "burnup": [
-                "L67"
+                "L50"
             ],
             "centiferno": [
                 "L70"
             ],
             "bugbuzz": [
+                "M"
+            ],
+            "crunch": [
                 "M"
             ],
             "facade": [
@@ -213056,9 +205483,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "hyperbeam": [
-                "M"
-            ],
-            "leechlife": [
                 "M"
             ],
             "overheat": [
@@ -213079,9 +205503,6 @@ exports.BattleLearnsets = {
             "willowisp": [
                 "M"
             ],
-            "xscissor": [
-                "M"
-            ],
             "attract": [
                 "T"
             ],
@@ -213089,6 +205510,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "firefang": [
+                "T"
+            ],
+            "firespin": [
                 "T"
             ],
             "flareblitz": [
@@ -213116,12 +205540,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scald": [
-                "T"
-            ],
-            "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -214089,13 +206507,7 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "storedpower": [
@@ -214224,13 +206636,7 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "storedpower": [
@@ -214389,16 +206795,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "shadowclaw": [
@@ -214563,16 +206963,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "painsplit": [
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "shadowclaw": [
@@ -214710,9 +207104,6 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -214843,9 +207234,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowkick": [
-                "T"
-            ],
-            "mistyterrain": [
                 "T"
             ],
             "protect": [
@@ -215021,9 +207409,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "lowsweep": [
-                "T"
-            ],
-            "mistyterrain": [
                 "T"
             ],
             "protect": [
@@ -215216,9 +207601,6 @@ exports.BattleLearnsets = {
             "lowsweep": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
@@ -215308,9 +207690,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "helpinghand": [
-                "T"
-            ],
-            "mistyterrain": [
                 "T"
             ],
             "protect": [
@@ -215441,9 +207820,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "magicalleaf": [
-                "T"
-            ],
-            "mistyterrain": [
                 "T"
             ],
             "painsplit": [
@@ -215602,12 +207978,6 @@ exports.BattleLearnsets = {
             "knockoff": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -215726,9 +208096,6 @@ exports.BattleLearnsets = {
             "chargebeam": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -215748,9 +208115,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -215980,9 +208344,6 @@ exports.BattleLearnsets = {
             "skittersmack": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -216114,9 +208475,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -216124,9 +208482,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -216252,13 +208607,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -216396,13 +208745,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -216531,9 +208874,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "takedown": [
@@ -216667,9 +209007,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -216798,9 +209135,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "eerieimpulse": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "electroball": [
@@ -216990,9 +209324,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -217104,20 +209435,20 @@ exports.BattleLearnsets = {
             "stomp": [
                 "L20"
             ],
+            "ironhead": [
+                "L22",
+                "M"
+            ],
             "irondefense": [
                 "L25",
                 "T"
             ],
             "dig": [
-                "L30",
+                "L28",
                 "M"
             ],
             "strength": [
-                "L35",
-                "M"
-            ],
-            "ironhead": [
-                "L40",
+                "L34",
                 "M"
             ],
             "playrough": [
@@ -217183,9 +209514,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "stealthrock": [
@@ -217255,28 +209583,28 @@ exports.BattleLearnsets = {
                 "L37",
                 "M"
             ],
-            "ironhead": [
-                "L44",
+            "highhorsepower": [
+                "L40",
                 "M"
             ],
             "playrough": [
-                "L51",
+                "L44",
                 "M"
             ],
-            "highhorsepower": [
-                "L58",
+            "earthquake": [
+                "L48",
                 "M"
             ],
             "superpower": [
-                "L65"
+                "L55"
             ],
             "steelsurge": [
                 "L70"
             ],
-            "brickbreak": [
-                "M"
+            "doubleironbash": [
+                "L75"
             ],
-            "earthquake": [
+            "brickbreak": [
                 "M"
             ],
             "earthpower": [
@@ -217289,6 +209617,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "hyperbeam": [
+                "M"
+            ],
+            "ironhead": [
                 "M"
             ],
             "rest": [
@@ -217349,9 +209680,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smackdown": [
@@ -217424,28 +209752,28 @@ exports.BattleLearnsets = {
                 "L37",
                 "M"
             ],
-            "ironhead": [
-                "L44",
+            "highhorsepower": [
+                "L40",
                 "M"
             ],
             "playrough": [
-                "L51",
+                "L44",
                 "M"
             ],
-            "highhorsepower": [
-                "L58",
+            "earthquake": [
+                "L48",
                 "M"
             ],
             "superpower": [
-                "L65"
+                "L55"
             ],
             "steelsurge": [
                 "L70"
             ],
-            "brickbreak": [
-                "M"
+            "doubleironbash": [
+                "L75"
             ],
-            "earthquake": [
+            "brickbreak": [
                 "M"
             ],
             "earthpower": [
@@ -217458,6 +209786,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "hyperbeam": [
+                "M"
+            ],
+            "ironhead": [
                 "M"
             ],
             "rest": [
@@ -217518,9 +209849,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "smackdown": [
@@ -217684,9 +210012,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "risingvoltage": [
                 "T"
             ],
@@ -217697,9 +210022,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "thunderfang": [
@@ -217834,9 +210156,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -217856,9 +210175,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "risingvoltage": [
@@ -218028,9 +210344,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
                 "T"
             ],
@@ -218165,9 +210478,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "hail": [
-                "T"
-            ],
             "hydropump": [
                 "T"
             ],
@@ -218181,9 +210491,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "rockblast": [
@@ -218928,9 +211235,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "endure": [
                 "T"
             ],
@@ -219119,9 +211423,6 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "bodyslam": [
                 "T"
             ],
@@ -219256,9 +211557,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "irondefense": [
-                "T"
-            ],
-            "mistyterrain": [
                 "T"
             ],
             "protect": [
@@ -219419,9 +211717,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "irondefense": [
-                "T"
-            ],
-            "mistyterrain": [
                 "T"
             ],
             "protect": [
@@ -219605,19 +211900,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -219786,19 +212072,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -219942,13 +212219,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -220086,13 +212357,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -220804,9 +213069,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -221003,9 +213265,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -221188,9 +213447,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -221234,9 +213490,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -221409,9 +213662,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -221455,9 +213705,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -221579,9 +213826,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -221589,9 +213833,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -221862,9 +214103,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "smartstrike": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stompingtantrum": [
@@ -222139,9 +214377,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "gravity": [
                 "T"
             ],
@@ -222163,9 +214398,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -222176,9 +214408,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -222402,9 +214631,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "gravity": [
                 "T"
             ],
@@ -222438,9 +214664,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -222450,9 +214673,6 @@ exports.BattleLearnsets = {
             "smartstrike": [
                 "T"
             ],
-            "snowscape": [
-                "T"
-            ],
             "solarblade": [
                 "T"
             ],
@@ -222460,9 +214680,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -222676,9 +214893,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "gravity": [
                 "T"
             ],
@@ -222712,9 +214926,6 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -222728,9 +214939,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -222866,9 +215074,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "sludgebomb": [
                 "M"
             ],
@@ -222884,22 +215089,10 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -223029,9 +215222,6 @@ exports.BattleLearnsets = {
             "rest": [
                 "M"
             ],
-            "rocksmash": [
-                "M"
-            ],
             "sludgebomb": [
                 "M"
             ],
@@ -223047,22 +215237,10 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -223174,9 +215352,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "grasspledge": [
@@ -223316,9 +215491,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "grasspledge": [
@@ -223522,9 +215694,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "grasspledge": [
                 "T"
             ],
@@ -223702,9 +215871,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -223839,9 +216005,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -224042,9 +216205,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -224148,13 +216308,7 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -224281,13 +216435,7 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -224479,13 +216627,7 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -224618,13 +216760,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -224764,16 +216900,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -224913,16 +217043,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -225041,16 +217165,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -225202,9 +217320,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -225215,9 +217330,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -225318,13 +217430,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -225461,9 +217567,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -225474,9 +217577,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -225590,9 +217690,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -225609,12 +217706,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -225752,9 +217843,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -225780,12 +217868,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -225966,9 +218048,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -225999,13 +218078,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -226151,16 +218224,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -226309,16 +218376,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -226467,16 +218528,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "shadowclaw": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -226594,9 +218649,6 @@ exports.BattleLearnsets = {
             "icefang": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
@@ -226606,13 +218658,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -226745,9 +218791,6 @@ exports.BattleLearnsets = {
             "icefang": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "mudshot": [
                 "T"
             ],
@@ -226857,9 +218900,6 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -226870,9 +218910,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -226961,9 +218998,6 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "leafstorm": [
                 "T"
             ],
@@ -226974,9 +219008,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -227105,9 +219136,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "hypervoice": [
                 "T"
             ],
@@ -227121,9 +219149,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "weatherball": [
@@ -227269,9 +219294,6 @@ exports.BattleLearnsets = {
             "scaryface": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -227407,9 +219429,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -227549,9 +219568,6 @@ exports.BattleLearnsets = {
             "scaryface": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -227689,9 +219705,6 @@ exports.BattleLearnsets = {
             "scaryface": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -227800,16 +219813,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -227932,16 +219936,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -228100,19 +220095,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "smackdown": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -228211,9 +220197,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -228375,16 +220358,10 @@ exports.BattleLearnsets = {
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "spite": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -228576,9 +220553,6 @@ exports.BattleLearnsets = {
             "storedpower": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -228683,9 +220657,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -228696,9 +220667,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "waterpulse": [
@@ -228817,9 +220785,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -228833,9 +220798,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "waterpulse": [
@@ -228952,9 +220914,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "eerieimpulse": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "electroball": [
@@ -229105,9 +221064,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "endeavor": [
                 "T"
             ],
@@ -229248,12 +221204,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "psychicfangs": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -229402,13 +221352,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "spite": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -229548,13 +221492,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -229715,9 +221653,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -229725,9 +221660,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "skittersmack": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -229843,9 +221775,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "leafstorm": [
@@ -229973,9 +221902,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "grassyglide": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "leafstorm": [
@@ -230132,9 +222058,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "knockoff": [
                 "T"
             ],
@@ -230148,9 +222071,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -230304,9 +222224,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "knockoff": [
                 "T"
             ],
@@ -230320,9 +222237,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "scaryface": [
@@ -230471,13 +222385,7 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -230496,9 +222404,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -230588,9 +222493,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -230603,13 +222505,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -230732,9 +222628,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -230750,16 +222643,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "superfang": [
@@ -231048,22 +222935,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "skittersmack": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trick": [
@@ -231176,22 +223051,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -231361,22 +223224,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "seedbomb": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -231935,12 +223786,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
@@ -232062,12 +223907,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "stompingtantrum": [
@@ -232231,22 +224070,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -232360,9 +224190,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -232544,9 +224371,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "reversal": [
@@ -232739,9 +224563,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
                 "T"
             ],
@@ -232884,16 +224705,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -233056,16 +224868,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -233219,13 +225022,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -233357,9 +225154,6 @@ exports.BattleLearnsets = {
             "rockblast": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -233485,22 +225279,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -233641,22 +225426,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
                 "T"
             ],
             "spikes": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "endure": [
@@ -233774,19 +225550,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -233934,19 +225701,10 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -234265,12 +226023,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
@@ -234412,12 +226164,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "stompingtantrum": [
                 "T"
             ],
@@ -234545,16 +226291,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "storedpower": [
@@ -234692,9 +226429,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -234802,9 +226536,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
                 "T"
             ],
             "takedown": [
@@ -234970,9 +226701,6 @@ exports.BattleLearnsets = {
             "reversal": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -234983,9 +226711,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -235182,28 +226907,13 @@ exports.BattleLearnsets = {
             "imprison": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
             "psybeam": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stealthrock": [
@@ -235213,9 +226923,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -235371,9 +227078,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "hex": [
                 "T"
             ],
@@ -235399,9 +227103,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "bodyslam": [
@@ -235546,9 +227247,6 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "nightshade": [
                 "T"
             ],
@@ -235556,9 +227254,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "trickroom": [
@@ -235725,22 +227420,13 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "skittersmack": [
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -235877,9 +227563,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -235898,9 +227581,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -235911,9 +227591,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -236037,9 +227714,6 @@ exports.BattleLearnsets = {
             "bodypress": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -236065,9 +227739,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -236191,9 +227862,6 @@ exports.BattleLearnsets = {
             "avalanche": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -236207,12 +227875,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "waterpulse": [
@@ -236358,9 +228020,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "drainpunch": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "fling": [
@@ -236552,9 +228211,6 @@ exports.BattleLearnsets = {
             "dragontail": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "firefang": [
                 "T"
             ],
@@ -236579,13 +228235,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -236732,9 +228382,6 @@ exports.BattleLearnsets = {
             "confuseray": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -236757,9 +228404,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "toxicspikes": [
@@ -236940,9 +228584,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -236964,13 +228605,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "sandtomb": [
@@ -236986,9 +228621,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -237107,12 +228739,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
-            "snowscape": [
-                "T"
-            ],
             "bodyslam": [
                 "T"
             ],
@@ -237222,13 +228848,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "bodyslam": [
@@ -237381,16 +229001,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaleshot": [
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "stompingtantrum": [
@@ -237655,9 +229269,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -237785,9 +229396,6 @@ exports.BattleLearnsets = {
             "gigaimpact": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "hex": [
                 "T"
             ],
@@ -237803,9 +229411,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
@@ -237813,9 +229418,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "solarblade": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -237960,13 +229562,7 @@ exports.BattleLearnsets = {
             "psychicfangs": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scaryface": [
-                "T"
-            ],
-            "snowscape": [
                 "T"
             ],
             "takedown": [
@@ -238097,16 +229693,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "sandstorm": [
-                "T"
-            ],
             "scaryface": [
                 "T"
             ],
             "stealthrock": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -238259,9 +229849,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -238467,9 +230054,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -238640,9 +230224,6 @@ exports.BattleLearnsets = {
             "drainpunch": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "encore": [
                 "T"
             ],
@@ -238679,16 +230260,10 @@ exports.BattleLearnsets = {
             "magicalleaf": [
                 "T"
             ],
-            "mistyterrain": [
-                "T"
-            ],
             "protect": [
                 "T"
             ],
             "psybeam": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "reversal": [
@@ -238937,9 +230512,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -239109,9 +230681,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "eerieimpulse": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "electroball": [
@@ -239284,16 +230853,10 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "scald": [
                 "T"
             ],
             "scaryface": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -239438,9 +231001,6 @@ exports.BattleLearnsets = {
             "airslash": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "energyball": [
                 "T"
             ],
@@ -239448,9 +231008,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "gigaimpact": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "gravity": [
@@ -239466,9 +231023,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "protect": [
-                "T"
-            ],
-            "psychicterrain": [
                 "T"
             ],
             "reversal": [
@@ -239568,9 +231122,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "energyball": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "imprison": [
@@ -239688,9 +231239,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "energyball": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "imprison": [
@@ -239821,9 +231369,6 @@ exports.BattleLearnsets = {
             "energyball": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "imprison": [
                 "T"
             ],
@@ -239950,9 +231495,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "energyball": [
-                "T"
-            ],
-            "grassyterrain": [
                 "T"
             ],
             "imprison": [
@@ -240347,9 +231889,6 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "psychicterrain": [
-                "T"
-            ],
             "shadowclaw": [
                 "T"
             ],
@@ -240703,9 +232242,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -240727,13 +232263,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -240749,9 +232279,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -240895,9 +232422,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -240919,13 +232443,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -240941,9 +232459,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -241087,9 +232602,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -241111,13 +232623,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -241133,9 +232639,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -241279,9 +232782,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -241303,13 +232803,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -241325,9 +232819,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -241471,9 +232962,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -241495,13 +232983,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -241517,9 +232999,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -241663,9 +233142,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -241687,13 +233163,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -241709,9 +233179,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -241855,9 +233322,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -241879,13 +233343,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -241901,9 +233359,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -242047,9 +233502,6 @@ exports.BattleLearnsets = {
             "grassyglide": [
                 "T"
             ],
-            "grassyterrain": [
-                "T"
-            ],
             "helpinghand": [
                 "T"
             ],
@@ -242071,13 +233523,7 @@ exports.BattleLearnsets = {
             "protect": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "reversal": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -242093,9 +233539,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -242275,9 +233718,6 @@ exports.BattleLearnsets = {
             "stompingtantrum": [
                 "T"
             ],
-            "sunnyday": [
-                "T"
-            ],
             "takedown": [
                 "T"
             ],
@@ -242420,9 +233860,6 @@ exports.BattleLearnsets = {
             "eerieimpulse": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "electroball": [
                 "T"
             ],
@@ -242445,9 +233882,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "stompingtantrum": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -242588,9 +234022,6 @@ exports.BattleLearnsets = {
             "airslash": [
                 "T"
             ],
-            "electricterrain": [
-                "T"
-            ],
             "irondefense": [
                 "T"
             ],
@@ -242598,9 +234029,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "rockblast": [
-                "T"
-            ],
-            "sandstorm": [
                 "T"
             ],
             "scaryface": [
@@ -242733,9 +234161,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "airslash": [
-                "T"
-            ],
-            "electricterrain": [
                 "T"
             ],
             "expandingforce": [
@@ -242933,16 +234358,10 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -243119,16 +234538,10 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [
@@ -243305,16 +234718,10 @@ exports.BattleLearnsets = {
             "powergem": [
                 "T"
             ],
-            "raindance": [
-                "T"
-            ],
             "stealthrock": [
                 "T"
             ],
             "storedpower": [
-                "T"
-            ],
-            "sunnyday": [
                 "T"
             ],
             "takedown": [

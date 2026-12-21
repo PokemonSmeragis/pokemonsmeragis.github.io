@@ -2356,10 +2356,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Mist",
         "Mega Drain",
+        "Bubble Beam",
         "Fury Swipes",
-        "Bubble Beam"
+        "Leech Seed"
       ]
     },
     "Pkmn Ranger JENNA": {
@@ -2379,10 +2379,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Mist",
         "Mega Drain",
+        "Bubble Beam",
         "Fury Swipes",
-        "Bubble Beam"
+        "Leech Seed"
       ]
     },
     "Beauty OLIVIA": {
@@ -2550,9 +2550,9 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Horn Attack",
         "Scary Face",
         "Stomp",
+        "Rock Slide",
         "Rock Blast"
       ]
     }
@@ -3317,10 +3317,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Grass Whistle",
         "Sludge",
         "Giga Drain",
-        "Sweet Scent"
+        "Sweet Scent",
+        "Poison Drain"
       ]
     },
     "Cooltrainer F HOPE": {
@@ -4350,9 +4350,9 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Wrap",
         "Supersonic",
         "Water Pulse",
+        "Poison Drain",
         "Screech"
       ]
     },
@@ -4373,8 +4373,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Water Pulse",
         "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex"
       ]
@@ -4396,7 +4396,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex",
         "Acid Armor"
@@ -4419,7 +4419,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex",
         "Acid Armor"
@@ -4442,7 +4442,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex",
         "Acid Armor"
@@ -4465,8 +4465,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Water Pulse",
         "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex"
       ]
@@ -6375,9 +6375,9 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
+        "Twister",
         "Focus Energy",
         "Dragon Breath",
-        "Bubble Beam",
         "Agility"
       ]
     }
@@ -11236,10 +11236,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Absorb",
         "Bug Bite",
         "Morning Sun",
-        "Air Cutter"
+        "Air Cutter",
+        "Giga Drain"
       ]
     },
     "Twins MIU & YUKI": {
@@ -11259,8 +11259,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Morning Sun",
         "Air Cutter",
+        "Giga Drain",
         "Silver Wind",
         "Leech Life"
       ]
@@ -11892,10 +11892,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Quick Guard",
-        "Swift",
         "Air Cutter",
-        "Bite"
+        "Bite",
+        "Haze",
+        "Venoshock"
       ]
     },
     "Aqua Leader ARCHIE": {
@@ -11915,10 +11915,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Swift",
-        "Air Cutter",
         "Bite",
-        "Haze"
+        "Haze",
+        "Venoshock",
+        "Poison Jab"
       ]
     },
     "Magma Leader MAXIE (Mossdeep)": {
@@ -11938,10 +11938,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Swift",
-        "Air Cutter",
         "Bite",
-        "Haze"
+        "Haze",
+        "Venoshock",
+        "Poison Jab"
       ],
       "partners": [
         "Partner Rival STEVEN"
@@ -27173,7 +27173,7 @@ var SETDEX_SV = {
         "Double Team",
         "Aerial Ace",
         "Quick Guard",
-        "Agility"
+        "Protect"
       ]
     },
     "Expert M PAXTON": {
@@ -27196,7 +27196,7 @@ var SETDEX_SV = {
         "Double Team",
         "Aerial Ace",
         "Quick Guard",
-        "Agility"
+        "Protect"
       ]
     },
     "Cooltrainer M SAMUEL": {
@@ -27219,7 +27219,7 @@ var SETDEX_SV = {
         "Double Team",
         "Aerial Ace",
         "Quick Guard",
-        "Agility"
+        "Protect"
       ]
     }
   },
@@ -29437,10 +29437,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Aqua Ring",
         "Fury Attack",
         "Headbutt",
-        "Flail"
+        "Flail",
+        "Waterfall"
       ]
     },
     "Swimmer F KARA": {
@@ -29460,10 +29460,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Aqua Ring",
         "Fury Attack",
         "Headbutt",
-        "Flail"
+        "Flail",
+        "Waterfall"
       ]
     },
     "Swimmer F DEBRA": {
@@ -29483,10 +29483,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Aqua Ring",
         "Fury Attack",
         "Headbutt",
-        "Flail"
+        "Flail",
+        "Waterfall"
       ]
     },
     "Swimmer F CARLEE": {
@@ -29506,10 +29506,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Aqua Ring",
         "Fury Attack",
         "Headbutt",
-        "Flail"
+        "Flail",
+        "Waterfall"
       ]
     },
     "Lady BRIANNA": {
@@ -29623,8 +29623,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Water Pulse",
         "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex"
       ]
@@ -29646,8 +29646,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Water Pulse",
         "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex"
       ]
@@ -29669,8 +29669,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Water Pulse",
         "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex"
       ]
@@ -29692,7 +29692,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex",
         "Acid Armor"
@@ -29715,7 +29715,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex",
         "Acid Armor"
@@ -29738,7 +29738,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Screech",
+        "Giga Drain",
         "Bubble Beam",
         "Hex",
         "Acid Armor"
@@ -29764,7 +29764,7 @@ var SETDEX_SV = {
         "Bubble Beam",
         "Hex",
         "Acid Armor",
-        "Poison Jab"
+        "Sludge Bomb"
       ]
     },
     "Champion WALLACE": {
@@ -40340,7 +40340,7 @@ var SETDEX_SV = {
         "Rest",
         "Snore",
         "Water Pulse",
-        "Amnesia"
+        "Mud Shot"
       ]
     }
   },
@@ -41011,8 +41011,8 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Twister",
-        "Focus Energy",
+        "Water Pulse",
+        "Icy Wind",
         "Dragon Breath",
         "Bubble Beam"
       ]
@@ -41034,7 +41034,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Focus Energy",
+        "Icy Wind",
         "Dragon Breath",
         "Bubble Beam",
         "Agility"
@@ -41057,7 +41057,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Focus Energy",
+        "Icy Wind",
         "Dragon Breath",
         "Bubble Beam",
         "Agility"
@@ -41275,8 +41275,8 @@ var SETDEX_SV = {
       "nature": null,
       "moves": [
         "Confuse Ray",
-        "Night Shade",
         "Psybeam",
+        "Air Cutter",
         "Psycho Shift"
       ]
     },
@@ -41298,8 +41298,8 @@ var SETDEX_SV = {
       "nature": null,
       "moves": [
         "Confuse Ray",
-        "Night Shade",
         "Psybeam",
+        "Air Cutter",
         "Psycho Shift"
       ]
     },
@@ -41320,7 +41320,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Psybeam",
+        "Air Cutter",
         "Psycho Shift",
         "Power Swap",
         "Heal Pulse"

@@ -1231,9 +1231,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Run Away",
-            "1": "Guts",
-            "H": "Hustle"
+            "0": "Hustle",
+            "1": "Adaptability",
+            "H": "Guts"
         },
         "color": "Purple",
         "name": "Rattata",
@@ -1278,9 +1278,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Run Away",
-            "1": "Guts",
-            "H": "Hustle"
+            "0": "Hustle",
+            "1": "Adaptability",
+            "H": "Guts"
         },
         "color": "Brown",
         "name": "Raticate",
@@ -4144,8 +4144,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Technician",
+            "0": "Technician",
             "H": "Unnerve"
         },
         "color": "Yellow",
@@ -4214,7 +4213,7 @@ exports.BattlePokedex = {
             "Persian-Alola"
         ],
         "prevo": "Meowth",
-        "evoLevel": 20,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -4247,8 +4246,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Technician",
+            "0": "Technician",
             "H": "Rattled"
         },
         "color": "Gray",
@@ -4334,8 +4332,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Tough Claws",
+            "0": "Tough Claws",
             "H": "Unnerve"
         },
         "color": "Brown",
@@ -4418,8 +4415,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Technician",
+            "0": "Technician",
             "H": "Unnerve"
         },
         "color": "Yellow",
@@ -4458,8 +4454,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Damp",
-            "1": "Cloud Nine",
+            "0": "Mind Power",
+            "1": "Own Tempo",
             "H": "Swift Swim"
         },
         "color": "Yellow",
@@ -4500,7 +4496,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Damp",
-            "1": "Cloud Nine",
+            "1": "Own Tempo",
             "H": "Swift Swim"
         },
         "color": "Blue",
@@ -4508,7 +4504,7 @@ exports.BattlePokedex = {
         "heightm": 1.7,
         "weightkg": 76.6,
         "prevo": "Psyduck",
-        "evoLevel": 33,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -4631,9 +4627,9 @@ exports.BattlePokedex = {
         "heightm": 1.2,
         "weightkg": 56.0,
         "prevo": "Primeape",
-        "evoLevel": 0,
+        "evoLevel": 60,
         "evoType": "level",
-        "evoCondition": "used move x times"
+        "evoCondition": ""
     },
     "growlithe": {
         "num": 58,
@@ -5546,7 +5542,7 @@ exports.BattlePokedex = {
         "heightm": 1.6,
         "weightkg": 55.0,
         "prevo": "Tentacool",
-        "evoLevel": 30,
+        "evoLevel": 25,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -5870,7 +5866,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Flame Body",
-            "1": "Flash Fire",
             "H": "Reckless"
         },
         "color": "Yellow",
@@ -5918,7 +5913,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Flame Body",
-            "1": "Flash Fire",
             "H": "Reckless"
         },
         "color": "Yellow",
@@ -6126,7 +6120,7 @@ exports.BattlePokedex = {
             "Slowbro-Galar"
         ],
         "prevo": "Slowpoke",
-        "evoLevel": 37,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -7004,8 +6998,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Shell Armor",
-            "1": "Skill Link",
-            "H": "Overcoat"
+            "H": "Skill Link"
         },
         "color": "Purple",
         "name": "Shellder",
@@ -7046,8 +7039,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Shell Armor",
-            "1": "Skill Link",
-            "H": "Overcoat"
+            "H": "Skill Link"
         },
         "color": "Purple",
         "name": "Cloyster",
@@ -7309,7 +7301,7 @@ exports.BattlePokedex = {
     "steelix": {
         "num": 208,
         "baseStats": {
-            "hp": 75,
+            "hp": 95,
             "atk": 105,
             "def": 200,
             "spe": 30,
@@ -7505,8 +7497,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Hyper Cutter",
-            "1": "Shell Armor",
+            "0": "Shell Armor",
             "H": "Sheer Force"
         },
         "color": "Red",
@@ -7545,8 +7536,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Hyper Cutter",
-            "1": "Shell Armor",
+            "0": "Shell Armor",
             "H": "Sheer Force"
         },
         "color": "Red",
@@ -7562,7 +7552,7 @@ exports.BattlePokedex = {
             "Kingler-Gigantamax"
         ],
         "prevo": "Krabby",
-        "evoLevel": 28,
+        "evoLevel": 24,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -7937,9 +7927,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Rock Head",
+            "0": "Battle Armor",
             "1": "Lightning Rod",
-            "H": "Battle Armor"
+            "H": "Rock Head"
         },
         "color": "Brown",
         "name": "Cubone",
@@ -7981,9 +7971,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Rock Head",
+            "0": "Battle Armor",
             "1": "Lightning Rod",
-            "H": "Battle Armor"
+            "H": "Rock Head"
         },
         "color": "Brown",
         "name": "Marowak",
@@ -8921,9 +8911,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
+            "0": "Damp",
             "1": "Sniper",
-            "H": "Damp"
+            "H": "Swift Swim"
         },
         "color": "Blue",
         "name": "Horsea",
@@ -8964,9 +8954,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Poison Point",
+            "0": "Damp",
             "1": "Sniper",
-            "H": "Damp"
+            "H": "Swift Swim"
         },
         "color": "Blue",
         "name": "Seadra",
@@ -8984,10 +8974,10 @@ exports.BattlePokedex = {
         "num": 230,
         "baseStats": {
             "hp": 95,
-            "atk": 95,
+            "atk": 85,
             "def": 95,
             "spe": 115,
-            "spa": 105,
+            "spa": 115,
             "spd": 95
         },
         "types": [
@@ -9013,9 +9003,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
+            "0": "Damp",
             "1": "Sniper",
-            "H": "Damp"
+            "H": "Swift Swim"
         },
         "color": "Blue",
         "name": "Kingdra",
@@ -9030,7 +9020,7 @@ exports.BattlePokedex = {
         "num": 118,
         "baseStats": {
             "hp": 45,
-            "atk": 102,
+            "atk": 92,
             "def": 70,
             "spe": 85,
             "spa": 35,
@@ -9043,9 +9033,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -9073,7 +9061,7 @@ exports.BattlePokedex = {
         "baseStats": {
             "hp": 80,
             "atk": 102,
-            "def": 65,
+            "def": 70,
             "spe": 90,
             "spa": 65,
             "spd": 80
@@ -9107,7 +9095,7 @@ exports.BattlePokedex = {
         "heightm": 1.3,
         "weightkg": 39.0,
         "prevo": "Goldeen",
-        "evoLevel": 20,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -11215,8 +11203,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Thick Fat",
+            "0": "Thick Fat",
             "H": "Gluttony"
         },
         "color": "Black",
@@ -12512,7 +12499,7 @@ exports.BattlePokedex = {
         "heightm": 1.8,
         "weightkg": 32.5,
         "prevo": "Sentret",
-        "evoLevel": 15,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -13040,7 +13027,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Synchronize",
+            "0": "Magic Guard",
             "1": "Insomnia",
             "H": "Magic Bounce"
         },
@@ -13049,7 +13036,7 @@ exports.BattlePokedex = {
         "heightm": 1.5,
         "weightkg": 15.0,
         "prevo": "Natu",
-        "evoLevel": 25,
+        "evoLevel": 24,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -13589,7 +13576,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Run Away",
-            "1": "Pickup",
+            "1": "Technician",
             "H": "Skill Link"
         },
         "color": "Purple",
@@ -14799,9 +14786,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Poison Point",
-            "1": "Swift Swim",
-            "H": "Intimidate"
+            "0": "Intimidate",
+            "H": "Swift Swim"
         },
         "color": "Gray",
         "name": "Qwilfish",
@@ -14847,8 +14833,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Poison Point",
-            "1": "Swift Swim",
-            "H": "Intimidate"
+            "H": "Swift Swim"
         },
         "color": "Black",
         "name": "Qwilfish-Hisui",
@@ -14890,8 +14875,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Poison Point",
-            "1": "Swift Swim",
-            "H": "Intimidate"
+            "H": "Swift Swim"
         },
         "color": "Black",
         "name": "Overqwil",
@@ -15233,9 +15217,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Quick Feet",
-            "H": "Honey Gather"
+            "0": "Quick Feet",
+            "H": "Guts"
         },
         "color": "Brown",
         "name": "Teddiursa",
@@ -15680,12 +15663,12 @@ exports.BattlePokedex = {
     "cursola": {
         "num": 864,
         "baseStats": {
-            "hp": 60,
+            "hp": 75,
             "atk": 95,
-            "def": 50,
+            "def": 60,
             "spe": 30,
             "spa": 145,
-            "spd": 130
+            "spd": 140
         },
         "types": [
             "Ghost"
@@ -15706,7 +15689,8 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Weak Armor",
-            "H": "Perish Body"
+            "1": "Perish Body",
+            "H": "Life Drainer"
         },
         "color": "White",
         "name": "Cursola",
@@ -16034,7 +16018,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Unnerve",
-            "1": "Flash Fire",
             "H": "Berserk"
         },
         "color": "Black",
@@ -16074,7 +16057,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Unnerve",
-            "1": "Flash Fire",
             "H": "Berserk"
         },
         "color": "Black",
@@ -16136,8 +16118,8 @@ exports.BattlePokedex = {
         "num": 231,
         "baseStats": {
             "hp": 90,
-            "atk": 60,
-            "def": 60,
+            "atk": 70,
+            "def": 70,
             "spe": 40,
             "spa": 40,
             "spd": 40
@@ -16159,9 +16141,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Sand Veil",
-            "H": "Rock Head"
+            "0": "Sturdy",
+            "1": "Rock Head",
+            "H": "Battle Armor"
         },
         "color": "Blue",
         "name": "Phanpy",
@@ -16201,7 +16183,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Sturdy",
             "1": "Sand Veil",
-            "H": "Rock Head"
+            "H": "Battle Armor"
         },
         "color": "Gray",
         "name": "Donphan",
@@ -17367,8 +17349,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Gluttony",
+            "0": "Gluttony",
             "H": "Quick Feet"
         },
         "color": "Brown",
@@ -17391,7 +17372,7 @@ exports.BattlePokedex = {
         "num": 264,
         "baseStats": {
             "hp": 78,
-            "atk": 70,
+            "atk": 80,
             "def": 61,
             "spe": 100,
             "spa": 50,
@@ -17416,8 +17397,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Gluttony",
+            "0": "Gluttony",
             "H": "Quick Feet"
         },
         "color": "White",
@@ -17433,7 +17413,7 @@ exports.BattlePokedex = {
             "Linoone-Galar"
         ],
         "prevo": "Zigzagoon",
-        "evoLevel": 20,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -17465,8 +17445,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Gluttony",
+            "0": "Gluttony",
             "H": "Quick Feet"
         },
         "color": "White",
@@ -17508,8 +17487,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Gluttony",
+            "0": "Gluttony",
             "H": "Quick Feet"
         },
         "color": "White",
@@ -18072,8 +18050,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Guts",
-            "H": "Scrappy"
+            "0": "Scrappy",
+            "H": "Guts"
         },
         "color": "Blue",
         "name": "Taillow",
@@ -18111,15 +18089,15 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Guts",
-            "H": "Scrappy"
+            "0": "Scrappy",
+            "H": "Guts"
         },
         "color": "Blue",
         "name": "Swellow",
         "heightm": 0.7,
         "weightkg": 19.8,
         "prevo": "Taillow",
-        "evoLevel": 22,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -18552,7 +18530,7 @@ exports.BattlePokedex = {
         "heightm": 0.8,
         "weightkg": 3.6,
         "prevo": "Surskit",
-        "evoLevel": 21,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -25180,7 +25158,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Run Away",
-            "1": "Pickup",
+            "1": "Illuminate",
             "H": "Volt Absorb"
         },
         "color": "White",
@@ -26689,7 +26667,7 @@ exports.BattlePokedex = {
         "heightm": 1.2,
         "weightkg": 24.0,
         "prevo": "Finneon",
-        "evoLevel": 24,
+        "evoLevel": 20,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -28848,7 +28826,7 @@ exports.BattlePokedex = {
         "heightm": 1.1,
         "weightkg": 27.0,
         "prevo": "Patrat",
-        "evoLevel": 20,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -28880,7 +28858,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Vital Spirit",
-            "1": "Pickup",
             "H": "Run Away"
         },
         "color": "Brown",
@@ -29442,7 +29419,7 @@ exports.BattlePokedex = {
         "heightm": 0.6,
         "weightkg": 15.0,
         "prevo": "Pidove",
-        "evoLevel": 21,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": "",
         "evos": [
@@ -36732,15 +36709,16 @@ exports.BattlePokedex = {
     "bunnelby": {
         "num": 659,
         "baseStats": {
-            "hp": 38,
-            "atk": 36,
-            "def": 38,
-            "spe": 57,
+            "hp": 50,
+            "atk": 30,
+            "def": 50,
+            "spe": 70,
             "spa": 32,
-            "spd": 36
+            "spd": 50
         },
         "types": [
-            "Normal"
+            "Normal",
+            "Ground"
         ],
         "evYields": {
             "spe": 1
@@ -36756,9 +36734,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Adaptability",
-            "1": "Cheek Pouch",
-            "H": "Huge Power"
+            "0": "Huge Power",
+            "H": "Cheek Pouch"
         },
         "color": "Brown",
         "name": "Bunnelby",
@@ -36771,7 +36748,7 @@ exports.BattlePokedex = {
     "diggersby": {
         "num": 660,
         "baseStats": {
-            "hp": 85,
+            "hp": 100,
             "atk": 60,
             "def": 77,
             "spe": 78,
@@ -37482,7 +37459,7 @@ exports.BattlePokedex = {
         "heightm": 1.7,
         "weightkg": 91.0,
         "prevo": "Skiddo",
-        "evoLevel": 32,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -38330,7 +38307,7 @@ exports.BattlePokedex = {
         "heightm": 1.8,
         "weightkg": 81.5,
         "prevo": "Skrelp",
-        "evoLevel": 35,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -38725,7 +38702,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Cheek Pouch",
-            "1": "Pickup",
             "H": "Plus"
         },
         "color": "Yellow",
@@ -39152,8 +39128,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39205,8 +39180,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39248,8 +39222,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39293,8 +39266,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39336,8 +39308,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39389,8 +39360,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39432,8 +39402,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39477,8 +39446,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
-            "1": "Frisk",
+            "0": "Frisk",
             "H": "Insomnia"
         },
         "color": "Brown",
@@ -39698,8 +39666,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "1": "Infiltrator",
+            "0": "Infiltrator",
             "H": "Punk Rock"
         },
         "color": "Purple",
@@ -39707,7 +39674,7 @@ exports.BattlePokedex = {
         "heightm": 1.5,
         "weightkg": 85.0,
         "prevo": "Noibat",
-        "evoLevel": 34,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -40566,7 +40533,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Keen Eye",
             "1": "Skill Link",
-            "H": "Pickup"
+            "H": "Sheer Force"
         },
         "color": "Black",
         "name": "Pikipek",
@@ -40608,7 +40575,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Keen Eye",
             "1": "Skill Link",
-            "H": "Pickup"
+            "H": "Sheer Force"
         },
         "color": "Black",
         "name": "Trumbeak",
@@ -45859,12 +45826,12 @@ exports.BattlePokedex = {
     "skwovet": {
         "num": 819,
         "baseStats": {
-            "hp": 70,
-            "atk": 55,
-            "def": 55,
+            "hp": 80,
+            "atk": 65,
+            "def": 65,
             "spe": 25,
             "spa": 35,
-            "spd": 35
+            "spd": 55
         },
         "types": [
             "Normal"
@@ -45933,7 +45900,7 @@ exports.BattlePokedex = {
         "heightm": 0.6,
         "weightkg": 6.0,
         "prevo": "Skwovet",
-        "evoLevel": 24,
+        "evoLevel": 20,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -47852,7 +47819,7 @@ exports.BattlePokedex = {
             "Centiskorch-Gigantamax"
         ],
         "prevo": "Sizzlipede",
-        "evoLevel": 28,
+        "evoLevel": 24,
         "evoType": "level",
         "evoCondition": ""
     },
@@ -51309,7 +51276,6 @@ exports.BattlePokedex = {
         "gender": "N",
         "abilities": {
             "0": "Run Away",
-            "1": "Pickup",
             "H": "Own Tempo"
         },
         "color": "White",
@@ -53400,7 +53366,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pickup",
+            "0": "Guard Dog",
             "H": "Fluffy"
         },
         "color": "White",

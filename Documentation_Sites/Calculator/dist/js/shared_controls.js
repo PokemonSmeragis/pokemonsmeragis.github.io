@@ -1135,6 +1135,13 @@ $(".move-selector").change(function () {
       moveGroupObj.children(".stat-drops").hide();
     }
   }
+	// Fury Cutter (EFFECT_FURY_CUTTER): menu per gli usi consecutivi, la potenza si raddoppia (max 3 usi)
+	var $furyCutter = moveGroupObj.children(".fury-cutter");
+	if (moveName === "Fury Cutter") {
+		$furyCutter.show();
+	} else {
+		$furyCutter.hide().val("1");
+	}
 	moveGroupObj.children(".move-z").prop("checked", false);
 });
 
@@ -2280,6 +2287,12 @@ function getMoveDetails(moveInfo, species, ability, item, useMax) {
 	if (moveName === "Retaliate" && $("#aiFirstTurn").prop("checked")) {
 		var slotId = moveInfo.closest(".poke-info").attr("id");
 		if (slotId === "p2" || slotId === "p4") overrides.basePower *= 2;
+	}
+	// Fury Cutter (CalcFuryCutterBasePower): potenza x2 per ogni uso consecutivo dopo il primo,
+	// contatore massimo 3 (B_UPDATED_MOVE_DATA >= GEN_6) -> 40 / 80 / 160
+	if (moveName === "Fury Cutter") {
+		var furyUses = Math.min(Math.max(+moveInfo.find(".fury-cutter").val() || 1, 1), 3);
+		overrides.basePower *= Math.pow(2, furyUses - 1);
 	}
 
 	return new calc.Move(gen, moveName, {

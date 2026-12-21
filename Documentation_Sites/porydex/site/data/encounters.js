@@ -76,7 +76,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "rattataalola",
+                    "species": "zigzagoon",
                     "minLvl": 4,
                     "maxLvl": 5
                 },
@@ -86,17 +86,17 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "zigzagoongalar",
+                    "species": "skwovet",
                     "minLvl": 4,
                     "maxLvl": 5
                 },
                 {
-                    "species": "yungoos",
+                    "species": "sentret",
                     "minLvl": 4,
                     "maxLvl": 5
                 },
                 {
-                    "species": "yungoos",
+                    "species": "sentret",
                     "minLvl": 4,
                     "maxLvl": 5
                 },
@@ -142,12 +142,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "purrloin",
+                    "species": "yamper",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "skitty",
+                    "species": "yamper",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
@@ -247,22 +247,32 @@ exports.BattleLocationdex = {
             "baseRate": 20,
             "encs": [
                 {
-                    "species": "mareep",
+                    "species": "stufful",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
                 {
-                    "species": "mareep",
+                    "species": "sizzlipede",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
                 {
-                    "species": "wooloo",
+                    "species": "houndour",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
                 {
-                    "species": "lechonk",
+                    "species": "houndour",
+                    "minLvl": 4,
+                    "maxLvl": 6
+                },
+                {
+                    "species": "ponyta",
+                    "minLvl": 4,
+                    "maxLvl": 6
+                },
+                {
+                    "species": "ponyta",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
@@ -272,37 +282,27 @@ exports.BattleLocationdex = {
                     "maxLvl": 6
                 },
                 {
-                    "species": "stufful",
+                    "species": "sizzlipede",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
                 {
-                    "species": "purrloin",
+                    "species": "darumaka",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
                 {
-                    "species": "purrloin",
+                    "species": "darumaka",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
                 {
-                    "species": "poochyena",
+                    "species": "charmander",
                     "minLvl": 4,
                     "maxLvl": 6
                 },
                 {
-                    "species": "poochyena",
-                    "minLvl": 4,
-                    "maxLvl": 6
-                },
-                {
-                    "species": "bidoof",
-                    "minLvl": 4,
-                    "maxLvl": 6
-                },
-                {
-                    "species": "bidoof",
+                    "species": "charmander",
                     "minLvl": 4,
                     "maxLvl": 10
                 }
@@ -343,7 +343,7 @@ exports.BattleLocationdex = {
             "baseRate": 100,
             "encs": [
                 {
-                    "species": "psyduck",
+                    "species": "tentacool",
                     "minLvl": 5,
                     "maxLvl": 6
                 },
@@ -363,12 +363,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "shellos",
+                    "species": "slowpoke",
                     "minLvl": 3,
                     "maxLvl": 5
                 },
                 {
-                    "species": "shellos",
+                    "species": "psyduck",
                     "minLvl": 3,
                     "maxLvl": 5
                 },
@@ -378,7 +378,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "slowpoke",
+                    "species": "psyduck",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -406,17 +406,17 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "fidough",
+                    "species": "pancham",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "growlithe",
+                    "species": "mankey",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "yamper",
+                    "species": "skiddo",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
@@ -431,32 +431,32 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "shinx",
+                    "species": "pancham",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "shinx",
+                    "species": "skiddo",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "growlithe",
+                    "species": "mankey",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "growlithe",
+                    "species": "chespin",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "sunkern",
+                    "species": "chespin",
                     "minLvl": 5,
                     "maxLvl": 10
                 },
                 {
-                    "species": "sunkern",
+                    "species": "chespin",
                     "minLvl": 5,
                     "maxLvl": 10
                 }
@@ -1317,7 +1317,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 14
                 },
                 {
-                    "species": "mareep",
+                    "species": "oddish",
                     "minLvl": 12,
                     "maxLvl": 14
                 },
@@ -1327,17 +1327,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 14
                 },
                 {
-                    "species": "abra",
-                    "minLvl": 12,
-                    "maxLvl": 14
-                },
-                {
-                    "species": "venonat",
-                    "minLvl": 12,
-                    "maxLvl": 14
-                },
-                {
                     "species": "oddish",
+                    "minLvl": 12,
+                    "maxLvl": 14
+                },
+                {
+                    "species": "pidgey",
                     "minLvl": 12,
                     "maxLvl": 14
                 },
@@ -1357,7 +1352,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 14
                 },
                 {
-                    "species": "rockruffowntempo",
+                    "species": "grubbin",
+                    "minLvl": 12,
+                    "maxLvl": 14
+                },
+                {
+                    "species": "rockruff",
                     "minLvl": 12,
                     "maxLvl": 14
                 },
@@ -1818,7 +1818,7 @@ exports.BattleLocationdex = {
             "baseRate": 10,
             "encs": [
                 {
-                    "species": "whismur",
+                    "species": "cufant",
                     "minLvl": 6,
                     "maxLvl": 6
                 },
@@ -1828,12 +1828,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 7
                 },
                 {
-                    "species": "geodude",
+                    "species": "onix",
                     "minLvl": 6,
                     "maxLvl": 6
                 },
                 {
-                    "species": "geodude",
+                    "species": "aron",
                     "minLvl": 6,
                     "maxLvl": 6
                 },
@@ -3198,7 +3198,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 15
                 },
                 {
-                    "species": "psyduck",
+                    "species": "shellder",
                     "minLvl": 10,
                     "maxLvl": 15
                 },
@@ -3223,7 +3223,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 15
                 },
                 {
-                    "species": "qwilfish",
+                    "species": "chewtle",
                     "minLvl": 10,
                     "maxLvl": 15
                 },
@@ -8824,7 +8824,7 @@ exports.BattleLocationdex = {
             "baseRate": 10,
             "encs": [
                 {
-                    "species": "yamper",
+                    "species": "wurmple",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
@@ -8834,7 +8834,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "wurmple",
+                    "species": "deerling",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
@@ -8844,17 +8844,17 @@ exports.BattleLocationdex = {
                     "maxLvl": 10
                 },
                 {
-                    "species": "fidough",
+                    "species": "hoothoot",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
                 {
-                    "species": "glameow",
+                    "species": "poochyena",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
                 {
-                    "species": "smoliv",
+                    "species": "growlithe",
                     "minLvl": 8,
                     "maxLvl": 10
                 },
@@ -8920,17 +8920,7 @@ exports.BattleLocationdex = {
             "baseRate": 100,
             "encs": [
                 {
-                    "species": "ducklett",
-                    "minLvl": 10,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "ducklett",
-                    "minLvl": 10,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "dewpider",
+                    "species": "wishiwashi",
                     "minLvl": 10,
                     "maxLvl": 15
                 },
@@ -8941,6 +8931,16 @@ exports.BattleLocationdex = {
                 },
                 {
                     "species": "arrokuda",
+                    "minLvl": 10,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "surskit",
+                    "minLvl": 10,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "sobble",
                     "minLvl": 10,
                     "maxLvl": 15
                 },
@@ -11349,32 +11349,12 @@ exports.BattleLocationdex = {
             "baseRate": 100,
             "encs": [
                 {
-                    "species": "luvdisc",
-                    "minLvl": 3,
-                    "maxLvl": 5
-                },
-                {
-                    "species": "luvdisc",
+                    "species": "psyduck",
                     "minLvl": 3,
                     "maxLvl": 5
                 },
                 {
                     "species": "goldeen",
-                    "minLvl": 3,
-                    "maxLvl": 5
-                },
-                {
-                    "species": "goldeen",
-                    "minLvl": 3,
-                    "maxLvl": 5
-                },
-                {
-                    "species": "finneon",
-                    "minLvl": 3,
-                    "maxLvl": 5
-                },
-                {
-                    "species": "finneon",
                     "minLvl": 3,
                     "maxLvl": 5
                 },
@@ -11385,6 +11365,26 @@ exports.BattleLocationdex = {
                 },
                 {
                     "species": "lotad",
+                    "minLvl": 3,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "goldeen",
+                    "minLvl": 3,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "surskit",
+                    "minLvl": 3,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "psyduck",
+                    "minLvl": 3,
+                    "maxLvl": 5
+                },
+                {
+                    "species": "surskit",
                     "minLvl": 3,
                     "maxLvl": 5
                 },
@@ -11478,7 +11478,12 @@ exports.BattleLocationdex = {
             "baseRate": 10,
             "encs": [
                 {
-                    "species": "smoliv",
+                    "species": "fomantis",
+                    "minLvl": 13,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "budew",
                     "minLvl": 13,
                     "maxLvl": 15
                 },
@@ -11488,26 +11493,6 @@ exports.BattleLocationdex = {
                     "maxLvl": 15
                 },
                 {
-                    "species": "petilil",
-                    "minLvl": 13,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "petilil",
-                    "minLvl": 13,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "budew",
-                    "minLvl": 13,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "budew",
-                    "minLvl": 13,
-                    "maxLvl": 15
-                },
-                {
                     "species": "bellsprout",
                     "minLvl": 13,
                     "maxLvl": 15
@@ -11518,12 +11503,27 @@ exports.BattleLocationdex = {
                     "maxLvl": 15
                 },
                 {
-                    "species": "fomantis",
+                    "species": "petilil",
                     "minLvl": 13,
                     "maxLvl": 15
                 },
                 {
                     "species": "fomantis",
+                    "minLvl": 13,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "bellsprout",
+                    "minLvl": 13,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "budew",
+                    "minLvl": 13,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "bounsweet",
                     "minLvl": 13,
                     "maxLvl": 15
                 },
@@ -11554,12 +11554,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 8
                 },
                 {
-                    "species": "meowthalola",
+                    "species": "meowthgalar",
                     "minLvl": 5,
                     "maxLvl": 8
                 },
                 {
-                    "species": "meowthgalar",
+                    "species": "meowthalola",
                     "minLvl": 5,
                     "maxLvl": 8
                 },
@@ -11620,32 +11620,12 @@ exports.BattleLocationdex = {
             "baseRate": 20,
             "encs": [
                 {
-                    "species": "geodude",
+                    "species": "rhyhorn",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
                 {
                     "species": "rockruff",
-                    "minLvl": 12,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "phanpy",
-                    "minLvl": 12,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "rockruffowntempo",
-                    "minLvl": 12,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "woobat",
-                    "minLvl": 12,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "noibat",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
@@ -11660,7 +11640,27 @@ exports.BattleLocationdex = {
                     "maxLvl": 15
                 },
                 {
-                    "species": "aron",
+                    "species": "noibat",
+                    "minLvl": 12,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "woobat",
+                    "minLvl": 12,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "phanpy",
+                    "minLvl": 12,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "phanpy",
+                    "minLvl": 12,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "glimmet",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
@@ -11685,7 +11685,7 @@ exports.BattleLocationdex = {
             "baseRate": 4,
             "encs": [
                 {
-                    "species": "psyduck",
+                    "species": "slowpokegalar",
                     "minLvl": 30,
                     "maxLvl": 40
                 },
@@ -11745,22 +11745,22 @@ exports.BattleLocationdex = {
             "baseRate": 100,
             "encs": [
                 {
-                    "species": "tentacool",
-                    "minLvl": 12,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "tentacool",
-                    "minLvl": 12,
-                    "maxLvl": 15
-                },
-                {
-                    "species": "qwilfish",
-                    "minLvl": 12,
-                    "maxLvl": 15
-                },
-                {
                     "species": "corsola",
+                    "minLvl": 12,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "slowpokegalar",
+                    "minLvl": 12,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "remoraid",
+                    "minLvl": 12,
+                    "maxLvl": 15
+                },
+                {
+                    "species": "remoraid",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
@@ -11770,22 +11770,22 @@ exports.BattleLocationdex = {
                     "maxLvl": 15
                 },
                 {
-                    "species": "remoraid",
+                    "species": "corsolagalar",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
                 {
-                    "species": "remoraid",
+                    "species": "corsola",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
                 {
-                    "species": "mantyke",
+                    "species": "alomomola",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
                 {
-                    "species": "mantyke",
+                    "species": "alomomola",
                     "minLvl": 12,
                     "maxLvl": 15
                 },
