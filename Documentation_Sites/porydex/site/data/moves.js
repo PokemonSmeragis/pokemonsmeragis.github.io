@@ -3989,7 +3989,7 @@ exports.BattleMovedex = {
         "name": "Pursuit",
         "shortDesc": "Inflicts bad damage if used on a foe switching out.",
         "desc": "Inflicts bad damage if used on a foe switching out.",
-        "basePower": 40,
+        "basePower": 60,
         "type": "Dark",
         "accuracy": 100,
         "pp": 20,

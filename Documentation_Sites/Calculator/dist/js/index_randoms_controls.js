@@ -311,7 +311,7 @@ function aiCopycatCandidates(pokemon) {
 		return names;
 	}
 	var last = $("#aiLastMove").val();
-	if (last) {
+	if (last && last !== "Copycat") {
 		names.push(last);
 	}
 	["p1", "p2", "p3", "p4"].forEach(function (slotId) {
@@ -347,6 +347,11 @@ function syncAiLastMoveOption() {
 		names.push(current);
 	}
 	$select.empty().append($("<option>").val("").text("None"));
+	// Ultima mossa chiamata da Copycat (gLastUsedMoveByCopycat): nella hack Copycat non la copia e fallisce.
+	if (hasCopycat) {
+		$select.append($("<option>").val("Copycat").text("Copycat (can't be copied)"));
+	}
+	names = names.filter(function (name) { return name !== "Copycat"; });
 	names.forEach(function (name) {
 		$select.append($("<option>").val(name).text(name));
 	});

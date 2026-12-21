@@ -11478,7 +11478,7 @@ exports.BattleLocationdex = {
             "baseRate": 10,
             "encs": [
                 {
-                    "species": "fomantis",
+                    "species": "shroomish",
                     "minLvl": 13,
                     "maxLvl": 15
                 },
@@ -11508,7 +11508,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 15
                 },
                 {
-                    "species": "fomantis",
+                    "species": "shroomish",
                     "minLvl": 13,
                     "maxLvl": 15
                 },

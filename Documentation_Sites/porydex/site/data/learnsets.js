@@ -72609,14 +72609,6 @@ exports.BattleLearnsets = {
             "furycutter": [
                 "L1"
             ],
-            "xscissor": [
-                "L1",
-                "M"
-            ],
-            "energyball": [
-                "L1",
-                "T"
-            ],
             "pound": [
                 "L1"
             ],
@@ -72638,8 +72630,12 @@ exports.BattleLearnsets = {
             "quickguard": [
                 "L15"
             ],
+            "bulletseed": [
+                "L19",
+                "M"
+            ],
             "assurance": [
-                "L20"
+                "L21"
             ],
             "razorleaf": [
                 "L25"
@@ -72669,9 +72665,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "brickbreak": [
-                "M"
-            ],
-            "bulletseed": [
                 "M"
             ],
             "crunch": [
@@ -72719,6 +72712,9 @@ exports.BattleLearnsets = {
             "trailblaze": [
                 "M"
             ],
+            "xscissor": [
+                "M"
+            ],
             "acrobatics": [
                 "T"
             ],
@@ -72732,6 +72728,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "drainpunch": [
+                "T"
+            ],
+            "energyball": [
                 "T"
             ],
             "fling": [
@@ -74173,6 +74172,10 @@ exports.BattleLearnsets = {
             "rockthrow": [
                 "L9"
             ],
+            "protect": [
+                "L14",
+                "T"
+            ],
             "rocksmash": [
                 "L15",
                 "M"
@@ -74265,9 +74268,6 @@ exports.BattleLearnsets = {
             "mudshot": [
                 "T"
             ],
-            "protect": [
-                "T"
-            ],
             "uproar": [
                 "T"
             ],
@@ -74306,6 +74306,10 @@ exports.BattleLearnsets = {
             "rocksmash": [
                 "L1",
                 "M"
+            ],
+            "protect": [
+                "L1",
+                "T"
             ],
             "tackle": [
                 "L1"
@@ -74428,9 +74432,6 @@ exports.BattleLearnsets = {
             "lowkick": [
                 "T"
             ],
-            "protect": [
-                "T"
-            ],
             "sandtomb": [
                 "T"
             ],
@@ -74481,6 +74482,10 @@ exports.BattleLearnsets = {
             "earthquake": [
                 "L1",
                 "M"
+            ],
+            "protect": [
+                "L1",
+                "T"
             ],
             "rocksmash": [
                 "L1",
@@ -74646,9 +74651,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "protect": [
                 "T"
             ],
             "sandtomb": [
@@ -74714,6 +74716,10 @@ exports.BattleLearnsets = {
                 "L1",
                 "M"
             ],
+            "protect": [
+                "L1",
+                "T"
+            ],
             "rocksmash": [
                 "L1",
                 "M"
@@ -74878,9 +74884,6 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "outrage": [
-                "T"
-            ],
-            "protect": [
                 "T"
             ],
             "sandtomb": [
@@ -80269,6 +80272,9 @@ exports.BattleLearnsets = {
             "stunspore": [
                 "L5"
             ],
+            "poisonpowder": [
+                "L5"
+            ],
             "leechseed": [
                 "L8"
             ],
@@ -80278,8 +80284,9 @@ exports.BattleLearnsets = {
             "headbutt": [
                 "L15"
             ],
-            "poisonpowder": [
-                "L19"
+            "poisondrain": [
+                "L18",
+                "M"
             ],
             "gigadrain": [
                 "L26",
@@ -130081,6 +130088,9 @@ exports.BattleLearnsets = {
             "leechseed": [
                 "L16"
             ],
+            "copycat": [
+                "L16"
+            ],
             "bite": [
                 "L19"
             ],
@@ -130462,6 +130472,9 @@ exports.BattleLearnsets = {
                 "L13"
             ],
             "yawn": [
+                "L16"
+            ],
+            "copycat": [
                 "L16"
             ],
             "bite": [
@@ -130854,6 +130867,9 @@ exports.BattleLearnsets = {
                 "L13"
             ],
             "watersport": [
+                "L16"
+            ],
+            "copycat": [
                 "L16"
             ],
             "bite": [
@@ -176197,6 +176213,10 @@ exports.BattleLearnsets = {
             "growl": [
                 "L1"
             ],
+            "bulletseed": [
+                "L1",
+                "M"
+            ],
             "peck": [
                 "L1"
             ],
@@ -176226,10 +176246,6 @@ exports.BattleLearnsets = {
             ],
             "drillpeck": [
                 "L32"
-            ],
-            "bulletseed": [
-                "L37",
-                "M"
             ],
             "featherdance": [
                 "L40",
@@ -182578,6 +182594,10 @@ exports.BattleLearnsets = {
                 "L16",
                 "T"
             ],
+            "rocksmash": [
+                "L18",
+                "M"
+            ],
             "strength": [
                 "L20",
                 "M"
@@ -182638,9 +182658,6 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "roar": [
-                "M"
-            ],
-            "rocksmash": [
                 "M"
             ],
             "rocktomb": [

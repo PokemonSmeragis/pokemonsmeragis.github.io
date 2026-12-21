@@ -2636,7 +2636,7 @@ var SETDEX_SV = {
       "ivs": {
         "hp": 31,
         "at": 30,
-        "df": 31,
+        "df": 30,
         "sa": 30,
         "sd": 31,
         "sp": 31
@@ -2646,7 +2646,7 @@ var SETDEX_SV = {
       "ability": "Sturdy",
       "nature": "Careful",
       "moves": [
-        "Hidden Power Grass",
+        "Hidden Power Water",
         "Explosion",
         "Sandstorm",
         "Spark"
@@ -2729,11 +2729,11 @@ var SETDEX_SV = {
       "aiOmniscient": true
     }
   },
-  "Lileep": {
+  "Corsola": {
     "Leader ROXANNE": {
       "index": 23,
       "slot": 3,
-      "level": "16",
+      "level": "17",
       "ivs": {
         "hp": 31,
         "at": 0,
@@ -2743,16 +2743,85 @@ var SETDEX_SV = {
         "sp": 31
       },
       "ivsSpecified": true,
-      "item": "Oran Berry",
-      "ability": "Storm Drain",
+      "item": "Rindo Berry",
+      "ability": "Regenerator",
       "nature": "Modest",
       "moves": [
-        "Giga Drain",
-        "Acid",
-        "Rock Tomb",
+        "Brine",
+        "Ancient Power",
+        "Icy Wind",
         "Recover"
       ],
       "aiOmniscient": true
+    },
+    "Tuber M CHANDLER": {
+      "index": 40,
+      "slot": 1,
+      "level": "24",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": null,
+      "ability": "Rough Skin",
+      "nature": null,
+      "moves": [
+        "Rock Slide",
+        "Icy Wind",
+        "Life Dew",
+        "Protect"
+      ]
+    },
+    "Tuber F LOLA": {
+      "index": 41,
+      "slot": 1,
+      "level": "22",
+      "ivs": {
+        "hp": 31,
+        "at": 0,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": true,
+      "item": null,
+      "ability": "Rough Skin",
+      "nature": null,
+      "moves": [
+        "Ancient Power",
+        "Bubble Beam",
+        "Life Dew",
+        "Protect"
+      ]
+    },
+    "Swimmer F KYLA": {
+      "index": 150,
+      "slot": 0,
+      "level": "52",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Rindo Berry",
+      "ability": "Rough Skin",
+      "nature": "Bold",
+      "moves": [
+        "Stealth Rock",
+        "Scald",
+        "Power Gem",
+        "Recover"
+      ]
     }
   },
   "Carkol": {
@@ -2785,7 +2854,7 @@ var SETDEX_SV = {
     "Leader ROXANNE": {
       "index": 23,
       "slot": 5,
-      "level": "17",
+      "level": "16",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -3827,7 +3896,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Stun Spore",
+        "Poison Powder",
         "Leech Seed",
         "Mega Drain",
         "Headbutt"
@@ -3850,10 +3919,10 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Stun Spore",
         "Leech Seed",
         "Mega Drain",
-        "Headbutt"
+        "Headbutt",
+        "Poison Drain"
       ]
     },
     "Beauty SHEILA": {
@@ -3876,7 +3945,7 @@ var SETDEX_SV = {
         "Leech Seed",
         "Mega Drain",
         "Headbutt",
-        "Poison Powder"
+        "Poison Drain"
       ]
     },
     "Pokemon Breeder F PAT": {
@@ -3899,7 +3968,7 @@ var SETDEX_SV = {
         "Leech Seed",
         "Mega Drain",
         "Headbutt",
-        "Poison Powder"
+        "Poison Drain"
       ]
     }
   },
@@ -6037,7 +6106,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Quick Guard",
+        "Bullet Seed",
         "Assurance",
         "Razor Leaf",
         "Giga Drain"
@@ -6060,7 +6129,7 @@ var SETDEX_SV = {
       "ability": null,
       "nature": null,
       "moves": [
-        "Quick Guard",
+        "Bullet Seed",
         "Assurance",
         "Razor Leaf",
         "Giga Drain"
@@ -7742,77 +7811,6 @@ var SETDEX_SV = {
         "Strength Sap",
         "Will-O-Wisp",
         "Hex"
-      ]
-    }
-  },
-  "Corsola": {
-    "Tuber M CHANDLER": {
-      "index": 40,
-      "slot": 1,
-      "level": "24",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": null,
-      "ability": "Rough Skin",
-      "nature": null,
-      "moves": [
-        "Rock Slide",
-        "Icy Wind",
-        "Life Dew",
-        "Protect"
-      ]
-    },
-    "Tuber F LOLA": {
-      "index": 41,
-      "slot": 1,
-      "level": "22",
-      "ivs": {
-        "hp": 31,
-        "at": 0,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": true,
-      "item": null,
-      "ability": "Rough Skin",
-      "nature": null,
-      "moves": [
-        "Ancient Power",
-        "Bubble Beam",
-        "Life Dew",
-        "Protect"
-      ]
-    },
-    "Swimmer F KYLA": {
-      "index": 150,
-      "slot": 0,
-      "level": "52",
-      "ivs": {
-        "hp": 31,
-        "at": 31,
-        "df": 31,
-        "sa": 31,
-        "sd": 31,
-        "sp": 31
-      },
-      "ivsSpecified": false,
-      "item": "Rindo Berry",
-      "ability": "Rough Skin",
-      "nature": "Bold",
-      "moves": [
-        "Stealth Rock",
-        "Scald",
-        "Power Gem",
-        "Recover"
       ]
     }
   },

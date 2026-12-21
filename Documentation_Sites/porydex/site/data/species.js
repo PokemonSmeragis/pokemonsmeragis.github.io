@@ -784,9 +784,7 @@ exports.BattlePokedex = {
             "spa": 2,
             "spd": 1
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -835,9 +833,7 @@ exports.BattlePokedex = {
             "spa": 2,
             "spd": 1
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -958,9 +954,7 @@ exports.BattlePokedex = {
             "atk": 2,
             "spd": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -1010,9 +1004,7 @@ exports.BattlePokedex = {
             "atk": 2,
             "spd": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -1453,9 +1445,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Sharp Beak"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -1494,9 +1484,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Sharp Beak"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -1701,9 +1689,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Fairy"
@@ -1785,9 +1771,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -1825,9 +1809,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -1865,9 +1847,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -1905,9 +1885,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -1945,9 +1923,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -1985,9 +1961,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2025,9 +1999,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2065,9 +2037,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2105,9 +2075,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2145,9 +2113,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2185,9 +2151,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2225,9 +2189,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2265,9 +2227,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2305,9 +2265,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2345,9 +2303,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Fairy"
@@ -2386,9 +2342,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Light Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -2598,9 +2552,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Grip Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -2647,9 +2599,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Grip Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -2698,9 +2648,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Grip Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -2742,9 +2690,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Grip Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -2826,9 +2772,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Moon Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Field"
@@ -2954,9 +2898,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Moon Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Field"
@@ -3164,9 +3106,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Charcoal"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -3214,9 +3154,7 @@ exports.BattlePokedex = {
             "spe": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Charcoal"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -3536,7 +3474,7 @@ exports.BattlePokedex = {
         "heightm": 1.6,
         "weightkg": 55.0,
         "prevo": "Zubat",
-        "evoLevel": 22,
+        "evoLevel": 18,
         "evoType": "level",
         "evoCondition": "",
         "evos": [
@@ -3579,7 +3517,7 @@ exports.BattlePokedex = {
         "heightm": 1.8,
         "weightkg": 75.0,
         "prevo": "Golbat",
-        "evoLevel": 0,
+        "evoLevel": 30,
         "evoType": "friendship",
         "evoCondition": ""
     },
@@ -3899,9 +3837,7 @@ exports.BattlePokedex = {
             "spe": 1,
             "spa": 1
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -3941,9 +3877,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Soft Sand"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -3990,9 +3924,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Soft Sand"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4041,9 +3973,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Soft Sand"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4086,9 +4016,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Soft Sand"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4131,9 +4059,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4183,9 +4109,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4233,9 +4157,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4276,9 +4198,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4402,9 +4322,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -4868,9 +4786,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1"
         ],
@@ -4915,9 +4831,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 3
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1"
         ],
@@ -4958,9 +4872,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 3
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1"
         ],
@@ -5000,9 +4912,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Twisted Spoon"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5041,9 +4951,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Twisted Spoon"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5086,9 +4994,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 3
         },
-        "items": {
-            "R": "Twisted Spoon"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5135,9 +5041,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 3
         },
-        "items": {
-            "R": "Twisted Spoon"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5174,9 +5078,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Focus Band"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5215,9 +5117,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Focus Band"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5260,9 +5160,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Focus Band"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5309,9 +5207,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Focus Band"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -5391,9 +5287,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Leaf Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Grass"
         ],
@@ -5478,9 +5372,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 3"
         ],
@@ -5520,9 +5412,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 3"
         ],
@@ -5563,9 +5453,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Everstone"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -5613,9 +5501,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Everstone"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -5667,9 +5553,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 3
         },
-        "items": {
-            "R": "Everstone"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -6035,9 +5919,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Lagging Tail"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Water 1"
@@ -6087,9 +5969,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Water 1"
@@ -6141,9 +6021,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 3
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Water 1"
@@ -6194,9 +6072,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Water 1"
@@ -6279,9 +6155,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Water 1"
@@ -6371,9 +6245,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -6410,9 +6282,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -6453,9 +6323,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 3
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -6493,9 +6361,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Leek"
-        },
+        "items": {},
         "eggGroups": [
             "Flying",
             "Field"
@@ -6583,9 +6449,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Leek"
-        },
+        "items": {},
         "eggGroups": [
             "Flying",
             "Field"
@@ -6626,9 +6490,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Sharp Beak"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -6668,9 +6530,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Sharp Beak"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -6792,9 +6652,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -6842,9 +6700,7 @@ exports.BattlePokedex = {
             "hp": 1,
             "atk": 1
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -6893,9 +6749,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -6939,9 +6793,7 @@ exports.BattlePokedex = {
             "hp": 1,
             "atk": 1
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -7315,9 +7167,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -7366,9 +7216,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -7914,9 +7762,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Thick Club"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -7958,9 +7804,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Thick Club"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -8011,9 +7855,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Thick Club"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -8057,9 +7899,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Thick Club"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -8260,9 +8100,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Lagging Tail"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -8301,9 +8139,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 3
         },
-        "items": {
-            "R": "Lagging Tail"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -8343,9 +8179,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Smoke Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -8385,9 +8219,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Smoke Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -8524,9 +8356,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Field"
@@ -8695,9 +8525,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 3
         },
-        "items": {
-            "R": "Lucky Egg"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy"
         ],
@@ -8897,9 +8725,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Dragon Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Dragon"
@@ -8940,9 +8766,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spa": 1
         },
-        "items": {
-            "R": "Dragon Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Dragon"
@@ -8989,9 +8813,7 @@ exports.BattlePokedex = {
             "spa": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Dragon Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Dragon"
@@ -9073,9 +8895,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -9660,9 +9480,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Electirizer"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -9706,9 +9524,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Electirizer"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -9748,9 +9564,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Charcoal"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -9831,9 +9645,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 3
         },
-        "items": {
-            "R": "Magmarizer"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -10252,9 +10064,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Water 1"
@@ -10300,9 +10110,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Water 1"
@@ -10342,9 +10150,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Metal Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Ditto"
         ],
@@ -11190,9 +10996,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Leftovers"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -11230,9 +11034,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Leftovers"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -11280,9 +11082,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Leftovers"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -11549,9 +11349,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Dragon Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Dragon"
@@ -11590,9 +11388,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Dragon Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Dragon"
@@ -11636,9 +11432,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Dragon Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Dragon"
@@ -11688,9 +11482,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Dragon Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Dragon"
@@ -12763,9 +12555,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Deep Sea Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -12805,9 +12595,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Deep Sea Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -13724,9 +13512,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Wide Lens"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -13766,9 +13552,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Wide Lens"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -14773,9 +14557,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -14819,9 +14601,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -15026,9 +14806,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -15077,9 +14855,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "spe": 1
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -15120,9 +14896,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -15919,9 +15693,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -15966,9 +15738,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -17183,7 +16953,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Torrent",
             "1": "Damp",
-            "H": "Immunity"
+            "H": "Swift Swim"
         },
         "color": "Blue",
         "name": "Swampert",
@@ -17562,9 +17332,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Bright Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -17645,9 +17413,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 3
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -17729,9 +17495,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 3
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -17772,9 +17536,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 1
         },
-        "items": {
-            "R": "Mental Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Grass"
@@ -17815,9 +17577,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Water Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Grass"
@@ -17862,9 +17622,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 3
         },
-        "items": {
-            "R": "Mental Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Grass"
@@ -17905,9 +17663,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Power Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Grass"
@@ -17948,9 +17704,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Leaf Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Grass"
@@ -17995,9 +17749,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Power Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Grass"
@@ -18507,9 +18259,7 @@ exports.BattlePokedex = {
             "spa": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Bug"
@@ -18564,8 +18314,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Effect Spore",
-            "1": "Poison Heal",
+            "0": "Poison Heal",
             "H": "Quick Feet"
         },
         "color": "Brown",
@@ -18607,8 +18356,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Effect Spore",
-            "1": "Poison Heal",
+            "0": "Poison Heal",
             "H": "Technician"
         },
         "color": "Green",
@@ -18755,9 +18503,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Soft Sand"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -18996,9 +18742,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Black Belt"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -19037,9 +18781,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -19121,9 +18863,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spd": 2
         },
-        "items": {
-            "R": "Magnet"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -19249,9 +18989,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "def": 1
         },
-        "items": {
-            "R": "Wide Lens"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -19336,9 +19074,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "def": 1
         },
-        "items": {
-            "R": "Iron Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Fairy"
@@ -19424,9 +19160,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -19466,9 +19200,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -19512,9 +19244,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 3
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -19562,9 +19292,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 3
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Monster"
         ],
@@ -19925,9 +19653,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Bright Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Human-Like"
@@ -19965,9 +19691,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Bright Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Human-Like"
@@ -20005,9 +19729,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -20092,9 +19814,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 3
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Grass"
@@ -20219,9 +19939,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Deep Sea Tooth"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -20261,9 +19979,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Deep Sea Tooth"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -20311,9 +20027,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Deep Sea Tooth"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -20561,9 +20275,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Charcoal"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -20715,9 +20427,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Soft Sand"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Dragon"
@@ -20844,9 +20554,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Sticky Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Grass",
             "Human-Like"
@@ -20888,9 +20596,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "spa": 1
         },
-        "items": {
-            "R": "Sticky Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Grass",
             "Human-Like"
@@ -21059,9 +20765,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Quick Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -21097,9 +20801,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "spa": 1
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Dragon"
@@ -21169,9 +20871,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Sun Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -21367,9 +21067,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 1
         },
-        "items": {
-            "R": "Light Clay"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -21404,9 +21102,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Light Clay"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -21442,9 +21138,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 1
         },
-        "items": {
-            "R": "Big Root"
-        },
+        "items": {},
         "eggGroups": [
             "Water 3"
         ],
@@ -21483,9 +21177,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Big Root"
-        },
+        "items": {},
         "eggGroups": [
             "Water 3"
         ],
@@ -21684,9 +21376,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Amorphous"
@@ -21734,9 +21424,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Amorphous"
@@ -21774,9 +21462,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Amorphous"
@@ -21814,9 +21500,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 1
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Amorphous"
@@ -21891,9 +21575,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -21933,9 +21615,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -21984,9 +21664,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -22024,9 +21702,7 @@ exports.BattlePokedex = {
             "def": 0,
             "spd": 1
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -22065,9 +21741,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -22110,9 +21784,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spd": 2
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -22189,9 +21861,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Cleanse Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Undiscovered"
         ],
@@ -22230,9 +21900,7 @@ exports.BattlePokedex = {
             "spa": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Cleanse Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -22695,9 +22363,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "def": 1
         },
-        "items": {
-            "R": "Deep Sea Tooth"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1"
         ],
@@ -22738,9 +22404,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Deep Sea Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1"
         ],
@@ -22782,9 +22446,7 @@ exports.BattlePokedex = {
             "hp": 1,
             "def": 1
         },
-        "items": {
-            "R": "Deep Sea Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Water 2"
@@ -22857,9 +22519,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Dragon Fang"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -22897,9 +22557,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Dragon Fang"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -22942,9 +22600,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Dragon Fang"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -22992,9 +22648,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Dragon Fang"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -23032,9 +22686,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -23070,9 +22722,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -23112,9 +22762,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 3
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -23159,9 +22807,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 3
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -24450,9 +24096,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Metronome"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -24491,9 +24135,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Metronome"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -24867,9 +24509,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -24920,9 +24560,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -24966,9 +24604,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -25012,9 +24648,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "spa": 1
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -25061,9 +24695,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Honey"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -25103,9 +24735,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -25261,9 +24891,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Grass"
@@ -25301,9 +24929,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Grass"
@@ -25352,9 +24978,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Fairy",
             "Grass"
@@ -25865,9 +25489,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -25905,9 +25527,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Metal Coat"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -25945,9 +25565,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Metronome"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -26402,9 +26020,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Water 3"
@@ -26445,9 +26061,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Water 3"
@@ -26489,9 +26103,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -26531,9 +26143,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -26688,9 +26298,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Never-Melt Ice"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Grass"
@@ -26731,9 +26339,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "spa": 1
         },
-        "items": {
-            "R": "Never-Melt Ice"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Grass"
@@ -26784,9 +26390,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "spa": 1
         },
-        "items": {
-            "R": "Never-Melt Ice"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Grass"
@@ -29562,9 +29166,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -29604,9 +29206,7 @@ exports.BattlePokedex = {
             "atk": 1,
             "def": 1
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -29649,9 +29249,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -30184,9 +29782,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Black Belt"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -30222,9 +29818,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Black Belt"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -30261,9 +29855,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Mental Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -30303,9 +29895,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Mental Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -30348,9 +29938,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 3
         },
-        "items": {
-            "R": "Mental Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -30391,9 +29979,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -30433,9 +30019,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -30479,9 +30063,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 3
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -30747,9 +30329,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Deep Sea Tooth"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -30799,9 +30379,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Deep Sea Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -30843,9 +30421,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Deep Sea Scale"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -30983,9 +30559,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Black Glasses"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -31025,9 +30599,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Black Glasses"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -31372,9 +30944,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Grass"
         ],
@@ -31411,9 +30981,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Mineral"
@@ -31454,9 +31022,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Hard Stone"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Mineral"
@@ -31498,9 +31064,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Dragon"
@@ -31542,9 +31106,7 @@ exports.BattlePokedex = {
             "def": 1,
             "spd": 1
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Dragon"
@@ -31622,9 +31184,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral",
             "Amorphous"
@@ -31671,9 +31231,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral",
             "Amorphous"
@@ -31957,9 +31515,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Silk Scarf"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -31998,9 +31554,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -32048,9 +31602,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Black Sludge"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -32669,9 +32221,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 1
         },
-        "items": {
-            "R": "Never-Melt Ice"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -32710,9 +32260,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Never-Melt Ice"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -33562,9 +33110,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Sticky Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Grass",
             "Mineral"
@@ -33604,9 +33150,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Sticky Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Grass",
             "Mineral"
@@ -34286,9 +33830,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Never-Melt Ice"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -34400,9 +33942,7 @@ exports.BattlePokedex = {
         "evYields": {
             "hp": 2
         },
-        "items": {
-            "R": "Soft Sand"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Amorphous"
@@ -34569,9 +34109,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Dragon Fang"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon",
             "Monster"
@@ -34609,9 +34147,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Light Clay"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -34648,9 +34184,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Light Clay"
-        },
+        "items": {},
         "eggGroups": [
             "Mineral"
         ],
@@ -34728,9 +34262,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Leader's Crest"
-        },
+        "items": {},
         "eggGroups": [
             "Human-Like"
         ],
@@ -35298,9 +34830,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 3
         },
-        "items": {
-            "R": "Silver Powder"
-        },
+        "items": {},
         "eggGroups": [
             "Bug"
         ],
@@ -37479,9 +37009,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Mental Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Human-Like"
@@ -37522,9 +37050,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Mental Herb"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Human-Like"
@@ -38649,9 +38175,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "King's Rock"
-        },
+        "items": {},
         "eggGroups": [
             "Flying",
             "Human-Like"
@@ -38760,9 +38284,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 1
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -38802,9 +38324,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -38905,9 +38425,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Shed Shell"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -39253,9 +38771,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -39433,9 +38949,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -41081,9 +40595,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Red Nectar"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -41131,9 +40643,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Yellow Nectar"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -41171,9 +40681,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Pink Nectar"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -41211,9 +40719,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spa": 2
         },
-        "items": {
-            "R": "Purple Nectar"
-        },
+        "items": {},
         "eggGroups": [
             "Flying"
         ],
@@ -41251,9 +40757,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Honey"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Fairy"
@@ -41295,9 +40799,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Honey"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Fairy"
@@ -41347,9 +40849,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Honey"
-        },
+        "items": {},
         "eggGroups": [
             "Bug",
             "Fairy"
@@ -41698,9 +41198,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1"
         ],
@@ -41740,9 +41238,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Poison Barb"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1"
         ],
@@ -41782,9 +41278,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Light Clay"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -41823,9 +41317,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Light Clay"
-        },
+        "items": {},
         "eggGroups": [
             "Field"
         ],
@@ -41866,9 +41358,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 1
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Bug"
@@ -41909,9 +41399,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Bug"
@@ -41960,9 +41448,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spd": 2
         },
-        "items": {
-            "R": "Mystic Water"
-        },
+        "items": {},
         "eggGroups": [
             "Water 1",
             "Bug"
@@ -42003,9 +41489,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Grass"
         ],
@@ -42044,9 +41528,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Grass"
         ],
@@ -42093,9 +41575,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Miracle Seed"
-        },
+        "items": {},
         "eggGroups": [
             "Grass"
         ],
@@ -42221,9 +41701,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 1
         },
-        "items": {
-            "R": "Smoke Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Dragon"
@@ -42264,9 +41742,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Smoke Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Dragon"
@@ -42315,9 +41791,7 @@ exports.BattlePokedex = {
         "evYields": {
             "spe": 2
         },
-        "items": {
-            "R": "Smoke Ball"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Dragon"
@@ -42805,9 +42279,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -42846,9 +42318,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Spell Tag"
-        },
+        "items": {},
         "eggGroups": [
             "Amorphous"
         ],
@@ -43706,9 +43176,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Charcoal"
-        },
+        "items": {},
         "eggGroups": [
             "Monster",
             "Dragon"
@@ -44003,9 +43471,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Razor Fang"
-        },
+        "items": {},
         "eggGroups": [
             "Water 2"
         ],
@@ -44113,9 +43579,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 1
         },
-        "items": {
-            "R": "Razor Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -44155,9 +43619,7 @@ exports.BattlePokedex = {
         "evYields": {
             "def": 2
         },
-        "items": {
-            "R": "Razor Claw"
-        },
+        "items": {},
         "eggGroups": [
             "Dragon"
         ],
@@ -49136,9 +48598,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 1
         },
-        "items": {
-            "R": "Lagging Tail"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Mineral"
@@ -49177,9 +48637,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Lagging Tail"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Mineral"
@@ -49227,9 +48685,7 @@ exports.BattlePokedex = {
         "evYields": {
             "atk": 2
         },
-        "items": {
-            "R": "Lagging Tail"
-        },
+        "items": {},
         "eggGroups": [
             "Field",
             "Mineral"

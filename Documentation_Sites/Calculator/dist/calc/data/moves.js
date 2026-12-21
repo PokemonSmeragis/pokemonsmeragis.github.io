@@ -3821,7 +3821,7 @@ var ROM_MOVES = {
     'Punishment': { bp: 60, type: 'Dark', category: 'Physical', priority: 0, makesContact: true, target: 'normal' },
     'Purify': { type: 'Poison', category: 'Status', priority: 0, target: 'normal' },
     'Purifying Water': { bp: 70, type: 'Water', category: 'Special', priority: 0, isBullet: true, target: 'normal' },
-    'Pursuit': { bp: 40, type: 'Dark', category: 'Physical', priority: 0, makesContact: true, target: 'normal' },
+    'Pursuit': { bp: 60, type: 'Dark', category: 'Physical', priority: 0, makesContact: true, target: 'normal' },
     'Pyro Ball': { bp: 120, type: 'Fire', category: 'Physical', priority: 0, isBullet: true, secondaries: true, target: 'normal' },
     'Quash': { type: 'Dark', category: 'Status', priority: 0, target: 'normal' },
     'Quick Attack': { bp: 40, type: 'Normal', category: 'Physical', priority: 1, makesContact: true, target: 'normal' },
