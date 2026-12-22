@@ -3074,6 +3074,8 @@
 						}
 						m.dmgBase = m.dmg;
 					});
+					// Copycat senza nulla da copiare: applyPredictedWideGuard ripristina dmg da dmgBase anche per lui.
+					if (c.copycat.none) c.copycat.none.dmgBase = c.copycat.none.dmg;
 				}
 			});
 		});
