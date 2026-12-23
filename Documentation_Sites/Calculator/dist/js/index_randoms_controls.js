@@ -241,8 +241,9 @@ function aiAbilityGuesses(pokemon) {
 
 // Il giocatore "come lo vede l'AI": con Omniscient e quello vero, altrimenti senza effetto
 // dello strumento e con una delle abilita possibili (una variante per abilita).
+// abilityKnown: abilita gia rivelata (gAiPartyData), l'AI usa quella vera ma non vede lo strumento.
 // ally: l'alleato dell'AI in doppio, per i danni delle mosse del giocatore su di lui.
-function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscient, ally) {
+function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscient, ally, abilityKnown) {
 	var $slot = $("#" + playerSlot);
 	if (!$slot.length) {
 		return null;
@@ -251,7 +252,7 @@ function buildAiTarget(label, playerSlot, aiSlot, playerField, aiField, omniscie
 	if (!player || !player.name || player.curHP() <= 0) {
 		return null;
 	}
-	var abilities = omniscient ? [player.ability] : aiAbilityGuesses(player);
+	var abilities = omniscient || abilityKnown ? [player.ability] : aiAbilityGuesses(player);
 	var variants = abilities.map(function (ability) {
 		var seen = player.clone();
 		var ai = createPokemon($("#" + aiSlot));
@@ -379,11 +380,12 @@ function computeAiPrediction(aiSlot, p1field, p2field, doubles, partnerChoice) {
 	var ally = doubles ? livePokemon(allySlot) : null;
 	var playerSlots = doubles ? ["p1", "p3"] : ["p1"];
 	var inGamePartner = doubles && isInGamePartnerBattle();
+	var abilityKnown = aiAbilityKnownChoice();
 	var targets = [];
 	for (var t = 0; t < playerSlots.length; t++) {
 		// Il partner in-game (P3) e controllato dall'AI: l'AI avversaria lo conosce del tutto.
 		var partnerKnown = inGamePartner && playerSlots[t] === "p3";
-		var target = buildAiTarget(playerSlots[t].toUpperCase(), playerSlots[t], aiSlot, p1field, p2field, omniscient || partnerKnown, ally);
+		var target = buildAiTarget(playerSlots[t].toUpperCase(), playerSlots[t], aiSlot, p1field, p2field, omniscient || partnerKnown, ally, abilityKnown);
 		if (target) {
 			target.fullyKnown = partnerKnown;
 			targets.push(target);
@@ -443,6 +445,26 @@ function allyChosenMove(aiSlot, p1field, p2field) {
 	return best ? {move: best.name, target: best.target} : null;
 }
 
+// Scelta dell'utente, anche mentre la casella e bloccata da un'AI Omniscient (l'alleato puo non esserlo).
+function aiAbilityKnownChoice() {
+	var $box = $("#aiAbilityKnown");
+	return $box.prop("disabled") ? !!$box.data("userChoice") : $box.prop("checked");
+}
+
+// Con Omniscient l'abilita e sempre nota: casella spuntata e bloccata, poi torna la scelta dell'utente.
+function syncAiAbilityKnownOption(omniscient) {
+	var $box = $("#aiAbilityKnown");
+	if (!$box.length || $box.prop("disabled") === omniscient) {
+		return;
+	}
+	if (omniscient) {
+		$box.data("userChoice", $box.prop("checked"));
+		$box.prop({checked: true, disabled: true});
+	} else {
+		$box.prop({checked: !!$box.data("userChoice"), disabled: false});
+	}
+}
+
 function updateAiPrediction(pair, p1, p2, p1field, p2field) {
 	if (!$(".ai-chance").length || !window.AiMovePredictor) {
 		return;
@@ -452,6 +474,7 @@ function updateAiPrediction(pair, p1, p2, p1field, p2field) {
 	syncAiDefaults(aiSlot);
 	// Con Omniscient l'AI conosce gia tutto: l'opzione sulle mosse viste non serve.
 	$("#aiPlayerKnown").closest("label").toggle(!isAiSetOmniscient(aiSlot));
+	syncAiAbilityKnownOption(isAiSetOmniscient(aiSlot));
 	syncAiLastMoveOption();
 
 	var prediction = null;

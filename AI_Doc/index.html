@@ -130,7 +130,7 @@
         <header class="ai-hero">
           <h1>Battle AI Manual</h1>
           <p class="ai-subtitle">How enemy trainers think: what they know, how they score every move, and when they switch.</p>
-          <p class="ai-meta">Updated: <time datetime="2026-12-02">December 2, 2026</time></p>
+          <p class="ai-meta">Updated: <time datetime="2026-12-23">December 23, 2026</time></p>
         </header>
 
         <nav class="ai-toc" aria-label="Table of contents">
@@ -258,6 +258,7 @@
               If you hold back the move it is waiting to absorb, you can hit the absorber it switched in.</p>
             <p>The Calculator shows the move a Boss expects from you in the tooltip of the AI percentages (<em>Boss expects …</em>).</p>
             <p>When a Pok&eacute;mon on the field knows Copycat, the Calculator adds a <em>Last move used</em> option, and the tooltip says which move Copycat copies (<em>Copycat copies …</em>).</p>
+            <p>Against a Standard trainer, tick <em>AI knows the player's ability</em> in the Calculator once your ability has been revealed (Intimidate on entry, Queenly Majesty blocking a move…). Unticked, the percentages average over every ability the AI could guess. Against a Boss the option is always ticked.</p>
           </div>
         </section>
 
@@ -954,6 +955,7 @@
           <h3>Protect, Fake Out and support in doubles</h3>
           <ul>
             <li>Protect is penalised harder when repeated: a second use in a row has a 50% chance of <span class="m">−10</span>, and every use in a row costs <span class="m">−2</span> more.</li>
+            <li>Moves are scored once for each target, so the random <span class="p">+1</span> of a first Protect (when no attack is expected) is rolled once for each of your Pok&eacute;mon on the field. With two of them, Protect gets it about 63% of the time, and a 101 Protect beats a plain 100 attack.</li>
             <li>Quick Guard, Wide Guard and Crafty Shield are scored like Protect only when they would block something: Quick Guard against an expected priority move, Wide Guard against an expected spread move (or its partner's own spread move, unless it has Telepathy), Crafty Shield against an expected status move.
               The expected move is the target's last one for a <span class="tag tag--std">Standard</span> trainer and the <a href="#prediction">prediction</a> for a <span class="tag tag--boss">Boss</span>.</li>
             <li>Fake Out only works on the user's first turn on the field and is avoided into Covert Cloak, Inner Focus, Shield Dust or a Substitute.</li>
@@ -1010,7 +1012,7 @@
           <h3>Random aspects</h3>
           <ul>
             <li>Ties between equal scores are broken at random.</li>
-            <li>First Protect when no attack is expected (in singles, only when stalling gains something): <span class="p">+1</span> about 39% of the time. Second Protect in a row: 50% chance of <span class="m">−6</span>. A Boss that predicts an attack gets a fixed <span class="p">+2</span> instead.</li>
+            <li>First Protect when no attack is expected (in singles, only when stalling gains something): <span class="p">+1</span> about 39% of the time (in doubles about 63%, see <a href="#doubles">Protect in doubles</a>). Second Protect in a row: 50% chance of <span class="m">−6</span>. A Boss that predicts an attack gets a fixed <span class="p">+2</span> instead.</li>
             <li>The Boss <a href="#prediction">prediction</a> itself is not random (it happens every turn), but if two of your moves tie in its simulation, it picks one of them at random.</li>
             <li>Speed-lowering status moves are no longer random <span class="tag tag--custom">Smeragis</span>: they score only when the drop changes who moves first.</li>
             <li><span class="tag tag--custom">Smeragis</span> Counter / Mirror Coat and Memento <a href="#extra-bonuses">extra bonuses</a>: 50% each.</li>

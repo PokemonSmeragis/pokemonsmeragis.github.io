@@ -937,6 +937,7 @@
 	// --- abilita che bloccano / assorbono (CanAbilityBlockMove / CanAbilityAbsorbMove) ---------
 	function abilityBlocksMove(ctx, m) {
 		var pl = ctx.player;
+		if (m.partnerBlocked) return true; // Dazzling e simili sul compagno del bersaglio (vedi isPartnerPriorityBlocked)
 		if (moldBreaker(ctx.ai)) return false;
 		switch (pl.ability) {
 		case 'soundproof': return !!m.flags.sound;
@@ -963,6 +964,13 @@
 		return false;
 	}
 	function targetsUser(m) { return m.target === 'USER' || m.target === 'ALL_BATTLERS'; }
+	// Ai_IsPriorityBlocked / CanAbilityBlockMove (rh-hideout#7698): in doppio Dazzling, Queenly Majesty e
+	// Armor Tail del compagno del bersaglio bloccano le mosse con priorita (abilita ipotizzata per il turno).
+	function isPartnerPriorityBlocked(ctx, m, partnerAbility) {
+		if (!ctx.doubles || ctx.isPartnerTarget || !partnerAbility || targetsUser(m)) return false;
+		if (['dazzling', 'queenlymajesty', 'armortail'].indexOf(partnerAbility) < 0) return false;
+		return movePriority(ctx.ai, m) > 0 && !ignoresAbilityChecks(ctx.ai, m);
+	}
 
 	// ---------------------------------------------------------------------------------------
 	// Punteggio
@@ -3147,10 +3155,19 @@
 				});
 			});
 			if (playerSims) applyPredictedWideGuard();
+			// AI_DecideKnownAbilityForTurn: un'abilita ipotizzata per ogni Pokemon del giocatore, la stessa per tutti i bersagli
+			var chosen = contexts.map(function (list) { return list.length > 1 ? list[rng.u16() % list.length] : list[0]; });
 			var picks = [];
 			for (var t = 0; t < targets.length; t++) {
-				var list = contexts[t];
-				var ctx = list.length > 1 ? list[rng.u16() % list.length] : list[0];
+				var ctx = chosen[t];
+				var partnerCtx = t < foeCount && foeCount > 1 ? chosen[1 - t] : null;
+				var partnerAbility = partnerCtx ? partnerCtx.player.ability : '';
+				ctx.ai.moves.forEach(function (m) {
+					if (!m) return;
+					m.partnerBlocked = isPartnerPriorityBlocked(ctx, m, partnerAbility);
+					// come IsDamageMoveUnusable: l'attacco bloccato conta come danno 0
+					m.dmg = m.wideGuarded || (m.partnerBlocked && m.category !== 'S') ? NO_DMG : m.dmgBase;
+				});
 				var scorer = new Scorer(ctx, rng, s === 0 ? traces[t] : null);
 				var scores = scorer.scoreAll();
 				for (var i = 0; i < 4; i++) {
