@@ -40,6 +40,7 @@ export declare class Side implements State.Side {
     isLightScreen: boolean;
     isProtected: boolean;
     isSeeded: boolean;
+    isAquaRing: boolean;
     isForesight: boolean;
     isTailwind: boolean;
     isHelpingHand: boolean;

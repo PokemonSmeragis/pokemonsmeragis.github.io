@@ -748,6 +748,9 @@
 	}
 	function canBeBurned(ctx, def) {
 		if (hasStatus(def) || safeguardMisty(ctx, def) || isType(def, 'Fire')) return false;
+		// Custom (Smeragis): Aqua Ring blocks burns like Water Veil, even against Mold Breaker
+		var defSide = def.side === 'ai' ? ctx.aiSide : ctx.playerSide;
+		if (defSide && defSide.isAquaRing) return false;
 		if (['waterveil', 'waterbubble', 'thermalexchange', 'comatose', 'purifyingsalt'].indexOf(def.ability) >= 0) return false;
 		if (hasAbility(def, 'leafguard') && isWeather(ctx, SUN) && def.hold !== 'UTILITY_UMBRELLA') return false;
 		return true;
@@ -1212,6 +1215,11 @@
 			if (hasAbility(pl, 'infiltrator')) adj(-8, 'Infiltrator');
 			else if (ai.hpPct <= 25) adj(-10, 'HP too low');
 			else if (hasMoveWithFlag(pl, 'ignSub') || hasMoveWithFlag(pl, 'sound')) adj(-8, 'player bypasses Substitute');
+			break;
+		case 'AQUA_RING':
+			if (ctx.aiSide.isAquaRing) adj(-10, 'Aqua Ring already active');
+			// Custom (Smeragis): Water Veil already gives Aqua Ring's effects
+			else if (hasAbility(ai, 'waterveil') && !hasMoveWithEffect(ai, 'BATON_PASS')) adj(-10, 'Water Veil already heals');
 			break;
 		case 'LEECH_SEED':
 			if (ctx.playerSide.isSeeded || isType(pl, 'Grass')) adj(-10, 'already seeded / Grass type');
@@ -1803,8 +1811,15 @@
 		case 'ABSORB':
 			if (ai.hold === 'BIG_ROOT' && eff >= 1) adj(DECENT_EFFECT, 'Big Root');
 			break;
-		case 'DREAM_EATER': case 'STRENGTH_SAP': case 'AQUA_RING':
+		case 'DREAM_EATER': case 'STRENGTH_SAP':
 			if (ai.hold === 'BIG_ROOT') adj(DECENT_EFFECT, 'Big Root');
+			break;
+		case 'AQUA_RING':
+			if (ai.hold === 'BIG_ROOT') adj(DECENT_EFFECT, 'Big Root');
+			if (ctx.aiSide.isAquaRing) break;
+			// Custom (Smeragis): Aqua Ring cures and blocks burns like Water Veil
+			if (ai.status === 'brn') adj(hasMoveWithCategory(ai, 'P') ? GOOD_EFFECT : DECENT_EFFECT, 'cures burn');
+			else if ((hasNvsMove(pl, 'BURN') || hasMoveWithAdditional(pl, 'BURN')) && canBeBurned(ctx, ai)) adj(WEAK_EFFECT, 'blocks known burn move');
 			break;
 		case 'ATTACK_UP': case 'ATTACK_UP_USER_ALLY': adj(this.statUpScore('atk', true), 'Atk boost'); break;
 		case 'ATTACK_UP_2': adj(this.statUpScore('atk_2', true), 'Atk +2'); break;

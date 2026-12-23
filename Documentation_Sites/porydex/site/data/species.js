@@ -3387,8 +3387,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Cute Charm",
-            "1": "Competitive",
-            "H": "Frisk"
+            "H": "Competitive"
         },
         "color": "Pink",
         "name": "Wigglytuff",
@@ -7266,7 +7265,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Insomnia",
-            "1": "Forewarn",
             "H": "Bad Dreams"
         },
         "color": "Yellow",
@@ -7306,7 +7304,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Insomnia",
-            "1": "Forewarn",
             "H": "Bad Dreams"
         },
         "color": "Yellow",
@@ -7732,7 +7729,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
+            "0": "Grass Pelt",
             "H": "Harvest"
         },
         "color": "Yellow",
@@ -11986,7 +11983,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Blaze",
-            "1": "Frisk",
+            "1": "Flash Fire",
             "H": "Spirit Body"
         },
         "color": "Yellow",
@@ -13523,9 +13520,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Speed Boost",
-            "1": "Compound Eyes",
-            "H": "Frisk"
+            "0": "Compound Eyes",
+            "H": "Speed Boost"
         },
         "color": "Red",
         "name": "Yanma",
@@ -13563,9 +13559,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Speed Boost",
-            "1": "Tinted Lens",
-            "H": "Frisk"
+            "0": "Tinted Lens",
+            "H": "Speed Boost"
         },
         "color": "Green",
         "name": "Yanmega",
@@ -14819,7 +14814,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Inner Focus",
             "1": "Keen Eye",
-            "H": "Pickpocket"
+            "H": "Tough Claws"
         },
         "color": "Black",
         "name": "Sneasel",
@@ -14867,7 +14862,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Pressure",
-            "H": "Pickpocket"
+            "H": "Inner Focus"
         },
         "color": "Black",
         "name": "Weavile",
@@ -14907,9 +14902,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Inner Focus",
-            "1": "Keen Eye",
-            "H": "Pickpocket"
+            "0": "Keen Eye",
+            "H": "Inner Focus"
         },
         "color": "Gray",
         "name": "Sneasel-Hisui",
@@ -15623,9 +15617,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
+            "0": "Water Veil",
             "1": "Water Absorb",
-            "H": "Water Veil"
+            "H": "Swift Swim"
         },
         "color": "Blue",
         "name": "Mantyke",
@@ -15663,9 +15657,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
+            "0": "Water Veil",
             "1": "Water Absorb",
-            "H": "Water Veil"
+            "H": "Swift Swim"
         },
         "color": "Purple",
         "name": "Mantine",
@@ -15992,7 +15986,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Intimidate",
-            "1": "Frisk",
             "H": "Sap Sipper"
         },
         "color": "Brown",
@@ -17675,9 +17668,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Chlorophyll",
-            "1": "Early Bird",
-            "H": "Pickpocket"
+            "0": "Early Bird",
+            "H": "Chlorophyll"
         },
         "color": "Brown",
         "name": "Seedot",
@@ -17716,9 +17708,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Chlorophyll",
-            "1": "Early Bird",
-            "H": "Pickpocket"
+            "0": "Early Bird",
+            "H": "Chlorophyll"
         },
         "color": "Brown",
         "name": "Nuzleaf",
@@ -17761,9 +17752,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Chlorophyll",
-            "1": "Wind Rider",
-            "H": "Pickpocket"
+            "0": "Wind Rider",
+            "H": "Chlorophyll"
         },
         "color": "Brown",
         "name": "Shiftry",
@@ -21714,7 +21704,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Levitate",
-            "H": "Frisk"
+            "H": "Pressure"
         },
         "color": "Black",
         "name": "Duskull",
@@ -21753,7 +21743,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Pressure",
-            "H": "Frisk"
+            "H": "Friend Guard"
         },
         "color": "Black",
         "name": "Dusclops",
@@ -21795,8 +21785,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Pressure",
-            "H": "Frisk"
+            "0": "Levitate",
+            "H": "Iron Fist"
         },
         "color": "Black",
         "name": "Dusknoir",
@@ -21951,7 +21941,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Super Luck",
-            "1": "Forewarn",
             "H": "Sharpness"
         },
         "color": "White",
@@ -24824,8 +24813,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
-            "H": "Water Veil"
+            "0": "Water Veil",
+            "H": "Swift Swim"
         },
         "color": "Brown",
         "name": "Buizel",
@@ -24863,8 +24852,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
-            "H": "Water Veil"
+            "0": "Water Veil",
+            "H": "Swift Swim"
         },
         "color": "Brown",
         "name": "Floatzel",
@@ -25212,7 +25201,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Run Away",
-            "1": "Klutz",
             "H": "Limber"
         },
         "color": "Brown",
@@ -26229,9 +26217,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
+            "0": "Water Veil",
             "1": "Storm Drain",
-            "H": "Water Veil"
+            "H": "Swift Swim"
         },
         "color": "Blue",
         "name": "Finneon",
@@ -26268,9 +26256,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Swift Swim",
+            "0": "Water Veil",
             "1": "Storm Drain",
-            "H": "Water Veil"
+            "H": "Swift Swim"
         },
         "color": "Blue",
         "name": "Lumineon",
@@ -28893,8 +28881,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Forewarn",
-            "1": "Synchronize",
+            "0": "Synchronize",
             "H": "Telepathy"
         },
         "color": "Pink",
@@ -28933,8 +28920,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Forewarn",
-            "1": "Synchronize",
+            "0": "Synchronize",
             "H": "Psychic Surge"
         },
         "color": "Pink",
@@ -29466,7 +29452,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Healer",
             "1": "Regenerator",
-            "H": "Klutz"
+            "H": "Natural Cure"
         },
         "color": "Pink",
         "name": "Audino",
@@ -31905,8 +31891,7 @@ exports.BattlePokedex = {
             "F": 0.75
         },
         "abilities": {
-            "0": "Frisk",
-            "1": "Competitive",
+            "0": "Competitive",
             "H": "Shadow Tag"
         },
         "color": "Purple",
@@ -31944,8 +31929,7 @@ exports.BattlePokedex = {
             "F": 0.75
         },
         "abilities": {
-            "0": "Frisk",
-            "1": "Competitive",
+            "0": "Competitive",
             "H": "Shadow Tag"
         },
         "color": "Purple",
@@ -31987,8 +31971,7 @@ exports.BattlePokedex = {
             "F": 0.75
         },
         "abilities": {
-            "0": "Frisk",
-            "1": "Competitive",
+            "0": "Competitive",
             "H": "Shadow Tag"
         },
         "color": "Purple",
@@ -34156,7 +34139,6 @@ exports.BattlePokedex = {
         "gender": "N",
         "abilities": {
             "0": "Iron Fist",
-            "1": "Klutz",
             "H": "No Guard"
         },
         "color": "Green",
@@ -34193,7 +34175,6 @@ exports.BattlePokedex = {
         "gender": "N",
         "abilities": {
             "0": "Iron Fist",
-            "1": "Klutz",
             "H": "No Guard"
         },
         "color": "Green",
@@ -35927,7 +35908,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Blaze",
-            "1": "Magician",
             "H": "Magic Guard"
         },
         "color": "Red",
@@ -35966,7 +35946,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Blaze",
-            "1": "Magician",
             "H": "Magic Guard"
         },
         "color": "Red",
@@ -36010,7 +35989,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Blaze",
-            "1": "Magician",
             "H": "Magic Guard"
         },
         "color": "Red",
@@ -37701,9 +37679,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Tough Claws",
-            "1": "Sniper",
-            "H": "Pickpocket"
+            "0": "Sniper",
+            "H": "Tough Claws"
         },
         "color": "Brown",
         "name": "Binacle",
@@ -37741,9 +37718,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Tough Claws",
-            "1": "Sniper",
-            "H": "Pickpocket"
+            "0": "Sniper",
+            "H": "Tough Claws"
         },
         "color": "Brown",
         "name": "Barbaracle",
@@ -38529,7 +38505,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Prankster",
-            "H": "Magician"
+            "H": "Light Metal"
         },
         "color": "Gray",
         "name": "Klefki",
@@ -38566,7 +38542,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Natural Cure",
-            "1": "Frisk",
             "H": "Harvest"
         },
         "color": "Brown",
@@ -38607,7 +38582,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Natural Cure",
-            "1": "Frisk",
             "H": "Harvest"
         },
         "color": "Brown",
@@ -38646,8 +38620,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Pumpkaboo",
@@ -38698,8 +38672,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Pumpkaboo-Small",
@@ -38740,8 +38714,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Pumpkaboo-Large",
@@ -38782,8 +38756,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Pumpkaboo-Super",
@@ -38824,8 +38798,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Gourgeist",
@@ -38876,8 +38850,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Gourgeist-Small",
@@ -38918,8 +38892,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Gourgeist-Large",
@@ -38960,8 +38934,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "H": "Insomnia"
+            "0": "Insomnia",
+            "H": "Harvest"
         },
         "color": "Brown",
         "name": "Gourgeist-Super",
@@ -39139,8 +39113,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Frisk",
-            "1": "Infiltrator",
+            "0": "Infiltrator",
             "H": "Punk Rock"
         },
         "color": "Purple",
@@ -41843,7 +41816,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Fluffy",
-            "1": "Klutz",
             "H": "Cute Charm"
         },
         "color": "Pink",
@@ -41883,7 +41855,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Fluffy",
-            "1": "Klutz",
             "H": "Unnerve"
         },
         "color": "Pink",
@@ -47774,7 +47745,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Prankster",
-            "1": "Frisk",
             "H": "Pickpocket"
         },
         "color": "Pink",
@@ -47815,7 +47785,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Prankster",
-            "1": "Frisk",
             "H": "Pickpocket"
         },
         "color": "Pink",
@@ -47860,7 +47829,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Prankster",
-            "1": "Frisk",
             "H": "Pickpocket"
         },
         "color": "Purple",
@@ -50857,7 +50825,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Own Tempo",
-            "H": "Klutz"
+            "H": "Guard Dog"
         },
         "color": "Yellow",
         "name": "Fidough",
@@ -51712,7 +51680,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Unburden",
-            "1": "Pickpocket",
             "H": "Prankster"
         },
         "color": "Gray",
@@ -51987,9 +51954,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Chlorophyll",
-            "1": "Insomnia",
-            "H": "Klutz"
+            "0": "Insomnia",
+            "H": "Chlorophyll"
         },
         "color": "Green",
         "name": "Capsakid",
@@ -52146,7 +52112,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Anticipation",
-            "1": "Frisk",
             "H": "Speed Boost"
         },
         "color": "Yellow",
@@ -52185,7 +52150,6 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Opportunist",
-            "1": "Frisk",
             "H": "Speed Boost"
         },
         "color": "Yellow",
@@ -52225,9 +52189,8 @@ exports.BattlePokedex = {
             "F": 1.0
         },
         "abilities": {
-            "0": "Mold Breaker",
-            "1": "Own Tempo",
-            "H": "Pickpocket"
+            "0": "Own Tempo",
+            "H": "Mold Breaker"
         },
         "color": "Pink",
         "name": "Tinkatink",
@@ -52265,9 +52228,8 @@ exports.BattlePokedex = {
             "F": 1.0
         },
         "abilities": {
-            "0": "Mold Breaker",
-            "1": "Own Tempo",
-            "H": "Pickpocket"
+            "0": "Own Tempo",
+            "H": "Mold Breaker"
         },
         "color": "Pink",
         "name": "Tinkatuff",
@@ -52309,9 +52271,8 @@ exports.BattlePokedex = {
             "F": 1.0
         },
         "abilities": {
-            "0": "Mold Breaker",
-            "1": "Own Tempo",
-            "H": "Pickpocket"
+            "0": "Own Tempo",
+            "H": "Mold Breaker"
         },
         "color": "Pink",
         "name": "Tinkaton",
@@ -53048,9 +53009,9 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Unaware",
+            "0": "Water Veil",
             "1": "Oblivious",
-            "H": "Water Veil"
+            "H": "Unaware"
         },
         "color": "Blue",
         "name": "Dondozo",
@@ -54322,7 +54283,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Toxic Chain",
-            "H": "Frisk"
+            "H": "Corrosion"
         },
         "color": "Black",
         "name": "Munkidori",

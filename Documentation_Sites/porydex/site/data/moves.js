@@ -6810,8 +6810,8 @@ exports.BattleMovedex = {
             "snatch": 1
         },
         "name": "Aqua Ring",
-        "shortDesc": "Forms a veil of water that restores HP.",
-        "desc": "Forms a veil of water that restores HP.",
+        "shortDesc": "A veil of water that heals and prevents burns.",
+        "desc": "A veil of water that heals and prevents burns.",
         "basePower": 0,
         "type": "Water",
         "accuracy": true,

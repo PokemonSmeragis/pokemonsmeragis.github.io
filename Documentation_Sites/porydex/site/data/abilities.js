@@ -2937,8 +2937,8 @@ exports.BattleAbilities = {
         "name": "Water Veil",
         "rating": 2,
         "num": 41,
-        "desc": "Prevents burns.",
-        "shortDesc": "Prevents burns."
+        "desc": "Prevents burns and restores HP.",
+        "shortDesc": "Prevents burns and restores HP."
     },
     "weakarmor": {
         "flags": {},

@@ -259,6 +259,7 @@
             <p>The Calculator shows the move a Boss expects from you in the tooltip of the AI percentages (<em>Boss expects …</em>).</p>
             <p>When a Pok&eacute;mon on the field knows Copycat, the Calculator adds a <em>Last move used</em> option, and the tooltip says which move Copycat copies (<em>Copycat copies …</em>).</p>
             <p>Against a Standard trainer, tick <em>AI knows the player's ability</em> in the Calculator once your ability has been revealed (Intimidate on entry, Queenly Majesty blocking a move…). Unticked, the percentages average over every ability the AI could guess. Against a Boss the option is always ticked.</p>
+            <p>Tick <em>Aqua Ring</em> on the side of a Pok&eacute;mon surrounded by it: the AI then knows it can't be burned and won't use Aqua Ring again, and the damage text counts the end-of-turn recovery.</p>
           </div>
         </section>
 
@@ -366,7 +367,7 @@
                 <tbody>
                   <tr><td>Poison / Toxic</td><td><span class="m">−10</span> if the target can't be poisoned (already statused, Steel/Poison type, Immunity, Safeguard…), <span class="m">−5</span> more if poison helps it (Poison Heal, Toxic Boost, Guts, Marvel Scale, Quick Feet, Magic Guard, Facade)</td></tr>
                   <tr><td>Paralysis</td><td><span class="m">−10</span> if it can't work, <span class="m">−5</span> if paralysis helps the target (Guts, Marvel Scale, Quick Feet, Magic Guard, Facade)</td></tr>
-                  <tr><td>Burn</td><td><span class="m">−10</span> if it can't work, <span class="m">−5</span> if burn helps the target or barely hurts it (Guts, Marvel Scale, Quick Feet, Magic Guard, Facade, Heatproof, Flare Boost)</td></tr>
+                  <tr><td>Burn</td><td><span class="m">−10</span> if it can't work (also into a target with Aqua Ring <span class="tag tag--custom">Smeragis</span>), <span class="m">−5</span> if burn helps the target or barely hurts it (Guts, Marvel Scale, Quick Feet, Magic Guard, Facade, Heatproof, Flare Boost)</td></tr>
                   <tr><td>Frostbite / Freeze</td><td><span class="m">−15</span> if it can't work, <span class="m">−5</span> if pointless. Applies to Hoarfrost too</td></tr>
                   <tr><td>Sleep</td><td><span class="m">−10</span> if it can't work; <span class="m">−20</span> in doubles if the partner is already putting someone to sleep</td></tr>
                 </tbody>
@@ -418,6 +419,7 @@
                   <tr><td>Explosion / Self-Destruct / Misty Explosion</td><td><span class="m">−10</span> into a Ghost type (no effect), into Damp, or if it is the AI's last Pokémon while the player still has others. Otherwise the HP-based roll in <a href="#explosion">Step 4</a> decides</td></tr>
                   <tr><td>Memento</td><td><span class="m">−10</span> if it is the AI's last Pokémon or the target's attacks are already at −6</td></tr>
                   <tr><td>Teleport</td><td><span class="m">−10</span></td></tr>
+                  <tr><td>Aqua Ring</td><td><span class="m">−10</span> if already active. <span class="tag tag--custom">Smeragis</span> <span class="m">−10</span> with Water Veil, which already gives the same effects, unless the AI also knows Baton Pass</td></tr>
                   <tr><td>Laser Focus</td><td><span class="m">−10</span> if already active; <span class="m">−8</span> into Battle Armor, Shell Armor, Magma Armor or Leaf Guard <span class="tag tag--custom">Smeragis</span> (no critical hits)</td></tr>
                   <tr><td>Chilly Reception</td><td><span class="m">−10</span> with no teammates, <span class="m">−8</span> if snow is already up</td></tr>
                   <tr><td>Future Sight / Doom Desire</td><td><span class="m">−12</span> if one is already pending, otherwise <span class="p">+3</span></td></tr>
@@ -695,6 +697,7 @@
                 <tr><td>Throat Chop</td><td><span class="p">+3</span> (faster) / <span class="p">+2</span> (slower) if the target's best move is a sound move</td></tr>
                 <tr><td>Skill Swap, Role Play, Worry Seed, Gastro Acid, Simple Beam, Entrainment</td><td><span class="p">+1</span> / <span class="p">+2</span> to remove or steal a strong ability</td></tr>
                 <tr><td>Drain moves / Strength Sap / Aqua Ring with Big Root</td><td><span class="p">+2</span></td></tr>
+                <tr><td>Aqua Ring <span class="tag tag--custom">Smeragis</span></td><td>Aqua Ring blocks and cures burns, like Water Veil. If it isn't active yet: <span class="p">+3</span> if the AI is burned and has physical attacks, <span class="p">+2</span> if burned without them; otherwise <span class="p">+1</span> if the target has a known move that can burn and the AI can be burned</td></tr>
                 <tr><td>Ingrain</td><td><span class="p">+1</span>, <span class="p">+3</span> more with Big Root</td></tr>
                 <tr><td>Revival Blessing</td><td><span class="p">+2</span> if it has a fainted teammate, <span class="p">+1</span> if the current matchup is bad, <span class="p">+1</span> if it has a good switch-in</td></tr>
                 <tr><td>Held Blunder Policy</td><td><span class="p">+3</span> to moves with 75% accuracy or less, <span class="m">−2</span> to all others</td></tr>

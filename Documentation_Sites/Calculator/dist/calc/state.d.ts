@@ -67,6 +67,7 @@ export declare namespace State {
         isLightScreen?: boolean;
         isProtected?: boolean;
         isSeeded?: boolean;
+        isAquaRing?: boolean;
         isForesight?: boolean;
         isTailwind?: boolean;
         isHelpingHand?: boolean;

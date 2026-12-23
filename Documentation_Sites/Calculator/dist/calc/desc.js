@@ -428,6 +428,13 @@ function getEndOfTurn(gen, attacker, defender, move, field) {
         damage -= Math.floor(defender.maxHP() / 8);
         texts.push('Sticky Barb damage');
     }
+    if (field.defenderSide.isAquaRing || defender.hasAbility('Water Veil')) {
+        var ringHeal = Math.floor(defender.maxHP() / 16);
+        if (defender.hasItem('Big Root'))
+            ringHeal = Math.floor(ringHeal * 1300 / 1000);
+        damage += Math.max(1, ringHeal);
+        texts.push(field.defenderSide.isAquaRing ? 'Aqua Ring recovery' : 'Water Veil recovery');
+    }
     if (field.defenderSide.isSeeded) {
         if (!defender.hasAbility('Magic Guard')) {
             damage -= Math.floor(defender.maxHP() / (gen.num >= 2 ? 8 : 16));
