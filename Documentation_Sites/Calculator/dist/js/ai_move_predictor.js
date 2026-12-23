@@ -1573,7 +1573,14 @@
 		if (m.flags.wind && ctx.aiSide.isTailwind) return 100;
 		if (m.flags.sound && m.id !== 'sing' && m.id !== 'grasswhistle') return 100;
 		if ((m.id === 'lovelykiss' || m.id === 'sweetkiss') && hasAbility(ctx.ai, 'cutecharm')) return 100;
+		// Meteo (AccuracyCalcHelper): Thunder/Hurricane... con la pioggia (non contro Utility Umbrella), Blizzard/Sheer Cold con grandine/neve; Mega Sol ignora il meteo
+		if (!hasAbility(ctx.ai, 'megasol')) {
+			if (m.flags.rainHit && isWeather(ctx, RAIN) && ctx.player.hold !== 'UTILITY_UMBRELLA') return 100;
+			if (m.flags.snowHit && isWeather(ctx, ['HAIL', 'SNOW'])) return 100;
+		}
 		var acc = m.accuracy;
+		// GetTotalAccuracy: Thunder e Hurricane al 50% col sole (non contro Utility Umbrella) o con Mega Sol
+		if (m.flags.sun50 && ((isWeather(ctx, SUN) && ctx.player.hold !== 'UTILITY_UMBRELLA') || hasAbility(ctx.ai, 'megasol'))) acc = 50;
 		if (hasAbility(ctx.ai, 'compoundeyes')) acc = Math.floor(acc * 1.3);
 		if (hasAbility(ctx.ai, 'baddreams') && m.nvs === 'SLEEP') acc = Math.floor(acc * 120 / 100); // custom: mosse che addormentano +20%
 		return Math.min(100, acc);
@@ -1596,8 +1603,11 @@
 		return 0;
 	};
 
+	// AI_IsMoveEffectInPlus
+	var STAT_OF = {ATK: 'atk', DEF: 'def', SPD: 'spe', SP_ATK: 'spa', SP_DEF: 'spd', EVS: 'eva', ACC: 'acc'};
 	Scorer.prototype.effectInPlus = function (m, hits) {
-		var ctx = this.ctx, ai = ctx.ai;
+		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player;
+		if (sheerForceRemovesEffects(ai, m)) return false;
 		switch (m.effect) {
 		case 'HIT_ESCAPE':
 			if (ctx.aiPartyLeft && this.shouldPivot(m) !== 'DONT') return true;
@@ -1609,15 +1619,24 @@
 			if (hits === 1) return true;
 			break;
 		}
-		var statOf = {ATK: 'atk', DEF: 'def', SPD: 'spe', SP_ATK: 'spa', SP_DEF: 'spd', EVS: 'eva', ACC: 'acc'};
+		var aiContrary = hasAbility(ai, 'contrary');
+		// IsAdditionalEffectBlocked
+		var blocked = pl.hold === 'COVERT_CLOAK' || (hasAbility(pl, 'shielddust') && !moldBreaker(ai));
 		for (var i = 0; i < m.ae.length; i++) {
 			var me = m.ae[i][0], self = !!m.ae[i][2];
 			var plus = /^(ATK|DEF|SPD|SP_ATK|SP_DEF|EVS|ACC)_PLUS_[12]$/.exec(me);
 			var minus = /^(ATK|DEF|SPD|SP_ATK|SP_DEF|EVS|ACC)_MINUS_[12]$/.exec(me);
 			if (self) {
-				if (plus && statCanRise(ai, statOf[plus[1]])) return true;
-				if (me === 'ALL_STATS_UP') return true;
+				if (plus && statCanRise(ai, STAT_OF[plus[1]])) return true;
+				if (me === 'ALL_STATS_UP' && ['atk', 'def', 'spe', 'spa', 'spd', 'acc', 'eva'].some(function (s) { return statCanRise(ai, s); })) return true;
+				// Contrary: i cali su se stessi diventano aumenti
+				if (aiContrary) {
+					if (minus && statCanRise(ai, STAT_OF[minus[1]])) return true;
+					if (me === 'ATK_DEF_DOWN' && (statCanRise(ai, 'atk') || statCanRise(ai, 'def'))) return true;
+					if (me === 'DEF_SPDEF_DOWN' && (statCanRise(ai, 'def') || statCanRise(ai, 'spd'))) return true;
+				}
 			} else {
+				if (blocked) continue;
 				switch (me) {
 				case 'POISON': case 'TOXIC': if (aiCanPoison(ctx, m)) return true; break;
 				case 'BURN': if (aiCanBurn(ctx, m)) return true; break;
@@ -1626,30 +1645,31 @@
 				case 'CONFUSION': if (aiCanConfuse(ctx)) return true; break;
 				case 'FLINCH': if (shouldTryToFlinch(ctx, m)) return true; break;
 				default:
-					if (minus && shouldLowerStat(ctx, m, statOf[minus[1]]) && hits !== 1) return true;
+					if (minus && shouldLowerStat(ctx, m, STAT_OF[minus[1]]) && hits > 1) return true;
 				}
 			}
 		}
 		return false;
 	};
 
+	// AI_IsMoveEffectInMinus: un aumento con "self" e un vantaggio, non un difetto (solo con Contrary)
 	Scorer.prototype.effectInMinus = function (m, hits) {
 		var ctx = this.ctx, ai = ctx.ai, pl = ctx.player;
 		switch (m.effect) {
-		case 'MAX_HP_50_RECOIL': case 'MIND_BLOWN': case 'EXPLOSION': case 'FINAL_GAMBIT':
+		case 'MAX_HP_50_RECOIL': case 'CHLOROBLAST': case 'MIND_BLOWN': case 'EXPLOSION': case 'FINAL_GAMBIT':
 			return true;
 		case 'RECOIL': case 'RECOIL_IF_MISS':
 			return !hasAbility(ai, 'rockhead') && !hasAbility(ai, 'magicguard');
 		}
+		var plContrary = hasAbility(pl, 'contrary') && !moldBreaker(ai);
 		for (var i = 0; i < m.ae.length; i++) {
 			var me = m.ae[i][0], self = !!m.ae[i][2];
-			var plContrary = hasAbility(pl, 'contrary') && !moldBreaker(ai);
 			if (/_MINUS_[12]$/.test(me) || me === 'V_CREATE' || me === 'ATK_DEF_DOWN' || me === 'DEF_SPDEF_DOWN') {
-				if ((self && !hasAbility(ai, 'contrary')) || (hits !== 1 && plContrary)) return true;
+				if ((self && !hasAbility(ai, 'contrary')) || (hits > 1 && !self && plContrary)) return true;
 			} else if (me === 'RECHARGE') {
 				return self;
 			} else if (/_PLUS_[12]$/.test(me) || me === 'ALL_STATS_UP') {
-				if ((self && hasAbility(ai, 'contrary')) || (hits !== 1 && !plContrary)) return true;
+				if ((self && hasAbility(ai, 'contrary')) || (hits > 1 && !self && !plContrary)) return true;
 			}
 		}
 		return false;

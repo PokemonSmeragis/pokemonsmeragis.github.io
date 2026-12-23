@@ -55950,17 +55950,11 @@ exports.BattleLearnsets = {
     },
     "xatu": {
         "learnset": {
-            "freezingglare": [
-                "L0",
-                "T"
+            "psybeam": [
+                "L0"
             ],
-            "airslash": [
-                "L1",
-                "T"
-            ],
-            "tailwind": [
-                "L1",
-                "M"
+            "aircutter": [
+                "L1"
             ],
             "peck": [
                 "L1"
@@ -55981,11 +55975,12 @@ exports.BattleLearnsets = {
             "nightshade": [
                 "L20"
             ],
-            "psybeam": [
+            "psychoshift": [
                 "L25"
             ],
-            "psychoshift": [
-                "L28"
+            "airslash": [
+                "L30",
+                "T"
             ],
             "healpulse": [
                 "L32"
@@ -55998,12 +55993,16 @@ exports.BattleLearnsets = {
                 "L34",
                 "T"
             ],
-            "psyshock": [
-                "L38",
-                "M"
+            "freezingglare": [
+                "L35",
+                "T"
             ],
             "wish": [
-                "L40"
+                "L38"
+            ],
+            "psyshock": [
+                "L40",
+                "M"
             ],
             "futuresight": [
                 "L42",
@@ -56081,6 +56080,9 @@ exports.BattleLearnsets = {
                 "M"
             ],
             "steelwing": [
+                "M"
+            ],
+            "tailwind": [
                 "M"
             ],
             "taunt": [
@@ -75099,10 +75101,6 @@ exports.BattleLearnsets = {
                 "L0",
                 "M"
             ],
-            "crunch": [
-                "L1",
-                "M"
-            ],
             "firefang": [
                 "L1",
                 "T"
@@ -75134,8 +75132,12 @@ exports.BattleLearnsets = {
                 "L16",
                 "M"
             ],
+            "crunch": [
+                "L19",
+                "M"
+            ],
             "swagger": [
-                "L20"
+                "L21"
             ],
             "suckerpunch": [
                 "L24"

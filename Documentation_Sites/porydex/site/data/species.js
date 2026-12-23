@@ -24706,7 +24706,7 @@ exports.BattlePokedex = {
             "F": 0.125
         },
         "abilities": {
-            "0": "Honey Gather",
+            "0": "Shield Dust",
             "H": "Hustle"
         },
         "color": "Yellow",
@@ -40769,8 +40769,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Honey Gather",
-            "1": "Shield Dust",
+            "0": "Shield Dust",
             "H": "Sweet Veil"
         },
         "color": "Yellow",
@@ -40811,8 +40810,7 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Honey Gather",
-            "1": "Shield Dust",
+            "0": "Shield Dust",
             "H": "Sweet Veil"
         },
         "color": "Yellow",
@@ -41942,7 +41940,7 @@ exports.BattlePokedex = {
         "num": 762,
         "baseStats": {
             "hp": 52,
-            "atk": 40,
+            "atk": 60,
             "def": 48,
             "spe": 62,
             "spa": 40,
@@ -46111,9 +46109,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Ball Fetch",
-            "1": "Electric Pelt",
-            "H": "Rattled"
+            "0": "Adaptability",
+            "H": "Electric Pelt"
         },
         "color": "Yellow",
         "name": "Yamper",
@@ -46151,8 +46148,8 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Strong Jaw",
-            "1": "Electric Pelt",
-            "H": "Competitive"
+            "1": "Transistor",
+            "H": "Electric Pelt"
         },
         "color": "Yellow",
         "name": "Boltund",

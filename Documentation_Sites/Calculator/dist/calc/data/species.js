@@ -1699,6 +1699,7 @@ var ROM_SPECIES = {
     'Seaking': { types: ['Water', 'Normal'], bs: { hp: 80, at: 102, df: 70, sa: 65, sd: 80, sp: 90 }, weightkg: 39.0 },
     'Skwovet': { types: ['Normal'], bs: { hp: 80, at: 65, df: 65, sa: 35, sd: 55, sp: 25 }, weightkg: 2.5 },
     'Steelix': { types: ['Steel', 'Ground'], bs: { hp: 95, at: 105, df: 200, sa: 55, sd: 65, sp: 30 }, weightkg: 400.0 },
+    'Steenee': { types: ['Grass', 'Fighting'], bs: { hp: 52, at: 60, df: 48, sa: 40, sd: 48, sp: 62 }, weightkg: 8.2 },
     'Whimsicott': { types: ['Grass', 'Fairy'], bs: { hp: 60, at: 67, df: 85, sa: 77, sd: 75, sp: 116 }, weightkg: 6.6 },
     'Wigglytuff': { types: ['Normal', 'Fairy'], bs: { hp: 140, at: 70, df: 45, sa: 85, sd: 50, sp: 45 }, weightkg: 12.0 }
 };
