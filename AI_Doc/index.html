@@ -130,7 +130,7 @@
         <header class="ai-hero">
           <h1>Battle AI Manual</h1>
           <p class="ai-subtitle">How enemy trainers think: what they know, how they score every move, and when they switch.</p>
-          <p class="ai-meta">Updated: <time datetime="2026-12-23">December 23, 2026</time></p>
+          <p class="ai-meta">Updated: <time datetime="2026-12-24">December 24, 2026</time></p>
         </header>
 
         <nav class="ai-toc" aria-label="Table of contents">
@@ -260,6 +260,7 @@
             <p>When a Pok&eacute;mon on the field knows Copycat, the Calculator adds a <em>Last move used</em> option, and the tooltip says which move Copycat copies (<em>Copycat copies …</em>).</p>
             <p>Against a Standard trainer, tick <em>AI knows the player's ability</em> in the Calculator once your ability has been revealed (Intimidate on entry, Queenly Majesty blocking a move…). Unticked, the percentages average over every ability the AI could guess. Against a Boss the option is always ticked.</p>
             <p>Tick <em>Aqua Ring</em> on the side of a Pok&eacute;mon surrounded by it: the AI then knows it can't be burned and won't use Aqua Ring again, and the damage text counts the end-of-turn recovery.</p>
+            <p>Tick <em>Substitute</em> on the side of the AI's Pok&eacute;mon while it is behind a Substitute: the AI then knows Substitute would fail and won't use it again, and its Focus Punch no longer gets the <span class="m">−10</span> for not being behind a Substitute.</p>
           </div>
         </section>
 
@@ -389,8 +390,8 @@
                   <tr><td>Protect, Detect, King's Shield, etc.</td><td><span class="m">−10</span> if the target is asleep/frozen/can't act, if the AI would faint to end-of-turn damage anyway, or on the 3rd use in a row. On the 2nd use in a row: 50% chance of <span class="m">−6</span> (<span class="m">−10</span> in doubles)</td></tr>
                   <tr><td>Quick Guard, Wide Guard, Crafty Shield</td><td><span class="m">−10</span> in single battles</td></tr>
                   <tr><td>Mat Block</td><td><span class="m">−10</span> after the first turn</td></tr>
-                  <tr><td>Substitute</td><td><span class="m">−8</span> if already behind a Substitute, into Infiltrator, or if the target has a sound/bypassing move; <span class="m">−10</span> at 25% HP or less</td></tr>
-                  <tr><td>Shed Tail</td><td><span class="m">−10</span> at 50% HP or less or with no teammates left; <span class="m">−8</span> for the same reasons as Substitute</td></tr>
+                  <tr><td>Substitute</td><td><span class="m">−20</span> when it would fail: already behind a Substitute, or at 1/4 of its max HP or less. This keeps it below even a 1/4-effective attack (<span class="m">−10</span>). Otherwise <span class="m">−8</span> into Infiltrator, or if the target has a sound/bypassing move</td></tr>
+                  <tr><td>Shed Tail</td><td><span class="m">−10</span> at 50% HP or less or with no teammates left; <span class="m">−8</span> if already behind a Substitute, into Infiltrator, or if the target has a sound/bypassing move</td></tr>
                   <tr><td>Stockpile</td><td><span class="m">−10</span> at 3 stacks</td></tr>
                 </tbody>
               </table>

@@ -1170,7 +1170,7 @@
 		case 'FOCUS_PUNCH':
 			if (hasAbility(pl, 'wonderguard') && eff < 2) adj(-10, 'Wonder Guard');
 			if (hasDamagingMove(pl) && !isIncapacitated(pl)) adj(-10, 'would be hit first');
-			if (hasMoveWithEffect(ai, 'SUBSTITUTE')) adj(-10, 'has Substitute, not active');
+			if (hasMoveWithEffect(ai, 'SUBSTITUTE') && !ctx.aiSide.isSubstitute) adj(-10, 'has Substitute, not active');
 			if (hasNvsMove(ai, 'SLEEP') && pl.status !== 'slp') adj(-10, 'has a sleep move');
 			break;
 		case 'COUNTER': case 'MIRROR_COAT':
@@ -1212,8 +1212,10 @@
 			if (partnerSameEffect(ctx, m)) adj(-10, 'ally uses the same effect on this target');
 			break;
 		case 'SUBSTITUTE':
-			if (hasAbility(pl, 'infiltrator')) adj(-8, 'Infiltrator');
-			else if (ai.hpPct <= 25) adj(-10, 'HP too low');
+			// Custom: un Substitute che fallisce deve stare sotto gli attacchi x0.25
+			if (ctx.aiSide.isSubstitute) adj(-20, 'Substitute already up');
+			else if (ai.hp <= Math.max(1, Math.floor(ai.maxHP / 4))) adj(-20, 'HP too low, fails');
+			else if (hasAbility(pl, 'infiltrator')) adj(-8, 'Infiltrator');
 			else if (hasMoveWithFlag(pl, 'ignSub') || hasMoveWithFlag(pl, 'sound')) adj(-8, 'player bypasses Substitute');
 			break;
 		case 'AQUA_RING':

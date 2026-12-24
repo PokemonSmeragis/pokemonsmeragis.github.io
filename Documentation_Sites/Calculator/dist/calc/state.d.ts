@@ -68,6 +68,7 @@ export declare namespace State {
         isProtected?: boolean;
         isSeeded?: boolean;
         isAquaRing?: boolean;
+        isSubstitute?: boolean;
         isForesight?: boolean;
         isTailwind?: boolean;
         isHelpingHand?: boolean;

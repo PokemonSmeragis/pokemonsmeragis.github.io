@@ -102,6 +102,7 @@ var Side = (function () {
         this.isProtected = !!side.isProtected;
         this.isSeeded = !!side.isSeeded;
         this.isAquaRing = !!side.isAquaRing;
+        this.isSubstitute = !!side.isSubstitute;
         this.isForesight = !!side.isForesight;
         this.isTailwind = !!side.isTailwind;
         this.isHelpingHand = !!side.isHelpingHand;
