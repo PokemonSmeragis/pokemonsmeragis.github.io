@@ -302,10 +302,7 @@
 
 [Optional]
 
-== Petalburg Woods - Bugsy (Before Badge 3) ==
-    TRAINER_BUGSY_2
-
-== Petalburg Woods - Bugsy (After Badge 3) ==
+== Petalburg Woods - Bugsy ==
     TRAINER_BUGSY
 
 == Route 103 ==

@@ -8656,7 +8656,7 @@ var SETDEX_SV = {
     "Team Aqua GRUNT (Museum 1)": {
       "index": 44,
       "slot": 1,
-      "level": "24",
+      "level": "23",
       "ivs": {
         "hp": 31,
         "at": 31,
@@ -8667,17 +8667,13 @@ var SETDEX_SV = {
       },
       "ivsSpecified": false,
       "item": "Leftovers",
-      "ability": "Levitate",
+      "ability": "Merciless",
       "nature": null,
       "moves": [
         "Brine",
         "Venoshock",
         "Baneful Bunker",
-        "Deterio",
-        "Deterio",
-        "Poison Fang",
-        "Bullet Seed",
-        "Leech Seed"
+        "Deterio"
       ]
     },
     "Swimmer M DOMINIK": {
@@ -8770,6 +8766,31 @@ var SETDEX_SV = {
         "Toxic",
         "Surf",
         "Recover"
+      ]
+    }
+  },
+  "Carnivine": {
+    "Team Aqua GRUNT (Museum 1)": {
+      "index": 44,
+      "slot": 2,
+      "level": "24",
+      "ivs": {
+        "hp": 31,
+        "at": 31,
+        "df": 31,
+        "sa": 31,
+        "sd": 31,
+        "sp": 31
+      },
+      "ivsSpecified": false,
+      "item": "Black Sludge",
+      "ability": "Levitate",
+      "nature": null,
+      "moves": [
+        "Deterio",
+        "Poison Fang",
+        "Bullet Seed",
+        "Leech Seed"
       ]
     }
   },
