@@ -117,6 +117,12 @@
 		var mid = damage.length >= 16 ? damage[8] : damage[Math.floor(damage.length / 2)];
 		return {min: damage[0] * n, med: mid * n, max: damage[damage.length - 1] * n};
 	}
+	// Danno di un risultato del calc come lo stima AI_CalcDamage (Formation: 2/4/6 colpi = x1.8/x3/x3.8).
+	function resultDamage(res, hits) {
+		var dmg = flatDamage(res.damage, hits);
+		if (!res.romFormation) return dmg;
+		return {min: Math.floor(dmg.min * 9 / 5), med: dmg.med * 3, max: Math.floor(dmg.max * 19 / 5)};
+	}
 
 	function weatherId(field) {
 		var w = field && field.weather ? String(field.weather) : '';
@@ -185,7 +191,7 @@
 		var category = rom ? (rom.c === 'S' ? 'S' : (calcCategory === 'S' ? rom.c : calcCategory)) : calcCategory;
 		var power = rom ? rom.bp : (calcMove.bp || 0);
 		if (category !== 'S' && !power) power = calcMove.bp || 1;
-		var dmg = res ? flatDamage(res.damage, calcMove.hits || 1) : {min: 0, med: 0, max: 0};
+		var dmg = res ? resultDamage(res, calcMove.hits || 1) : {min: 0, med: 0, max: 0};
 		if (category === 'S') dmg = {min: 0, med: 0, max: 0};
 		// Counter & co. hanno potenza 1 nella ROM: AI_CalcDamage li stima (minimo 1 danno), quindi
 		// non prendono "no damage". L'immunita di tipo resta gestita da AI_CheckBadMove.
@@ -255,7 +261,7 @@
 			ally: null,
 			allyHp: opts.allyHp || 0,
 			allyDmg: (opts.allyResults || []).map(function (res) {
-				return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
+				return res ? resultDamage(res, (res.move && res.move.hits) || 1) : NO_DMG;
 			}),
 			partnerMove: null,
 			partnerTarget: null,
@@ -2572,7 +2578,7 @@
 		case 'dryskin': case 'voltabsorb': case 'waterabsorb':
 			return b.hpPct <= 70; // Custom (f70fbabf31): cura solo un alleato ferito
 
-		case 'rattled': case 'steamengine':
+		case 'rattled': case 'steamengine': case 'motordrive': // Custom: Motor Drive come nella ROM
 			return statCanRise(b, 'spe');
 		case 'flashfire':
 			return hasMoveWithType(b, 'Fire');
@@ -2755,9 +2761,10 @@
 					affected = false;
 					break;
 				}
+				// rh-hideout#10411: il bonus ad area solo se l'abilita serve (ShouldTriggerAbility)
 				if (spread) {
-					adj(DECENT_EFFECT, 'ally absorbs the spread move');
-				} else if (trig) {
+					if (trig) adj(DECENT_EFFECT, 'ally absorbs the spread move');
+				} else if (trig && allyAb !== 'motordrive') { // Custom: Motor Drive solo ad area
 					adj(WEAK_EFFECT, 'triggers ally ability');
 					return score;
 				} else {
@@ -2767,8 +2774,8 @@
 				break;
 			case 'eartheater': case 'levitate':
 				// Earth Eater senza AI_FLAG_HP_AWARE: -10 (gli allenatori della hack lo hanno)
+				// rh-hideout#10411: nessun bonus ad area (ShouldTriggerAbility e FALSE per entrambe)
 				if (type !== 'Ground') affected = false;
-				else if (spread) adj(DECENT_EFFECT, 'ally immune to the spread move');
 				break;
 			case 'watercompaction':
 				if (type === 'Water' && friendlyFireOK && trig) {
@@ -3085,11 +3092,11 @@
 				ctx: contexts[f][0],
 				vsAlly: (targets[f].variants[0].vsAllyResults || []).map(function (res) {
 					if (contexts[f][0].player.damageHidden) return NO_DMG;
-					return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
+					return res ? resultDamage(res, (res.move && res.move.hits) || 1) : NO_DMG;
 				}),
 				// danni dell'alleato dell'AI su questo avversario (l'alleato e noto all'AI)
 				allyAtk: (targets[f].variants[0].allyAttackResults || []).map(function (res) {
-					return res ? flatDamage(res.damage, (res.move && res.move.hits) || 1) : NO_DMG;
+					return res ? resultDamage(res, (res.move && res.move.hits) || 1) : NO_DMG;
 				})
 			};
 		}

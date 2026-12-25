@@ -2263,11 +2263,29 @@ function romAiShouldCalcCrit(attacker, defender, moveName, magicRoom) {
 // Il calc con l'isCrit deciso dall'AI: ignora la spunta "Crit" della UI. isCrit e impostato dopo la
 // costruzione perche il costruttore di Move lo forza a true per le mosse willCrit.
 function romAiCalculate(attacker, defender, move, field) {
+	var formation = false;
 	if (move && move.name && move.name !== "(No Move)") {
 		move = move.clone();
 		move.isCrit = romAiShouldCalcCrit(attacker, defender, move.originalName || move.name, field && field.isMagicRoom);
+		// Formation: l'AI della ROM stima un colpo pieno x1.8/x3/x3.8 (min/mediano/max), non i colpi scelti nella UI
+		formation = romAiFormationMove(attacker, move, field);
+		if (formation) move.hits = 1;
 	}
-	return calc.calculate(gen, attacker, defender, move, field);
+	var result = calc.calculate(gen, attacker, defender, move, field);
+	if (formation) result.romFormation = true;
+	return result;
+}
+
+// AI_CalcDamage: Formation vale per le mosse di IsMoveAffectedByParentalBond, tranne Counter / Mirror Coat / Metal Burst.
+function romAiFormationMove(attacker, move, field) {
+	if (!attacker.hasAbility("Formation") || move.category === "Status" || !move.bp) return false;
+	var rom = (window.AI_MOVE_DATA || {})[(move.originalName || move.name).toLowerCase().replace(/[^a-z0-9]/g, "")];
+	if (!rom || rom.c === "S" || rom.strikes > 1 || (rom.f && rom.f.indexOf("noPB") >= 0)) return false;
+	var excluded = ["MULTI_HIT", "OHKO", "COUNTER", "MIRROR_COAT", "METAL_BURST", "TWO_TURNS_ATTACK", "SOLAR_BEAM", "SEMI_INVULNERABLE", "GEOMANCY", "SKY_DROP"];
+	if (excluded.indexOf(rom.e) >= 0) return false;
+	// In doppio una mossa ad area colpisce una volta sola (si assume che i bersagli siano due)
+	if (field && field.gameType === "Doubles" && (rom.t === "BOTH" || rom.t === "FOES_AND_ALLY")) return false;
+	return true;
 }
 
 function getMoveDetails(moveInfo, species, ability, item, useMax) {

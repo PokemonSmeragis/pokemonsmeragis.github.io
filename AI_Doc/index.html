@@ -830,7 +830,7 @@
                 <tr><td>4</td><td><strong>Free turn:</strong> the target is charging or semi-invulnerable (Fly, Dig, Dive, Solar Beam, Skull Bash…). A <span class="tag tag--boss">Boss</span> also switches when it predicts that the target will start one of these moves this turn.</td><td class="num">100%</td></tr>
                 <tr><td>5</td><td><strong>Truant</strong> is on its loafing turn, it is at 50%+ HP, and the target is Protecting or semi-invulnerable.</td><td class="num">100%</td></tr>
                 <tr><td>6</td><td><strong>No move affects the target</strong> (all immune, blocked or absorbed).</td><td class="num">100%</td></tr>
-                <tr><td>7</td><td><strong>Walled</strong> (singles): every attack it has is resisted (×0.5 or less) and none KOs the target, it has 50%+ HP, and it has a good switch-in that has at least one attack the target doesn't resist.</td><td class="num">100%</td></tr>
+                <tr><td>7</td><td><strong>Walled</strong> (singles): every attack it has is resisted (×0.5 or less) and none KOs the target, it has 50%+ HP, and it has a good switch-in that has at least one attack the target doesn't resist. Counter, Mirror Coat, Metal Burst, Comeuppance and Bide keep it in only if the AI knows all of the target's moves and they are all attacks of the category the move sends back (physical for Counter, special for Mirror Coat, any attack for the others). Otherwise they don't count.</td><td class="num">100%</td></tr>
                 <tr><td>8</td><td><strong>Bad status</strong> (only if it can't KO the target this turn and has a good switch-in):<br>
                   Perish Song about to end: 100% · Yawn (above 1/3 HP, no way to stop sleep): 100% · Infatuation: 100% ·
                   Toxic for 2+ turns (above 1/3 HP): 50% · Curse: 50% · Nightmare: 33% · Leech Seed: 25%.<br>
@@ -845,7 +845,8 @@
                 <tr><td>11</td><td><strong>Encore:</strong> locked into a status move: 100%. Locked into an attack that isn't super effective: 50%. Stays if the locked move is super effective.</td><td class="num">see rule</td></tr>
                 <tr><td>12</td><td><strong>Bad Choice lock:</strong> locked into a status move or a move that doesn't affect the target.</td><td class="num">100%</td></tr>
                 <tr><td>13</td><td><strong>Attacking stat lowered</strong> (its main attacking stat): −2 → 50% · −3 or worse → 100%.</td><td class="num">see rule</td></tr>
-                <tr><td>14</td><td><strong>All moves are bad:</strong> after scoring, every move is at 90 or less.</td><td class="num">100%</td></tr>
+                <tr><td>14</td><td><strong>All moves are bad:</strong> after scoring, every move is at 90 or less.<br>
+                  <span class="tag tag--custom">Smeragis</span> <strong>Truant</strong> on its loafing turn (every attack scores low) only switches if it has a good switch-in: the turn is lost anyway, and a bad switch-in would cost more.</td><td class="num">100%</td></tr>
               </tbody>
             </table>
           </div>

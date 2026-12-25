@@ -874,7 +874,7 @@ function calculateBPModsSMSSSV(gen, attacker, defender, move, field, desc, baseP
         desc.alliesFainted = attacker.alliesFainted;
     }
     if (attacker.hasAbility('Formation') && move.bp > 0 && !move.isMultiHit) {
-        var n = (move.hits != null && move.hits > 1)
+        var n = move.hits != null
             ? move.hits
             : (attacker.hasAbility('Skill Link') ? 6 : 3);
         if (n > 1) {

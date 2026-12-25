@@ -110,13 +110,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "azurill": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -124,13 +124,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "barboach": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -150,13 +150,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "bonsly": [
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }
@@ -199,13 +199,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "charmander": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -226,13 +226,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "clobbopus": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -301,13 +301,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "diglett": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -315,13 +315,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "drilbur": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -329,13 +329,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "eevee": [
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }
@@ -354,38 +354,38 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "elekid": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
         },
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }
     ],
     "falinks": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
@@ -393,13 +393,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "farfetchdgalar": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
@@ -407,13 +407,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "fletchling": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -433,13 +433,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "growlithe": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -517,13 +517,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "klink": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -567,13 +567,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "ledyba": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
@@ -617,26 +617,26 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "magby": [
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }
     ],
     "mankey": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
@@ -693,13 +693,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "mudbray": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -720,13 +720,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "nidoranm": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -758,62 +758,62 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "panpour": [
         {
-            "name": "Rustboro City (Gift)",
+            "name": "Pokemon School (Gift)",
             "level": 5,
             "rate": "Gift",
             "mode": "static",
             "zoneid": "rustborocity_pokemonschool-gift-145",
             "kind": "Gift",
-            "location": "Rustboro City",
+            "location": "Pokemon School",
             "area": "Rustboro City - Pokemon School"
         }
     ],
     "pansage": [
         {
-            "name": "Rustboro City (Gift)",
+            "name": "Pokemon School (Gift)",
             "level": 5,
             "rate": "Gift",
             "mode": "static",
             "zoneid": "rustborocity_pokemonschool-gift-116",
             "kind": "Gift",
-            "location": "Rustboro City",
+            "location": "Pokemon School",
             "area": "Rustboro City - Pokemon School"
         }
     ],
     "pansear": [
         {
-            "name": "Rustboro City (Gift)",
+            "name": "Pokemon School (Gift)",
             "level": 5,
             "rate": "Gift",
             "mode": "static",
             "zoneid": "rustborocity_pokemonschool-gift-133",
             "kind": "Gift",
-            "location": "Rustboro City",
+            "location": "Pokemon School",
             "area": "Rustboro City - Pokemon School"
         }
     ],
     "pichu": [
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }
     ],
     "pikachu": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -821,13 +821,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "ponyta": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -907,13 +907,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "sandshrew": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -943,13 +943,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "scyther": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -993,13 +993,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "skarmory": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -1007,26 +1007,26 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "smoochum": [
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }
     ],
     "sneasel": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -1034,13 +1034,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "sneaselhisui": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
@@ -1048,13 +1048,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "snubbull": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
@@ -1062,13 +1062,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "stunfisk": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -1088,13 +1088,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "surskit": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -1102,13 +1102,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "swinub": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -1168,13 +1168,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "tinkatink": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -1206,13 +1206,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "togedemaru": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-763",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 5"
@@ -1220,13 +1220,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "togepi": [
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }
@@ -1284,13 +1284,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "tyrogue": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-741",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 4"
@@ -1334,13 +1334,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "wailmer": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-719",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 3"
@@ -1348,13 +1348,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "wooperpaldea": [
         {
-            "name": "Mauville City (Egg)",
+            "name": "Game Corner (Egg)",
             "level": 1,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "mauvillecity_gamecorner-egg-693",
             "kind": "Egg",
-            "location": "Mauville City",
+            "location": "Game Corner",
             "area": "Mauville City - Game Corner",
             "note": "Random: 1 of 8",
             "group": "Badge 2"
@@ -1362,13 +1362,13 @@ Object.assign(window.BattleStaticEncounters, {
     ],
     "wynaut": [
         {
-            "name": "Route 117 (Egg)",
+            "name": "Pokemon Day Care (Egg)",
             "level": 5,
             "rate": "Egg",
             "mode": "static",
             "zoneid": "day_care-egg-285",
             "kind": "Egg",
-            "location": "Route 117",
+            "location": "Pokemon Day Care",
             "area": "Route 117 - Pokemon Day Care",
             "note": "Random: 1 of 8"
         }

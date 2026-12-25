@@ -19,6 +19,7 @@ window.PorydexLocationSplits = [
     name: 'Roxanne',
     locations: [
       'Rustboro City',
+      'Pokemon School', // met location separata da Rustboro City
       'Route 115',
       'Seaspray'
     ]
@@ -56,7 +57,9 @@ window.PorydexLocationSplits = [
     name: 'Wattson',
     locations: [
       'Mauville City',
+      'Game Corner', // met location separata da Mauville City
       'Route 117',
+      'Pokemon Day Care', // uovo in regalo, met location separata da Route 117
       'Verdanturf Town',
       'Verdanturf Prairie',
       'Route 118',
